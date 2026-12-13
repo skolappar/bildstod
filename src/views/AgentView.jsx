@@ -143,7 +143,7 @@ export default function AgentView() {
 
       <section className="section">
         <h2>Licens</h2>
-        <div className="info-card"><p>{hb.licens.replace(/^#.*\n+/, '')}</p></div>
+        <div className="info-card"><p style={{ whiteSpace: 'pre-line' }}>{hb.licens.replace(/^#.*\n+/, '')}</p></div>
       </section>
     </div>
   );

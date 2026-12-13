@@ -1,12 +1,14 @@
 // The /mcp surface: tools, resources, prompts and the handbook that both
 // the website and the JSON-RPC endpoint serve. Pure data + builders, no React.
 import { DESIGN, STYLE_PROMPT, KATALOGFORMAT } from './design.js';
+import { ATTRIBUTION, LICENS, SITE_URL } from './licens.js';
 
 export const DEVIS = 'Öppet bildstöd – fritt att använda och kul att bidra!';
 
 export const BESKRIVNING =
-  'Bildstöd för alla är ett öppet, licensfritt bildstöd för svenska skolan och hemmet. ' +
-  'Här kan en förälders eller pedagogens egen AI-agent bidra med bilder som saknas, ' +
+  'Bildstöd för alla är ett öppet bibliotek med talande bilder för svenska skolan och hemmet. ' +
+  'Varje bild har en fast adress (SVG) och ett uppläst ord (MP3) som vilken app som helst får använda. ' +
+  'Här kan en förälders eller pedagogens egen AI-agent också bidra med bilder som saknas, ' +
   'granska att de följer designsystemet och skapa färdigt material utifrån katalogen.';
 
 export const SKILL_MD = `# Skill: bidra med bildstödssymboler
@@ -39,7 +41,38 @@ ${DESIGN.bra.map((b) => `- ${b}`).join('\n')}
 ${DESIGN.schema.map((s) => `- ${s}`).join('\n')}
 `;
 
+const TRAFF = 'id, namn, kategori, sokord, svg_url (bilden, SVG 300×300), mp3_url (ordet uppläst på svenska, eller null), page_url (bildens sida), plus licens och attribution';
+
 export const TOOLS = [
+  {
+    name: 'find_symbol',
+    description:
+      'Find a ready-made picture (and the word read aloud) for a Swedish word – for any app, free to use. ' +
+      'Need a picture of a toothbrush? find_symbol("tandborste"). Returns the best matches, best first: ' + TRAFF + '. ' +
+      'Use svg_url in <img src>, play mp3_url with new Audio(mp3_url) – both may be linked straight from your app (CORS is open) or downloaded into it. ' +
+      'Pictures are CC0; the sound is CC BY-NC (non-commercial, credit the voice). Search in Swedish, basic form ("hund", "äta", "glad").',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        q: { type: 'string', description: 'Ett svenskt ord eller uttryck, t.ex. "tandborste", "tvätta händer", "glad".' },
+        limit: { type: 'integer', minimum: 1, maximum: 20, default: 5 },
+      },
+      required: ['q'],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'get_symbol',
+    description:
+      'One picture by its id (from find_symbol or list_symbols), e.g. get_symbol("tandborste"): the same fields as find_symbol plus svg – the SVG text itself, ' +
+      'to inline it or save it in your app as public/bilder/<id>.svg. Includes the licence and the attribution line to show.',
+    inputSchema: {
+      type: 'object',
+      properties: { id: { type: 'string', description: 'Bildens id, t.ex. "tandborste" eller "borsta_tander".' } },
+      required: ['id'],
+      additionalProperties: false,
+    },
+  },
   {
     name: 'get_design_system',
     description: 'Hela designsystemet: palett, konturer, regler, katalogformat och den exakta stilmallen för motiv.',
@@ -136,15 +169,32 @@ export const LICENS_MD = `# Licens och delning
 Bilderna och koden är öppna och fria att använda, ändra och dela – i skolan, hemmet och i egna appar.
 Ingen licenskostnad, ingen inlåsning. Bidrag granskas för att hålla designsystemet enhetligt och
 publiceras sedan under samma öppna villkor. Ange gärna "Bildstöd för alla" som källa.
+
+- Bilderna: ${LICENS.bild.licens} (${LICENS.bild.url}). ${LICENS.bild.villkor}
+- Ljudet (orden upplästa): ${LICENS.ljud.licens} (${LICENS.ljud.url}). ${LICENS.ljud.villkor}
+- Koden: ${LICENS.kod.licens}.
+
+Rad att visa där bilderna och ljudet används: "${ATTRIBUTION}"
+
+Rösten: ${LICENS.ljud.rost}
 `;
 
-export function buildHandbook({ antal = 0, kategorier = [] } = {}) {
+export function buildHandbook({ antal = 0, kategorier = [], site = SITE_URL } = {}) {
   return {
     namn: 'Bildstöd för alla',
-    version: '1.0',
+    version: '1.1',
     devis: DEVIS,
     beskrivning: BESKRIVNING,
     endpoint: { handbok: '/mcp', rpc: 'POST /mcp (JSON-RPC 2.0)', api: '/api' },
+    oppet_api: {
+      sok: `${site}/api/sok?q=tandborste`,
+      bild: `${site}/api/bild/<id>`,
+      svg: `${site}/bilder/<id>.svg`,
+      mp3: `${site}/ljud/<id>.mp3`,
+      sida: `${site}/bild/<id>`,
+      cors: 'Access-Control-Allow-Origin: *',
+    },
+    attribution: ATTRIBUTION,
     antal_bilder: antal,
     kategorier,
     designsystem: DESIGN,
@@ -162,6 +212,7 @@ export function buildHandbook({ antal = 0, kategorier = [] } = {}) {
     promptar: PROMPTS,
     licens: LICENS_MD,
     exempel: [
+      'Bygger du en skolapp? find_symbol("tandborste") ger bild och uppläst ord, klara att använda.',
       'Sätt din agent mot /mcp och be den fylla luckorna i katalogen.',
       'Låt agenten skapa ett färdigt schema för veckan utifrån katalogen.',
       'Be agenten granska en bild och rätta den tills den matchar designsystemet.',

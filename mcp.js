@@ -4,6 +4,7 @@
 import { DESIGN, STYLE_PROMPT, validateSvg } from './src/lib/design.js';
 import { TOOLS, RESOURCES, PROMPTS, SKILL_MD, LICENS_MD, buildHandbook, BESKRIVNING } from './src/lib/mcpSpec.js';
 import { parseSchema } from './src/lib/parser.js';
+import { licensSvar } from './src/lib/licens.js';
 
 const ok = (result) => ({ content: [{ type: 'text', text: JSON.stringify(result, null, 2) }], structuredContent: result });
 const bad = (result) => ({ content: [{ type: 'text', text: JSON.stringify(result, null, 2) }], structuredContent: result, isError: true });
@@ -14,15 +15,33 @@ function catalog(db) {
     .map((r) => ({ id: r.id, namn: r.namn, kategori: r.kategori, sokord: (r.sokord || '').split(' ').filter(Boolean) }));
 }
 
-export function handbookFromDb(db) {
+export function handbookFromDb(db, library) {
   const rows = db.prepare('select kategori, count(*) as n from bilder group by kategori order by kategori').all();
   const antal = db.prepare('select count(*) as n from bilder').get().n;
-  return buildHandbook({ antal, kategorier: rows.map((r) => ({ namn: r.kategori, antal: r.n })) });
+  return buildHandbook({ antal, kategorier: rows.map((r) => ({ namn: r.kategori, antal: r.n })), site: library?.site });
 }
 
-async function runTool(name, args, db) {
+async function runTool(name, args, db, library) {
   const a = args && typeof args === 'object' ? args : {};
   switch (name) {
+    case 'find_symbol': {
+      const q = String(a.q || '').trim().slice(0, 100);
+      if (!q) return bad({ ok: false, fel: 'q krävs: ett ord på svenska, t.ex. "tandborste".' });
+      const limit = Math.min(Math.max(Number(a.limit) || 5, 1), 20);
+      const traffar = library.sok(q, limit);
+      return ok({
+        q, antal: traffar.length, traffar, ...licensSvar(),
+        ...(traffar.length ? {} : { tips: 'Inget hittades. Prova ett enklare ord eller grundformen ("hund", inte "hundarna"), eller rita en egen bild med Shipholms draw (kind="symbol").' }),
+      });
+    }
+
+    case 'get_symbol': {
+      const id = String(a.id || '').trim().toLowerCase();
+      const info = library.info(id);
+      if (!info) return bad({ ok: false, fel: `Bilden "${id}" finns inte. Sök med find_symbol.`, id });
+      return ok({ ...info, svg: await library.svgText(id), ...licensSvar() });
+    }
+
     case 'get_design_system':
       return ok({ designsystem: DESIGN, stilmall: STYLE_PROMPT });
 
@@ -93,7 +112,7 @@ function readResource(uri, db) {
 }
 
 // Returns a JSON-RPC result object, or null when the message is a notification.
-export async function handleMcp(msg, db) {
+export async function handleMcp(msg, db, library) {
   const { id, method, params } = msg || {};
   const reply = (result) => (id === undefined || id === null ? null : { jsonrpc: '2.0', id, result });
   switch (method) {
@@ -101,15 +120,16 @@ export async function handleMcp(msg, db) {
       return reply({
         protocolVersion: params?.protocolVersion || '2025-06-18',
         capabilities: { tools: {}, resources: {}, prompts: {} },
-        serverInfo: { name: 'bildstod', version: '1.0.0' },
-        instructions: BESKRIVNING + ' Läs bildstod://skill och följ designsystemet. ' + 'Verktyg: ' + TOOLS.map((t) => t.name).join(', ') + '.',
+        serverInfo: { name: 'bildstod', version: '1.1.0' },
+        instructions: BESKRIVNING + ' Behöver din app en bild eller ett uppläst ord? find_symbol("tandborste") ger bild (SVG), ljud (MP3) och licens. ' +
+          'Vill du bidra med bilder: läs bildstod://skill och följ designsystemet. Verktyg: ' + TOOLS.map((t) => t.name).join(', ') + '.',
       });
     case 'ping':
       return reply({});
     case 'tools/list':
       return reply({ tools: TOOLS });
     case 'tools/call': {
-      const result = await runTool(params?.name, params?.arguments, db);
+      const result = await runTool(params?.name, params?.arguments, db, library);
       return reply(result);
     }
     case 'resources/list':

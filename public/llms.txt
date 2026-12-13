@@ -1,36 +1,47 @@
 # Bildstöd för alla
 
-> Öppet bildstöd för svensk skola och hem. Man berättar med röst eller text vad som ska hända och får ett färdigt, utskrivbart bildschema. Hela bildbiblioteket och koden är fria att använda.
+> Ett fritt bibliotek med talande bilder för svensk skola och hem: drygt tusen ritade bilder, var och en med ordet uppläst på svenska. Gör bildscheman med röst eller text, spela med bilderna, eller hämta dem till din egen app eller agent – utan konto och utan kostnad.
 
-## Vad tjänsten är
+## Vad det är
 
-- Ett bildstödsverktyg för lärare, pedagoger, föräldrar och barn: dagsscheman, först–sedan-tavlor, instruktioner och kommunikationskort.
-- Bilderna är egna, ritade i en gemensam stil (tjock kontur, rundade former, max 3–4 färger per bild, inga ord i bilden).
-- Gratis, utan inloggning och utan licenskostnad. Bilderna är CC0, koden är MIT.
+- För föräldrar, förskolor, skolor, särskolor och barn med NPF – och vuxna som behöver bildstöd.
+- Varje bild är ett ord: en handling eller ett ting, ritad i en gemensam stil (tjock kontur, få platta färger, ingen text i bilden, 300×300 SVG).
+- Varje ord är inläst (MP3, svensk röst). Ett tryck på en bild säger ordet – i biblioteket, i schemat och i spelen.
+- Appen går att lägga på hemskärmen och fungerar utan nät för det man redan har använt.
 
 ## Sidor
 
-Appen är en enda sida; delarna nås via flikar i gränssnittet, inte egna adresser.
+- https://bildstod.skolappar.org/ – appen: schemamakaren (röst eller text blir ett bildschema att skriva ut), bildbiblioteket, spel (memory och ”säg ordet”), artiklar om bildstöd och en sida för agenter.
+- https://bildstod.skolappar.org/bild/<id> – en sida per bild: ordet, bilden, ljudet, kategorin, relaterade bilder och nedladdning (SVG, PNG, MP3). Exempel: https://bildstod.skolappar.org/bild/tandborste
+- https://bildstod.skolappar.org/sitemap.xml – alla bildsidor.
 
-- startsida – exempelschema och vanliga frågor om bildstöd
-- bibliotek – sökbart symbolbibliotek (hundratals bilder, fler läggs till)
-- chatt – skapa schema genom att berätta med röst eller text
-- schema – bygg och skriv ut ett schema på A4
-- spel – enkla spel för att lära känna bilderna
-- artiklar – hur man arbetar med bildstöd i klassrum och hem
-- om – varför biblioteket är öppet, och hur man bidrar
-- agenter – hur en AI-agent kopplar upp sig mot `/mcp`
+## För appar och agenter
 
-## För AI-agenter
+Allt nedan är öppet, utan nyckel, och svarar med `Access-Control-Allow-Origin: *` – en app får länka direkt eller ladda ner filerna.
 
-- `GET /api/bilder?q=<ord>` – sök i biblioteket, svarar med id, namn, kategori och bildadress.
-- `GET /bilder/manifest.json` – hela biblioteket som lista.
-- `/mcp` – MCP-server med designsystemet som skill; agenten kan skapa bilder som saknas och lämna in dem.
-- Alla bilder är SVG, 300×300, utan text och utan bakgrund.
+- `GET /api/sok?q=tandborste` – de bästa träffarna för ett svenskt ord (klarar å, ä, ö, böjningar och sökord), var och en med `svg_url`, `mp3_url` och `page_url`, plus licens och attributionsrad.
+- `GET /api/bild/<id>` – en bild med adresser, relaterade bilder och licens.
+- `GET /bilder/<id>.svg` – bilden (fast adress).
+- `GET /ljud/<id>.mp3` – ordet uppläst (fast adress).
+- `GET /bilder/manifest.json` – hela biblioteket som lista (id, namn, kategori, sokord).
+- `/mcp` – MCP-server (JSON-RPC över HTTP, `POST /mcp`; `GET /mcp` ger handboken). Verktyg:
+  - `find_symbol` – behöver appen en bild av en tandborste? `find_symbol("tandborste")` ger bild, ljud, sida och licens.
+  - `get_symbol` – en bild med id, och SVG-koden själv.
+  - `list_symbols`, `library_stats`, `get_design_system` – katalogen och designsystemet.
+  - `propose_symbol`, `submit_symbol_svg` – föreslå och lämna in nya bilder (granskas först).
+  - `build_schedule` – gör ett bildschema av en beskrivning på svenska.
+- Saknas en bild kan en agent rita en egen i samma stil med Shipholms `draw` (`kind="symbol"`) – det ena utesluter inte det andra.
+
+## Licens
+
+- Bilderna: CC0 1.0 – fria att använda, ändra och dela, även i tryck och kommersiellt. Ingen namngivning krävs, men ange gärna källan.
+- Ljudet: CC BY-NC – fritt för icke-kommersiellt bruk med namngivning. Rösten är OmniVoice (k2-fsa), som inte får användas kommersiellt.
+- Koden: MIT.
+- Rad att visa: ”Bild: Bildstöd för alla (bildstod.skolappar.org), CC0. Ljud: Bildstöd för alla, röst OmniVoice (k2-fsa), CC BY-NC.”
 
 ## Vanliga frågor
 
 - Vad är bildstöd? Bilder som gör språk, rutiner och instruktioner tydliga, så att barn som har svårt att lyssna eller komma ihåg kan förstå vad som ska hända.
-- Vad kostar det? Inget. Tjänsten är gratis och open source, bilderna är CC0.
+- Vad kostar det? Inget. Tjänsten är gratis och open source.
 - Hur gör man ett schema? Berätta med röst eller text vad som ska hända; tjänsten väljer bilder och lägger dem i ordning på ett A4-ark.
-- Får bilderna användas i tryck och kommersiellt? Ja, CC0 tillåter det.
+- Får bilderna användas i tryck och kommersiellt? Bilderna ja (CC0). Ljudet bara icke-kommersiellt (CC BY-NC).

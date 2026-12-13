@@ -1,16 +1,21 @@
 // Bildspråk – open-source visual support for Swedish schools and homes.
 // Serves dist/ and a JSON API under /api/, with symbols + schedules in SQLite (FTS5 search).
 // No packages: node:http and node:sqlite are part of Node. AI via the injected Shipholm model.
-import { existsSync, mkdirSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, join, resolve, sep } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { parseSchema } from './src/lib/parser.js';
 import { handleMcp, handbookFromDb } from './mcp.js';
+import { sokBilder } from './src/lib/sok.js';
+import { kategoriNamn } from './src/lib/kategorier.js';
+import { SITE_URL, licensSvar } from './src/lib/licens.js';
+import { picturePage, sitemap } from './pages.js';
 
 const PORT = Number(process.env.PORT || 8080);
 const DATA_DIR = process.env.DATA_DIR || '/data';
+const SITE = (process.env.SITE_URL || SITE_URL).replace(/\/$/, '');
 mkdirSync(DATA_DIR, { recursive: true });
 
 const db = new DatabaseSync(join(DATA_DIR, 'app.db'));
@@ -42,6 +47,53 @@ try {
   for (const s of manifest) insFts.run(s.id, s.namn, (s.sokord || []).join(' '), s.kategori);
 } catch { /* no FTS */ }
 console.log(`Bildbibliotek: ${manifest.length} bilder inlästa.`);
+
+// ---- The open library: stable addresses for every picture and its sound
+const byId = new Map(manifest.map((s) => [s.id, s]));
+const filesIn = (dir, ext) => { for (const d of [`dist/${dir}`, `public/${dir}`]) { try { return new Set(readdirSync(d).filter((f) => f.endsWith(ext)).map((f) => f.slice(0, -ext.length))); } catch { /* next */ } } return new Set(); };
+const LJUD = filesIn('ljud', '.mp3');
+// A PNG of a picture, for link previews (social sites do not show SVG): made on request.
+let Resvg = null;
+try { ({ Resvg } = await import('@resvg/resvg-js')); } catch { console.log('No @resvg/resvg-js: link previews use the SVG.'); }
+const pngCache = new Map();
+async function picturePng(id) {
+  if (pngCache.has(id)) return pngCache.get(id);
+  const svg = await svgText(id);
+  if (!svg) return null;
+  const png = new Resvg(svg, { fitTo: { mode: 'width', value: 600 }, background: '#ffffff' }).render().asPng();
+  if (pngCache.size > 300) pngCache.delete(pngCache.keys().next().value);
+  pngCache.set(id, png);
+  return png;
+}
+console.log(`Ljud: ${LJUD.size} inlästa ord.`);
+const symbolInfo = (s) => ({
+  id: s.id,
+  namn: s.namn,
+  kategori: s.kategori,
+  kategori_namn: kategoriNamn(s.kategori),
+  sokord: s.sokord || [],
+  svg_url: `${SITE}/bilder/${s.id}.svg`,
+  mp3_url: LJUD.has(s.id) ? `${SITE}/ljud/${s.id}.mp3` : null,
+  page_url: `${SITE}/bild/${s.id}`,
+});
+// Pictures that belong with this one: shared search words first, then the same category.
+function related(s, n = 8) {
+  const words = new Set([...(s.sokord || []), s.namn.toLowerCase()]);
+  return manifest
+    .filter((o) => o.id !== s.id)
+    .map((o) => ({ o, score: (o.sokord || []).filter((w) => words.has(w)).length * 2 + (o.kategori === s.kategori ? 1 : 0) }))
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score || a.o.namn.localeCompare(b.o.namn, 'sv'))
+    .slice(0, n)
+    .map((x) => x.o);
+}
+const svgText = async (id) => { for (const d of ['dist/bilder', 'public/bilder']) { try { return await readFile(join(d, id + '.svg'), 'utf8'); } catch { /* next */ } } return null; };
+const library = {
+  site: SITE,
+  info: (id) => (byId.has(id) ? symbolInfo(byId.get(id)) : null),
+  sok: (q, limit) => sokBilder(manifest, q, limit).map(symbolInfo),
+  svgText,
+};
 
 // ---- AI (the model from the recipe; in the preview the key is already there) ----
 const AI_URL = process.env.AI_URL || '';
@@ -97,10 +149,22 @@ async function buildSchema(meddelande) {
 route('GET', '/api/hals', () => ({ ok: true, ai: Boolean(AI_URL && AI_KEY), bilder: manifest.length }));
 route('GET', '/api/bilder/antal', () => ({ antal: manifest.length }));
 route('GET', '/api/bilder', ({ query }) => {
+  if (query.q) return sokBilder(manifest, query.q, 60).map(({ id, namn, kategori, sokord }) => ({ id, namn, kategori, sokord }));
   const rows = query.kategori ? db.prepare('select id, namn, kategori, sokord from bilder where kategori = ? order by namn').all(query.kategori) : searchSymbols('');
   return rows.map(rowToSymbol);
 });
-route('GET', '/api/sok', ({ query }) => searchSymbols(query.q).map(rowToSymbol));
+// The open search for every app: the best matches with the picture, the sound and the licence.
+route('GET', '/api/sok', ({ query }) => {
+  const q = String(query.q || '').slice(0, 100);
+  const limit = Math.min(Math.max(Number(query.limit) || 12, 1), 50);
+  const traffar = library.sok(q, limit);
+  return { q, antal: traffar.length, traffar, ...licensSvar(), ...(q ? {} : { tips: 'Ange ett ord: /api/sok?q=tandborste' }) };
+});
+route('GET', '/api/bild/:id', ({ params }) => {
+  const s = byId.get(String(params.id || '').replace(/\.(svg|mp3|json)$/i, ''));
+  if (!s) throw fail(404, 'Bilden finns inte. Sök med /api/sok?q=…');
+  return { ...symbolInfo(s), relaterade: related(s).map(symbolInfo), ...licensSvar() };
+});
 route('POST', '/api/chat', async ({ body }) => buildSchema(String(body.meddelande || '').slice(0, 2000)));
 route('GET', '/api/scheman', () => db.prepare('select id, titel, data, skapad from scheman order by id desc limit 50').all().map((r) => ({ ...r, data: JSON.parse(r.data) })));
 route('POST', '/api/scheman', ({ body }) => {
@@ -111,7 +175,7 @@ route('DELETE', '/api/scheman/:id', ({ params }) => { db.prepare('delete from sc
 
 // ---------------------------------------------------------------- /mcp: the open agent surface
 const mcpCall = async (msg) => {
-  try { return await handleMcp(msg, db); }
+  try { return await handleMcp(msg, db, library); }
   catch (e) { return { jsonrpc: '2.0', id: msg?.id ?? null, error: { code: e.code || -32603, message: e.message || 'internt fel' } }; }
 };
 const mcpPost = async ({ body }) => {
@@ -123,8 +187,8 @@ const mcpPost = async ({ body }) => {
   const r = await mcpCall(body);
   return r ? { __raw: JSON.stringify(r), type: 'application/json' } : { __raw: '', type: 'application/json', __status: 202 };
 };
-route('GET', '/mcp', () => handbookFromDb(db));
-route('GET', '/api/mcp', () => handbookFromDb(db));
+route('GET', '/mcp', () => handbookFromDb(db, library));
+route('GET', '/api/mcp', () => handbookFromDb(db, library));
 route('POST', '/mcp', mcpPost);
 route('POST', '/api/mcp', mcpPost);
 
@@ -139,7 +203,7 @@ route('GET', '/api/bidrag/:id', ({ params }) => {
 });
 
 // ---------------------------------------------------------------- plumbing (rarely needs changes)
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json', '.xml': 'application/xml; charset=utf-8' };
 const DIST = resolve('dist');
 
 function match(method, pathname) {
@@ -177,28 +241,82 @@ function send(res, status, data) {
   res.end(body);
 }
 
-async function sendFile(res, pathname) {
-  const wanted = resolve(DIST, `.${pathname}`);
+// The page itself, with the site's address filled in (index.html says %SITE_URL%).
+let shell = null;
+async function shellHtml() {
+  const file = join(DIST, 'index.html');
+  const mtime = statSync(file).mtimeMs;
+  if (!shell || shell.mtime !== mtime) shell = { mtime, html: (await readFile(file, 'utf8')).replaceAll('%SITE_URL%', SITE) };
+  return shell.html;
+}
+function sendHtml(res, status, html) {
+  res.writeHead(status, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': Buffer.byteLength(html), 'Cache-Control': 'no-cache' });
+  res.end(html);
+}
+
+function cacheFor(pathname) {
+  if (/^\/assets\//.test(pathname)) return 'public, max-age=31536000, immutable';
+  if (/^\/(bilder|ljud)\//.test(pathname)) return 'public, max-age=86400';
+  return 'no-cache';
+}
+
+async function sendFile(req, res, pathname) {
+  let decoded;
+  try { decoded = decodeURIComponent(pathname); } catch { throw fail(400, 'bad address'); }
+  const wanted = resolve(DIST, `.${decoded}`);
   const inside = wanted === DIST || wanted.startsWith(DIST + sep);
-  const file = inside && extname(wanted) && existsSync(wanted) ? wanted : join(DIST, 'index.html');
+  if (inside && extname(wanted) && existsSync(wanted) && statSync(wanted).isFile()) {
+    const data = await readFile(wanted);
+    const headers = { 'Content-Type': TYPES[extname(wanted)] || 'application/octet-stream', 'Cache-Control': cacheFor(pathname), 'Accept-Ranges': 'bytes' };
+    // Safari asks for sound in pieces (Range); without 206 answers it will not play it.
+    const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+    if (range && (range[1] || range[2])) {
+      let a = range[1] ? Number(range[1]) : data.length - Number(range[2]);
+      let b = range[1] && range[2] ? Number(range[2]) : data.length - 1;
+      a = Math.max(0, a); b = Math.min(b, data.length - 1);
+      if (a > b) { res.writeHead(416, { 'Content-Range': `bytes */${data.length}` }); return res.end(); }
+      res.writeHead(206, { ...headers, 'Content-Range': `bytes ${a}-${b}/${data.length}`, 'Content-Length': b - a + 1 });
+      return res.end(data.subarray(a, b + 1));
+    }
+    res.writeHead(200, { ...headers, 'Content-Length': data.length });
+    return res.end(data);
+  }
+  if (extname(pathname) && !pathname.endsWith('.html')) {
+    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-cache' });
+    return res.end('Finns inte.\n');
+  }
   try {
-    const data = await readFile(file);
-    const hashed = /\/assets\//.test(file);
-    res.writeHead(200, { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Cache-Control': hashed ? 'public, max-age=31536000, immutable' : 'no-cache' });
-    res.end(data);
+    return sendHtml(res, 200, await shellHtml());
   } catch {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Not built yet: run `npm run build`.\n');
   }
 }
 
+// /bild/<id>: the picture's own page, with its title, description and data in the HTML itself,
+// so search engines and link previews need no JavaScript. The app then takes over in the browser.
+async function sendPicturePage(res, id) {
+  const s = byId.get(id);
+  const html = picturePage(await shellHtml(), {
+    site: SITE,
+    symbol: s ? symbolInfo(s) : null,
+    id,
+    png: s && Resvg ? `${SITE}/bilder/png/${s.id}.png` : null,
+    related: s ? related(s).map(symbolInfo) : [],
+  });
+  return sendHtml(res, s ? 200 : 404, html);
+}
+
 createServer(async (req, res) => {
   const url = new URL(req.url, 'http://localhost');
   try {
+    // Everything here is free for every app: pictures, sound, the API and /mcp.
+    res.setHeader('Access-Control-Allow-Origin', '*');
     if (url.pathname === '/mcp' || url.pathname.startsWith('/api/')) {
-      res.setHeader('Access-Control-Allow-Origin', '*');
-      res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, Mcp-Session-Id');
+      res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, Mcp-Session-Id, Mcp-Protocol-Version');
       res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+      res.setHeader('Access-Control-Expose-Headers', 'Mcp-Session-Id, Link');
+      res.setHeader('Link', '<https://creativecommons.org/publicdomain/zero/1.0/>; rel="license"');
       if (req.method === 'OPTIONS') { res.writeHead(204); return res.end(); }
     }
     if (url.pathname === '/api' || url.pathname.startsWith('/api/') || url.pathname === '/mcp' || url.pathname === '/mcp/') {
@@ -212,8 +330,24 @@ createServer(async (req, res) => {
       }
       return send(res, 200, out ?? { ok: true });
     }
+    if (req.method === 'OPTIONS') { res.writeHead(204, { 'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS', 'Access-Control-Allow-Headers': 'Range' }); return res.end(); }
     if (req.method !== 'GET' && req.method !== 'HEAD') throw fail(405, 'method not allowed');
-    return await sendFile(res, url.pathname);
+    const png = /^\/bilder\/png\/([a-z0-9_]+)\.png$/.exec(url.pathname);
+    if (png && Resvg && byId.has(png[1])) {
+      const data = await picturePng(png[1]);
+      if (data) {
+        res.writeHead(200, { 'Content-Type': 'image/png', 'Content-Length': data.length, 'Cache-Control': 'public, max-age=86400' });
+        return res.end(data);
+      }
+    }
+    const bild = /^\/bild\/([a-z0-9_]+)\/?$/.exec(url.pathname);
+    if (bild) return await sendPicturePage(res, bild[1]);
+    if (url.pathname === '/sitemap.xml') {
+      const xml = sitemap(SITE, manifest);
+      res.writeHead(200, { 'Content-Type': TYPES['.xml'], 'Content-Length': Buffer.byteLength(xml), 'Cache-Control': 'public, max-age=3600' });
+      return res.end(xml);
+    }
+    return await sendFile(req, res, url.pathname);
   } catch (error) {
     if (!error.status) console.error(error);
     return send(res, error.status || 500, { error: error.status ? error.message : 'something went wrong on the server' });
