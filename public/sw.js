@@ -1,0 +1,121 @@
+// Bildstöd för alla – the service worker that makes it a real app: it works without a network
+// after one visit. It keeps
+//   - the app shell (the page, its scripts and styles, the icons), fetched when it installs;
+//   - every picture and sound that has been used (not all 1 300 – only what this device showed or played);
+//   - the library list and picture data last fetched, for when the network is gone.
+// Pages and data are network first (always fresh when online); pictures, sounds and built files
+// are cache first (their addresses do not change).
+const VERSION = 'v1';
+const SHELL = 'bildstod-skal-' + VERSION;
+const DATA = 'bildstod-data-' + VERSION;
+const MEDIA = 'bildstod-media'; // kept across versions: a picture or a sound does not change with the app
+const ROOT = new URL(self.registration.scope).pathname; // '/' when published
+const SHELL_FILES = ['', 'manifest.webmanifest', 'favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+
+const isMedia = (p) => p.startsWith(ROOT + 'bilder/') || p.startsWith(ROOT + 'ljud/');
+const isData = (p) => p === ROOT + 'api/bilder' || p === ROOT + 'api/bilder/antal' || p.startsWith(ROOT + 'api/bild/');
+
+self.addEventListener('install', (event) => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(SHELL);
+    await cache.addAll(SHELL_FILES.map((f) => ROOT + f));
+    // The built scripts and styles have hashed names: read them from the page itself.
+    const page = await (await cache.match(ROOT)).text();
+    const assets = [...page.matchAll(/(?:src|href)="([^"]*\/assets\/[^"]+)"/g)].map((m) => m[1]);
+    await cache.addAll([...new Set(assets)]);
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keep = new Set([SHELL, DATA, MEDIA]);
+    for (const key of await caches.keys()) if (!keep.has(key)) await caches.delete(key);
+    await self.clients.claim();
+  })());
+});
+
+// The page tells us what it loaded before this worker was in charge (the first visit), so the
+// pictures on the first screen work offline too.
+self.addEventListener('message', (event) => {
+  const urls = event.data?.type === 'cache' && Array.isArray(event.data.urls) ? event.data.urls : [];
+  event.waitUntil((async () => {
+    for (const u of urls.slice(0, 400)) {
+      let url;
+      try { url = new URL(u, self.location.href); } catch { continue; }
+      if (url.origin !== self.location.origin) continue;
+      const name = isMedia(url.pathname) ? MEDIA : isData(url.pathname) ? DATA : url.pathname.startsWith(ROOT + 'assets/') ? SHELL : null;
+      if (!name) continue;
+      const cache = await caches.open(name);
+      if (await cache.match(url.href)) continue;
+      try {
+        const res = await fetch(url.href);
+        if (res.ok && res.status === 200) await cache.put(url.href, res);
+      } catch { /* offline: next time */ }
+    }
+  })());
+});
+
+// Safari plays sound in pieces (Range requests); answer them from the whole file.
+async function ranged(res, range) {
+  const m = /^bytes=(\d*)-(\d*)$/.exec(range || '');
+  if (!m) return res;
+  const blob = await res.blob();
+  const size = blob.size;
+  let a = m[1] ? Number(m[1]) : size - Number(m[2]);
+  let b = m[1] && m[2] ? Number(m[2]) : size - 1;
+  a = Math.max(0, a); b = Math.min(b, size - 1);
+  if (a > b) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+  return new Response(blob.slice(a, b + 1), {
+    status: 206,
+    headers: { 'Content-Type': res.headers.get('Content-Type') || 'audio/mpeg', 'Content-Range': `bytes ${a}-${b}/${size}`, 'Content-Length': String(b - a + 1), 'Accept-Ranges': 'bytes' },
+  });
+}
+
+async function cacheFirst(request, name) {
+  const cache = await caches.open(name);
+  const url = request.url;
+  const range = request.headers.get('range');
+  let res = await cache.match(url);
+  if (!res) {
+    res = await fetch(url); // always the whole file, also when only a piece was asked for
+    if (res.ok && res.status === 200) await cache.put(url, res.clone());
+  }
+  return range && res.status === 200 ? ranged(res, range) : res;
+}
+
+async function networkFirst(request, name, fallback) {
+  const cache = await caches.open(name);
+  try {
+    const res = await fetch(request);
+    if (res.ok) await cache.put(request.url, res.clone());
+    return res;
+  } catch (error) {
+    const hit = await cache.match(request.url) || (fallback && await caches.match(fallback));
+    if (hit) return hit;
+    throw error;
+  }
+}
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+  const p = url.pathname;
+
+  if (request.mode === 'navigate') {
+    // The start page is the shell; other pages (/bild/<id>) are kept by their own address.
+    event.respondWith(networkFirst(request, p === ROOT ? SHELL : DATA, ROOT));
+  } else if (isMedia(p)) {
+    event.respondWith(cacheFirst(request, MEDIA));
+  } else if (p.startsWith(ROOT + 'assets/')) {
+    event.respondWith(cacheFirst(request, SHELL));
+  } else if (isData(p)) {
+    event.respondWith(networkFirst(request, DATA));
+  } else if (p.startsWith(ROOT + 'api/') || p === ROOT + 'mcp' || p === ROOT + 'sw.js') {
+    // Everything else from the server goes straight to the network.
+  } else if (SHELL_FILES.some((f) => p === ROOT + f) || p.startsWith(ROOT + 'icons/')) {
+    event.respondWith(networkFirst(request, SHELL));
+  }
+});
