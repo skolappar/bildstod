@@ -1,5 +1,6 @@
 // Open-source symbol pipeline: turns symbols/katalog.json into SVG files via shipholm-draw.
 //   node scripts/generate-symbols.mjs [fromIndex] [toIndex]
+//   node scripts/generate-symbols.mjs --manifest   (only rebuild the manifest from the SVGs there are)
 // Robust + resumable: draws one picture at a time, skips finished files, retries a failed
 // picture once with variant=1, and keeps going. Rebuilds public/bilder/manifest.json at the end.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
@@ -8,8 +9,9 @@ import { spawnSync } from 'node:child_process';
 import { STYLE_PROMPT } from '../src/lib/design.js';
 
 const catalog = JSON.parse(await readFile('symbols/katalog.json', 'utf8'));
-const from = Number(process.argv[2] || 0);
-const to = Number(process.argv[3] || catalog.length);
+const onlyManifest = process.argv.includes('--manifest');
+const from = onlyManifest ? 0 : Number(process.argv[2] || 0);
+const to = onlyManifest ? 0 : Number(process.argv[3] || catalog.length);
 const batch = catalog.slice(from, to);
 
 const pic = (s, variant) => ({

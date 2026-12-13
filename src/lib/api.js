@@ -1,5 +1,6 @@
 // API helpers + a fallback so the screen works even before the server answers.
-import katalog from '../../symbols/katalog.json';
+// The drawn pictures, bundled so the app works before the server answers (and offline).
+import katalog from '../../public/bilder/manifest.json';
 
 const base = import.meta.env.BASE_URL + 'api/';
 export const symbolUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg';
@@ -33,8 +34,15 @@ export async function getSaved() {
 export async function deleteSaved(id) {
   return json('scheman/' + id, { method: 'DELETE' });
 }
-export const KATEGORIER = [
-  ['skola', 'Skola & ämnen'], ['vardag', 'Vardag & rutiner'], ['instruktioner', 'Instruktioner'],
-  ['kanslor', 'Känslor'], ['manniskor', 'Människor'], ['platser', 'Platser'],
-  ['mat', 'Mat & dryck'], ['foremal', 'Föremål'], ['djur', 'Djur & natur'], ['tid', 'Tid'],
-];
+export { KATEGORIER, kategoriNamn } from './kategorier.js';
+
+// One picture with its addresses, related pictures and licence. Offline: from the bundled catalogue.
+export async function getSymbol(id) {
+  try { return await json('bild/' + encodeURIComponent(id)); }
+  catch {
+    const s = katalog.find((k) => k.id === id);
+    if (!s) return null;
+    const rel = katalog.filter((k) => k.id !== s.id && k.kategori === s.kategori).slice(0, 8);
+    return { ...s, relaterade: rel };
+  }
+}
