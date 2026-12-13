@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { getSymbols, KATEGORIER } from '../lib/api.js';
 import SymbolCard from './SymbolCard.jsx';
+import { say } from '../lib/ljud.js';
+import { sokBilder } from '../lib/sok.js';
 
 // The card library: search + category filter + a grid of draggable pictures.
 export default function LibraryPanel({ onPick }) {
@@ -11,12 +13,8 @@ export default function LibraryPanel({ onPick }) {
   useEffect(() => { getSymbols().then(setAll); }, []);
 
   const shown = useMemo(() => {
-    const t = q.trim().toLowerCase();
-    return all.filter((s) => {
-      if (kat && s.kategori !== kat) return false;
-      if (!t) return true;
-      return s.namn.toLowerCase().includes(t) || (s.sokord || []).some((w) => w.toLowerCase().includes(t));
-    });
+    const list = q.trim() ? sokBilder(all, q, all.length) : all;
+    return kat ? list.filter((s) => s.kategori === kat) : list;
   }, [all, q, kat]);
 
   return (
@@ -41,7 +39,7 @@ export default function LibraryPanel({ onPick }) {
       </div>
       <div className="library-grid">
         {shown.map((s) => (
-          <SymbolCard key={s.id} symbol={s} draggable compact onDragStart={() => {}} onClick={onPick} />
+          <SymbolCard key={s.id} symbol={s} draggable compact onDragStart={() => {}} onClick={(x) => { say(x.id); onPick?.(x); }} />
         ))}
         {!shown.length && <p className="muted">Inga bilder matchade. Prova ett annat ord.</p>}
       </div>

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { symbolUrl } from '../lib/api.js';
+import { say } from '../lib/ljud.js';
 
 // The A4 sheet: a grid of picture cells you can fill, reorder and edit.
 export default function SchemaCanvas({ poster, cols, cap, onChange, titel, dag }) {
@@ -46,7 +47,16 @@ export default function SchemaCanvas({ poster, cols, cap, onChange, titel, dag }
                 onDrop={(e) => dropAt(e, i)}
               >
                 <button className="cell-x no-print" onClick={() => onChange(poster.filter((_, j) => j !== i))} aria-label="Ta bort">×</button>
-                <span className="cell-img"><img src={symbolUrl(p.id)} alt={p.text || p.id} /></span>
+                <span
+                  className="cell-img"
+                  role="button"
+                  tabIndex={0}
+                  onClick={() => say(p.id)}
+                  onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); say(p.id); } }}
+                  aria-label={`${p.text || p.id} – tryck för att höra ordet`}
+                >
+                  <img src={symbolUrl(p.id)} alt="" draggable={false} />
+                </span>
                 <input
                   className="cell-text"
                   value={p.text}

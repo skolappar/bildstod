@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { getSymbols, KATEGORIER, symbolUrl } from '../lib/api.js';
+import { say } from '../lib/ljud.js';
 
 function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -25,6 +26,7 @@ export default function MemoryGame() {
     if (lock || deck[i].matched || open.includes(i)) return;
     const next = [...open, i];
     setOpen(next);
+    say(deck[i].id);
     if (next.length === 2) {
       setMoves((m) => m + 1);
       const [a, b] = next;

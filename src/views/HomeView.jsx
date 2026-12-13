@@ -23,7 +23,7 @@ const FAQ = [
   },
   {
     q: 'Får jag använda bilderna i skolan och hemma?',
-    a: 'Ja. Alla bilder är ritade för tjänsten och fria att använda (CC0) – i klassrummet, hemma, i tryck och i andra appar. Koden är MIT-licensierad.',
+    a: 'Ja. Alla bilder är ritade för tjänsten och fria att använda (CC0) – i klassrummet, hemma, i tryck och i andra appar. Ljudet, orden upplästa, är fritt för icke-kommersiellt bruk (CC BY-NC). Koden är MIT-licensierad.',
   },
 ];
 

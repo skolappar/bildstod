@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { symbolUrl } from '../lib/api.js';
+import { ATTRIBUTION, LICENS } from '../lib/licens.js';
 
 const ROADMAP = [
   ['Fas 1 – kärnan', '≈ 1 300 bilder', 'Skoldagens ämnen, vardagsrutiner, instruktioner, känslor, människor, platser, mat, föremål, djur och tid. Täcker en hel dag för ett barn.'],
@@ -24,6 +25,8 @@ export default function OmView() {
         <h2>Varför öppet?</h2>
         <p>Svensk skola betalar idag för licensierade symboler från utlandet. Det gör bildstöd till en kostnadsfråga och låser in bilder som borde vara allas. Vi tror att stöd för barns förståelse ska vara fritt tillgängligt. Därför open sourcar vi hela bildbiblioteket, koden och designen.</p>
         <p className="license">Licens: <strong>CC0 / MIT</strong> – använd, ändra, dela, utan krav på motprestation.</p>
+        <p className="license">Ljudet – orden upplästa – är <strong>{LICENS.ljud.licens}</strong>: {LICENS.ljud.villkor}</p>
+        <p className="small muted">Rad att visa där bilderna och ljudet används: ”{ATTRIBUTION}” {LICENS.ljud.rost}</p>
       </section>
 
       <section className="om-block">

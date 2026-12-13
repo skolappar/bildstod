@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import '../lib/listen.js';
 import { getSymbols, KATEGORIER, symbolUrl } from '../lib/api.js';
+import { say } from '../lib/ljud.js';
 
 // Reading practice: the child says the word under the picture; Shipholm checks it (nothing is kept).
 export default function ReadGame() {
@@ -43,7 +44,10 @@ export default function ReadGame() {
       </div>
       {sym && (
         <div className="read-card">
-          <img src={symbolUrl(sym.id)} alt="" />
+          <button type="button" className="read-picture" onClick={() => say(sym.id)} aria-label="Tryck på bilden för att höra ordet">
+            <img src={symbolUrl(sym.id)} alt="" />
+          </button>
+          <p className="small muted read-hint">Tryck på bilden om du vill höra ordet.</p>
           <p className="read-word">{sym.namn}</p>
           <button className="btn big" onClick={say} disabled={state === 'listening' || state === 'checking'}>
             {state === 'listening' ? '🎤 Lyssnar… säg ordet' : state === 'checking' ? 'Kollar…' : '🎤 Säg ordet'}
