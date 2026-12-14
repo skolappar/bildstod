@@ -1,0 +1,410 @@
+{
+ "aker": {
+  "for": "åker",
+  "say": "åker."
+ },
+ "app": {
+  "for": "app",
+  "say": "app."
+ },
+ "avundsjuk": {
+  "for": "avundsjuk",
+  "say": "Avundsjuk."
+ },
+ "baka": {
+  "for": "baka",
+  "say": "Baka."
+ },
+ "bargningsbil": {
+  "for": "bärgningsbil",
+  "say": "bärgningsbil?"
+ },
+ "bebis": {
+  "for": "bebis",
+  "say": "Bebis!"
+ },
+ "ben": {
+  "for": "ben",
+  "say": "ben."
+ },
+ "boll": {
+  "for": "boll",
+  "say": "boll?"
+ },
+ "bre": {
+  "for": "bred",
+  "say": "bred."
+ },
+ "broccoli": {
+  "for": "broccoli",
+  "say": "Broccoli."
+ },
+ "burkoppnare": {
+  "for": "burköppnare",
+  "say": "burköppnare."
+ },
+ "byta": {
+  "for": "byt",
+  "say": "Byt!"
+ },
+ "byxor": {
+  "for": "byxor",
+  "say": "Byxor."
+ },
+ "daggmask": {
+  "for": "daggmask",
+  "say": "Daggmask."
+ },
+ "dart": {
+  "for": "dart",
+  "say": "dart."
+ },
+ "dator_mus": {
+  "for": "datormus",
+  "say": "datormus?"
+ },
+ "diskbank": {
+  "for": "diskbänk",
+  "say": "Diskbänk."
+ },
+ "diskborste": {
+  "for": "diskborste",
+  "say": "Diskborste."
+ },
+ "ekorre": {
+  "for": "ekorre",
+  "say": "Ekorre."
+ },
+ "farglagga": {
+  "for": "färglägg",
+  "say": "färglägg",
+  "speed": 0.85
+ },
+ "fnissig": {
+  "for": "fnissig",
+  "say": "fnissig",
+  "speed": 1.05
+ },
+ "forklade": {
+  "for": "förkläde",
+  "say": "förkläde",
+  "speed": 1.05
+ },
+ "forskoa": {
+  "for": "förskola",
+  "say": "förskola",
+  "speed": 0.85
+ },
+ "forskola": {
+  "for": "förskola",
+  "say": "förskola",
+  "speed": 0.85
+ },
+ "forst_sedan": {
+  "for": "först, sedan",
+  "say": "först, sedan",
+  "speed": 0.85
+ },
+ "gym": {
+  "for": "gym",
+  "say": "gym",
+  "speed": 0.85
+ },
+ "halla_handen": {
+  "for": "hålla handen",
+  "say": "hålla handen",
+  "speed": 0.85
+ },
+ "hjarta": {
+  "for": "hjärta",
+  "say": "hjärta",
+  "speed": 0.85
+ },
+ "horsnacka": {
+  "for": "hörsnäcka",
+  "say": "hörsnäcka",
+  "speed": 0.85
+ },
+ "idrottsklader": {
+  "for": "idrottskläder",
+  "say": "idrottskläder",
+  "speed": 0.85
+ },
+ "jag": {
+  "for": "jag",
+  "say": "jag",
+  "speed": 1.05
+ },
+ "julgran": {
+  "for": "julgran",
+  "say": "Julgran!"
+ },
+ "kallsortera": {
+  "for": "källsortera",
+  "say": "källsortera."
+ },
+ "kanna_tyg": {
+  "for": "känna",
+  "say": "Känna."
+ },
+ "kanot": {
+  "for": "kanot",
+  "say": "kanot."
+ },
+ "kebab": {
+  "for": "kebab",
+  "say": "Kebab!"
+ },
+ "keso": {
+  "for": "keso",
+  "say": "keso."
+ },
+ "klar": {
+  "for": "klar",
+  "say": "klar."
+ },
+ "kock": {
+  "for": "kock",
+  "say": "kock."
+ },
+ "kortspel": {
+  "for": "kortspel",
+  "say": "kortspel?"
+ },
+ "kvadrat": {
+  "for": "kvadrat",
+  "say": "kvadrat."
+ },
+ "kvarg": {
+  "for": "kvarg",
+  "say": "Kvarg!"
+ },
+ "labbrock": {
+  "for": "labbrock",
+  "say": "labbrock."
+ },
+ "larm": {
+  "for": "larm",
+  "say": "larm."
+ },
+ "laslaxa": {
+  "for": "läsläxa",
+  "say": "läsläxa."
+ },
+ "lera": {
+  "for": "lera",
+  "say": "Lera."
+ },
+ "leverpastej": {
+  "for": "leverpastej",
+  "say": "Leverpastej!"
+ },
+ "lim": {
+  "for": "lim",
+  "say": "Lim."
+ },
+ "lodjur": {
+  "for": "lodjur",
+  "say": "Lodjur!"
+ },
+ "mas": {
+  "for": "mås",
+  "say": "Mås.",
+  "speed": 0.85
+ },
+ "matt": {
+  "for": "mått",
+  "say": "mått."
+ },
+ "modig": {
+  "for": "modig",
+  "say": "Modig.",
+  "speed": 1.05
+ },
+ "nysa": {
+  "for": "nys",
+  "say": "Nys."
+ },
+ "origami": {
+  "for": "origami",
+  "say": "Origami."
+ },
+ "overstrykningspenna": {
+  "for": "överstrykningspenna",
+  "say": "överstrykningspenna?"
+ },
+ "packa": {
+  "for": "packa",
+  "say": "Packa."
+ },
+ "pappa": {
+  "for": "pappa",
+  "say": "Pappa!"
+ },
+ "parlashing": {
+  "for": "parläsning",
+  "say": "Parläsning!"
+ },
+ "permobil": {
+  "for": "permobil",
+  "say": "Permobil.",
+  "speed": 1.05
+ },
+ "regn": {
+  "for": "regn",
+  "say": "regn."
+ },
+ "rida": {
+  "for": "rida",
+  "say": "Rida."
+ },
+ "ris": {
+  "for": "ris",
+  "say": "ris."
+ },
+ "riva_ost": {
+  "for": "riv ost",
+  "say": "Riv ost."
+ },
+ "rutschkana": {
+  "for": "rutschkana",
+  "say": "rutschkana."
+ },
+ "sag_igen": {
+  "for": "säg igen",
+  "say": "säg igen."
+ },
+ "satta_forklade": {
+  "for": "sätta på förkläde",
+  "say": "sätta på förkläde."
+ },
+ "schack": {
+  "for": "schack",
+  "say": "schack."
+ },
+ "simlarare": {
+  "for": "simlärare",
+  "say": "simlärare."
+ },
+ "sjostjarna": {
+  "for": "sjöstjärna",
+  "say": "sjöstjärna?"
+ },
+ "skap": {
+  "for": "skåp",
+  "say": "skåp."
+ },
+ "skelett": {
+  "for": "skelett",
+  "say": "Skelett."
+ },
+ "skolresa": {
+  "for": "skolresa",
+  "say": "skolresa."
+ },
+ "skordefest": {
+  "for": "skördefest",
+  "say": "skördefest."
+ },
+ "skoter": {
+  "for": "skoter",
+  "say": "Skoter!"
+ },
+ "sladd": {
+  "for": "sladd",
+  "say": "sladd?"
+ },
+ "slickepott": {
+  "for": "slickepott",
+  "say": "Slickepott."
+ },
+ "slut": {
+  "for": "slut",
+  "say": "slut."
+ },
+ "smartklocka": {
+  "for": "smartklocka",
+  "say": "smartklocka?"
+ },
+ "solglasogon": {
+  "for": "solglasögon",
+  "say": "solglasögon."
+ },
+ "sopsortering": {
+  "for": "sopsortering",
+  "say": "Sopsortering."
+ },
+ "sovrum": {
+  "for": "sovrum",
+  "say": "Sovrum."
+ },
+ "spade": {
+  "for": "spade",
+  "say": "Spade.",
+  "speed": 0.85
+ },
+ "spis": {
+  "for": "spis",
+  "say": "spis."
+ },
+ "stjamjarn": {
+  "for": "stämjärn",
+  "say": "stämjärn?"
+ },
+ "sushi": {
+  "for": "sushi",
+  "say": "Sushi."
+ },
+ "ta": {
+  "for": "tå",
+  "say": "Tå!"
+ },
+ "tacos": {
+  "for": "tacos",
+  "say": "tacos."
+ },
+ "tang": {
+  "for": "tång",
+  "say": "tång,"
+ },
+ "timer": {
+  "for": "timer",
+  "say": "Timer."
+ },
+ "torka_av_bordet": {
+  "for": "torka av bordet",
+  "say": "torka av bordet."
+ },
+ "torka_bordet": {
+  "for": "torka bordet",
+  "say": "torka bordet."
+ },
+ "trafikkon": {
+  "for": "trafikkon",
+  "say": "trafik-kon"
+ },
+ "traktor": {
+  "for": "traktor",
+  "say": "traktor."
+ },
+ "triangel": {
+  "for": "triangel",
+  "say": "triangel."
+ },
+ "tyngdlyftning": {
+  "for": "tyngdlyftning",
+  "say": "tyngdlyftning?"
+ },
+ "underklader": {
+  "for": "underkläder",
+  "say": "underkläder."
+ },
+ "utter": {
+  "for": "utter",
+  "say": "Utter."
+ },
+ "var_ar": {
+  "for": "var",
+  "say": "Var."
+ }
+}

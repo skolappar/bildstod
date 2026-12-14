@@ -18,7 +18,15 @@ const LINES = join(DIR, 'lines.json');
 const katalog = JSON.parse(readFileSync('symbols/katalog.json', 'utf8'));
 const uttal = JSON.parse(readFileSync('symbols/uttal.json', 'utf8'));
 
-const all = Object.fromEntries(katalog.map((s) => [s.id, spokenText(s.namn, uttal)]));
+// Retakes: omni is a generative voice and now and then says a word wrong. A word the speech
+// recogniser did not hear was read again with another text ("pappa." instead of "pappa"), and the
+// one that was heard is kept in symbols/omtag.json – only while the word itself is unchanged.
+// A retake may also have its own speed: { "for": "dörr", "say": "dörr", "speed": 0.85 }.
+const omtag = existsSync('symbols/omtag.json') ? JSON.parse(readFileSync('symbols/omtag.json', 'utf8')) : {};
+const all = Object.fromEntries(katalog.map((s) => {
+  const text = spokenText(s.namn, uttal);
+  return [s.id, omtag[s.id]?.for === text ? omtag[s.id].say : text];
+}));
 const readLines = () => (existsSync(LINES) ? JSON.parse(readFileSync(LINES, 'utf8')) : {});
 const due = () => {
   const done = readLines();
@@ -56,10 +64,12 @@ async function rpc(body, sid) {
   return { sid: res.headers.get('mcp-session-id') || sid, msg: text.trim() ? JSON.parse(text) : null };
 }
 
-async function speak(lines) {
+const SPEED = 0.95;
+const speedOf = (id) => (omtag[id] && omtag[id].say === all[id] && omtag[id].speed) || SPEED;
+async function speak(lines, speed = SPEED) {
   const { sid } = await rpc({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'bildstod-ljud', version: '1' } } });
   await rpc({ jsonrpc: '2.0', method: 'notifications/initialized' }, sid);
-  const { msg } = await rpc({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'speak', arguments: { lines, voice: 'omni', speed: 0.95, tenant: TENANT } } }, sid);
+  const { msg } = await rpc({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'speak', arguments: { lines, voice: 'omni', speed, tenant: TENANT } } }, sid);
   const res = msg?.result || {};
   if (res.isError || msg?.error) throw new Error('speak: ' + (res.content?.[0]?.text || JSON.stringify(msg.error)).slice(0, 300));
   const sc = res.structuredContent;
@@ -81,7 +91,11 @@ mkdirSync(DIR, { recursive: true });
 const limit = Number(process.argv[process.argv.indexOf('--limit') + 1]) || Infinity;
 const todo = due().slice(0, limit);
 const batches = [];
-for (let i = 0; i < todo.length; i += 6) batches.push(todo.slice(i, i + 6));
+// One speed per call: words with a speed of their own go in calls of their own.
+for (const speed of new Set(todo.map(([id]) => speedOf(id)))) {
+  const same = todo.filter(([id]) => speedOf(id) === speed);
+  for (let i = 0; i < same.length; i += 6) batches.push(same.slice(i, i + 6));
+}
 console.log(`${todo.length} words to record in ${batches.length} calls`);
 
 const recorded = readLines();
@@ -93,7 +107,7 @@ async function worker() {
     const lines = batch.map(([id, text]) => ({ id, text }));
     for (let attempt = 1; ; attempt++) {
       try {
-        const files = await speak(lines);
+        const files = await speak(lines, speedOf(lines[0].id));
         for (const f of files) {
           await pack(f.url, f.id);
           recorded[f.id] = all[f.id];
