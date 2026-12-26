@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import LibraryPanel from '../components/LibraryPanel.jsx';
 import SchemaCanvas from '../components/SchemaCanvas.jsx';
-import { saveSchema, getSaved, deleteSaved } from '../lib/api.js';
+import { bytBild, deleteSaved, getSaved, minnsVal, saveSchema } from '../lib/minne.js';
+import BytBild from '../components/BytBild.jsx';
 
 const LAYOUTS = [
   { name: '3 × 3 (9 bilder)', cols: 3, cap: 9 },
@@ -16,10 +17,10 @@ export default function SchemaView({ incoming, onConsumed }) {
   const [schema, setSchema] = useState(empty);
   const [day, setDay] = useState(0);
   const [layout, setLayout] = useState(0);
-  const [saved, setSaved] = useState([]);
+  const [saved, setSaved] = useState(getSaved);
+  const [byter, setByter] = useState(null);
   const [msg, setMsg] = useState('');
 
-  useEffect(() => { getSaved().then(setSaved); }, []);
   useEffect(() => {
     if (incoming?.dagar?.length) {
       setSchema({ titel: incoming.titel || 'Schema', dagar: incoming.dagar.map((d) => ({ dag: d.dag, poster: d.poster || [] })) });
@@ -29,6 +30,7 @@ export default function SchemaView({ incoming, onConsumed }) {
   }, [incoming]);
 
   const active = schema.dagar[day] || schema.dagar[0];
+  const post = byter !== null && active.poster[byter];
   const setPoster = (poster) => setSchema((s) => ({ ...s, dagar: s.dagar.map((d, i) => (i === day ? { ...d, poster } : d)) }));
   const pick = (sym) => {
     if (active.poster.some((p) => p.id === sym.id)) return;
@@ -37,8 +39,8 @@ export default function SchemaView({ incoming, onConsumed }) {
   };
   const addDay = (dag) => setSchema((s) => ({ ...s, dagar: [...s.dagar, { dag, poster: [] }] }));
 
-  async function doSave() {
-    try { await saveSchema(schema.titel, schema); setSaved(await getSaved()); setMsg('Sparat! Det finns nu under "Sparade".'); }
+  function doSave() {
+    try { saveSchema(schema.titel, schema); setSaved(getSaved()); setMsg('Sparat på den här enheten.'); }
     catch { setMsg('Kunde inte spara just nu.'); }
   }
 
@@ -57,7 +59,7 @@ export default function SchemaView({ incoming, onConsumed }) {
 
         <div className="day-tabs no-print">
           {schema.dagar.map((d, i) => (
-            <button key={i} className={'day-tab' + (i === day ? ' on' : '')} onClick={() => setDay(i)}>{d.dag}</button>
+            <button key={i} className={'day-tab' + (i === day ? ' on' : '')} onClick={() => { setDay(i); setByter(null); }}>{d.dag}</button>
           ))}
           <select className="add-day" value="" onChange={(e) => { if (e.target.value) addDay(e.target.value); }} aria-label="Lägg till dag">
             <option value="">+ dag</option>
@@ -67,7 +69,15 @@ export default function SchemaView({ incoming, onConsumed }) {
 
         {msg && <p className="flash no-print">{msg}</p>}
 
-        <SchemaCanvas poster={active.poster} cols={LAYOUTS[layout].cols} cap={LAYOUTS[layout].cap} onChange={setPoster} titel={schema.titel} dag={active.dag} />
+        <SchemaCanvas poster={active.poster} cols={LAYOUTS[layout].cols} cap={Math.max(LAYOUTS[layout].cap, active.poster.length)} onChange={(p) => { setPoster(p); setByter(null); }} onByt={setByter} titel={schema.titel} dag={active.dag} />
+        {post && (
+          <BytBild
+            key={day + '-' + byter}
+            post={post}
+            onClose={() => setByter(null)}
+            onPick={(id) => { setPoster(active.poster.map((p, i) => (i === byter ? bytBild(p, id) : p))); minnsVal(post.text, id); setByter(null); }}
+          />
+        )}
 
         {saved.length > 0 && (
           <div className="saved no-print">
@@ -76,7 +86,7 @@ export default function SchemaView({ incoming, onConsumed }) {
               {saved.map((s) => (
                 <li key={s.id}>
                   <button className="link" onClick={() => { setSchema(s.data); setDay(0); }}>{s.titel}</button>
-                  <button className="link danger" onClick={async () => { await deleteSaved(s.id); setSaved(await getSaved()); }}>ta bort</button>
+                  <button className="link danger" onClick={() => { deleteSaved(s.id); setSaved(getSaved()); }}>ta bort</button>
                 </li>
               ))}
             </ul>
