@@ -3,12 +3,13 @@
 //   - the app shell (the page, its scripts and styles, the icons), fetched when it installs;
 //   - every picture and sound that has been used (not all 1 300 – only what this device showed or played);
 //   - the library list and picture data last fetched, for when the network is gone.
-// Pages and data are network first (always fresh when online); pictures, sounds and built files
-// are cache first (their addresses do not change).
+// Pages and data are network first (always fresh when online); sounds and built files are cache
+// first. A picture is shown from the cache at once and fetched again behind it: a drawing that
+// was hard to understand is redrawn under the same address, and must reach those who have the old.
 const VERSION = 'v1';
 const SHELL = 'bildstod-skal-' + VERSION;
 const DATA = 'bildstod-data-' + VERSION;
-const MEDIA = 'bildstod-media'; // kept across versions: a picture or a sound does not change with the app
+const MEDIA = 'bildstod-media'; // kept across versions of the app
 const ROOT = new URL(self.registration.scope).pathname; // '/' when published
 const SHELL_FILES = ['', 'manifest.webmanifest', 'favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
@@ -84,6 +85,16 @@ async function cacheFirst(request, name) {
   return range && res.status === 200 ? ranged(res, range) : res;
 }
 
+async function cacheThenRefresh(event, name) {
+  const cache = await caches.open(name);
+  const url = event.request.url;
+  const hit = await cache.match(url);
+  if (!hit) return cacheFirst(event.request, name);
+  // The browser's own cache answers this for a day, so a picture is fetched at most once a day.
+  event.waitUntil(fetch(url).then((res) => (res.ok && res.status === 200 ? cache.put(url, res) : null)).catch(() => {}));
+  return hit;
+}
+
 async function networkFirst(request, name, fallback) {
   const cache = await caches.open(name);
   try {
@@ -107,6 +118,8 @@ self.addEventListener('fetch', (event) => {
   if (request.mode === 'navigate') {
     // The start page is the shell; other pages (/bild/<id>) are kept by their own address.
     event.respondWith(networkFirst(request, p === ROOT ? SHELL : DATA, ROOT));
+  } else if (p.startsWith(ROOT + 'bilder/')) {
+    event.respondWith(cacheThenRefresh(event, MEDIA));
   } else if (isMedia(p)) {
     event.respondWith(cacheFirst(request, MEDIA));
   } else if (p.startsWith(ROOT + 'assets/')) {
