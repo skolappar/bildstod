@@ -1,349 +1,143 @@
-# Designkarta för Bildstöd
+# Bildguiden – så ritar vi 10 000 bilder
 
-## Grundprinciper
-- **Less is more**: En bild = en handling eller ett föremål
-- **Konsekvent stil**: Alla bilder följer samma visuella språk
-- **Tydliga konturer**: Tjocka svarta linjer (3-4px) för läsbarhet
-- **Begränsad palett**: Max 3-4 färger per bild
-- **Vit bakgrund**: Alltid vit eller transparent bakgrund
-- **Centrerad komposition**: Objektet i mitten, mycket luft runt
+Version 2, 2026-12-26 (förslag). Ersätter version 1. Den gäller när andra texter säger något annat
+(`src/lib/design.js`, `recipes/draw.md`).
 
-## Visuellt språk
+## Principen
 
-### Linjer och former
-- Tjocklek: 3-4px för huvudkonturer
-- Rundade hörn och mjuka former
-- Enkla geometriska former (cirklar, rektanglar, trianglar)
-- Inga skuggor eller gradienter
-- Platta färger, inga texturer
+> **En bild ska förklara för ett barn, på ett intuitivt sätt.**
 
-### Färgpalett
-- **Primära färger**: 
-  - Röd: #E74C3C (varning, viktig)
-  - Blå: #3498DB (lugn, aktivitet)
-  - Grön: #2ECC71 (positiv, klar)
-  - Gul: #F39C12 (uppmärksamhet)
-- **Sekundära färger**:
-  - Orange: #E67E22
-  - Lila: #9B59B6
-  - Turkos: #1ABC9C
-- **Neutrala**:
-  - Svart: #2C3E50 (konturer, text)
-  - Grå: #95A5A6 (sekundära element)
-  - Vit: #FFFFFF (bakgrund)
+Ett barn på fem år ska kunna säga vad bilden betyder utan att se ordet. Kan det inte det är bilden
+inte klar, hur fin den än är. När två regler krockar vinner den som gör bilden lättare att förstå.
 
-### Symbolik
-- **Personer**: Enkel stiliserad figur, rundt huvud, streck för kropp
-- **Händer**: Förenklade, 4 fingrar + tumme
-- **Ansikten**: Minimala - prickar för ögon, linje för mun
-- **Föremål**: Igenkännbara silhuetter, inga detaljer
-- **Pilar**: Tjocka, tydliga för rörelse/riktning
-- **Klockor**: Enkel cirkel med visare
-- **Mat**: Igenkännbara former (äpple, smörgås, etc)
+## 1. Två sorters bilder
 
-### Komposition
-- Bildstorlek: 300x300px (kvadratisk)
-- Objektstorlek: 60-70% av bildytan
-- Marginal: Minst 15% luft runt objektet
-- En huvudfokus per bild
-- Undvik överlappande element
+| Sort | Vad det är | Krav |
+|---|---|---|
+| **Självklar** | Saker, djur, mat, handlingar, platser, de flesta känslor | Gissas rätt utan ordet |
+| **Inlärd** | Småord och abstrakta ord: inte, kanske, samma, vem, ska | Väljs rätt bland fyra bilder när ordet sägs. Visas alltid med ord och ljud |
 
-### Specialfall
+Varje ord i katalogen märks med sin sort. En inlärd bild får aldrig säljas in som självklar.
 
-#### Tid och väntan
-- Klocka med tydliga visare
-- Timglas för väntan
-- Siffror för minuter (stora, tydliga)
+## 2. Tio regler
 
-#### Ljud och tystnad
-- Öra för lyssna
-- Finger på läppar för tyst
-- Högtalare med vågor för ljud
-- Överstruken högtalare för tyst
+1. **Rita betydelsen, inte ordet.** Ett ord med två betydelser får två bilder: *får* (djuret) och *får* (får lov).
+2. **En handling är en hel person som gör den, med saken i handen**, i det ögonblick som syns bäst.
+   Aldrig bara en lös hand, om inte handen är hela saken (*peka*, *high five*).
+3. **Pilar, streck och frågetecken får hjälpa, aldrig bära betydelsen ensamma.** Små barn läser dem inte.
+4. **Ett svårt ord blir en liten vardagsscen.** *Vill ha*: ett barn sträcker sig mot en leksak som någon håller.
+5. **Bara det som betyder något.** En bild av *sommarstuga* ska passa alla sommarstugor. Högst en hjälpsak bredvid.
+6. **Vanligaste varianten, från den sida som visar mest.** Fisken från sidan, koppen med örat synligt.
+7. **Lika ord skiljer sig i form, inte bara i färg.** Lägg dem bredvid varandra: *trött, ledsen, uttråkad*.
+8. **Samma sak ser likadan ut överallt.** Huset, stolen och personen är desamma i alla bilder.
+9. **Ansikten bara på människor och djur.** Aldrig på mat, saker eller väder.
+10. **Ingen text, inga varumärken, inget skrämmande.** Siffror bara när siffran är ordet.
 
-#### Rörelse och handling
-- Pilar för riktning
-- Fötter för gå/spring
-- Händer för klappa/vinka
-- Kropp i rörelse för aktivitet
+## 3. Personen är alltid densamma
 
-#### Känslor
-- Glad: Uppåtböjd mun, prickögon
-- Ledsen: Nedåtböjd mun
-- Arg: Rynkade ögonbryn
-- Rädd: Stora ögon, liten mun
+Det vanligaste felet i dag är kroppar som inte sitter ihop. Därför ritas personer inte fritt. De byggs
+av en fast figur med leder, `scripts/figur/figur.mjs`: den som ritar väljer pose, blick, min och sak.
 
-#### Platser
-- Hus: Enkel rektangel med triangeltak
-- Skola: Hus med flagga
-- Hem: Hus med hjärta
-- Toalett: WC-symbol eller toalettstol
+- Hel figur med runt huvud, tröja, byxor och skor. Närbild bara när det händer i ansiktet (*tugga, nysa*).
+- Fem lägen att utgå från: stå, sitta, gå, ligga, på knä. Nytt läge läggs till i figuren, inte i en enskild bild.
+- Hudton och hår varierar naturligt mellan bilderna. Kläderna är enkla och säger inte vilket kön barnet har.
+- Hjälpmedel som rullstol och hörapparat syns i vanliga bilder, inte bara i ordet för dem.
+- Vuxen och barn skiljs genom längd.
+- En känsla är ett helt ansikte med axlar och hand när de hjälper. Ansiktet har hudton, inte signalfärg.
 
-## Bildkategorier
+## 4. Fasta svar på svåra ord
 
-### 1. Dagliga aktiviteter (50 bilder)
-- Äta frukost/lunch/middag
-- Dricka vatten/mjölk
-- Borsta tänder
-- Tvätta händer/ansikte
-- Klä på/av sig
-- Skor/stövlar
-- Jacka/ytterkläder
-- Toalettbesök
-- Sova/vila
+Följ det som elever redan möter i svenska skolor. Rita egna bilder; kopiera aldrig ett annat bibliotek.
 
-### 2. Skolaktiviteter (80 bilder)
-- Svenska/läsa/skriva
-- Matematik/räkna
-- Engelska
-- NO/SO
-- Musik/sjunga/spela
-- Bild/måla/rita
-- Slöjd (trä/syslöjd)
-- Idrott/gymnastik
-- Rast/lek
-- Samling
-- Bibliotek
-- Dator/platta
+| Ord | Bild |
+|---|---|
+| ja / nej | Ansikte som nickar / skakar, med dubbelpil upp–ner / åt sidorna |
+| inte, sluta, får inte | Samma bild som utan *inte*, plus **ett rött snedstreck**. Alltid likadant |
+| klar | Grön bock bredvid ett barn som är färdigt med något |
+| slut (inget kvar) | Tom tallrik med smulor |
+| vänta | Barn sitter på en bänk, klocka bredvid |
+| mer | Liten hög bredvid en större |
+| samma / olika | Två lika saker / två olika saker |
+| fråga | Person med frågetecken i pratbubbla |
+| vem, var, när, vad | Person, plats, klocka eller ask, med frågetecken |
+| igår, idag, imorgon | Tre lika dagblad i rad; rätt dag är markerad |
+| morgon, dag, kväll, natt | Samma landskap, sol eller måne på fyra höjder |
+| på, i, under, bredvid | Samma låda och boll; bollen flyttas |
+| först – sedan | Två rutor från vänster till höger |
+| rum | Fyrkantig ram med rummets viktigaste sak |
+| byggnad | Husets kontur med byggnadens viktigaste sak inuti |
+| yrke | Hel person med en tydlig sak och platsen antydd |
+| veckodag | De färger svenska skolor brukar använda, med dagens namn under |
 
-### 3. Instruktioner (60 bilder)
-- Tyst i klassen
-- Lyssna
-- Titta
-- Vänta (med tid)
-- Räcka upp handen
-- Klappa händerna
-- Sitta ner
-- Stå upp
-- Gå i linje
-- Köa
-- Dela med sig
-- Hjälpa
-- Städa
-- Plocka undan
+Tempus och plural ritas inte. De hör hemma i texten under bilden.
 
-### 4. Känslor och tillstånd (40 bilder)
-- Glad
-- Ledsen
-- Arg
-- Rädd
-- Trött
-- Hungrig
-- Törstig
-- Lugn
-- Stressad
-- Förvånad
-- Stolt
-- Generad
+## 5. Utseende
 
-### 5. Platser (30 bilder)
-- Klassrum
-- Matsal
-- Gymnastiksal
-- Bibliotek
-- Skolgård
-- Toalett
-- Hemma
-- Affär
-- Lekplats
-- Simhall
+- Yta 300 × 300. Motivet fyller ungefär 80 %, centrerat. Vit eller genomskinlig bakgrund.
+- Kontur `#2b2a33`, 6–8 bred, runda ändar, lika tjock i hela bilden.
+- Tre till sex platta färger. Inga skuggor, toningar eller mönster.
+- Går att läsa i 32 pixlar och i svartvitt.
+- Ordklassens färg ritas aldrig in i bilden. Den som vill ha den lägger en ram i verktyget.
+- En rörelse får två eller tre korta streck, inte fler.
 
-### 6. Föremål (40 bilder)
-- Bok
-- Penna
-- suddgummi
-- Sax
-- Lim
-- Färgpennor
-- Pensel
-- Dator
-- Surfplatta
-- Ryggsäck
-- Matlåda
-- Vattenflaska
+## 6. Från ord till färdig bild
 
-### 7. Mat och dryck (50 bilder)
-- Smörgås
-- Frukt (äpple, banan, apelsin)
-- Grönsaker
-- Mjölk
-- Vatten
-- Juice
-- Pasta
-- Ris
-- Kött
-- Fisk
-- Ägg
-- Ost
-- Bröd
-- Kaka
-- Glass
+1. **Betydelsen.** Skriv ordet, vilken betydelse som menas och sorten (självklar eller inlärd).
+2. **Meningen.** Beskriv bilden i en mening: *vem gör vad med vad, var*. Går det inte att skriva så går det inte att rita.
+3. **Förväxling.** Skriv de två ord bilden lättast blandas ihop med, och vad som skiljer.
+4. **Rita.** Person: figuren. Sak: fri teckning efter reglerna.
+5. **Titta i 300 och 32 pixlar.** Hänger allt ihop? Finns det lösa delar?
+6. **Blindtest.** Tre oberoende gissningar utan ordet. Minst två ska vara rätt, annars ny mening (steg 2).
+7. **Bredvid grannarna.** Lägg bilden bland de andra i kategorin och bland sina förväxlingsord.
+8. **Läs in ordet** och släpp bilden.
 
-### 8. Transport (20 bilder)
-- Buss
-- Bil
-- Cykel
-- Tåg
-- Gå
-- Springa
-- Taxi
-- Skolbuss
+En agent kan göra allt detta, men agenten som ritade får inte själv gissa.
 
-### 9. Djur och natur (30 bilder)
-- Hund
-- Katt
-- Fågel
-- Fisk
-- Häst
-- Ko
-- Gris
-- Får
-- Träd
-- Blomma
-- Sol
-- Regn
-- Snö
-- Moln
+### Barnen avgör
 
-### 10. Tid och schema (20 bilder)
-- Morgon
-- Förmiddag
-- Lunch
-- Eftermiddag
-- Kväll
-- Natt
-- Måndag-fredag
-- Helg
-- Idag
-- Imorgon
-- Igår
+Agenternas gissning är ett filter, inget bevis. Per omgång testas ett urval med minst 15 barn, 4–6 år, som
+får frågan "Vad är det här?". Vi sparar bara bild, svar och ålder, aldrig namn.
 
-## Tekniska specifikationer
+- **67 % rätt eller mer:** självklar. (Samma nivå som brukar anges för ISO:s test av symboler.)
+- **Under 67 %:** ritas om, eller märks inlärd.
 
-### SVG-struktur
-```svg
-<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
-  <!-- Vit bakgrund -->
-  <rect width="300" height="300" fill="#FFFFFF"/>
-  
-  <!-- Huvudobjekt med tjocka konturer -->
-  <g stroke="#2C3E50" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Enkla former här -->
-  </g>
-</svg>
-```
+Resultatet visas öppet på bildens sida.
 
-### Namngivning
-- Svenska, gemener, understreck för mellanslag
-- Beskrivande: `ata_frukost.svg`, `vanta_10_min.svg`
-- Konsekvent: alltid verb först för handlingar
+## 7. Vägen till 10 000
 
-### Metadata för varje bild
-```json
-{
-  "id": "ata_frukost",
-  "namn": "Äta frukost",
-  "kategori": "dagliga_aktiviteter",
-  "sokord": ["äta", "frukost", "mat", "morgon", "måltid"],
-  "beskrivning": "Person som äter frukost vid bord",
-  "fil": "ata_frukost.svg"
-}
-```
+| Omgång | Antal | Vad |
+|---|---|---|
+| 0 | 1 170 | Blindtesta allt vi har. Rita om det som faller. Börja med abstrakta ord, platser, yrken och känslor |
+| 1 | till 2 000 | Basord och hela fraser: *jag vill, hjälp mig, en gång till, det gör ont* |
+| 2 | till 4 000 | Vardagen i remsor: hemma, förskola, skola, vård, resor, fritids |
+| 3 | till 7 000 | Skolans ämnen, fler verb och egenskaper |
+| 4 | till 10 000 | Det folk har sökt men inte hittat, och specialområden |
 
-## Kvalitetskontroll
+- **Vad som ritas först avgör användarna.** När någon skriver ett ord som saknar bild sparas ordet, aldrig meningen.
+- **Balans.** Minst en tredjedel ska vara verb, egenskaper, tid, småord och fraser. Saker är lättast att rita och tar annars över.
+- **Omgångar om 100**, med ett kontaktblad per omgång. Faller fler än 20 av 100 stannar vi och rättar guiden först.
+- Ordlistor används för ordningen. Kontrollera licensen före användning: källorna får inte hindra CC0.
 
-Varje bild måste:
-1. Vara omedelbart igenkännbar
-2. Fungera i liten storlek (50x50px)
-3. Ha tydlig kontrast
-4. Följa designkartan exakt
-5. Inte innehålla text (förutom siffror vid tid)
-6. Vara kulturellt neutral
-7. Fungera i svartvitt
+## 8. Remsan
 
-## Skalbarhet till 10 000 bilder
+- **En bild per steg i det som ska hända**, inte en per ord. "Tandläkaren räknar dina tänder" är en bild.
+- Tre till åtta bilder. Fler delas upp.
+- Varje bild har tre alternativ till hands; ett tryck byter.
+- Saknas bilden visas en tom ruta med ordet, aldrig en bild som betyder något annat.
+- Samma ord ger samma bild nästa gång, och den bild man bytte till blir kvar för den personen.
 
-### Fas 1: Kärnbibliotek (200 bilder)
-- Mest frekventa aktiviteter
-- Grundläggande känslor
-- Vanliga föremål
-- Skolämnen
+## Vad guiden bygger på
 
-### Fas 2: Utökning (1000 bilder)
-- Specifika aktiviteter
-- Fler känslor och nyanser
-- Detaljerade föremål
-- Platser och miljöer
-
-### Fas 3: Specialisering (3000 bilder)
-- Ämnesspecifika symboler
-- Kulturella variationer
-- Åldersanpassningar
-- Situationsspecifika
-
-### Fas 4: Fullskalig (10 000 bilder)
-- Komplett täckning av vardag
-- Alla skolämnen och moment
-- Sociala situationer
-- Abstrakta begrepp
-- Kombinerbara element
-
-### Genereringsstrategi
-1. Batch-generering om 20-30 bilder
-2. Konsekvent prompt-mall för alla
-3. Automatisk validering mot designkarta
-4. Manuell granskning av varje batch
-5. Iterativ förbättring baserat på feedback
-
-## Prompt-mall för AI-generering
-
-```
-Skapa en enkel, tydlig symbol i flat design-stil för [BESKRIVNING].
-
-KRAV:
-- Vit bakgrund
-- Tjocka svarta konturer (3-4px)
-- Max 3-4 färger från paletten: röd #E74C3C, blå #3498DB, grön #2ECC71, gul #F39C12
-- Centrerad komposition, objektet tar 60-70% av ytan
-- Mycket luft runt objektet (minst 15% marginal)
-- Enkla geometriska former, rundade hörn
-- Inga skuggor, gradienter eller texturer
-- Platta färger
-- Stiliserad, minimalistisk - less is more
-- Kvadratisk 300x300px
-- Inga text eller siffror (utom vid tidsangivelser)
-
-STIL: Som en piktogram eller vägmärke - omedelbart igenkännbar, fungerar i liten storlek.
-```
-
-## Användning i pedagogik
-
-### För lärare
-- Använd konsekvent samma bilder för samma aktiviteter
-- Introducera nya bilder gradvis
-- Kombinera bild + text + tal
-- Låt elever vara med och välja bilder
-
-### För föräldrar
-- Använd samma bilder hemma som i skolan
-- Skapa visuella scheman för morgonrutiner
-- Ha bilder tillgängliga för kommunikation
-- Var tålmodig - det tar tid att lära sig
-
-### För elever
-- Bilder är ett stöd, inte ett krav
-- Använd för att förstå och kommunicera
-- Kombinera med andra hjälpmedel
-- Var delaktig i att välja och skapa
-
-## Licensiering
-
-Alla bilder och kod är open source under MIT-licens:
-- Fri att använda, modifiera och distribuera
-- Ingen kostnad för skolor eller familjer
-- Bidrag välkomna från communityn
-- Transparent utveckling
-
----
-
-**Version 1.0** - Grundläggande designkarta för de första 200 bilderna
+- **Vårt eget blindtest, 2026-12-26.** 150 av 1 170 bilder gissades av en agent, 78 rätt: saker 23 av 30, handlingar 20,
+  känslor 14, platser och yrken 13, abstrakta ord 8. Rättningen är gjord för hand och räknar nära synonymer som rätt.
+- **Tio svaga ord omritade med figuren:** 10 av 10 inom två gissningar, mot 5 av 10 före. Orden var valda för att
+  de var svaga. Provbilderna görs med `node scripts/figur/prov.mjs`. *Tugga* är fortfarande för otydlig.
+- **Barn och symboler:** av 50 barn, 3–6 år, kände 10 % igen *kom* och 4 % *vill* i ett stort amerikanskt bibliotek. När barnen
+  själva ritade blev det hela scener med personer, aldrig pilar (Light m.fl. 2012, rerc-aac.psu.edu).
+- **ARASAAC:** 1 525 bilder gissades exakt rätt i 39 % av fallen; substantiv 44 %, verb 22 %. Personerna var i snitt 19 år
+  (Díez m.fl. 2024, doi 10.3389/fpsyg.2024.1467796).
+- **DART, Västra Götalandsregionen:** blanda basord och specifika ord; bakgrundsfärg distraherar små barn
+  (vgregion.se/ov/dart, "Vilka ord och bilder behövs?").
+- **SPSM om Pictogram:** bara det som bär betydelsen. **Widgit:** nekande som ett rött streck; abstrakta symboler måste läras in.
+- Regel 2, 4 och figuren är vår tillämpning av detta, inte något som är bevisat i sig.
+- **Ännu inte läst:** ISO/IEC TS 20071-41 (2026), en standard för just sådana här bilder. Bör läsas innan guiden låses.
