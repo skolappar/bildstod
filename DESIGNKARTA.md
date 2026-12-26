@@ -113,7 +113,7 @@ Resultatet visas öppet på bildens sida.
 | 3 | till 7 000 | Skolans ämnen, fler verb och egenskaper |
 | 4 | till 10 000 | Det folk har sökt men inte hittat, och specialområden |
 
-**Läget efter blindtestet (december 2026).** Alla 1 170 bilder gissades en gång, och missarna en gång till av någon annan: 771 rätt, 207 nära, 192 missar. 255 såg trasiga ut. Gissarna var AI-modeller, inte barn, så siffrorna säger vad som måste ritas om – inte att resten är bra. Varje bilds resultat finns i `scripts/figur/blindtest.json`. Första omgången, 42 av de missade, är omritad (`scripts/figur/omgang1.mjs`).
+**Läget efter blindtestet (december 2026).** Alla 1 170 bilder gissades en gång, och missarna en gång till av någon annan: 771 rätt, 207 nära, 192 missar. 255 såg trasiga ut. Gissarna var AI-modeller, inte barn, så siffrorna säger vad som måste ritas om – inte att resten är bra. Varje bilds resultat finns i `scripts/figur/blindtest.json`. Två omgångar är omritade: vardagsorden (`scripts/figur/omgang1.mjs`) och känslor, samspel och ordningsord (`omgang2.mjs`). 110 av missarna är kvar.
 
 - **Vad som ritas först avgör användarna.** När någon skriver ett ord som saknar bild sparas ordet, aldrig meningen.
 - **Balans.** Minst en tredjedel ska vara verb, egenskaper, tid, småord och fraser. Saker är lättast att rita och tar annars över.

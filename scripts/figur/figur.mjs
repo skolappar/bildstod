@@ -17,6 +17,11 @@ const FACE = {
   ledsen: (l) => dot(-15 + l, 4) + dot(15 + l, 4) + line(`M${-12 + l} 26 Q${l} 14 ${12 + l} 26`) + line(`M${-24 + l} -8 L${-10 + l} -14 M${24 + l} -8 L${10 + l} -14`, INK, 5),
   ont: (l) => line(`M${-22 + l} -4 L${-9 + l} 2 L${-22 + l} 8 M${22 + l} -4 L${9 + l} 2 L${22 + l} 8`, INK, 5) + line(`M${-13 + l} 26 Q${-6 + l} 17 ${l} 24 T${13 + l} 23`, INK, 6),
   trott: (l) => line(`M${-23 + l} 2 L${-8 + l} 2 M${8 + l} 2 L${23 + l} 2`, INK, 6) + dot(-14 + l, 7, 4.5) + dot(16 + l, 7, 4.5) + line(`M${-9 + l} 24 L${10 + l} 24`),
+  arg: (l) => dot(-15 + l, 5) + dot(15 + l, 5) + line(`M${-28 + l} -13 L${-8 + l} -3 M${28 + l} -13 L${8 + l} -3`, INK, 6) + line(`M${-12 + l} 28 Q${l} 14 ${12 + l} 28`),
+  forvanad: (l) => dot(-15 + l, 0, 7) + dot(15 + l, 0, 7) + `<ellipse cx="${l}" cy="23" rx="7" ry="9" fill="${INK}"/>`,
+  blund: (l) => line(`M${-23 + l} 0 Q${-15 + l} 8 ${-7 + l} 0 M${7 + l} 0 Q${15 + l} 8 ${23 + l} 0`, INK, 6) + line(`M${-12 + l} 16 Q${l} 28 ${12 + l} 16`),
+  nervos: (l) => dot(-15 + l, 2) + dot(15 + l, 2) + line(`M${-24 + l} -8 L${-10 + l} -14 M${24 + l} -8 L${10 + l} -14`, INK, 5) + line(`M${-15 + l} 22 L${-7 + l} 16 L${l} 24 L${7 + l} 16 L${15 + l} 22`, INK, 6),
+  ropar: (l) => dot(-15 + l, -2) + dot(15 + l, -2) + `<ellipse cx="${l}" cy="21" rx="13" ry="14" fill="#7a2e2e" stroke="${INK}" stroke-width="5"/>`,
   bestamd: (l) => dot(-15 + l, 4) + dot(15 + l, 4) + line(`M${-26 + l} -12 L${-9 + l} -6 M${26 + l} -12 L${9 + l} -6`, INK, 6) + line(`M${-11 + l} 24 L${11 + l} 24`),
 };
 const dot = (x, y, r = 5.5) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${INK}"/>`;
