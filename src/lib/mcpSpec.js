@@ -131,7 +131,7 @@ export const TOOLS = [
   },
   {
     name: 'build_schedule',
-    description: 'Gör ett bildschema av en beskrivning på svenska, t.ex. "måndag: musik, bild, lunch, matte".',
+    description: 'Gör en bildremsa av vanlig svenska, t.ex. "Vi åker buss till tandläkaren och sen köper vi en glass". Svarar med ett steg per sak som händer: text, bildens id och andra bilder att byta till (alternativ). id är null när ingen bild passar. Skriv inga personnamn.',
     inputSchema: {
       type: 'object',
       properties: { text: { type: 'string', description: 'Beskrivning av dagen eller veckan.' } },

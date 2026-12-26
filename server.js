@@ -6,7 +6,7 @@ import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, join, resolve, sep } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
-import { parseSchema } from './src/lib/parser.js';
+import { gorRemsa, ordmatchning } from './remsa.js';
 import { handleMcp, handbookFromDb } from './mcp.js';
 import { sokBilder } from './src/lib/sok.js';
 import { kategoriNamn } from './src/lib/kategorier.js';
@@ -21,7 +21,7 @@ mkdirSync(DATA_DIR, { recursive: true });
 const db = new DatabaseSync(join(DATA_DIR, 'app.db'));
 db.exec(`
   create table if not exists bilder (id text primary key, namn text, kategori text, sokord text);
-  create table if not exists scheman (id integer primary key, titel text, data text, skapad text not null default current_timestamp);
+  create table if not exists saknade (ord text primary key, antal integer not null default 1, senast text not null default current_timestamp);
   create table if not exists forslag (id text primary key, namn text, kategori text, sokord text, subject text, motivering text, status text not null default 'pending', skapad text not null default current_timestamp);
   create table if not exists bidrag (id text primary key, svg text not null, namn text, kategori text, sokord text, status text not null default 'pending', skapad text not null default current_timestamp);
 `);
@@ -93,20 +93,27 @@ const library = {
   info: (id) => (byId.has(id) ? symbolInfo(byId.get(id)) : null),
   sok: (q, limit) => sokBilder(manifest, q, limit).map(symbolInfo),
   svgText,
+  remsa: async (text) => { const { schema, reply, source } = await chat(text, null); return { titel: schema.titel, dagar: schema.dagar, svar: reply, kalla: source }; },
 };
 
-// ---- AI (the model from the recipe; in the preview the key is already there) ----
-const AI_URL = process.env.AI_URL || '';
-const AI_KEY = process.env.AI_KEY || '';
-const AI_MODEL = process.env.AI_MODEL || '';
-async function callAI(messages) {
+// ---- AI: Shipholm gives the app its own key (enable_ai) as OPENAI_*; AI_* is what the Studio preview has ----
+const AI_URL = process.env.OPENAI_BASE_URL || process.env.AI_URL || '';
+const AI_KEY = process.env.OPENAI_API_KEY || process.env.AI_KEY || '';
+const AI_MODEL = process.env.OPENAI_MODEL || process.env.AI_MODEL || '';
+const AI_ON = Boolean(AI_URL && AI_KEY);
+async function askAI(messages, again = true) {
   const res = await fetch(AI_URL.replace(/\/$/, '') + '/chat/completions', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + AI_KEY },
-    body: JSON.stringify({ model: AI_MODEL, messages }),
+    body: JSON.stringify({ model: AI_MODEL, messages, max_tokens: 4000, temperature: 0.2 }),
+    signal: AbortSignal.timeout(45_000),
   });
-  if (!res.ok) throw new Error('AI ' + res.status + ': ' + (await res.text()).slice(0, 200));
-  return (await res.json()).choices?.[0]?.message || {};
+  if (res.status === 503 && again) {
+    await new Promise((r) => setTimeout(r, Math.min(Number(res.headers.get('retry-after')) || 2, 5) * 1000));
+    return askAI(messages, false);
+  }
+  if (!res.ok) throw Object.assign(new Error('AI ' + res.status + ': ' + (await res.text()).slice(0, 200)), { status: res.status });
+  return (await res.json()).choices?.[0]?.message?.content || '';
 }
 
 // ---------------------------------------------------------------- the API
@@ -126,27 +133,46 @@ function searchSymbols(q) {
   return db.prepare('select id, namn, kategori, sokord from bilder where namn like ? or sokord like ? order by kategori, namn limit 60').all(like, like);
 }
 
-async function buildSchema(meddelande) {
-  const catalog = db.prepare('select id, namn, sokord from bilder').all().map((r) => ({ id: r.id, namn: r.namn, sokord: (r.sokord || '').split(' ') }));
-  if (AI_URL && AI_KEY) {
-    try {
-      const list = catalog.map((c) => `${c.id}=${c.namn}`).join(', ');
-      const msg = await callAI([
-        { role: 'system', content: 'Du är en pedagogisk assistent som gör bildscheman för svenska skolan. Svara ENDAST med JSON: {"titel":"...","dagar":[{"dag":"Måndag","poster":[{"id":"<symbolid>","text":"<kort svensk text>"}]}]}. Använd bara dessa symbolid:n: ' + list + '. Välj den bild som bäst matchar varje aktivitet; hoppa över det som inte passar. Kort text per bild (1–3 ord).' },
-        { role: 'user', content: meddelande },
-      ]);
-      const txt = (msg.content || '').replace(/```json|```/g, '').trim();
-      const parsed = JSON.parse(txt.slice(txt.indexOf('{'), txt.lastIndexOf('}') + 1));
-      const valid = new Set(catalog.map((c) => c.id));
-      const dagar = (parsed.dagar || []).map((d) => ({ dag: d.dag || 'Dagen', poster: (d.poster || []).filter((p) => valid.has(p.id)).map((p) => ({ id: p.id, text: p.text || catalog.find((c) => c.id === p.id)?.namn || p.id })) })).filter((d) => d.poster.length);
-      if (dagar.length) return { source: 'ai', schema: { titel: parsed.titel || 'Schema', dagar }, reply: 'Här är ett schema från AI:n. Dra om korten eller lägg till fler.' };
-    } catch (e) { console.error('AI schema fallback:', e.message); }
-  }
-  const local = parseSchema(meddelande, catalog);
-  return { source: 'local', schema: { titel: local.titel, dagar: local.dagar }, reply: local.reply };
+// Every question uses the owner's AI, so one visitor and one day have a limit. Kept in memory only.
+const PER_HOUR = 40, PER_DAY = 2000;
+let asked = { day: '', total: 0, hour: 0, who: new Map() };
+function allowed(req) {
+  const day = new Date().toISOString().slice(0, 10), hour = Math.floor(Date.now() / 3_600_000);
+  if (asked.day !== day) asked = { day, total: 0, hour, who: new Map() };
+  if (asked.hour !== hour) { asked.hour = hour; asked.who = new Map(); }
+  const who = String(req?.headers['x-real-ip'] || req?.headers['x-forwarded-for'] || req?.socket?.remoteAddress || 'mcp').split(',')[0].trim();
+  const n = (asked.who.get(who) || 0) + 1;
+  asked.who.set(who, n);
+  asked.total += 1;
+  return n <= PER_HOUR && asked.total <= PER_DAY;
 }
 
-route('GET', '/api/hals', () => ({ ok: true, ai: Boolean(AI_URL && AI_KEY), bilder: manifest.length }));
+const missed = db.prepare('insert into saknade (ord) values (?) on conflict (ord) do update set antal = antal + 1, senast = current_timestamp');
+const antalBilder = (dagar) => dagar.reduce((n, d) => n + d.poster.length, 0);
+
+async function chat(text, nu, req) {
+  let varfor = '';
+  if (AI_ON && allowed(req)) {
+    try {
+      const { saknas, ...schema } = await gorRemsa({ text, nu, manifest, ask: askAI });
+      for (const ord of saknas) if (/^[a-zåäöé -]{2,40}$/.test(ord)) missed.run(ord);
+      const n = antalBilder(schema.dagar);
+      return {
+        source: 'ai', schema,
+        reply: `${n} steg klara. Tryck på en bild om du vill byta den.` + (saknas.length ? ` ${saknas.length === 1 ? 'En bild saknas' : saknas.length + ' bilder saknas'} – tryck på den tomma rutan för att välja en själv.` : ''),
+      };
+    } catch (e) {
+      console.error('The strip without AI:', e.message);
+      varfor = e.status === 402 ? 'AI:n har gjort sitt för i dag och är tillbaka i morgon. ' : 'AI:n svarade inte just nu. ';
+    }
+  } else if (AI_ON) varfor = 'Du har gjort många remsor på kort tid, så AI:n vilar en stund. ';
+  // A change to the strip needs the AI: leave what the person has as it is.
+  if (nu?.dagar?.some((d) => d.poster?.length)) return { source: 'local', schema: null, reply: varfor + 'Remsan är som förut. Tryck på en bild för att byta den själv.' };
+  const { saknas, reply, ...schema } = ordmatchning(text, manifest);
+  return { source: 'local', schema, reply: varfor + (varfor && schema.dagar.length ? 'Jag matchade orden i texten i stället, så titta igenom bilderna.' : reply) };
+}
+
+route('GET', '/api/hals', () => ({ ok: true, ai: AI_ON, bilder: manifest.length }));
 route('GET', '/api/bilder/antal', () => ({ antal: manifest.length }));
 route('GET', '/api/bilder', ({ query }) => {
   if (query.q) return sokBilder(manifest, query.q, 60).map(({ id, namn, kategori, sokord }) => ({ id, namn, kategori, sokord }));
@@ -165,13 +191,13 @@ route('GET', '/api/bild/:id', ({ params }) => {
   if (!s) throw fail(404, 'Bilden finns inte. Sök med /api/sok?q=…');
   return { ...symbolInfo(s), relaterade: related(s).map(symbolInfo), ...licensSvar() };
 });
-route('POST', '/api/chat', async ({ body }) => buildSchema(String(body.meddelande || '').slice(0, 2000)));
-route('GET', '/api/scheman', () => db.prepare('select id, titel, data, skapad from scheman order by id desc limit 50').all().map((r) => ({ ...r, data: JSON.parse(r.data) })));
-route('POST', '/api/scheman', ({ body }) => {
-  const { lastInsertRowid } = db.prepare('insert into scheman (titel, data) values (?, ?)').run(String(body.titel || 'Schema').slice(0, 120), JSON.stringify(body.data || {}));
-  return { id: Number(lastInsertRowid) };
+route('POST', '/api/chat', ({ body, req }) => {
+  const text = String(body.meddelande || '').trim().slice(0, 2000);
+  if (!text) throw fail(400, 'Skriv vad som ska hända.');
+  return chat(text, body.nu && typeof body.nu === 'object' && Array.isArray(body.nu.dagar) ? body.nu : null, req);
 });
-route('DELETE', '/api/scheman/:id', ({ params }) => { db.prepare('delete from scheman where id = ?').run(Number(params.id)); return { ok: true }; });
+// Words people needed and we had no picture for – what to draw next. Only words asked for several times.
+route('GET', '/api/saknade', () => db.prepare('select ord, antal from saknade where antal >= 3 order by antal desc, ord limit 200').all());
 
 // ---------------------------------------------------------------- /mcp: the open agent surface
 const mcpCall = async (msg) => {

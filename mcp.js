@@ -3,7 +3,6 @@
 // submit new symbols. Called by server.js for POST /mcp.
 import { DESIGN, STYLE_PROMPT, validateSvg } from './src/lib/design.js';
 import { TOOLS, RESOURCES, PROMPTS, SKILL_MD, LICENS_MD, buildHandbook, BESKRIVNING } from './src/lib/mcpSpec.js';
-import { parseSchema } from './src/lib/parser.js';
 import { licensSvar } from './src/lib/licens.js';
 
 const ok = (result) => ({ content: [{ type: 'text', text: JSON.stringify(result, null, 2) }], structuredContent: result });
@@ -93,9 +92,7 @@ async function runTool(name, args, db, library) {
     case 'build_schedule': {
       const text = String(a.text || '').slice(0, 2000);
       if (!text.trim()) return bad({ ok: false, fel: 'text krävs.' });
-      const c = catalog(db).map((r) => ({ id: r.id, namn: r.namn, sokord: r.sokord }));
-      const s = parseSchema(text, c);
-      return ok({ titel: s.titel, dagar: s.dagar, svar: s.reply });
+      return ok(await library.remsa(text));
     }
 
     default:

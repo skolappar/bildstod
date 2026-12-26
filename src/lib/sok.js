@@ -8,7 +8,8 @@ const norm = (s) => String(s || '').toLowerCase().replace(/[_\-–—/,.!?()"]+/
 const ENDINGS = ['arna', 'erna', 'orna', 'ande', 'ende', 'ar', 'er', 'or', 'na', 'en', 'et', 'an', 'n', 't', 'a', 'e', 'r', 's'];
 function stems(word) {
   const out = [];
-  for (const e of ENDINGS) if (word.length - e.length >= 3 && word.endsWith(e)) out.push(word.slice(0, -e.length));
+  // The last s of "buss" and "glass" is no ending.
+  for (const e of ENDINGS) if (!(e === 's' && word.endsWith('ss')) && word.length - e.length >= 3 && word.endsWith(e)) out.push(word.slice(0, -e.length));
   return out;
 }
 
@@ -33,7 +34,7 @@ function termScore(t, p) {
 }
 
 const cache = new WeakMap();
-export function sokBilder(catalog, q, limit = 20) {
+export function sokMedPoang(catalog, q, limit = 20) {
   const query = norm(q);
   if (!query) return [];
   let prepared = cache.get(catalog);
@@ -52,5 +53,6 @@ export function sokBilder(catalog, q, limit = 20) {
     hits.push({ s, score: score - p.namn.length / 100 });
   }
   hits.sort((a, b) => b.score - a.score || a.s.namn.localeCompare(b.s.namn, 'sv'));
-  return hits.slice(0, limit).map((h) => h.s);
+  return hits.slice(0, limit);
 }
+export const sokBilder = (catalog, q, limit = 20) => sokMedPoang(catalog, q, limit).map((h) => h.s);

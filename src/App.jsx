@@ -12,7 +12,7 @@ import { setLjud, useLjud } from './lib/ljud.js';
 
 const TABS = [
   { id: 'hem', label: 'Hem', icon: '⌂' },
-  { id: 'chatt', label: 'Chatt & röst', icon: '💬' },
+  { id: 'chatt', label: 'Gör en remsa', icon: '💬' },
   { id: 'schema', label: 'Schema', icon: '▦' },
   { id: 'bibliotek', label: 'Bildbibliotek', icon: '🖼' },
   { id: 'spel', label: 'Spel', icon: '🎲' },
@@ -37,6 +37,7 @@ function fromLocation() {
 export default function App() {
   const [route, setRoute] = useState(fromLocation);
   const [pending, setPending] = useState(null);
+  const [remsa, setRemsa] = useState(null);
   const ljud = useLjud();
   const view = route.view;
 
@@ -90,7 +91,7 @@ export default function App() {
 
       <main>
         {view === 'hem' && <HomeView onNavigate={setView} />}
-        {view === 'chatt' && <ChatView onSchema={openSchema} />}
+        {view === 'chatt' && <ChatView remsa={remsa} setRemsa={setRemsa} onSchema={openSchema} />}
         {view === 'schema' && <SchemaView incoming={pending} onConsumed={() => setPending(null)} />}
         {view === 'bibliotek' && <BibliotekView kategori={route.kategori} onOpen={openBild} />}
         {view === 'bild' && <BildView key={route.id} id={route.id} onOpen={openBild} onNavigate={setView} />}

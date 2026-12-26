@@ -22,17 +22,9 @@ export async function searchSymbols(q) {
     return katalog.filter((s) => s.namn.toLowerCase().includes(t) || (s.sokord || []).some((w) => w.toLowerCase().includes(t)));
   }
 }
-export async function chat(meddelande) {
-  return json('chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ meddelande }) });
-}
-export async function saveSchema(titel, data) {
-  return json('scheman', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ titel, data }) });
-}
-export async function getSaved() {
-  try { return await json('scheman'); } catch { return []; }
-}
-export async function deleteSaved(id) {
-  return json('scheman/' + id, { method: 'DELETE' });
+// nu: the strip on the screen, when the text is a change to it.
+export async function chat(meddelande, nu) {
+  return json('chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ meddelande, nu }) });
 }
 export { KATEGORIER, kategoriNamn } from './kategorier.js';
 

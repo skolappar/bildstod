@@ -9,6 +9,12 @@ const DAY_ALIASES = {
 };
 const SEQ = /\b(först|sedan|sen|därefter|efter det|efteråt|till slut|sist|och sen|och sedan|nyss|starta med|börja med)\b/gi;
 
+// Words that hold a sentence together. Alone they are never what happens, and some of them are also
+// the name of a picture ("får" is a sheep).
+const SMAORD = new Set(('och att det den de som en ett är var vara blir bli har hade ha får få fick ska skall skulle kan kunde vill vi du jag ni han hon '
+  + 'hen man min din sin sitt mitt ditt oss er dem honom henne på i till från för med av om så då när där här dit hit inte ej ingen inget också bara '
+  + 'mycket lite mer in ut upp ner år gammal gammalt barn barnet elev dag dagen sen sedan först efter efteråt senare innan varför hur vad vem eller men').split(' '));
+
 function norm(s) {
   return s.toLowerCase().replace(/[.,;:!?]/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -37,6 +43,7 @@ function matchFragment(fragment, catalog) {
       const found = map.get(words.slice(a, a + l).join(' '));
       if (found) { hit = found; len = l; break; }
     }
+    if (hit && len === 1 && words.length > 1 && SMAORD.has(words[a])) { hit = null; }
     if (hit) {
       if (!seen.has(hit.id)) { seen.add(hit.id); poster.push({ id: hit.id, text: hit.namn }); }
       a += len;

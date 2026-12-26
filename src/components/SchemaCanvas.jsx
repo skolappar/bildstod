@@ -3,7 +3,7 @@ import { symbolUrl } from '../lib/api.js';
 import { say } from '../lib/ljud.js';
 
 // The A4 sheet: a grid of picture cells you can fill, reorder and edit.
-export default function SchemaCanvas({ poster, cols, cap, onChange, titel, dag }) {
+export default function SchemaCanvas({ poster, cols, cap, onChange, onByt, titel, dag }) {
   const [over, setOver] = useState(-1);
 
   function dropAt(e, i) {
@@ -47,20 +47,21 @@ export default function SchemaCanvas({ poster, cols, cap, onChange, titel, dag }
                 onDrop={(e) => dropAt(e, i)}
               >
                 <button className="cell-x no-print" onClick={() => onChange(poster.filter((_, j) => j !== i))} aria-label="Ta bort">×</button>
+                {onByt && <button className="cell-byt no-print" onClick={() => onByt(i)}>Byt</button>}
                 <span
                   className="cell-img"
                   role="button"
                   tabIndex={0}
-                  onClick={() => say(p.id)}
-                  onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); say(p.id); } }}
-                  aria-label={`${p.text || p.id} – tryck för att höra ordet`}
+                  onClick={() => (p.id ? say(p.id) : onByt?.(i))}
+                  onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (p.id) say(p.id); else onByt?.(i); } }}
+                  aria-label={p.id ? `${p.text || p.id} – tryck för att höra ordet` : `${p.text}: bild saknas, tryck för att välja`}
                 >
-                  <img src={symbolUrl(p.id)} alt="" draggable={false} />
+                  {p.id ? <img src={symbolUrl(p.id)} alt="" draggable={false} /> : <span className="cell-saknas no-print">Välj bild</span>}
                 </span>
                 <input
                   className="cell-text"
                   value={p.text}
-                  placeholder={p.id}
+                  placeholder={p.id || ''}
                   onChange={(e) => onChange(poster.map((x, j) => (j === i ? { ...x, text: e.target.value } : x)))}
                   aria-label="Text under bilden"
                 />

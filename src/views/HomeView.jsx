@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
 
 const STEPS = [
-  { n: 1, title: 'Berätta', text: 'Säg eller skriv vad som ska hända: ”På måndag: musik, bild, svenska, lunch, matte, långrast, träslöjd.”' },
-  { n: 2, title: 'Bilder hittas', text: 'Appen kopplar varje ord till en tydlig bild ur det öppna biblioteket – saknas en bild kan den skapas.' },
-  { n: 3, title: 'Skriv ut', text: 'Dra, släpp och justera på ett A4-ark. Skriv ut schemat och sätt upp det där barnet behöver det.' },
+  { n: 1, title: 'Berätta', text: 'Säg eller skriv vad som ska hända: ”Vi åker buss till tandläkaren och sen köper vi en glass.”' },
+  { n: 2, title: 'Byt det som inte passar', text: 'Varje steg får en bild och flera förslag att byta till. Tryck på bilden, eller skriv vad du vill ändra.' },
+  { n: 3, title: 'Skriv ut', text: 'Skriv ut remsan, eller lägg bilderna på ett A4-ark. Sätt upp den där barnet behöver den.' },
 ];
 
 const EXAMPLE_DAY = ['Musik', 'Bild', 'Svenska', 'Lunch', 'Matte', 'Långrast', 'Träslöjd'];
@@ -19,7 +19,7 @@ const FAQ = [
   },
   {
     q: 'Hur gör jag ett bildschema?',
-    a: 'Berätta med röst eller skriv i chatten vad som ska hända, till exempel "en skoldag med matte, lunch och rast". Tjänsten väljer bilder och lägger dem i ordning på ett A4-ark som du skriver ut.',
+    a: 'Skriv eller berätta vad som ska hända, till exempel "en skoldag med matte, lunch och rast". Du får en bildremsa i rätt ordning, byter de bilder du vill och skriver ut.',
   },
   {
     q: 'Får jag använda bilderna i skolan och hemma?',
@@ -43,12 +43,12 @@ export default function HomeView({ onNavigate }) {
         <h1>Bilder som förklarar.<br />För alla barn.</h1>
         <p className="lead">
           Bildstöd hjälper barn som tycker det är svårt att lyssna, komma ihåg eller förstå
-          instruktioner. Här bygger du scheman och bildkort med <strong>röst eller chatt</strong> –
-          på sekunder. Allt är öppet och gratis, för alltid.
+          instruktioner. Skriv på vanlig svenska vad som ska hända, så får du en <strong>bildremsa</strong> där
+          du kan byta varje bild. Allt är öppet och gratis.
         </p>
         <div className="cta-row">
           <button className="btn primary big" onClick={() => onNavigate('chatt')}>
-            💬 Skapa schema med chatten
+            💬 Gör en bildremsa
           </button>
           <button className="btn big" onClick={() => onNavigate('bibliotek')}>
             🖼 Bläddra i biblioteket{count ? ` (${count} bilder)` : ''}
