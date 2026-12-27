@@ -74,6 +74,15 @@ Sidorna ritas av samma React-kod på servern (`src/entry-server.jsx`) och i webb
 strukturerad data finns i `src/lib/sidor.js`, sitemap och `llms.txt` i `pages.js`. `npm test` kontrollerar att alla
 adresser, mallar och ljudfiler hänger ihop. `node scripts/og.mjs` ritar om delningsbilden.
 
+## Testa bilderna med barn
+
+På `/testa` visar en vuxen 15 bilder för ett barn och skriver vad barnet säger. Svaren hamnar i databasen (`barntest.js`,
+tabellerna `test_pass`, `test_svar` och `test_dom`), utan namn. Basbilderna står i `src/lib/basbilder.js`.
+
+Två personer bedömer svaren på `/bedom`. Sidan är stängd tills miljövariabeln `BEDOMARE` finns, som en hemlighet:
+`anna:<nyckel>,bo:<nyckel>`, med minst 12 tecken i varje nyckel. Resultatet: `/api/test/resultat`. Ritas en bild om börjar
+den om från noll.
+
 ## Bygg en egen app
 
 Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.

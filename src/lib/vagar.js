@@ -3,7 +3,7 @@ import { MALLAR } from './mallar.js';
 import { ARTIKLAR } from './artiklar.js';
 import { KATEGORIER } from './kategorier.js';
 
-const FASTA = { '': 'hem', remsa: 'remsa', visa: 'visa', bildschema: 'mallar', bibliotek: 'bibliotek', guide: 'guide', spel: 'spel', ark: 'ark', agenter: 'agenter', om: 'om' };
+const FASTA = { '': 'hem', remsa: 'remsa', visa: 'visa', bildschema: 'mallar', bibliotek: 'bibliotek', guide: 'guide', spel: 'spel', ark: 'ark', agenter: 'agenter', om: 'om', testa: 'testa', bedom: 'bedom' };
 
 // path: without the app's base, "/bildschema/morgonrutin". An unknown address is { view: 'saknas' }.
 export function vag(path) {

@@ -1,11 +1,12 @@
 // Bildstöd för alla – open-source visual support for Swedish schools and homes.
 // Serves dist/ and a JSON API under /api/, with symbols + schedules in SQLite (FTS5 search).
 // No packages: node:http and node:sqlite are part of Node. AI via the injected Shipholm model.
-import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, join, resolve, sep } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
+import { barntest, lasBedomare } from './barntest.js';
 import { gorRemsa, ordmatchning } from './remsa.js';
 import { handleMcp, handbookFromDb } from './mcp.js';
 import { sokBilder } from './src/lib/sok.js';
@@ -185,6 +186,39 @@ route('POST', '/api/chat', ({ body, req }) => {
 });
 // Words people needed and we had no picture for – what to draw next. Only words asked for several times.
 route('GET', '/api/saknade', () => db.prepare('select ord, antal from saknade where antal >= 3 order by antal desc, ord limit 200').all());
+
+// ---- The child test (barntest.js). BEDOMARE says who may judge: "namn:nyckel,namn:nyckel", keys of 12 characters or more.
+const testet = barntest({
+  db, katalog: byId, bedomare: lasBedomare(process.env.BEDOMARE),
+  svg: (id) => { for (const d of ['dist/bilder', 'public/bilder']) { try { return readFileSync(join(d, id + '.svg'), 'utf8'); } catch { /* next */ } } return null; },
+});
+console.log(`Barntest: ${testet.antal} basbilder, bedömning ${testet.oppen ? 'öppen' : 'stängd (BEDOMARE saknas)'}.`);
+// How often one address may do something, in memory for an hour and never saved.
+const raknare = new Map();
+let raknarTimme = 0;
+function lagom(req, vad, max) {
+  const timme = Math.floor(Date.now() / 3_600_000);
+  if (timme !== raknarTimme) { raknare.clear(); raknarTimme = timme; }
+  const k = vad + String(req.headers['x-real-ip'] || req.headers['x-forwarded-for'] || req.socket.remoteAddress).split(',')[0].trim();
+  const n = (raknare.get(k) || 0) + 1;
+  raknare.set(k, n);
+  if (n > max) throw fail(429, 'För många försök. Vänta en stund.');
+}
+const bedomaren = (req) => {
+  if (!testet.oppen) throw fail(503, 'Bedömningen är inte öppnad än.');
+  const namn = testet.vem(req.headers['x-bedomare']);
+  if (!namn) { lagom(req, 'nyckel', 20); throw fail(401, 'Nyckeln stämmer inte.'); }
+  return namn;
+};
+route('GET', '/api/test/nytt', () => testet.nytt());
+// A preschool is one address with many children, so the limit is wide.
+route('POST', '/api/test', ({ body, req }) => { lagom(req, 'test', 60); return testet.spara(body); });
+route('POST', '/api/test/ta-bort', ({ body, req }) => { lagom(req, 'bort', 60); return testet.taBort(body.kvitto); });
+route('GET', '/api/test/resultat', () => testet.oppet());
+route('GET', '/api/test/resultat/:id', ({ params }) => testet.forBild(params.id));
+route('GET', '/api/test/bedom', ({ req }) => testet.attBedoma(bedomaren(req)));
+route('POST', '/api/test/bedom', ({ req, body }) => testet.satt(bedomaren(req), body));
+route('GET', '/api/test/allt', ({ req }) => { bedomaren(req); return testet.resultat(); });
 
 // ---------------------------------------------------------------- /mcp: the open agent surface
 const mcpCall = async (msg) => {

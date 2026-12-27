@@ -16,11 +16,13 @@ const FASTA = {
   spel: ['Spel med bilder: memory och Säg ordet', 'Memory och Säg ordet med samma bilder som i bildstödet. Barnet lär känna bilderna och tränar ord och läsning. Gratis.'],
   agenter: ['Bildstöd för appar och AI-agenter', 'Öppet API och MCP-server för svenskt bildstöd: sök bilder, hämta SVG och ljud, och gör en remsa av en text. Ingen nyckel behövs.'],
   om: ['Om Bildstöd för alla: fria bilder, CC0', 'Varför bilderna är fria, hur de är ritade och testade, vem som står bakom och hur du kan bidra.'],
+  testa: ['Testa bilderna med ett barn', 'Hjälp oss se om bilderna går att förstå. Barnet ser 15 bilder och säger vad det är. Det tar ungefär fem minuter, utan namn och utan konto.'],
+  bedom: ['Bedöm svaren', 'För den som bedömer barnens svar.'],
   ark: ['Bygg ett A4-ark med bilder', 'Dra bilder till ett A4-ark och skriv ut.'],
   visa: ['Bildremsa', 'En bildremsa att visa på skärmen.'],
   saknas: ['Sidan finns inte', 'Den här sidan finns inte.'],
 };
-export const STIGAR = { remsa: 'remsa', mallar: 'bildschema', bibliotek: 'bibliotek', guide: 'guide', spel: 'spel', agenter: 'agenter', om: 'om', ark: 'ark', visa: 'visa' };
+export const STIGAR = { remsa: 'remsa', mallar: 'bildschema', bibliotek: 'bibliotek', guide: 'guide', spel: 'spel', agenter: 'agenter', om: 'om', ark: 'ark', visa: 'visa', testa: 'testa', bedom: 'bedom' };
 
 export function sidansNamn(v, katalog) {
   if (v.view === 'mall') { const m = mall(v.id); return [m.karta ? `${m.titel} Tavla med bilder att skriva ut` : `${m.titel} med bilder: gratis bildschema`, m.ingress]; }
@@ -52,7 +54,7 @@ export function sidinfo(v, { site, katalog, ljud = () => false, png = false }) {
     status: saknas ? 404 : 200,
     titel: `${namn} | ${SITE_NAMN}`.length <= 65 || v.view === 'bild' ? `${namn} | ${SITE_NAMN}` : namn,
     namn, beskrivning, url,
-    index: !saknas && v.view !== 'visa' && v.view !== 'ark',
+    index: !saknas && !['visa', 'ark', 'bedom'].includes(v.view),
     typ: v.view === 'artikel' || v.view === 'bild' ? 'article' : 'website',
     bild: `${site}/og.png`, bildText: `${SITE_NAMN}: skriv vad som ska hända och få en remsa med bilder`, bred: true, data: [],
   };
@@ -112,7 +114,7 @@ export function sidinfo(v, { site, katalog, ljud = () => false, png = false }) {
   } else if (v.view === 'mallar' || v.view === 'guide') {
     const poster = v.view === 'mallar' ? MALLAR.map((m) => [m.titel, 'bildschema/' + m.id]) : ARTIKLAR.map((a) => [a.titel, 'guide/' + a.id]);
     ut.data = [{ '@type': 'CollectionPage', name: namn, description: beskrivning, url, inLanguage: 'sv-SE', mainEntity: lista(site, poster) }, smulor(site, [[v.view === 'mallar' ? 'Färdiga bildscheman' : 'Guide', stig(v)]])];
-  } else if (v.view !== 'visa' && v.view !== 'ark') {
+  } else if (!['visa', 'ark', 'bedom'].includes(v.view)) {
     ut.data = [{ '@type': 'WebPage', name: namn, description: beskrivning, url, inLanguage: 'sv-SE' }, smulor(site, [[namn, stig(v)]])];
   }
   return ut;
@@ -123,7 +125,7 @@ export const allaVagar = (katalog) => [
   { view: 'hem' }, { view: 'remsa' }, { view: 'mallar' }, ...MALLAR.map((m) => ({ view: 'mall', id: m.id })),
   { view: 'guide' }, ...ARTIKLAR.map((a) => ({ view: 'artikel', id: a.id })),
   { view: 'bibliotek' }, ...KATEGORIER.map(([kategori]) => ({ view: 'bibliotek', kategori })),
-  { view: 'spel' }, { view: 'om' }, { view: 'agenter' },
+  { view: 'spel' }, { view: 'testa' }, { view: 'om' }, { view: 'agenter' },
   ...[...katalog.keys()].map((id) => ({ view: 'bild', id })),
 ];
 export { mallarMed };

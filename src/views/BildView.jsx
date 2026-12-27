@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { kategoriNamn, symbolUrl, till } from '../lib/api.js';
+import { useEffect, useState } from 'react';
+import { json, kategoriNamn, symbolUrl, till } from '../lib/api.js';
 import { bildMed, katalog } from '../lib/katalog.js';
 import { mallarMed } from '../lib/mallar.js';
 import { relaterade } from '../lib/relaterade.js';
@@ -35,6 +35,8 @@ export default function BildView({ id, onLaggTill }) {
   const s = bildMed.get(id);
   const [copied, setCopied] = useState(false);
   const [lagd, setLagd] = useState(false);
+  const [test, setTest] = useState(null);
+  useEffect(() => { json('test/resultat/' + id).then(setTest, () => {}); }, [id]);
   if (!s) {
     return (
       <div className="view bild-view">
@@ -63,6 +65,7 @@ export default function BildView({ id, onLaggTill }) {
           <dl className="bild-facts">
             <dt>Kategori</dt><dd>{kat}</dd>
             {s.sokord?.length > 0 && <><dt>Sökord</dt><dd>{s.sokord.join(', ')}</dd></>}
+            {test?.niva && <><dt>{test.niva === 'validerad' ? 'Validerad med barn' : 'Barntestad'}</dt><dd>{test.ratt} av {test.n} barn sa rätt utan att se ordet</dd></>}
           </dl>
           <div className="bild-downloads">
             <a className="btn" href={symbolUrl(s.id)} download={`${s.id}.svg`}>Ladda ner SVG</a>

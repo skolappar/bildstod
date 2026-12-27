@@ -87,11 +87,16 @@ Tempus och plural ritas inte. De hör hemma i texten under bilden.
 3. **Förväxling.** Skriv de två ord bilden lättast blandas ihop med, och vad som skiljer.
 4. **Rita.** Person: figuren. Sak: fri teckning efter reglerna.
 5. **Titta i 300 och 32 pixlar.** Hänger allt ihop? Finns det lösa delar?
-6. **Blindtest.** Tre oberoende gissningar utan ordet. Minst två ska vara rätt, annars ny mening (steg 2).
+6. **Blindtest.** Tre oberoende gissningar utan ordet. Minst två ska vara rätt, annars ny mening (steg 2). Gissarna svarar två gånger: som ett barn på 4–6 år (få ord,
+   bokstavligt, känner inte till pilar och tecken) och som en vuxen. Barnsvaret visar vad som ska göras enklare.
+   För basbilderna gäller sedan testet med riktiga barn på `/testa`.
 7. **Bredvid grannarna.** Lägg bilden bland de andra i kategorin och bland sina förväxlingsord.
 8. **Läs in ordet** och släpp bilden.
 
 En agent kan göra allt detta, men agenten som ritade får inte själv gissa.
+
+**Lärt av barnreglerna.** En helt grå person blir "en robot", så visa kroppsdelar i vanliga färger. En pil säger
+ingenting till den som inte kan pilar, så handlingen måste synas utan den. Blundande ögon läses som att sova.
 
 ### Barnen avgör
 
@@ -113,7 +118,11 @@ Resultatet visas öppet på bildens sida.
 | 3 | till 7 000 | Skolans ämnen, fler verb och egenskaper |
 | 4 | till 10 000 | Det folk har sökt men inte hittat, och specialområden |
 
-**Läget efter blindtestet (december 2026).** Alla 1 170 bilder gissades en gång, och missarna en gång till av någon annan: 771 rätt, 207 nära, 192 missar. 255 såg trasiga ut. Gissarna var AI-modeller, inte barn, så siffrorna säger vad som måste ritas om – inte att resten är bra. Varje bilds resultat finns i `scripts/figur/blindtest.json`. Tre omgångar är omritade: vardagsorden (`scripts/figur/omgang1.mjs`), känslor, samspel och ordningsord (`omgang2.mjs`) och skola, hem och mat (`omgang3.mjs`). 61 av missarna är kvar.
+**Läget efter blindtestet (december 2026).** Alla 1 170 bilder gissades en gång, och missarna en gång till av någon annan: 771 rätt, 207 nära, 192 missar. 255 såg trasiga ut. Gissarna var AI-modeller, inte barn, så siffrorna säger vad som måste ritas om – inte att resten är bra. Varje bilds resultat finns i `scripts/figur/blindtest.json`. Tre omgångar är omritade: vardagsorden (`scripts/figur/omgang1.mjs`), känslor, samspel och ordningsord (`omgang2.mjs`) och skola, hem och mat (`omgang3.mjs`). Tre omgångar till kom sedan: bilderna i de färdiga remsorna (`omgang4.mjs`), missar som går att rita (`omgang5.mjs`) och svaga basbilder (`omgang6.mjs`).
+
+**Läget nu (27 december 2026).** De omritade bilderna är gissade på nytt av tre: 919 rätt, 223 nära, 28 missar i hela banken. Av de 300 basbilderna är 282 rätt, 17 nära och 1 miss (*krypa*, omritad men inte gissad på nytt).
+234 bilder gissades även med barnregler: 129 rätt, 87 nära, 18 missar, mot 205 rätt med vuxna ögon. Skillnaden är störst för pilar, fyrkanter och tecken (*före*, *sedan*, *igen*) och för ord barn sällan använder.
+*Stänga dörren* läses som *öppna* hur vi än ritar den i en enda bild. Den står utanför basbilderna och behöver två steg.
 
 - **Vad som ritas först avgör användarna.** När någon skriver ett ord som saknar bild sparas ordet, aldrig meningen.
 - **Balans.** Minst en tredjedel ska vara verb, egenskaper, tid, småord och fraser. Saker är lättast att rita och tar annars över.

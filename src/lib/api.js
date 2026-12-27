@@ -6,11 +6,13 @@ export const till = (stig = '') => import.meta.env.BASE_URL + stig;
 const base = till('api/');
 export const symbolUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg';
 
-async function json(path, opts) {
+export async function json(path, opts) {
   const r = await fetch(base + path, opts);
-  if (!r.ok) throw new Error('api ' + r.status);
+  if (!r.ok) throw Object.assign(new Error('api ' + r.status), { status: r.status, svar: (await r.json().catch(() => null))?.error });
   return r.json();
 }
+
+export const skicka = (path, body, headers) => json(path, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body) });
 
 export async function getSymbols() {
   try { return await json('bilder'); } catch { return katalog; }
