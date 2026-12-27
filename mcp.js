@@ -89,6 +89,11 @@ async function runTool(name, args, db, library) {
       });
     }
 
+    case 'list_schedules': {
+      const alla = library.mallar();
+      return ok({ antal: alla.length, bildscheman: alla, ...licensSvar() });
+    }
+
     case 'build_schedule': {
       const text = String(a.text || '').slice(0, 2000);
       if (!text.trim()) return bad({ ok: false, fel: 'text krävs.' });

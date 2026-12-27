@@ -1,8 +1,11 @@
-import { useEffect, useState } from 'react';
-import { getSymbol, kategoriNamn, symbolUrl } from '../lib/api.js';
+import { useState } from 'react';
+import { kategoriNamn, symbolUrl, till } from '../lib/api.js';
+import { bildMed, katalog } from '../lib/katalog.js';
+import { mallarMed } from '../lib/mallar.js';
+import { relaterade } from '../lib/relaterade.js';
+import MallKort from '../components/MallKort.jsx';
 import { ljudUrl, say } from '../lib/ljud.js';
-import { ATTRIBUTION, LICENS, SITE_NAMN } from '../lib/licens.js';
-import SymbolCard from '../components/SymbolCard.jsx';
+import { ATTRIBUTION, LICENS } from '../lib/licens.js';
 
 // A PNG made in the browser from the SVG: white background, 1024 px square.
 async function downloadPng(id, namn) {
@@ -28,47 +31,35 @@ async function downloadPng(id, namn) {
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
-export default function BildView({ id, onOpen, onNavigate }) {
-  const [s, setS] = useState(undefined);
+export default function BildView({ id, onLaggTill }) {
+  const s = bildMed.get(id);
   const [copied, setCopied] = useState(false);
-
-  useEffect(() => {
-    let alive = true;
-    getSymbol(id).then((d) => { if (alive) setS(d); });
-    return () => { alive = false; };
-  }, [id]);
-  useEffect(() => {
-    if (s) document.title = `${s.namn} – bildstöd med bild och ljud | ${SITE_NAMN}`;
-  }, [s]);
-
-  if (s === undefined) return <div className="view bild-view"><p className="muted">Hämtar bilden…</p></div>;
-  if (s === null) {
+  const [lagd, setLagd] = useState(false);
+  if (!s) {
     return (
       <div className="view bild-view">
         <h1>Bilden finns inte</h1>
-        <p>Det finns ingen bild med id ”{id}”.</p>
-        <button className="btn" onClick={() => onNavigate('bibliotek')}>Till bildbiblioteket</button>
+        <p>Den kan ha bytt namn. Sök efter ordet i biblioteket.</p>
+        <a className="btn" href={till('bibliotek')}>Till bildbiblioteket</a>
       </div>
     );
   }
-
-  const kat = s.kategori_namn || kategoriNamn(s.kategori);
-  const rel = s.relaterade || [];
+  const kat = kategoriNamn(s.kategori), rel = relaterade(katalog, s), mallar = mallarMed(s.id).slice(0, 4);
   return (
     <article className="view bild-view">
-      <nav className="crumbs" aria-label="Var du är">
-        <button className="link" onClick={() => onNavigate('bibliotek')}>Bildbiblioteket</button>
-        <span aria-hidden="true"> › </span>
-        <a className="link" href={import.meta.env.BASE_URL + '?kategori=' + s.kategori}>{kat}</a>
-      </nav>
+      <nav className="crumbs" aria-label="Var du är"><a href={till('bibliotek')}>Bildbibliotek</a> › <a href={till('bibliotek/' + s.kategori)}>{kat}</a></nav>
 
       <div className="bild-main">
         <button className="bild-picture" onClick={() => say(s.id, { force: true })} aria-label={`${s.namn} – tryck för att höra ordet`}>
-          <img src={symbolUrl(s.id)} alt={s.namn} width="300" height="300" />
+          <img src={symbolUrl(s.id)} alt={`Bild: ${s.namn}`} width="300" height="300" />
         </button>
         <div className="bild-info">
           <h1>{s.namn}</h1>
-          <button className="btn primary big" onClick={() => say(s.id, { force: true })}>🔊 Lyssna</button>
+          <div className="remsa-knappar">
+            <button type="button" className="btn primary" onClick={() => say(s.id, { force: true })}>Lyssna</button>
+            <button type="button" className="btn" onClick={() => { onLaggTill(s); setLagd(true); }}>{lagd ? 'Tillagd' : 'Lägg i min remsa'}</button>
+          </div>
+          {lagd && <p className="small"><a href={till('remsa')}>Öppna remsan</a></p>}
           <dl className="bild-facts">
             <dt>Kategori</dt><dd>{kat}</dd>
             {s.sokord?.length > 0 && <><dt>Sökord</dt><dd>{s.sokord.join(', ')}</dd></>}
@@ -95,12 +86,18 @@ export default function BildView({ id, onOpen, onNavigate }) {
         <p className="small muted">{LICENS.ljud.rost}</p>
       </section>
 
+      {mallar.length > 0 && (
+        <section className="section">
+          <h2>Bildscheman med bilden</h2>
+          <div className="mall-grid">{mallar.map((m) => <MallKort key={m.id} m={m} />)}</div>
+        </section>
+      )}
       {rel.length > 0 && (
         <section className="section">
           <h2>Fler bilder</h2>
           <div className="bib-grid">
             {rel.map((r) => (
-              <SymbolCard key={r.id} symbol={r} onClick={(x) => { say(x.id); onOpen(x.id); }} />
+              <a key={r.id} className="symbol-card" href={till('bild/' + r.id)}><span className="symbol-img"><img src={symbolUrl(r.id)} alt="" width="150" height="150" loading="lazy" /></span><span className="symbol-word">{r.namn}</span></a>
             ))}
           </div>
         </section>

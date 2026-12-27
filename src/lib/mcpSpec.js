@@ -130,8 +130,13 @@ export const TOOLS = [
     },
   },
   {
+    name: 'list_schedules',
+    description: 'The ready-made Swedish picture schedules and boards (morning routine, toilet, dentist, feelings …): title, the steps with picture id and words, and the page where a person can print it, change it or show it to a child. Look here before you build one.',
+    inputSchema: { type: 'object', properties: {} },
+  },
+  {
     name: 'build_schedule',
-    description: 'Gör en bildremsa av vanlig svenska, t.ex. "Vi åker buss till tandläkaren och sen köper vi en glass". Svarar med ett steg per sak som händer: text, bildens id och andra bilder att byta till (alternativ). id är null när ingen bild passar. Skriv inga personnamn.',
+    description: 'Gör en bildremsa av vanlig svenska, t.ex. "Vi åker buss till tandläkaren och sen köper vi en glass". Svarar med ett steg per sak som händer: text, bildens id och andra bilder att byta till (alternativ). id är null när ingen bild passar. visa_url är en länk som visar remsan för barnet i helskärm; remsan ligger i själva länken. Skriv inga personnamn.',
     inputSchema: {
       type: 'object',
       properties: { text: { type: 'string', description: 'Beskrivning av dagen eller veckan.' } },

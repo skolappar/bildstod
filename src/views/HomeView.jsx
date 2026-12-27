@@ -1,142 +1,73 @@
-import { useState, useEffect } from 'react';
+import { symbolUrl, till } from '../lib/api.js';
+import { MALLAR, mall } from '../lib/mallar.js';
+import { ARTIKLAR } from '../lib/artiklar.js';
+import { FRAGOR } from '../lib/fragor.js';
+import { KATEGORIER } from '../lib/kategorier.js';
+import { katalog } from '../lib/katalog.js';
+import Skriv from '../components/Skriv.jsx';
+import Rad from '../components/Rad.jsx';
+import MallKort from '../components/MallKort.jsx';
+import { Sparade } from './RemsaView.jsx';
 
-const STEPS = [
-  { n: 1, title: 'Berätta', text: 'Säg eller skriv vad som ska hända: ”Vi åker buss till tandläkaren och sen köper vi en glass.”' },
-  { n: 2, title: 'Byt det som inte passar', text: 'Varje steg får en bild och flera förslag att byta till. Tryck på bilden, eller skriv vad du vill ändra.' },
-  { n: 3, title: 'Skriv ut', text: 'Skriv ut remsan, eller lägg bilderna på ett A4-ark. Sätt upp den där barnet behöver den.' },
-];
+const PROV = [['bil', 'Åka till tandläkaren'], ['tandlakare', 'Träffa tandläkaren'], ['tand', 'Räkna tänderna'], ['glass', 'Äta glass']].map(([id, text]) => ({ id, text }));
+const VISAS = ['morgonrutin', 'kvallsrutin', 'ga-pa-toaletten', 'forst-sedan', 'skoldag', 'tandlakaren', 'hur-kanner-du-dig', 'jag-behover'];
+const KATEGORIBILD = { skola: 'skolhus', vardag: 'borsta_tander', kanslor: 'glad', mat: 'apple', platser: 'affar', kommunikation: 'jag_vet_inte' };
 
-const EXAMPLE_DAY = ['Musik', 'Bild', 'Svenska', 'Lunch', 'Matte', 'Långrast', 'Träslöjd'];
-
-const FAQ = [
-  {
-    q: 'Vad är bildstöd?',
-    a: 'Bilder som gör språk, rutiner och instruktioner tydliga. Det hjälper barn som har svårt att lyssna, komma ihåg eller förstå vad som ska hända – och alla i klassen kan använda samma bilder.',
-  },
-  {
-    q: 'Kostar det något?',
-    a: 'Nej. Tjänsten är gratis och open source, utan inloggning och utan licenskostnad. Bilderna är CC0 och får användas fritt, även i tryck och kommersiellt.',
-  },
-  {
-    q: 'Hur gör jag ett bildschema?',
-    a: 'Skriv eller berätta vad som ska hända, till exempel "en skoldag med matte, lunch och rast". Du får en bildremsa i rätt ordning, byter de bilder du vill och skriver ut.',
-  },
-  {
-    q: 'Får jag använda bilderna i skolan och hemma?',
-    a: 'Ja. Alla bilder är ritade för tjänsten och fria att använda (CC0) – i klassrummet, hemma, i tryck och i andra appar. Ljudet, orden upplästa, är fritt för icke-kommersiellt bruk (CC BY-NC). Koden är MIT-licensierad.',
-  },
-];
-
-export default function HomeView({ onNavigate }) {
-  const [count, setCount] = useState(null);
-
-  useEffect(() => {
-    fetch(import.meta.env.BASE_URL + 'api/bilder/antal')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => d && setCount(d.antal))
-      .catch(() => {});
-  }, []);
-
+export default function HomeView({ onSkriv, onOppna }) {
   return (
     <div className="view home">
       <section className="hero">
-        <h1>Bilder som förklarar.<br />För alla barn.</h1>
-        <p className="lead">
-          Bildstöd hjälper barn som tycker det är svårt att lyssna, komma ihåg eller förstå
-          instruktioner. Skriv på vanlig svenska vad som ska hända, så får du en <strong>bildremsa</strong> där
-          du kan byta varje bild. Allt är öppet och gratis.
-        </p>
-        <div className="cta-row">
-          <button className="btn primary big" onClick={() => onNavigate('chatt')}>
-            💬 Gör en bildremsa
-          </button>
-          <button className="btn big" onClick={() => onNavigate('bibliotek')}>
-            🖼 Bläddra i biblioteket{count ? ` (${count} bilder)` : ''}
-          </button>
-          <button className="btn big" onClick={() => onNavigate('spel')}>
-            🎲 Spela &amp; lär
-          </button>
+        <h1>Skriv vad som ska hända. Få bildstöd som barnet förstår.</h1>
+        <p className="lead">Gratis bildscheman för hem, förskola och skola. Inget konto.</p>
+        <Skriv onSend={onSkriv} />
+        <div className="hero-prov">
+          <p className="hero-text">”Vi åker till tandläkaren. Tandläkaren räknar dina tänder och sen äter vi glass.” blir:</p>
+          <Rad poster={PROV} />
         </div>
-        <p className="hero-note">
-          Ingen inloggning, ingen licens, inga kostnader. Till skillnad från kommersiella
-          symbolsystem är våra bilder fria att använda – även kommersiellt.
-        </p>
       </section>
 
+      <Sparade onOppna={onOppna} />
+
       <section className="section">
-        <h2>Så funkar det</h2>
-        <div className="steps">
-          {STEPS.map((s) => (
-            <article className="step-card" key={s.n}>
-              <span className="step-n" aria-hidden="true">{s.n}</span>
-              <h3>{s.title}</h3>
-              <p>{s.text}</p>
-            </article>
-          ))}
+        <h2>Färdiga bildscheman att skriva ut</h2>
+        <p>Använd dem som de är, eller byt bilder och ord först.</p>
+        <div className="mall-grid">{VISAS.map((id) => <MallKort key={id} m={mall(id)} />)}</div>
+        <p><a className="btn" href={till('bildschema')}>Visa alla {MALLAR.length}</a></p>
+      </section>
+
+      <section className="section visa-prov">
+        <div>
+          <h2>Visa det på skärmen</h2>
+          <p>Barnet ser vad som händer nu och vad som kommer sedan, hör orden och trycker på Klart. En röd skiva som krymper visar hur lång tid det är kvar.</p>
+          <p><a className="btn" href={till('bildschema/forst-sedan')}>Prova först och sedan</a></p>
+        </div>
+        <div className="nu-sedan" aria-hidden="true">
+          <span>Nu<img src={symbolUrl('borsta_tander')} alt="" width="160" height="160" /></span>
+          <span>Sedan<img src={symbolUrl('godnattsaga')} alt="" width="110" height="110" /></span>
         </div>
       </section>
 
       <section className="section">
-        <h2>Exempel: en måndag i skolan</h2>
-        <p className="muted">Exempeldata – bilderna fylls på medan biblioteket växer.</p>
-        <div className="example-strip" aria-label="Exempelschema för måndag">
-          {EXAMPLE_DAY.map((word, i) => (
-            <div className="example-card" key={word}>
-              <span className="example-n">{i + 1}</span>
-              <span className="example-word">{word}</span>
-            </div>
+        <h2>{katalog.length} fria bilder med uppläst ord</h2>
+        <p>Alla är ritade i samma stil och fria att använda till vad du vill.</p>
+        <div className="kat-grid">
+          {Object.entries(KATEGORIBILD).map(([k, id]) => (
+            <a key={k} className="kat-kort" href={till('bibliotek/' + k)}><img src={symbolUrl(id)} alt="" width="90" height="90" loading="lazy" /><span>{KATEGORIER.find(([x]) => x === k)[1]}</span></a>
           ))}
         </div>
-        <button className="btn" onClick={() => onNavigate('schema')}>
-          Gör ett eget schema →
-        </button>
-      </section>
-
-      <section className="section split">
-        <article className="info-card">
-          <h3>För lärare &amp; pedagoger</h3>
-          <p>
-            Tydliggörande pedagogik: dagsscheman, först–sedan-tavlor, instruktioner och
-            kommunikationskort. Läs artiklarna om hur man arbetar med bildspråk i klassrummet.
-          </p>
-          <button className="btn small" onClick={() => onNavigate('artiklar')}>Läs artiklarna</button>
-        </article>
-        <article className="info-card">
-          <h3>För föräldrar</h3>
-          <p>
-            Morgonrutiner utan bråk, kvällar som landar mjukt. Använd samma bilder hemma som i
-            skolan – barnet känner igen sig och blir tryggare.
-          </p>
-          <button className="btn small" onClick={() => onNavigate('artiklar')}>Tips för hemmet</button>
-        </article>
-        <article className="info-card">
-          <h3>Öppet &amp; fritt</h3>
-          <p>
-            Alla bilder är egna, ritade i en gemensam stil, och släppta fria (CC0). Koden är MIT.
-            Bidra gärna – biblioteket ska växa till 10 000 bilder.
-          </p>
-          <button className="btn small" onClick={() => onNavigate('om')}>Så bidrar du</button>
-        </article>
-        <article className="info-card">
-          <h3>För din AI-agent</h3>
-          <p>
-            Koppla din egen agent till <code>/mcp</code>. Den får designsystemet som skill, kan
-            skapa de bilder ni saknar och lämna in dem till biblioteket – enhetligt, och fritt för alla.
-          </p>
-          <button className="btn small" onClick={() => onNavigate('agenter')}>Öppet bildstöd för agenter</button>
-        </article>
+        <p><a className="btn" href={till('bibliotek')}>Sök i bildbiblioteket</a></p>
       </section>
 
       <section className="section" id="fragor">
         <h2>Vanliga frågor om bildstöd</h2>
-        <div className="split">
-          {FAQ.map((f) => (
-            <article className="info-card" key={f.q}>
-              <h3>{f.q}</h3>
-              <p>{f.a}</p>
-            </article>
-          ))}
+        <div className="fragor">
+          {FRAGOR.map((f) => <article key={f.q}><h3>{f.q}</h3><p>{f.a}</p></article>)}
         </div>
+      </section>
+
+      <section className="section">
+        <h2>Läs mer i guiden</h2>
+        <ul className="lanklista">{ARTIKLAR.map((a) => <li key={a.id}><a href={till('guide/' + a.id)}>{a.titel}</a></li>)}</ul>
       </section>
     </div>
   );

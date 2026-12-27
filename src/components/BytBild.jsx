@@ -1,9 +1,7 @@
 import { useMemo, useState } from 'react';
-import katalog from '../../public/bilder/manifest.json';
+import { bildMed, katalog } from '../lib/katalog.js';
 import { symbolUrl } from '../lib/api.js';
 import { sokBilder } from '../lib/sok.js';
-
-const namn = new Map(katalog.map((s) => [s.id, s.namn]));
 
 // Swap one picture: the suggestions first, one press each, and a search over the whole library.
 export default function BytBild({ post, onPick, onClose, children }) {
@@ -25,7 +23,7 @@ export default function BytBild({ post, onPick, onClose, children }) {
         {visa.map((id) => (
           <button type="button" key={id} className="byt-val" onClick={() => onPick(id)}>
             <img src={symbolUrl(id)} alt="" />
-            <span>{namn.get(id) || id}</span>
+            <span>{bildMed.get(id)?.namn || id}</span>
           </button>
         ))}
         {!visa.length && <p className="muted small">{q.trim() ? 'Ingen bild hittades. Prova ett enklare ord.' : 'Sök efter en bild som passar.'}</p>}

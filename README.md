@@ -7,7 +7,7 @@ Bildstöd för alla is a learning app for children on [Skolappar](https://www.sk
 **https://bildstod.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
 In the catalogue: https://www.skolappar.org/app/bildstod
 
-> Berätta med röst eller text vad som ska hända och få ett färdigt schema med bilder – ett bildstöd för skola och hem.
+> Skriv vad som ska hända och få ett bildschema: visa det för barnet, skriv ut det eller dela en länk.
 
 ## About Skolappar
 
@@ -37,7 +37,14 @@ Berätta med röst eller text vad som ska hända och få ett färdigt schema med
 
 ## Om appen
 
-Bildstöd för alla gör om det du säger eller skriver till ett schema med tydliga bilder. Barnet ser vad som ska hända, i vilken ordning, och kan bocka av allt eftersom.
+Bildstöd för alla gör om det du säger eller skriver till en remsa med en bild per steg. Barnet ser vad som ska hända, i vilken ordning, och trycker på Klart allt eftersom.
+
+- **Gör en remsa** av vanlig svenska, byt bilder och ord, spara i webbläsaren.
+- **Färdiga bildscheman och tavlor** (`src/lib/mallar.js`), med egna sidor under `/bildschema/`.
+- **Visa för barnet** i helskärm: alla steg, nu och sedan, eller ett i taget, med timer och upplästa ord. Fungerar utan nät när sidan har öppnats en gång.
+- **Skriv ut** som ark, lodrät remsa, kort att klippa ut eller stora bilder.
+- **Dela en länk.** Remsan ligger i länken efter `#` och når aldrig servern.
+- **Bildbibliotek**, spel och en guide om bildstöd.
 
 Appen tränar att ge och ta emot muntliga instruktioner och att berätta om vardagliga händelser i en strukturerad ordning (Lgr22 SV.1-3.2.1 och SV.1-3.2.3), och ger ord och begrepp för känslor, handlingar och föremål (SV.1-3.4.2).
 
@@ -62,6 +69,10 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+Sidorna ritas av samma React-kod på servern (`src/entry-server.jsx`) och i webbläsaren. Titlar, beskrivningar och
+strukturerad data finns i `src/lib/sidor.js`, sitemap och `llms.txt` i `pages.js`. `npm test` kontrollerar att alla
+adresser, mallar och ljudfiler hänger ihop. `node scripts/og.mjs` ritar om delningsbilden.
 
 ## Bygg en egen app
 

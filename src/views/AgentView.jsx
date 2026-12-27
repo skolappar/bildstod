@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { buildHandbook } from '../lib/mcpSpec.js';
+import { SITE_URL } from '../lib/licens.js';
 
 const base = import.meta.env.BASE_URL;
-const endpoint = typeof window === 'undefined' ? base + 'mcp' : window.location.origin + base + 'mcp';
+const endpoint = typeof window === 'undefined' ? SITE_URL + '/mcp' : window.location.origin + base + 'mcp';
 
 function Copy({ text, label = 'Kopiera' }) {
   const [done, setDone] = useState(false);

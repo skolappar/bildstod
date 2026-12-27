@@ -1,4 +1,4 @@
-// Bildspråk – open-source visual support for Swedish schools and homes.
+// Bildstöd för alla – open-source visual support for Swedish schools and homes.
 // Serves dist/ and a JSON API under /api/, with symbols + schedules in SQLite (FTS5 search).
 // No packages: node:http and node:sqlite are part of Node. AI via the injected Shipholm model.
 import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
@@ -11,7 +11,12 @@ import { handleMcp, handbookFromDb } from './mcp.js';
 import { sokBilder } from './src/lib/sok.js';
 import { kategoriNamn } from './src/lib/kategorier.js';
 import { SITE_URL, licensSvar } from './src/lib/licens.js';
-import { picturePage, sitemap } from './pages.js';
+import { relaterade } from './src/lib/relaterade.js';
+import { MALLAR } from './src/lib/mallar.js';
+import { packa } from './src/lib/dela.js';
+import { sidinfo } from './src/lib/sidor.js';
+import { vag } from './src/lib/vagar.js';
+import { llmsTxt, sitemap, skrivSida } from './pages.js';
 
 const PORT = Number(process.env.PORT || 8080);
 const DATA_DIR = process.env.DATA_DIR || '/data';
@@ -52,19 +57,8 @@ console.log(`Bildbibliotek: ${manifest.length} bilder inlästa.`);
 const byId = new Map(manifest.map((s) => [s.id, s]));
 const filesIn = (dir, ext) => { for (const d of [`dist/${dir}`, `public/${dir}`]) { try { return new Set(readdirSync(d).filter((f) => f.endsWith(ext)).map((f) => f.slice(0, -ext.length))); } catch { /* next */ } } return new Set(); };
 const LJUD = filesIn('ljud', '.mp3');
-// A PNG of a picture, for link previews (social sites do not show SVG): made on request.
-let Resvg = null;
-try { ({ Resvg } = await import('@resvg/resvg-js')); } catch { console.log('No @resvg/resvg-js: link previews use the SVG.'); }
-const pngCache = new Map();
-async function picturePng(id) {
-  if (pngCache.has(id)) return pngCache.get(id);
-  const svg = await svgText(id);
-  if (!svg) return null;
-  const png = new Resvg(svg, { fitTo: { mode: 'width', value: 600 }, background: '#ffffff' }).render().asPng();
-  if (pngCache.size > 300) pngCache.delete(pngCache.keys().next().value);
-  pngCache.set(id, png);
-  return png;
-}
+// The build draws every picture and share image as a PNG (scripts/png.mjs); without a build there are none.
+const harPng = existsSync('dist/og');
 console.log(`Ljud: ${LJUD.size} inlästa ord.`);
 const symbolInfo = (s) => ({
   id: s.id,
@@ -76,24 +70,16 @@ const symbolInfo = (s) => ({
   mp3_url: LJUD.has(s.id) ? `${SITE}/ljud/${s.id}.mp3` : null,
   page_url: `${SITE}/bild/${s.id}`,
 });
-// Pictures that belong with this one: shared search words first, then the same category.
-function related(s, n = 8) {
-  const words = new Set([...(s.sokord || []), s.namn.toLowerCase()]);
-  return manifest
-    .filter((o) => o.id !== s.id)
-    .map((o) => ({ o, score: (o.sokord || []).filter((w) => words.has(w)).length * 2 + (o.kategori === s.kategori ? 1 : 0) }))
-    .filter((x) => x.score > 0)
-    .sort((a, b) => b.score - a.score || a.o.namn.localeCompare(b.o.namn, 'sv'))
-    .slice(0, n)
-    .map((x) => x.o);
-}
 const svgText = async (id) => { for (const d of ['dist/bilder', 'public/bilder']) { try { return await readFile(join(d, id + '.svg'), 'utf8'); } catch { /* next */ } } return null; };
+// A link that shows the strip full screen. The strip is in the link itself; nothing is stored.
+const visaUrl = (schema) => `${SITE}/visa#r=${packa(schema)}`;
 const library = {
   site: SITE,
   info: (id) => (byId.has(id) ? symbolInfo(byId.get(id)) : null),
   sok: (q, limit) => sokBilder(manifest, q, limit).map(symbolInfo),
   svgText,
-  remsa: async (text) => { const { schema, reply, source } = await chat(text, null); return { titel: schema.titel, dagar: schema.dagar, svar: reply, kalla: source }; },
+  remsa: async (text) => { const { schema, reply, source } = await chat(text, null); return { titel: schema.titel, dagar: schema.dagar, visa_url: schema.dagar.length ? visaUrl(schema) : null, svar: reply, kalla: source }; },
+  mallar: () => MALLAR.map((m) => ({ id: m.id, titel: m.titel, beskrivning: m.ingress, tavla: Boolean(m.karta), steg: m.s.map(([id, text]) => ({ id, text })), page_url: `${SITE}/bildschema/${m.id}` })),
 };
 
 // ---- AI: Shipholm gives the app its own key (enable_ai) as OPENAI_*; AI_* is what the Studio preview has ----
@@ -189,8 +175,9 @@ route('GET', '/api/sok', ({ query }) => {
 route('GET', '/api/bild/:id', ({ params }) => {
   const s = byId.get(String(params.id || '').replace(/\.(svg|mp3|json)$/i, ''));
   if (!s) throw fail(404, 'Bilden finns inte. Sök med /api/sok?q=…');
-  return { ...symbolInfo(s), relaterade: related(s).map(symbolInfo), ...licensSvar() };
+  return { ...symbolInfo(s), relaterade: relaterade(manifest, s).map(symbolInfo), ...licensSvar() };
 });
+route('GET', '/api/bildscheman', () => ({ antal: MALLAR.length, bildscheman: library.mallar(), ...licensSvar() }));
 route('POST', '/api/chat', ({ body, req }) => {
   const text = String(body.meddelande || '').trim().slice(0, 2000);
   if (!text) throw fail(400, 'Skriv vad som ska hända.');
@@ -311,26 +298,32 @@ async function sendFile(req, res, pathname) {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-cache' });
     return res.end('Finns inte.\n');
   }
-  try {
-    return sendHtml(res, 200, await shellHtml());
-  } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
-    res.end('Not built yet: run `npm run build`.\n');
-  }
+  return sendPage(res, pathname);
 }
 
-// /bild/<id>: the picture's own page, with its title, description and data in the HTML itself,
-// so search engines and link previews need no JavaScript. The app then takes over in the browser.
-async function sendPicturePage(res, id) {
-  const s = byId.get(id);
-  const html = picturePage(await shellHtml(), {
-    site: SITE,
-    symbol: s ? symbolInfo(s) : null,
-    id,
-    png: s && Resvg ? `${SITE}/bilder/png/${s.id}.png` : null,
-    related: s ? related(s).map(symbolInfo) : [],
-  });
-  return sendHtml(res, s ? 200 : 404, html);
+// The screens drawn by the server (npm run build makes dist-server). Without it – in Studio's
+// preview – the page is the plain index.html and the app draws everything in the browser.
+let rita = null;
+try { ({ rita } = await import('./dist-server/entry-server.js')); } catch (e) { console.log('Pages are drawn in the browser only:', e.message); }
+const sidor = new Map(); // the pages last asked for: they are the same for everybody until the next deploy
+
+async function sendPage(res, pathname) {
+  let shellet;
+  try { shellet = await shellHtml(); }
+  catch {
+    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+    return res.end('Not built yet: run `npm run build`.\n');
+  }
+  const v = vag(pathname);
+  const info = sidinfo(v, { site: SITE, katalog: byId, ljud: (id) => LJUD.has(id), png: harPng });
+  const nyckel = info.status === 404 ? '404' : pathname;
+  let sida = sidor.get(nyckel);
+  if (sida?.shell !== shellet) {
+    sida = { shell: shellet, html: skrivSida(shellet, info, rita ? rita(info.status === 404 ? '/finns/inte/har' : pathname) : '') };
+    if (sidor.size > 150) sidor.delete(sidor.keys().next().value);
+    sidor.set(nyckel, sida);
+  }
+  return sendHtml(res, info.status, sida.html);
 }
 
 createServer(async (req, res) => {
@@ -358,18 +351,17 @@ createServer(async (req, res) => {
     }
     if (req.method === 'OPTIONS') { res.writeHead(204, { 'Access-Control-Allow-Methods': 'GET, HEAD, OPTIONS', 'Access-Control-Allow-Headers': 'Range' }); return res.end(); }
     if (req.method !== 'GET' && req.method !== 'HEAD') throw fail(405, 'method not allowed');
-    const png = /^\/bilder\/png\/([a-z0-9_]+)\.png$/.exec(url.pathname);
-    if (png && Resvg && byId.has(png[1])) {
-      const data = await picturePng(png[1]);
-      if (data) {
-        res.writeHead(200, { 'Content-Type': 'image/png', 'Content-Length': data.length, 'Cache-Control': 'public, max-age=86400' });
-        return res.end(data);
-      }
+    // One address per page: no slash at the end, and the library's old ?kategori= has a page of its own.
+    const kat = url.pathname === '/' && url.searchParams.get('kategori');
+    const flytt = kat && vag('/bibliotek/' + kat).view === 'bibliotek' ? '/bibliotek/' + kat : /^\/[^/].*\/$/.test(url.pathname) && !url.pathname.includes('//') ? url.pathname.slice(0, -1) + url.search : null;
+    if (flytt) { res.writeHead(301, { Location: flytt, 'Cache-Control': 'public, max-age=3600' }); return res.end(); }
+    if (url.pathname === '/llms.txt') {
+      const text = llmsTxt(SITE, byId);
+      res.writeHead(200, { 'Content-Type': TYPES['.txt'], 'Content-Length': Buffer.byteLength(text), 'Cache-Control': 'public, max-age=3600' });
+      return res.end(text);
     }
-    const bild = /^\/bild\/([a-z0-9_]+)\/?$/.exec(url.pathname);
-    if (bild) return await sendPicturePage(res, bild[1]);
     if (url.pathname === '/sitemap.xml') {
-      const xml = sitemap(SITE, manifest);
+      const xml = sitemap(SITE, byId, harPng);
       res.writeHead(200, { 'Content-Type': TYPES['.xml'], 'Content-Length': Buffer.byteLength(xml), 'Cache-Control': 'public, max-age=3600' });
       return res.end(xml);
     }
