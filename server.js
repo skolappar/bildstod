@@ -1,4 +1,4 @@
-// Bildstöd för alla – open-source visual support for Swedish schools and homes.
+// Kottens bildstöd – open-source visual support for Swedish schools and homes.
 // Serves dist/ and a JSON API under /api/, with symbols + schedules in SQLite (FTS5 search).
 // No packages: node:http and node:sqlite are part of Node. AI via the injected Shipholm model.
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync } from 'node:fs';

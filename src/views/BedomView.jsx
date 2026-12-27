@@ -43,7 +43,7 @@ export default function BedomView() {
         <>
           <p className="muted">{lista.bedomare}, {lista.kvar} svar kvar</p>
           <div className="bedom-kort">
-            <img src={symbolUrl(r.id) + '?v=' + r.v} alt="" width="220" height="220" />
+            <img src={symbolUrl(r.id) + '&v=' + r.v} alt="" width="220" height="220" />
             <div><p>Bilden ska betyda<br /><strong>{r.namn}</strong></p><p>Barnet sa<br /><strong>”{r.svar}”</strong></p></div>
           </div>
           <div className="bedom-val">{VAL.map(([id, namn, hjalp]) => <button key={id} type="button" className="btn" disabled={upptagen} onClick={() => dom(r, id)}><strong>{namn}</strong><span>{hjalp}</span></button>)}</div>

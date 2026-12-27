@@ -1,7 +1,7 @@
 # Bildguiden – så ritar vi 10 000 bilder
 
-Version 2, 2026-12-26 (förslag). Ersätter version 1. Den gäller när andra texter säger något annat
-(`src/lib/design.js`, `recipes/draw.md`).
+Version 3, 2026-12-27. Den gäller när andra texter säger något annat (`recipes/draw.md`).
+Nytt i version 3: **Kottens form**, vårt signum (avsnitt 3 och 5).
 
 ## Principen
 
@@ -33,17 +33,29 @@ Varje ord i katalogen märks med sin sort. En inlärd bild får aldrig säljas i
 9. **Ansikten bara på människor och djur.** Aldrig på mat, saker eller väder.
 10. **Ingen text, inga varumärken, inget skrämmande.** Siffror bara när siffran är ordet.
 
-## 3. Personen är alltid densamma
+## 3. Kottens form
 
-Det vanligaste felet i dag är kroppar som inte sitter ihop. Därför ritas personer inte fritt. De byggs
-av en fast figur med leder, `scripts/figur/figur.mjs`: den som ritar väljer pose, blick, min och sak.
+En bild ska gå att känna igen som vår utan logotyp, även när det bara är ett äpple. Signumet är formen, inte att Kotten
+är med:
 
-- Hel figur med runt huvud, tröja, byxor och skor. Närbild bara när det händer i ansiktet (*tugga, nysa*).
-- Fem lägen att utgå från: stå, sitta, gå, ligga, på knä. Nytt läge läggs till i figuren, inte i en enskild bild.
-- Hudton och hår varierar naturligt mellan bilderna. Kläderna är enkla och säger inte vilket kön barnet har.
-- Hjälpmedel som rullstol och hörapparat syns i vanliga bilder, inte bara i ordet för dem.
+- **mjuk barkbrun kontur**, aldrig svart,
+- **breda huvuden med en liten topp**, som på en kotte,
+- **stora blanka ögon**, samma på barn, vuxna och djur,
+- **knubbiga former med få delar** och en fast färgskala: tall, sol, sjö, räv, bark.
+
+**Barnet är med som standard, inte Kotten.** "Borsta tänderna" ska betyda att *jag* borstar tänderna. Kotten är guiden
+i verktyget.
+
+Personer ritas aldrig för hand. De byggs av ritlådan `scripts/form/kit.mjs`: den som ritar väljer pose, blick, min och sak.
+
+- Hel figur. Närbild när det händer i ansiktet (*nysa, känslor*).
+- Fem barn med olika hudton och hår turas om, så att fler känner igen sig. Kläderna säger inte vilket kön barnet har.
+- Hjälpmedel som rullstol och hörapparat ska synas i vanliga bilder, inte bara i ordet för dem. (Inte gjort än.)
 - Vuxen och barn skiljs genom längd.
-- En känsla är ett helt ansikte med axlar och hand när de hjälper. Ansiktet har hudton, inte signalfärg.
+- En känsla är ett helt ansikte med axlar och hand när de hjälper.
+
+Alla regler för den som ritar: `scripts/form/BILDFORM.md`. `node scripts/form/ark.mjs FIL` visar en fil på ett ark,
+`kanter.mjs` hittar det som går utanför, `blind.mjs` gör numrerade ark att gissa på och `satt-in.mjs` lägger bilderna i banken.
 
 ## 4. Fasta svar på svåra ord
 
@@ -73,9 +85,9 @@ Tempus och plural ritas inte. De hör hemma i texten under bilden.
 
 ## 5. Utseende
 
-- Yta 300 × 300. Motivet fyller ungefär 80 %, centrerat. Vit eller genomskinlig bakgrund.
-- Kontur `#2b2a33`, 6–8 bred, runda ändar, lika tjock i hela bilden.
-- Tre till sex platta färger. Inga skuggor, toningar eller mönster.
+- Yta 300 × 300. Motivet fyller ungefär från 20 till 280, centrerat. Vit eller genomskinlig bakgrund.
+- Kontur `#3a2418`, 8 bred, runda ändar, lika tjock i hela bilden. Detaljer minst 5.
+- Platta färger ur skalan i `kit.mjs`. Inga skuggor eller toningar. Kända saker har sin vanliga färg.
 - Går att läsa i 32 pixlar och i svartvitt.
 - Ordklassens färg ritas aldrig in i bilden. Den som vill ha den lägger en ram i verktyget.
 - En rörelse får två eller tre korta streck, inte fler.

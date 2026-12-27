@@ -6,7 +6,7 @@ export default function OmView() {
   return (
     <div className="om">
       <div className="page-head">
-        <h1>Om Bildstöd för alla</h1>
+        <h1>Om Kottens bildstöd</h1>
         <p className="lead">Ett fritt bibliotek med bilder som förklarar, och ett sätt att göra bildscheman genom att skriva. För hem, förskola och skola.</p>
       </div>
 
@@ -20,7 +20,7 @@ export default function OmView() {
 
       <section className="om-block">
         <h2>Så ritar vi</h2>
-        <p>En bild ska förklara för ett barn, utan att någon läser upp ordet.</p>
+        <p>En bild ska förklara för ett barn, utan att någon läser upp ordet. De nya bilderna ritas i Kottens form: brun mjuk kontur, stora blanka ögon och hår med en liten topp, som på en kotte.</p>
         <ul className="principles">
           <li><strong>En bild, en sak.</strong> En handling visas som någon som gör den.</li>
           <li><strong>Bara det som behövs.</strong> Inget i bakgrunden som drar blicken åt fel håll.</li>
@@ -28,7 +28,7 @@ export default function OmView() {
           <li><strong>Olika människor</strong>, så att fler barn känner igen sig.</li>
         </ul>
         <div className="style-sample">
-          {['vanta_pa_sin_tur', 'slacka_lampan', 'jag_behover_paus', 'high_five'].map((id) => <img key={id} src={symbolUrl(id)} alt={katalog.find((s) => s.id === id)?.namn} width="90" height="90" />)}
+          {['vanta_pa_sin_tur', 'slacka_lampan', 'trosta', 'hund'].map((id) => <img key={id} src={symbolUrl(id)} alt={katalog.find((s) => s.id === id)?.namn} width="90" height="90" />)}
         </div>
       </section>
 
@@ -41,7 +41,7 @@ export default function OmView() {
 
       <section className="om-block">
         <h2>Vem gör det här?</h2>
-        <p>Bildstöd för alla är en systersajt till <a href="https://www.skolappar.org/">Skolappar</a>. Koden och bilderna finns öppet på <a href="https://github.com/skolappar/bildstod">GitHub</a>. Där kan du också föreslå en bild som saknas.</p>
+        <p>Kottens bildstöd är en systersajt till <a href="https://www.skolappar.org/">Skolappar</a>. Koden och bilderna finns öppet på <a href="https://github.com/skolappar/bildstod">GitHub</a>. Där kan du också föreslå en bild som saknas.</p>
       </section>
     </div>
   );

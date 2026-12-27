@@ -4,7 +4,8 @@ import { katalog } from './katalog.js';
 // An address in the app, wherever it is served from.
 export const till = (stig = '') => import.meta.env.BASE_URL + stig;
 const base = till('api/');
-export const symbolUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg';
+// f: the form the pictures are drawn in. Raised when many are redrawn at once, so that nobody sees old and new mixed.
+export const symbolUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg?f=3';
 
 export async function json(path, opts) {
   const r = await fetch(base + path, opts);

@@ -47,9 +47,9 @@ export async function remsaSvg(m, bild) {
     const r = Math.floor(i / kol), iRad = r === rader - 1 ? n - r * kol : kol;
     const x = (1200 - iRad * kort - (iRad - 1) * 24) / 2 + (i % kol) * (kort + 24), y = y0 + r * (kort + 24);
     const svg = await bild(id);
-    ut += `<rect x="${x}" y="${y}" width="${kort}" height="${kort}" rx="22" fill="#fff" stroke="#1a365d" stroke-width="6"/><image x="${x + 14}" y="${y + 14}" width="${kort - 28}" height="${kort - 28}" href="data:image/svg+xml;base64,${Buffer.from(svg || '').toString('base64')}"/>`;
+    ut += `<rect x="${x}" y="${y}" width="${kort}" height="${kort}" rx="22" fill="#fff" stroke="#3a2418" stroke-width="6"/><image x="${x + 14}" y="${y + 14}" width="${kort - 28}" height="${kort - 28}" href="data:image/svg+xml;base64,${Buffer.from(svg || '').toString('base64')}"/>`;
   }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#f6c445"/>${ut}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#ffc53d"/>${ut}</svg>`;
 }
 
 // What an AI assistant needs to know to answer about the site and to use it, made from the same

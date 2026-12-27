@@ -1,7 +1,7 @@
 // The terms for the pictures and the sound – one source for the app, the server, the API and /mcp.
 // The pictures follow what the site has always said (CC0). The sound is read by Shipholm's voice
 // omni (OmniVoice), whose licence is non-commercial, so the recordings are CC BY-NC.
-export const SITE_NAMN = 'Bildstöd för alla';
+export const SITE_NAMN = 'Kottens bildstöd';
 export const SITE_URL = 'https://bildstod.skolappar.org';
 
 export const ROST_ATTRIBUTION =
