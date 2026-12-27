@@ -47,12 +47,13 @@ export default function SchemaView({ incoming, onConsumed }) {
   return (
     <div className="schema-view">
       <div className="schema-main">
+        <h1 className="ark-rubrik no-print">Bygg ett A4-ark</h1>
         <div className="toolbar no-print">
           <input className="title-input" value={schema.titel} onChange={(e) => setSchema((s) => ({ ...s, titel: e.target.value }))} aria-label="Schemats namn" />
           <select value={layout} onChange={(e) => setLayout(Number(e.target.value))} aria-label="Layout">
             {LAYOUTS.map((l, i) => <option key={i} value={i}>{l.name}</option>)}
           </select>
-          <button className="btn" onClick={() => window.print()}>🖨 Skriv ut A4</button>
+          <button className="btn" onClick={() => window.print()}>Skriv ut</button>
           <button className="btn ghost" onClick={doSave}>Spara</button>
           <button className="btn ghost" onClick={() => { setSchema(empty()); setDay(0); }}>Rensa</button>
         </div>

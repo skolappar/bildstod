@@ -37,6 +37,9 @@ function shareImage() {
   };
 }
 
-export default defineConfig({
-  plugins: [react(), shareImage()],
-});
+export default defineConfig(({ isSsrBuild }) => ({
+  plugins: [react(), ...(isSsrBuild ? [] : [shareImage()])],
+  // The server's copy of the screens carries what it needs (React) in one file.
+  ssr: { noExternal: true },
+  build: isSsrBuild ? { copyPublicDir: false } : {},
+}));

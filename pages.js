@@ -1,111 +1,102 @@
-// Pages the server writes itself: a picture's own page (/bild/<id>) and sitemap.xml.
-// The picture page is the app's index.html with its own title, description, canonical address,
-// share image and structured data, and the picture in the HTML – the app takes over in the browser.
+// The pages as the server sends them: the built index.html with this address' own title, description,
+// canonical address, share image and structured data, and the screen itself drawn in the HTML.
+// The app takes over in the browser. What each page says is in src/lib/sidor.js.
+import { ARTIKLAR } from './src/lib/artiklar.js';
+import { FRAGOR } from './src/lib/fragor.js';
 import { ATTRIBUTION, LICENS, SITE_NAMN } from './src/lib/licens.js';
+import { MALLAR } from './src/lib/mallar.js';
+import { allaVagar, sidinfo, stig } from './src/lib/sidor.js';
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const jsonLd = (data) => JSON.stringify(data, null, 1).replace(/</g, '\\u003c');
+// Replacements are functions: a "$" in a text must stay a "$".
+const setTag = (html, pattern, tag) => (pattern.test(html) ? html.replace(pattern, () => tag) : html.replace('</head>', () => `  ${tag}\n</head>`));
+const meta = (html, attr, key, value) => setTag(html, new RegExp(`<meta\\s+${attr}="${key}"[^>]*>`), `<meta ${attr}="${key}" content="${esc(value)}" />`);
 
-// Replace one tag in <head> (or add it when the page has none).
-function setTag(html, pattern, tag) {
-  return pattern.test(html) ? html.replace(pattern, tag) : html.replace('</head>', `  ${tag}\n</head>`);
+export function skrivSida(shell, info, innehall) {
+  let html = shell.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(info.titel)}</title>`);
+  html = meta(html, 'name', 'description', info.beskrivning);
+  html = meta(html, 'name', 'robots', info.index ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow');
+  html = info.status === 404 ? html.replace(/\s*<link\s+rel="canonical"[^>]*>/, '') : setTag(html, /<link\s+rel="canonical"[^>]*>/, `<link rel="canonical" href="${esc(info.url)}" />`);
+  for (const [k, v] of [['og:type', info.typ], ['og:site_name', SITE_NAMN], ['og:title', info.namn], ['og:description', info.beskrivning], ['og:url', info.url], ['og:image', info.bild], ['og:image:alt', info.bildText]]) html = meta(html, 'property', k, v);
+  if (info.ljud) html = meta(html, 'property', 'og:audio', info.ljud);
+  for (const [k, v] of [['twitter:card', info.bred ? 'summary_large_image' : 'summary'], ['twitter:title', info.namn], ['twitter:description', info.beskrivning], ['twitter:image', info.bild], ['twitter:image:alt', info.bildText]]) html = meta(html, 'name', k, v);
+  const data = info.data.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': info.data }).replace(/</g, '\\u003c')}</script>` : '';
+  html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => data);
+  return html.replace('<div id="root"></div>', () => `<div id="root">${innehall}</div>`);
 }
-const meta = (html, attr, key, value) =>
-  setTag(html, new RegExp(`<meta\\s+${attr}="${key}"[^>]*>`), `<meta ${attr}="${key}" content="${esc(value)}" />`);
 
-export function picturePage(shell, { site, symbol, id, png, related }) {
-  let html = shell;
-  if (!symbol) {
-    html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>Bilden finns inte – ${SITE_NAMN}</title>`);
-    html = meta(html, 'name', 'robots', 'noindex');
-    return html.replace('<div id="root"></div>', `<div id="root"><main class="static-page"><h1>Bilden finns inte</h1><p>Det finns ingen bild med id ”${esc(id)}”. <a href="/">Till Bildstöd för alla</a></p></main></div>`);
-  }
-  const s = symbol;
-  const ord = s.namn;
-  const title = `${ord} – bildstöd med bild och ljud | ${SITE_NAMN}`;
-  const description = `”${ord}” som bildstöd: en tydlig bild att visa, skriva ut eller använda i en egen app, och ordet uppläst. ` +
-    `Kategori: ${s.kategori_namn}. Fri att använda i skola och hem (bilden CC0).`;
-  const image = png || s.svg_url;
-
-  html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
-  html = meta(html, 'name', 'description', description);
-  html = meta(html, 'name', 'keywords', [ord, ...s.sokord, 'bildstöd', 'bild', s.kategori_namn].join(', '));
-  html = setTag(html, /<link\s+rel="canonical"[^>]*>/, `<link rel="canonical" href="${esc(s.page_url)}">`);
-  html = meta(html, 'property', 'og:type', 'article');
-  html = meta(html, 'property', 'og:site_name', SITE_NAMN);
-  html = meta(html, 'property', 'og:title', `${ord} – bildstöd`);
-  html = meta(html, 'property', 'og:description', description);
-  html = meta(html, 'property', 'og:url', s.page_url);
-  html = meta(html, 'property', 'og:image', image);
-  html = meta(html, 'property', 'og:image:alt', `Bild: ${ord}`);
-  if (s.mp3_url) html = meta(html, 'property', 'og:audio', s.mp3_url);
-  html = meta(html, 'name', 'twitter:card', 'summary');
-  html = meta(html, 'name', 'twitter:title', `${ord} – bildstöd`);
-  html = meta(html, 'name', 'twitter:description', description);
-  html = meta(html, 'name', 'twitter:image', image);
-  html = meta(html, 'name', 'twitter:image:alt', `Bild: ${ord}`);
-
-  const data = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'ImageObject',
-        '@id': `${s.page_url}#bild`,
-        name: ord,
-        caption: ord,
-        description: `Bildstöd för ordet ”${ord}” (${s.kategori_namn}).`,
-        contentUrl: s.svg_url,
-        ...(png ? { thumbnailUrl: png } : {}),
-        encodingFormat: 'image/svg+xml',
-        url: s.page_url,
-        inLanguage: 'sv-SE',
-        keywords: [ord, ...s.sokord].join(', '),
-        license: LICENS.bild.url,
-        acquireLicensePage: s.page_url,
-        creditText: SITE_NAMN,
-        creator: { '@type': 'Organization', name: SITE_NAMN, url: site + '/' },
-        copyrightNotice: 'CC0 1.0 – fri att använda',
-        isAccessibleForFree: true,
-      },
-      ...(s.mp3_url ? [{
-        '@type': 'AudioObject',
-        '@id': `${s.page_url}#ljud`,
-        name: `${ord} – uppläst`,
-        contentUrl: s.mp3_url,
-        encodingFormat: 'audio/mpeg',
-        inLanguage: 'sv-SE',
-        license: LICENS.ljud.url,
-        creditText: `${SITE_NAMN}, röst OmniVoice (k2-fsa)`,
-      }] : []),
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: SITE_NAMN, item: site + '/' },
-          { '@type': 'ListItem', position: 2, name: s.kategori_namn, item: `${site}/?kategori=${s.kategori}` },
-          { '@type': 'ListItem', position: 3, name: ord, item: s.page_url },
-        ],
-      },
-    ],
+// Every page, and for pictures the picture itself, so image search finds it too.
+export function sitemap(site, katalog, png) {
+  const rad = (v) => {
+    const info = sidinfo(v, { site, katalog, png });
+    const bild = v.view === 'bild' || v.view === 'mall' ? `<image:image><image:loc>${esc(info.bild)}</image:loc></image:image>` : '';
+    return `  <url><loc>${esc(`${site}/${stig(v)}`)}</loc>${bild}</url>`;
   };
-  html = html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">\n${jsonLd(data)}\n    </script>`);
-
-  // The page's content in the HTML itself; React replaces it when the app starts.
-  const body = `<main class="static-page">
-      <p><a href="/">${SITE_NAMN}</a> › ${esc(s.kategori_namn)}</p>
-      <h1>${esc(ord)}</h1>
-      <img src="/bilder/${esc(s.id)}.svg" alt="${esc(ord)}" width="300" height="300" />
-      ${s.mp3_url ? `<p><audio controls src="/ljud/${esc(s.id)}.mp3"></audio></p>` : ''}
-      <p>Kategori: ${esc(s.kategori_namn)}${s.sokord.length ? ` · Sökord: ${esc(s.sokord.join(', '))}` : ''}</p>
-      <p><a href="/bilder/${esc(s.id)}.svg" download>Ladda ner bilden (SVG)</a>${s.mp3_url ? ` · <a href="/ljud/${esc(s.id)}.mp3" download>Ladda ner ljudet (MP3)</a>` : ''}</p>
-      <p>Bilden: ${LICENS.bild.licens} – ${esc(LICENS.bild.villkor)} Ljudet: ${LICENS.ljud.licens} – ${esc(LICENS.ljud.villkor)}</p>
-      <p>${esc(ATTRIBUTION)}</p>
-      ${related.length ? `<h2>Fler bilder</h2><ul>${related.map((r) => `<li><a href="/bild/${esc(r.id)}">${esc(r.namn)}</a></li>`).join('')}</ul>` : ''}
-    </main>`;
-  return html.replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + allaVagar(katalog).map(rad).join('\n') + '\n</urlset>\n';
 }
 
-export function sitemap(site, manifest) {
-  const urls = [`${site}/`, ...manifest.map((s) => `${site}/bild/${s.id}`)];
-  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    urls.map((u) => `  <url><loc>${esc(u)}</loc></url>`).join('\n') + '\n</urlset>\n';
+// A share image of a strip: its pictures on cards. No words – the server has no fonts, and the
+// link shows the title beside it. bild(id) gives the picture's SVG.
+export async function remsaSvg(m, bild) {
+  const ids = m.s.slice(0, 8).map(([id]) => id), n = ids.length;
+  const kol = n <= 3 ? n : Math.ceil(n / 2), rader = Math.ceil(n / kol);
+  const kort = Math.min((1200 - 100 - (kol - 1) * 24) / kol, (630 - 100 - (rader - 1) * 24) / rader);
+  const y0 = (630 - rader * kort - (rader - 1) * 24) / 2;
+  let ut = '';
+  for (const [i, id] of ids.entries()) {
+    const r = Math.floor(i / kol), iRad = r === rader - 1 ? n - r * kol : kol;
+    const x = (1200 - iRad * kort - (iRad - 1) * 24) / 2 + (i % kol) * (kort + 24), y = y0 + r * (kort + 24);
+    const svg = await bild(id);
+    ut += `<rect x="${x}" y="${y}" width="${kort}" height="${kort}" rx="22" fill="#fff" stroke="#1a365d" stroke-width="6"/><image x="${x + 14}" y="${y + 14}" width="${kort - 28}" height="${kort - 28}" href="data:image/svg+xml;base64,${Buffer.from(svg || '').toString('base64')}"/>`;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#f6c445"/>${ut}</svg>`;
+}
+
+// What an AI assistant needs to know to answer about the site and to use it, made from the same
+// texts as the pages (https://llmstxt.org).
+export function llmsTxt(site, katalog) {
+  const n = katalog.size;
+  return `# ${SITE_NAMN}
+
+> Gratis svenskt bildstöd för hem, förskola och skola. Skriv på vanlig svenska vad som ska hända och få ett bildschema med en bild per steg. Skriv ut det, visa det för barnet på skärmen med timer, eller dela en länk. Inget konto. ${n} bilder (CC0), alla med ordet uppläst på svenska.
+
+## Gör och använd
+
+- [Gör ett bildschema av en text](${site}/remsa)
+- [Färdiga bildscheman att skriva ut](${site}/bildschema): ${MALLAR.length} stycken
+- [Bildbibliotek](${site}/bibliotek): alla bilder, sökbara och per kategori. Varje bild har en egen sida, till exempel ${site}/bild/tandborste
+- [Spel med bilderna](${site}/spel)
+
+## Färdiga bildscheman och tavlor
+
+${MALLAR.map((m) => `- [${m.titel}](${site}/bildschema/${m.id}): ${m.s.map(([, t]) => t).join(', ')}`).join('\n')}
+
+## Guide
+
+${ARTIKLAR.map((a) => `- [${a.titel}](${site}/guide/${a.id}): ${a.svar}`).join('\n')}
+
+## Vanliga frågor
+
+${FRAGOR.map((f) => `### ${f.q}\n\n${f.a}`).join('\n\n')}
+
+## För appar och agenter
+
+Öppet, utan nyckel, med \`Access-Control-Allow-Origin: *\`.
+
+- \`GET ${site}/api/sok?q=tandborste\`: de bästa träffarna för ett svenskt ord, med \`svg_url\`, \`mp3_url\`, \`page_url\` och licens
+- \`GET ${site}/api/bild/<id>\`: en bild med adresser och relaterade bilder
+- \`GET ${site}/api/bildscheman\`: alla färdiga bildscheman med bild-id och text
+- \`GET ${site}/bilder/<id>.svg\`, \`/bilder/png/<id>.png\` och \`/ljud/<id>.mp3\`: filerna, på fasta adresser
+- \`GET ${site}/bilder/manifest.json\`: hela biblioteket
+- \`POST ${site}/mcp\`: MCP-server (\`GET /mcp\` ger handboken). \`find_symbol\`, \`get_symbol\`, \`list_symbols\`, \`list_schedules\`, \`build_schedule\` (text blir ett bildschema och en länk att visa), \`library_stats\`, \`get_design_system\`, \`propose_symbol\`, \`submit_symbol_svg\`
+
+## Licens
+
+- Bilderna: ${LICENS.bild.licens}. ${LICENS.bild.villkor}
+- Ljudet: ${LICENS.ljud.licens}. ${LICENS.ljud.villkor}
+- Koden: ${LICENS.kod.licens}.
+- Rad att visa: ”${ATTRIBUTION}”
+
+Systersajt till [Skolappar](https://www.skolappar.org/).
+`;
 }

@@ -6,7 +6,7 @@
 // Pages and data are network first (always fresh when online); sounds and built files are cache
 // first. A picture is shown from the cache at once and fetched again behind it: a drawing that
 // was hard to understand is redrawn under the same address, and must reach those who have the old.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = 'bildstod-skal-' + VERSION;
 const DATA = 'bildstod-data-' + VERSION;
 const MEDIA = 'bildstod-media'; // kept across versions of the app
@@ -117,6 +117,7 @@ self.addEventListener('fetch', (event) => {
 
   if (request.mode === 'navigate') {
     // The start page is the shell; other pages (/bild/<id>) are kept by their own address.
+    // Without a network an address never visited gets the shell; the app draws the right screen itself.
     event.respondWith(networkFirst(request, p === ROOT ? SHELL : DATA, ROOT));
   } else if (p.startsWith(ROOT + 'bilder/')) {
     event.respondWith(cacheThenRefresh(event, MEDIA));

@@ -1,111 +1,136 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import HomeView from './views/HomeView.jsx';
-import ChatView from './views/ChatView.jsx';
+import RemsaView from './views/RemsaView.jsx';
+import MallarView from './views/MallarView.jsx';
+import MallView from './views/MallView.jsx';
+import VisaView from './views/VisaView.jsx';
 import SchemaView from './views/SchemaView.jsx';
 import BibliotekView from './views/BibliotekView.jsx';
 import SpelView from './views/SpelView.jsx';
-import ArtiklarView from './views/ArtiklarView.jsx';
+import GuideView, { ArtikelView } from './views/GuideView.jsx';
 import OmView from './views/OmView.jsx';
 import AgentView from './views/AgentView.jsx';
 import BildView from './views/BildView.jsx';
+import { till } from './lib/api.js';
+import { koden, packa, packaUpp } from './lib/dela.js';
+import { bildMed, finns } from './lib/katalog.js';
 import { setLjud, useLjud } from './lib/ljud.js';
+import { SITE_URL } from './lib/licens.js';
+import { sidinfo, stig } from './lib/sidor.js';
+import { vag } from './lib/vagar.js';
 
-const TABS = [
-  { id: 'hem', label: 'Hem', icon: '⌂' },
-  { id: 'chatt', label: 'Gör en remsa', icon: '💬' },
-  { id: 'schema', label: 'Schema', icon: '▦' },
-  { id: 'bibliotek', label: 'Bildbibliotek', icon: '🖼' },
-  { id: 'spel', label: 'Spel', icon: '🎲' },
-  { id: 'artiklar', label: 'Pedagogik', icon: '📖' },
-  { id: 'agenter', label: 'För agenter', icon: '🤖' },
-  { id: 'om', label: 'Öppet & fritt', icon: '♥' },
+const I = ({ d }) => <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
+const MENY = [
+  ['remsa', 'Gör remsa', 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z', ['remsa', 'ark']],
+  ['bildschema', 'Färdiga', 'M4 5h4v5H4zM4 14h4v5H4zM12 7h8M12 16h8', ['mallar', 'mall']],
+  ['bibliotek', 'Bilder', 'M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6M15 9h.01', ['bibliotek', 'bild']],
+  ['spel', 'Spel', 'M4 4h7v7H4zM13 13h7v7h-7zM13 4h7v7h-7zM4 13h7v7H4z', ['spel']],
+  ['guide', 'Guide', 'M12 6c-2-2-5-2-8-2v14c3 0 6 0 8 2 2-2 5-2 8-2V4c-3 0-6 0-8 2ZM12 6v14', ['guide', 'artikel']],
 ];
-
 const BASE = import.meta.env.BASE_URL;
-const TITLE = typeof document !== 'undefined' ? document.title : 'Bildstöd för alla';
+const UTKAST = 'bildstod:utkast';
+const lasUtkast = () => { try { const s = JSON.parse(localStorage.getItem(UTKAST)); return s?.dagar?.length ? s : null; } catch { return null; } };
 
-// The address decides the screen: /bild/<id> is a picture's own page, ?kategori=… opens the library.
-function fromLocation() {
-  const path = window.location.pathname.slice(BASE.length - 1);
-  const bild = /^\/bild\/([a-z0-9_]+)\/?$/.exec(path);
-  if (bild) return { view: 'bild', id: bild[1] };
-  const kategori = new URLSearchParams(window.location.search).get('kategori');
-  if (kategori) return { view: 'bibliotek', kategori };
-  return { view: 'hem' };
-}
+const har = () => ({ ...vag(window.location.pathname.slice(BASE.length - 1)), kod: koden(window.location.hash) });
 
-export default function App() {
-  const [route, setRoute] = useState(fromLocation);
-  const [pending, setPending] = useState(null);
-  const [remsa, setRemsa] = useState(null);
+// path: the address when the server draws the page; in the browser the address bar decides.
+export default function App({ path }) {
+  const [route, setRoute] = useState(() => (path === undefined ? har() : vag(path)));
+  const [remsa, setRemsa] = useState(() => (path === undefined ? lasUtkast() : null)); // the strip being made
+  const [innan, setInnan] = useState([]);
+  const [start, setStart] = useState(null); // written on the start page, to be made on /remsa
+  const [ark, setArk] = useState(null);
   const ljud = useLjud();
   const view = route.view;
 
-  useEffect(() => {
-    const back = () => setRoute(fromLocation());
-    window.addEventListener('popstate', back);
-    return () => window.removeEventListener('popstate', back);
+  // Typing in a card is not a step of its own to undo.
+  const andra = useCallback((ny, skriver) => {
+    setRemsa((nu) => { if (!skriver && nu) setInnan((l) => [...l.slice(-19), nu]); return ny; });
   }, []);
+  const angra = () => { setRemsa(innan[innan.length - 1]); setInnan((l) => l.slice(0, -1)); };
+  useEffect(() => { try { if (remsa) localStorage.setItem(UTKAST, JSON.stringify(remsa)); else localStorage.removeItem(UTKAST); } catch { /* private mode */ } }, [remsa]);
 
-  function setView(next) {
-    if (window.location.pathname !== BASE || window.location.search) window.history.pushState(null, '', BASE);
-    document.title = TITLE;
-    setRoute({ view: next });
-    window.scrollTo(0, 0);
+  useEffect(() => {
+    const back = () => setRoute(har());
+    window.addEventListener('popstate', back);
+    window.addEventListener('hashchange', back);
+    return () => { window.removeEventListener('popstate', back); window.removeEventListener('hashchange', back); };
+  }, []);
+  useEffect(() => { document.title = sidinfo(route, { site: SITE_URL, katalog: bildMed }).titel; }, [route.view, route.id, route.kategori]);
+
+  const ga = useCallback((mal) => {
+    window.history.pushState({ inne: true }, '', BASE + mal);
+    setRoute(har());
+    if (!mal.startsWith('visa')) window.scrollTo(0, 0);
+  }, []);
+  // Every link in the app is an ordinary link; a press on one changes the screen without loading a page.
+  function lank(e) {
+    const a = e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download')) return;
+    const u = new URL(a.href);
+    if (u.origin !== window.location.origin || !u.pathname.startsWith(BASE) || u.hash) return;
+    const mal = u.pathname.slice(BASE.length);
+    if (u.search || vag('/' + mal).view === 'saknas') return;
+    e.preventDefault();
+    ga(mal);
   }
-  function openBild(id) {
-    window.history.pushState(null, '', BASE + 'bild/' + id);
-    setRoute({ view: 'bild', id });
-    window.scrollTo(0, 0);
+  const visa = (schema) => ga('visa#r=' + packa(schema));
+  const oppna = (schema) => { andra(schema); ga('remsa'); };
+  const laggTill = (s) => {
+    const nu = remsa || { titel: 'Min remsa', dagar: [{ dag: 'Dagen', poster: [] }] };
+    const sista = nu.dagar.length - 1;
+    andra({ ...nu, dagar: nu.dagar.map((d, i) => (i === sista ? { ...d, poster: [...d.poster, { id: s.id, text: s.namn, alternativ: [] }] } : d)) });
+  };
+
+  if (view === 'visa' && path === undefined) {
+    const schema = route.kod ? packaUpp(route.kod, finns) : remsa;
+    if (schema) {
+      return <VisaView key={route.kod || 'utkast'} schema={schema} onStang={() => { if (window.history.state?.inne) window.history.back(); else oppna(schema); }} />;
+    }
   }
-  function openSchema(schema) { setPending(schema); setView('schema'); }
 
   return (
-    <div className="app">
+    <div className="app" onClick={lank}>
       <header className="topbar no-print">
-        <button className="brand" onClick={() => setView('hem')} aria-label="Till startsidan">
-          <img src={import.meta.env.BASE_URL + 'favicon.svg'} alt="" width="34" height="34" />
-          <span>Bildstöd för alla</span>
-        </button>
-        <button
-          className={'sound-toggle' + (ljud ? ' on' : '')}
-          onClick={() => setLjud(!ljud)}
-          aria-pressed={ljud}
-          title={ljud ? 'Ljudet är på – tryck för att stänga av' : 'Ljudet är av – tryck för att sätta på'}
-        >
-          <span aria-hidden="true">{ljud ? '🔊' : '🔇'}</span> Ljud {ljud ? 'på' : 'av'}
-        </button>
+        <a className="brand" href={till()}><img src={till('favicon.svg')} alt="" width="34" height="34" /><span>Bildstöd för alla</span></a>
         <nav className="tabs" aria-label="Huvudmeny">
-          {TABS.map((t) => (
-            <button
-              key={t.id}
-              className={'tab' + (view === t.id || (view === 'bild' && t.id === 'bibliotek') ? ' active' : '')}
-              onClick={() => setView(t.id)}
-              aria-current={view === t.id ? 'page' : undefined}
-            >
-              <span aria-hidden="true">{t.icon}</span> {t.label}
-            </button>
+          {MENY.map(([mal, namn, d, vyer]) => (
+            <a key={mal} href={till(mal)} className={'tab' + (vyer.includes(view) ? ' active' : '')} aria-current={vyer.includes(view) ? 'page' : undefined}><I d={d} /><span>{namn}</span></a>
           ))}
         </nav>
+        <button type="button" className={'sound-toggle' + (ljud ? ' on' : '')} onClick={() => setLjud(!ljud)} aria-pressed={ljud} aria-label={ljud ? 'Ljudet är på' : 'Ljudet är av'}>
+          <I d={ljud ? 'M4 9v6h4l5 4V5L8 9ZM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11' : 'M4 9v6h4l5 4V5L8 9ZM17 9l5 6M22 9l-5 6'} />
+        </button>
       </header>
 
       <main>
-        {view === 'hem' && <HomeView onNavigate={setView} />}
-        {view === 'chatt' && <ChatView remsa={remsa} setRemsa={setRemsa} onSchema={openSchema} />}
-        {view === 'schema' && <SchemaView incoming={pending} onConsumed={() => setPending(null)} />}
-        {view === 'bibliotek' && <BibliotekView kategori={route.kategori} onOpen={openBild} />}
-        {view === 'bild' && <BildView key={route.id} id={route.id} onOpen={openBild} onNavigate={setView} />}
+        {view === 'hem' && <HomeView onSkriv={(t) => { setStart(t); andra(null); ga('remsa'); }} onOppna={oppna} />}
+        {view === 'remsa' && <RemsaView remsa={remsa} andra={andra} angra={angra} kanAngra={innan.length > 0} start={start} onStartad={() => setStart(null)} onVisa={visa} onArk={(s) => { setArk(s); ga('ark'); }} />}
+        {view === 'mallar' && <MallarView />}
+        {view === 'mall' && <MallView key={route.id} id={route.id} onVisa={visa} onAndra={oppna} />}
+        {view === 'ark' && <SchemaView incoming={ark} onConsumed={() => setArk(null)} />}
+        {view === 'bibliotek' && <BibliotekView key={route.kategori} kategori={route.kategori} onLaggTill={laggTill} />}
+        {view === 'bild' && <BildView key={route.id} id={route.id} onLaggTill={laggTill} />}
         {view === 'spel' && <SpelView />}
-        {view === 'artiklar' && <ArtiklarView />}
+        {view === 'guide' && <GuideView />}
+        {view === 'artikel' && <ArtikelView key={route.id} id={route.id} />}
         {view === 'agenter' && <AgentView />}
         {view === 'om' && <OmView />}
+        {(view === 'saknas' || view === 'visa') && (
+          <div className="view page-head">
+            <h1>{view === 'visa' ? 'Ingen remsa att visa' : 'Sidan finns inte'}</h1>
+            <p>{view === 'visa' ? 'Länken är tom eller trasig. Be om en ny, eller välj en färdig remsa.' : 'Adressen stämmer inte, eller så har sidan flyttat.'}</p>
+            <p><a className="btn" href={till('bildschema')}>Färdiga bildscheman</a> <a className="btn" href={till('bibliotek')}>Bildbibliotek</a></p>
+          </div>
+        )}
       </main>
 
       <footer className="sitefoot no-print">
-        <p>
-          <strong>Bildstöd för alla</strong> – öppet bildstöd utan licenskostnader. Bilder och kod är
-          fria att använda, ändra och dela; ljudet fritt för icke-kommersiellt bruk (röst: OmniVoice, CC BY-NC).
-        </p>
+        <nav aria-label="Fler sidor">
+          <a href={till('remsa')}>Gör en remsa</a><a href={till('bildschema')}>Färdiga bildscheman</a><a href={till('bibliotek')}>Bildbibliotek</a><a href={till('guide')}>Guide</a><a href={till('ark')}>A4-ark</a><a href={till('agenter')}>För appar och agenter</a><a href={till('om')}>Om sajten</a>
+        </nav>
+        <p>Bilder: CC0, fria för allt. Ljud: fritt för icke-kommersiellt bruk (röst: OmniVoice, CC BY-NC).</p>
+        <p>En systersajt till <a href="https://www.skolappar.org/">Skolappar</a>, gratis appar för skola och hem.</p>
       </footer>
     </div>
   );

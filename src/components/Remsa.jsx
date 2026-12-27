@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { symbolUrl } from '../lib/api.js';
 import { bytBild, minnsVal } from '../lib/minne.js';
-import { say } from '../lib/ljud.js';
+import { say, sayPost } from '../lib/ljud.js';
 import BytBild from './BytBild.jsx';
 
 // The strip: every step a picture and its words. Press a picture to swap, move or remove it.
@@ -28,7 +28,7 @@ export default function Remsa({ schema, onChange }) {
 
   return (
     <div className="remsa">
-      <h2 className="remsa-titel">{schema.titel}</h2>
+      <input className="remsa-titel" value={schema.titel} onChange={(e) => onChange({ ...schema, titel: e.target.value }, true)} maxLength={60} aria-label="Remsans namn" />
       {schema.dagar.map((d, di) => (
         <div key={di} className="remsa-dag">
           {(schema.dagar.length > 1 || d.dag !== 'Dagen') && <h3>{d.dag}</h3>}
@@ -38,7 +38,7 @@ export default function Remsa({ schema, onChange }) {
                 <button
                   type="button"
                   className="remsa-bild"
-                  onClick={() => { if (p.id) say(p.id); setVald(vald && vald[0] === di && vald[1] === pi ? null : [di, pi]); }}
+                  onClick={() => { sayPost(p); setVald(vald && vald[0] === di && vald[1] === pi ? null : [di, pi]); }}
                   aria-label={p.id ? `${p.text}: tryck för att byta bild` : `${p.text || 'Nytt steg'}: bild saknas, tryck för att välja`}
                 >
                   {p.id ? <img src={symbolUrl(p.id)} alt="" /> : <span className="no-print">Välj bild</span>}
