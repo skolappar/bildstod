@@ -69,6 +69,9 @@ varje bild visar öppet hur väl den förstås.
 - **Inlärda bilder** (inte, kanske, samma) kan inte gissas. De testas i stället så: barnet får bilden förklarad,
   och väljer senare rätt bland fyra när ordet sägs. Minst 80 % rätt, eftersom ren slump ger 25 %.
 
+**En bild räcker inte för alla.** Basbilderna får tre former – enkel, vanlig och stark kontrast – som den vuxna väljer
+per barn. Varför, och vad andra har: `MALGRUPP.md`.
+
 ### Så går ett barntest till
 1. En vuxen sitter bredvid. Barnet ser 15 bilder, en i taget, och får frågan "Vad är det här?" eller "Vad händer här?".
 2. Den vuxna skriver barnets ord. Ordningen är slumpad, och ett par lätta bilder kommer först.
