@@ -6,6 +6,7 @@ import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { extname, join, resolve, sep } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
+import { gissningar } from './gissningar.js';
 import { barntest, lasBedomare } from './barntest.js';
 import { gorRemsa, ordmatchning } from './remsa.js';
 import { handleMcp, handbookFromDb } from './mcp.js';
@@ -188,10 +189,9 @@ route('POST', '/api/chat', ({ body, req }) => {
 route('GET', '/api/saknade', () => db.prepare('select ord, antal from saknade where antal >= 3 order by antal desc, ord limit 200').all());
 
 // ---- The child test (barntest.js). BEDOMARE says who may judge: "namn:nyckel,namn:nyckel", keys of 12 characters or more.
-const testet = barntest({
-  db, katalog: byId, bedomare: lasBedomare(process.env.BEDOMARE),
-  svg: (id) => { for (const d of ['dist/bilder', 'public/bilder']) { try { return readFileSync(join(d, id + '.svg'), 'utf8'); } catch { /* next */ } } return null; },
-});
+const svgFil = (id) => { for (const d of ['dist/bilder', 'public/bilder']) { try { return readFileSync(join(d, id + '.svg'), 'utf8'); } catch { /* next */ } } return null; };
+const testet = barntest({ db, katalog: byId, bedomare: lasBedomare(process.env.BEDOMARE), svg: svgFil });
+const gissat = gissningar({ db, katalog: byId, svg: svgFil });
 console.log(`Barntest: ${testet.antal} basbilder, bedömning ${testet.oppen ? 'öppen' : 'stängd (BEDOMARE saknas)'}.`);
 // How often one address may do something, in memory for an hour and never saved.
 const raknare = new Map();
@@ -219,6 +219,9 @@ route('GET', '/api/test/resultat/:id', ({ params }) => testet.forBild(params.id)
 route('GET', '/api/test/bedom', ({ req }) => testet.attBedoma(bedomaren(req)));
 route('POST', '/api/test/bedom', ({ req, body }) => testet.satt(bedomaren(req), body));
 route('GET', '/api/test/allt', ({ req }) => { bedomaren(req); return testet.resultat(); });
+// ---- Bildstrike's guesses (gissningar.js): sums per picture, beside the child test and never part of it.
+route('POST', '/api/gissa', ({ body, req }) => { lagom(req, 'gissa', 120); return gissat.spara(body); });
+route('GET', '/api/gissa/resultat', () => gissat.resultat());
 
 // ---------------------------------------------------------------- /mcp: the open agent surface
 const mcpCall = async (msg) => {

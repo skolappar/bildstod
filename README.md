@@ -83,6 +83,10 @@ Två personer bedömer svaren på `/bedom`. Sidan är stängd tills miljövariab
 `anna:<nyckel>,bo:<nyckel>`, med minst 12 tecken i varje nyckel. Resultatet: `/api/test/resultat`. Ritas en bild om börjar
 den om från noll.
 
+Spelet [Bildstrike](https://bildstrike.skolappar.org/) kan skicka vilka tre val som visades och vilket som valdes
+(`gissningar.js`, `POST /api/gissa`), om en vuxen slagit på det. Bara summor sparas. `/api/gissa/resultat` visar vilka
+bilder som förväxlas. Med tre val ger slumpen en rätt av tre, så det räknas aldrig som barntest.
+
 ## Bygg en egen app
 
 Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
