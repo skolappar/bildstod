@@ -1,21 +1,11 @@
 // Second round after the blind test: feelings, being together, talking, and the words for order.
 import * as K from './figur.mjs'; import { mkdirSync, writeFileSync } from 'node:fs';
-import { RED, BLUE, YEL, WOOD, GREEN, LBLUE, PINK, at, two, arc, legsAt, stand, down, hand, grip, arrow, q, klocka, wave, bust, flash, table } from './delar.mjs';
+import { RED, BLUE, YEL, WOOD, GREEN, LBLUE, PINK, at, two, arc, legsAt, stand, down, hand, grip, arrow, q, klocka, wave, bust, flash, table, GREY, heart, bubble, gift, drop, cone, reach, crossed, ringArrow } from './delar.mjs';
 const { a, b } = K.PEOPLE; const { body, head, line, shape, circ, limb, kryss, bock, svg, INK } = K;
-const GREY = { skin: '#eceef2', hair: '#b4b9c3', shirt: '#cfd3db', pants: '#b4b9c3' };
-const heart = (x, y, s = 1, c = RED) => at(x, y, s, shape('M0 26 C-44 -4 -28 -34 -8 -28 Q-2 -26 0 -18 Q2 -26 8 -28 C28 -34 44 -4 0 26 Z', c, 7));
-const bubble = (x, y, w, h, tail = -1) => shape(`M${x + 16} ${y} H${x + w - 16} Q${x + w} ${y} ${x + w} ${y + 16} V${y + h - 16} Q${x + w} ${y + h} ${x + w - 16} ${y + h} H${tail < 0 ? x + 46 : x + w - 22} L${tail < 0 ? x + 10 : x + w - 10} ${y + h + 24} L${tail < 0 ? x + 22 : x + w - 46} ${y + h} H${x + 16} Q${x} ${y + h} ${x} ${y + h - 16} V${y + 16} Q${x} ${y} ${x + 16} ${y} Z`, '#fff');
-const gift = (x, y, s = 1) => at(x, y, s, shape('M-30 -22 H30 V30 H-30 Z', RED) + line('M0 -22 V30 M-30 2 H30', YEL, 9) + two('M0 -24 Q-26 -52 -28 -30 Q-24 -20 0 -24 Q26 -52 28 -30 Q24 -20 0 -24', YEL, 4).replace(/stroke-width="17"/, 'stroke-width="13"'));
-const drop = (x, y, s = 1) => at(x, y, s, shape('M0 -16 Q-14 6 0 12 Q14 6 0 -16 Z', BLUE, 5));
-const cone = (x, y, full = true) => shape(`M${x - 17} ${y} H${x + 17} L${x} ${y + 48} Z`, WOOD) + (full ? circ(x, y - 12, 21, PINK) : '');
-// Bent arm from shoulder side s (-1 left, 1 right) of a standing figure at x to a hand at hx,hy.
-const reach = (x, s, hx, hy, ex, ey) => [[x + s * 22, 146], [ex ?? (x + s * 22 + hx) / 2, ey ?? (146 + hy) / 2 + 14], [hx, hy]];
 const queue = (n) => shape('M4 84 H44 V284 H4 Z', WOOD) + circ(34, 186, 5, YEL, 5) + [98, 176, 254].map((x, i) => at(x - 90, 104, 0.66, stand(136, i === n ? a : GREY, i === n ? 'glad' : 'neutral', { look: -10, front: [down(136, -1), down(136, 1)] }))).join('') + arrow([98, 176, 254][n], 66, 180, RED, 1.1);
 const boxes = (n, dir) => [[18, 0], [172, 1]].map(([x, i]) => shape(`M${x} 122 H${x + 110} V232 H${x} Z`, i === n ? YEL : '#e4e6eb')).join('') + (dir ? arrow(150, 177, dir, BLUE, 0.62) : '') + arrow(n ? 227 : 73, 70, 180, RED, 1.05);
 const plate = (inner) => `<ellipse cx="150" cy="214" rx="132" ry="46" fill="#fff" stroke="${INK}" stroke-width="7"/><ellipse cx="150" cy="208" rx="92" ry="27" fill="#eef3f7" stroke="${INK}" stroke-width="5"/>` + inner;
 const pea = (x, y) => circ(x, y, 15, GREEN, 6);
-const crossed = (x, who) => limb([[x - 24, 148], [x - 38, 182], [x + 16, 180]], who.shirt, 18) + limb([[x + 24, 148], [x + 38, 178], [x - 14, 170]], who.shirt, 18) + circ(x - 18, 169, 10, who.skin);
-const ringArrow = (x, y, s, c = GREEN) => at(x, y, s, line('M-86 -20 A88 88 0 0 1 66 -58 M86 20 A88 88 0 0 1 -66 58', INK, 30) + line('M-86 -20 A88 88 0 0 1 66 -58 M86 20 A88 88 0 0 1 -66 58', c, 16) + shape('M50 -92 L98 -40 L34 -30 Z', c) + shape('M-50 92 L-98 40 L-34 30 Z', c));
 const tack = at(0, 40, 0.86, stand(238, b, 'glad', { look: -10, back: [down(238, 1)] }) + stand(96, a, 'glad', { look: 10, back: [down(96, -1)] }) + gift(168, 178, 0.95) + limb(reach(96, 1, 142, 188), a.shirt, 18) + circ(142, 188, 12, a.skin) + limb(reach(238, -1, 194, 188), b.shirt, 18) + circ(194, 188, 12, b.skin)) + bubble(112, 6, 82, 66) + heart(153, 42, 0.8);
 const forlat = at(-6, 40, 0.86, stand(246, b, 'ledsen', { look: -8, front: [down(246, -1), down(246, 1)] }) + drop(224, 118, 0.9) + stand(92, a, 'ledsen', { look: 10, tilt: 8, back: [down(92, -1)] }) + limb(reach(92, 1, 168, 172, 136, 184), a.shirt, 18) + circ(172, 170, 12, a.skin)) + bubble(98, 4, 92, 72) + heart(144, 44, 0.9) + line('M144 26 L136 40 L150 48 L143 62', '#fff', 6);
 const B = {
