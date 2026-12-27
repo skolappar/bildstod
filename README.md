@@ -1,6 +1,6 @@
-# Bildstöd för alla
+# Kottens bildstöd
 
-Bildstöd för alla is a learning app for children on [Skolappar](https://www.skolappar.org).
+Kottens bildstöd is a learning app for children on [Skolappar](https://www.skolappar.org).
 
 ## Play it
 
@@ -31,13 +31,13 @@ Publish the app wherever you like:
 
 Berätta med röst eller text vad som ska hända och få ett färdigt schema med bilder – ett bildstöd för skola och hem.
 
-![Bildstöd för alla](https://www.skolappar.org/images/e37e860fcad54d49c420dd6ecf693d8e.png)
+![Kottens bildstöd](https://www.skolappar.org/images/e37e860fcad54d49c420dd6ecf693d8e.png)
 
 **Spela:** https://bildstod.skolappar.org · **På Skolappar:** [skolappar.org/app/bildstod](https://www.skolappar.org/app/bildstod) · öppen källkod (MIT)
 
 ## Om appen
 
-Bildstöd för alla gör om det du säger eller skriver till en remsa med en bild per steg. Barnet ser vad som ska hända, i vilken ordning, och trycker på Klart allt eftersom.
+Kottens bildstöd gör om det du säger eller skriver till en remsa med en bild per steg. Barnet ser vad som ska hända, i vilken ordning, och trycker på Klart allt eftersom.
 
 - **Gör en remsa** av vanlig svenska, byt bilder och ord, spara i webbläsaren.
 - **Färdiga bildscheman och tavlor** (`src/lib/mallar.js`), med egna sidor under `/bildschema/`.
@@ -52,14 +52,14 @@ Allt är gratis, open source och utan konton, reklam eller länkar ut. Bilderna 
 
 ## Läroplanen
 
-Bildstöd för alla följer Lgr22 och tränar det här centrala innehållet:
+Kottens bildstöd följer Lgr22 och tränar det här centrala innehållet:
 
 - **Svenska, åk 1–3 – Tala, lyssna och samtala:** Strukturerade samtal. Att berätta om vardagliga händelser samt att uttrycka känslor, kunskaper och åsikter. Att lyssna, ställa frågor och ge kommentarer. (SV.1-3.2.1)
 - **Svenska, åk 1–3 – Tala, lyssna och samtala:** Att ge och ta emot muntliga instruktioner. (SV.1-3.2.3)
 
 ## Om Skolappar
 
-Bildstöd för alla är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod.
+Kottens bildstöd är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod.
 
 ## Kör lokalt
 

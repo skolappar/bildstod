@@ -1,4 +1,4 @@
-// Bildstöd för alla – the service worker that makes it a real app: it works without a network
+// Kottens bildstöd – the service worker that makes it a real app: it works without a network
 // after one visit. It keeps
 //   - the app shell (the page, its scripts and styles, the icons), fetched when it installs;
 //   - every picture and sound that has been used (not all 1 300 – only what this device showed or played);
@@ -6,7 +6,7 @@
 // Pages and data are network first (always fresh when online); sounds and built files are cache
 // first. A picture is shown from the cache at once and fetched again behind it: a drawing that
 // was hard to understand is redrawn under the same address, and must reach those who have the old.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = 'bildstod-skal-' + VERSION;
 const DATA = 'bildstod-data-' + VERSION;
 const MEDIA = 'bildstod-media'; // kept across versions of the app
@@ -32,6 +32,9 @@ self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keep = new Set([SHELL, DATA, MEDIA]);
     for (const key of await caches.keys()) if (!keep.has(key)) await caches.delete(key);
+    // Pictures kept from before Kottens form (their address had no f=).
+    const media = await caches.open(MEDIA);
+    for (const q of await media.keys()) if (q.url.includes('/bilder/') && !q.url.includes('f=')) await media.delete(q);
     await self.clients.claim();
   })());
 });

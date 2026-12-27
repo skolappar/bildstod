@@ -3,7 +3,7 @@ import { json, skicka, symbolUrl, till } from '../lib/api.js';
 import { bildMed } from '../lib/katalog.js';
 
 const ALDRAR = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
-const bildUrl = (b) => symbolUrl(b.id) + '?v=' + b.v; // the picture that is tested, never an older one kept in the browser
+const bildUrl = (b) => symbolUrl(b.id) + '&v=' + b.v; // the picture that is tested, never an older one kept in the browser
 
 // One child, fifteen pictures. The word is never on the screen, not even in the address of the page.
 export default function TestaView() {

@@ -3,6 +3,7 @@
 import { useSyncExternalStore } from 'react';
 import { bildMed } from './katalog.js';
 import { frasNamn, harFras } from './fraser.js';
+import { symbolUrl } from './api.js';
 
 export const ljudUrl = (id) => import.meta.env.BASE_URL + 'ljud/' + id + '.mp3';
 
@@ -58,7 +59,7 @@ export async function sayPost(p, { force = false } = {}) {
   catch { if (min === tur) say(p.id, { force }); }
 }
 // The files a strip needs, so it can be shown without a network later.
-export const filerFor = (poster) => poster.flatMap((p) => [p.id && import.meta.env.BASE_URL + 'bilder/' + p.id + '.svg', inspelad(p) || (p.id && ljudUrl(p.id))]).filter(Boolean);
+export const filerFor = (poster) => poster.flatMap((p) => [p.id && symbolUrl(p.id), inspelad(p) || (p.id && ljudUrl(p.id))]).filter(Boolean);
 
 // Two soft notes when the time is up.
 export function pling() {

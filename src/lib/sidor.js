@@ -15,7 +15,7 @@ const FASTA = {
   guide: ['Guide till bildstöd för lärare och föräldrar', 'Korta svar på vanliga frågor om bildstöd: hur många bilder ett schema ska ha, hur en först–sedan-tavla används och hur övergångar blir lättare.'],
   spel: ['Spel med bilder: memory och Säg ordet', 'Memory och Säg ordet med samma bilder som i bildstödet. Barnet lär känna bilderna och tränar ord och läsning. Gratis.'],
   agenter: ['Bildstöd för appar och AI-agenter', 'Öppet API och MCP-server för svenskt bildstöd: sök bilder, hämta SVG och ljud, och gör en remsa av en text. Ingen nyckel behövs.'],
-  om: ['Om Bildstöd för alla: fria bilder, CC0', 'Varför bilderna är fria, hur de är ritade och testade, vem som står bakom och hur du kan bidra.'],
+  om: ['Om Kottens bildstöd: fria bilder, CC0', 'Varför bilderna är fria, hur de är ritade och testade, vem som står bakom och hur du kan bidra.'],
   testa: ['Testa bilderna med ett barn', 'Hjälp oss se om bilderna går att förstå. Barnet ser 15 bilder och säger vad det är. Det tar ungefär fem minuter, utan namn och utan konto.'],
   bedom: ['Bedöm svaren', 'För den som bedömer barnens svar.'],
   ark: ['Bygg ett A4-ark med bilder', 'Dra bilder till ett A4-ark och skriv ut.'],

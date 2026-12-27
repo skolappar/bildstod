@@ -94,7 +94,7 @@ export default function App({ path }) {
   return (
     <div className="app" onClick={lank}>
       <header className="topbar no-print">
-        <a className="brand" href={till()}><img src={till('favicon.svg')} alt="" width="34" height="34" /><span>Bildstöd för alla</span></a>
+        <a className="brand" href={till()}><img src={till('favicon.svg')} alt="" width="34" height="34" /><span>Kottens bildstöd</span></a>
         <nav className="tabs" aria-label="Huvudmeny">
           {MENY.map(([mal, namn, d, vyer]) => (
             <a key={mal} href={till(mal)} className={'tab' + (vyer.includes(view) ? ' active' : '')} aria-current={vyer.includes(view) ? 'page' : undefined}><I d={d} /><span>{namn}</span></a>

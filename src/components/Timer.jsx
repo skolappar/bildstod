@@ -34,7 +34,7 @@ export default function Timer() {
   return (
     <button type="button" className="timer" onClick={() => setSlut(null)} aria-label={kvar ? `${min} ${min === 1 ? 'minut' : 'minuter'} kvar. Tryck för att stänga av timern` : 'Tiden är slut. Tryck för att stänga'}>
       <svg viewBox="0 0 100 100" aria-hidden="true">
-        <circle cx="50" cy="50" r="46" fill="#fff" stroke="#1a365d" strokeWidth="4" />
+        <circle cx="50" cy="50" r="46" fill="#fff" stroke="#3a2418" strokeWidth="4" />
         {del >= 0.999 ? <circle cx="50" cy="50" r="42" fill="#d64545" /> : del > 0 && <path d={`M50 50V8A42 42 0 ${del > 0.5 ? 1 : 0} 0 ${x} ${y}Z`} fill="#d64545" />}
       </svg>
       <span>{kvar ? (kvar < Math.min(60000, slut.langd / 4) ? 'Snart slut' : `${min} min`) : 'Slut'}</span>

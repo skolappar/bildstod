@@ -94,9 +94,9 @@ export const ARTIKLAR = [
     id: 'gratis-bildstod', bild: 'skicka', publicerad: '2026-12-27',
     titel: 'Gratis bildstöd: vad finns, och vad får du göra med bilderna?',
     beskrivning: 'Tre gratis sätt att göra bildstöd på svenska eller med fria bilder, och vad licenserna betyder när du trycker, delar och säljer.',
-    svar: 'Det finns flera gratis alternativ. Här på Bildstöd för alla skriver du vad som ska hända och får en remsa utan konto; bilderna är CC0 och helt fria. Bildstod.se från Västra Götalandsregionen har många mallar och kräver ett konto. ARASAAC har ett stort bibliotek för icke-kommersiellt bruk.',
+    svar: 'Det finns flera gratis alternativ. Här på Kottens bildstöd skriver du vad som ska hända och får en remsa utan konto; bilderna är CC0 och helt fria. Bildstod.se från Västra Götalandsregionen har många mallar och kräver ett konto. ARASAAC har ett stort bibliotek för icke-kommersiellt bruk.',
     avsnitt: [
-      { h: 'Bildstöd för alla (den här sajten)', p: ['Du skriver på vanlig svenska och får en remsa. Bilderna är ritade i en och samma stil, varje ord är uppläst, och du får använda bilderna till vad du vill (CC0). Biblioteket är mindre än de andras: drygt tusen bilder, och det växer.'] },
+      { h: 'Kottens bildstöd (den här sajten)', p: ['Du skriver på vanlig svenska och får en remsa. Bilderna är ritade i en och samma stil, varje ord är uppläst, och du får använda bilderna till vad du vill (CC0). Biblioteket är mindre än de andras: drygt tusen bilder, och det växer.'] },
       { h: 'Bildstod.se', p: ['Görs av Dart i Västra Götalandsregionen. Där finns mallar för kartor, knippor och scheman, och mycket färdigt material, inte minst för vården. Tjänsten är gratis och kräver ett konto.'] },
       { h: 'ARASAAC', p: ['Ett stort spanskt bibliotek som ägs av regionen Aragonien. Licensen är CC BY-NC-SA: du ska ange källan, får inte använda bilderna kommersiellt, och det du gör av dem ska delas på samma villkor.'] },
       { h: 'Vilket ska jag välja?', p: ['Välj efter barnet. Känner barnet redan igen en symbolstil ska du hålla fast vid den. Börjar ni från noll, ta det som du faktiskt hinner använda.'] },

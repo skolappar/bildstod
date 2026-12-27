@@ -2,25 +2,42 @@
 // and every agent that wants to contribute pictures. Keep this file free of React.
 
 export const PALETTE = [
-  { namn: 'Röd', hex: '#E74C3C', roll: 'stopp, viktigt, känsla' },
-  { namn: 'Blå', hex: '#3498DB', roll: 'skola, lugn, vatten' },
-  { namn: 'Grön', hex: '#2ECC71', roll: 'ja, klart, växt' },
-  { namn: 'Gul', hex: '#F39C12', roll: 'uppmärksamhet, sol, värme' },
-  { namn: 'Mörk', hex: '#2C3E50', roll: 'kontur, text, neutral' },
-  { namn: 'Grå', hex: '#95A5A6', roll: 'skugga, sekundärt' },
+  { namn: 'Kontur', hex: '#3A2418', roll: 'all kontur, ögon och munnar' },
+  { namn: 'Rött', hex: '#E2453C', roll: 'röda saker, det som gör ont' },
+  { namn: 'Rävrött', hex: '#F2703F', roll: 'tröjor, skor, lera' },
+  { namn: 'Apelsin', hex: '#F7953A', roll: 'orange mat och djur' },
+  { namn: 'Sol', hex: '#FFC53D', roll: 'sol, ljus, gula saker' },
+  { namn: 'Tall', hex: '#2F8F6B', roll: 'träd, mörkgrönt' },
+  { namn: 'Blad', hex: '#7CC05A', roll: 'blad, gräs, ljusgrönt' },
+  { namn: 'Sjö', hex: '#4AA3DF', roll: 'vatten, blåa saker' },
+  { namn: 'Is', hex: '#CFEAF7', roll: 'glas, fönster, is' },
+  { namn: 'Natt', hex: '#33507E', roll: 'natt, jeans, mörkblått' },
+  { namn: 'Lila', hex: '#8B6CC9', roll: 'lila saker' },
+  { namn: 'Ros', hex: '#F08C86', roll: 'kinder, tunga' },
+  { namn: 'Ljusrosa', hex: '#F7C1C4', roll: 'rosa saker' },
+  { namn: 'Bark', hex: '#A86A37', roll: 'Kotten, päls, läder' },
+  { namn: 'Trä', hex: '#C98D55', roll: 'möbler av trä' },
+  { namn: 'Ljust trä', hex: '#E6BB85', roll: 'bröd, ljus päls' },
+  { namn: 'Mörkbrun', hex: '#7A4A2A', roll: 'stammar, jord' },
+  { namn: 'Grädde', hex: '#FFF3DC', roll: 'ljusa ytor' },
+  { namn: 'Stål', hex: '#CFD8DC', roll: 'metall' },
+  { namn: 'Grått', hex: '#8D99A3', roll: 'sten, gråa saker' },
   { namn: 'Vit', hex: '#FFFFFF', roll: 'bakgrund, ytor' },
 ];
+// Skin and hair of the five children and the grown-ups (scripts/form/kit.mjs) – for people only.
+const MANNISKOR = ['#F4C9A0', '#9A5F3A', '#EFC396', '#F8D3B0', '#C98A5C', '#8A4F24', '#2A1A14', '#1F1A1C', '#E5A93C', '#4A2A18', '#7A4322', '#E3E1DD', '#2C6E8F', '#4B4A86', '#5A4A3F', '#6B4A7A', '#8C2F2A'];
 
 export const DESIGN = {
-  namn: 'Bildstöd för alla – designsystem',
-  version: '1.0',
-  princip: 'En bild = en handling eller ett föremål. Less is more.',
-  duk: { viewBox: '0 0 300 300', bakgrund: 'vit eller transparent', motiv: 'centrerat, ca 2/3 av ytan, luft runt om' },
-  kontur: { bredd: '3–4 px', färg: '#2C3E50', form: 'mjuka, rundade former' },
-  färger: { max_per_bild: 4, palett: PALETTE, regel: 'platta färger, inga gradienter' },
-  forbjudet: ['text, bokstäver och siffror', 'skuggor och gradienter', 'bakgrundsmiljöer och landskap', 'tunna eller streckade konturer', 'foton eller 3D', 'flera konkurrerande motiv'],
-  bra: ['en tydlig silhuett som går att känna igen i 32 px', 'symmetri och generösa mellanrum', 'samma perspektiv rakt framifrån', 'samma stil på människor: enkla, vänliga, utan ansiktsdetaljer utöver ögon och mun'],
-  människor: 'Enkla figurer med rundat huvud, ingen hudfärg – använd en flat accentfärg. Samma kroppsproportioner i hela biblioteket.',
+  namn: 'Kottens bildstöd – designsystem',
+  version: '3.0',
+  princip: 'En bild ska förklara för ett barn, på ett intuitivt sätt. Ett barn på fem år ska kunna säga vad den betyder utan att se ordet.',
+  signum: 'Kottens form: mjuk barkbrun kontur, breda huvuden med en liten topp som på en kotte, stora blanka ögon och en fast färgskala.',
+  duk: { viewBox: '0 0 300 300', bakgrund: 'vit eller transparent', motiv: 'centrerat, fyller från ungefär 20 till 280, allt inom 6–294' },
+  kontur: { bredd: '8 px, minst 5 px för detaljer', färg: '#3A2418', form: 'mjuka, rundade former med runda ändar' },
+  färger: { max_per_bild: 6, palett: PALETTE, regel: 'platta färger, inga gradienter; vanliga färger på kända saker' },
+  forbjudet: ['text, bokstäver och siffror', 'skuggor och gradienter', 'bakgrundsmiljöer som inte behövs', 'tunna konturer', 'foton eller 3D', 'flera konkurrerande motiv', 'pilar eller tecken som ensamma bär betydelsen'],
+  bra: ['en tydlig silhuett som går att känna igen i 32 px', 'få, stora och knubbiga delar', 'den sida av saken som visar mest', 'handen rör vid saken, foten står på golvet, inget skymmer munnen'],
+  människor: 'Byggs av ritlådan scripts/form/kit.mjs, aldrig för hand: samma kropp, naturliga hud- och hårfärger, fem barn som turas om. Vuxna bara när ordet kräver det. Reglerna står i scripts/form/BILDFORM.md.',
   // Samma byggstenar som de stora symbolbiblioteken (Widgit, Boardmaker, ARASAAC)
   // använder, så att en bild betyder samma sak här som i skolan i övrigt.
   schema: [
@@ -36,10 +53,11 @@ export const DESIGN = {
 // The exact prompt style our own generator uses. Agents should reuse it verbatim
 // and only replace the subject, so new pictures match the existing set.
 export const STYLE_PROMPT =
-  'A simple flat pictogram symbol, like a clear road-sign icon for children: thick dark navy outlines, ' +
-  'rounded friendly shapes, at most three flat colors (blue, green, yellow, red, warm brown, soft grey), ' +
-  'one single centered subject filling about two thirds of the frame, lots of empty space around it, ' +
-  'no text, no letters, no numbers, no shadows, no gradients, no background scenery, minimal detail, ' +
+  'A simple flat picture for a five-year-old in a warm picture-book style: one thick soft dark-brown outline ' +
+  '(#3a2418) of the same width everywhere, chubby rounded shapes, few large parts, flat clear colours (forest green, ' +
+  'sun yellow, sky blue, fox red, warm brown, cream), people with wide heads, hair ending in a small tip, large ' +
+  'shining dark eyes and rosy cheeks, one single centered subject filling most of the frame, white background, ' +
+  'no text, no letters, no numbers, no shadows, no gradients, no scenery that is not needed, ' +
   'instantly recognizable even very small. Subject: ';
 
 export const KATALOGFORMAT = {
@@ -54,7 +72,7 @@ export const KATALOGFORMAT = {
   exempel: { id: 'ta_pa_skor', namn: 'Ta på skor', kategori: 'Kläder', sokord: ['skor', 'knyta', 'stövlar'], subject: 'a pair of simple shoes with two velcro straps, front view, very simple' },
 };
 
-const ALLOWED = new Set(PALETTE.map((p) => p.hex.toUpperCase()));
+const ALLOWED = new Set([...PALETTE.map((p) => p.hex), ...MANNISKOR]);
 
 // Structural checks an agent can run before submitting. Errors block, warnings guide.
 export function validateSvg(svg) {
@@ -80,11 +98,11 @@ export function validateSvg(svg) {
     return !ALLOWED.has(long);
   });
   if (offPalette.length) warnings.push('Färger utanför paletten: ' + offPalette.join(', '));
-  if (colors.length > 5) warnings.push('Fler än fyra färger – förenkla.');
+  if (colors.length > 12) warnings.push('Många färger – förenkla.');
 
   if (!/viewBox\s*=\s*["']\s*0\s+0\s+300\s+300\s*["']/i.test(text)) warnings.push('Sätt viewBox="0 0 300 300" så att bilden skalar som de andra.');
   const widths = [...text.matchAll(/stroke-width\s*=\s*["']?([\d.]+)/gi)].map((m) => Number(m[1]));
-  if (widths.some((w) => w < 2 || w > 6)) warnings.push('Konturbredden bör vara 3–4 px.');
+  if (widths.length && !widths.some((w) => w >= 7 && w <= 10)) warnings.push('Konturen bör vara 8 px.');
 
   return { ok: errors.length === 0, errors, warnings, bytes: new TextEncoder().encode(text).length, colors };
 }

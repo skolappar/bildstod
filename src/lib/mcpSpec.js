@@ -6,7 +6,7 @@ import { ATTRIBUTION, LICENS, SITE_URL } from './licens.js';
 export const DEVIS = 'Öppet bildstöd – fritt att använda och kul att bidra!';
 
 export const BESKRIVNING =
-  'Bildstöd för alla är ett öppet bibliotek med talande bilder för svenska skolan och hemmet. ' +
+  'Kottens bildstöd är ett öppet bibliotek med talande bilder för svenska skolan och hemmet. ' +
   'Varje bild har en fast adress (SVG) och ett uppläst ord (MP3) som vilken app som helst får använda. ' +
   'Här kan en förälders eller pedagogens egen AI-agent också bidra med bilder som saknas, ' +
   'granska att de följer designsystemet och skapa färdigt material utifrån katalogen.';
@@ -173,7 +173,7 @@ export const LICENS_MD = `# Licens och delning
 
 Bilderna och koden är öppna och fria att använda, ändra och dela – i skolan, hemmet och i egna appar.
 Ingen licenskostnad, ingen inlåsning. Bidrag granskas för att hålla designsystemet enhetligt och
-publiceras sedan under samma öppna villkor. Ange gärna "Bildstöd för alla" som källa.
+publiceras sedan under samma öppna villkor. Ange gärna "Kottens bildstöd" som källa.
 
 - Bilderna: ${LICENS.bild.licens} (${LICENS.bild.url}). ${LICENS.bild.villkor}
 - Ljudet (orden upplästa): ${LICENS.ljud.licens} (${LICENS.ljud.url}). ${LICENS.ljud.villkor}
@@ -186,7 +186,7 @@ Rösten: ${LICENS.ljud.rost}
 
 export function buildHandbook({ antal = 0, kategorier = [], site = SITE_URL } = {}) {
   return {
-    namn: 'Bildstöd för alla',
+    namn: 'Kottens bildstöd',
     version: '1.1',
     devis: DEVIS,
     beskrivning: BESKRIVNING,
