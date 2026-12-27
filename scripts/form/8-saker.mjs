@@ -7,6 +7,8 @@ const stor = (x, y, s, i) => at(x, y, s, i.replace(/stroke-width="([\d.]+)"/g, (
 const vrid = (a, x, y, i) => at(x, y, 1, i, a);
 // A hand that points: the fist at x,y, the finger in the direction v (degrees, 0 = right).
 const pek = (p, x, y, v, l = 38) => vrid(v, x, y, ror(`M6 -5 H${l}`, p.skin, 10) + ci(0, 0, 17, p.skin, 7) + st('M-2 6 H9', INK, 5));
+// a sleeve that shows against the skin and the shorts
+const inne = (p) => (p.shirt === F.sol ? F.rod : F.sol);
 // A small open hand, the fingers in the direction v.
 const spret = (p, x, y, v) => { const f = 'M4 -10 L26 -24 M8 -3 L34 -8 M8 4 L34 9 M4 10 L24 25 M-4 -12 L4 -32'; return vrid(v, x, y, st(f, INK, 22) + ci(0, 0, 17, p.skin, 8) + st(f, p.skin, 10) + ci(0, 0, 14, p.skin, 0)); };
 
@@ -89,9 +91,9 @@ export const B = {
     + K.arm(p, [122, 148], [78, 182], [116, 170]) + K.arm(p, [178, 148], [228, 190], [206, 198], { handen: false }) + at(198, 198, .8, pek(p, 0, 0, 180, 38)),
   arm: (p) => at(p.har === 'tofsar' ? 20 : 10, 0, 1.04, figur(p, { x: 104, hs: .82, huvud: [104, 110], h: null, v: null, blick: 8 }) + ror([[130, 184], [182, 200], [234, 172]], p.skin, 19) + ci(240, 168, 15, p.skin, 7) // the sleeve is rolled up to the shoulder
     + ror([[130, 184], [146, 189]], p.shirt, 20) + st('M145 178 L140 198', INK, 5) + K.arm(p, [78, 184], [82, 238], [168, 243], { handen: false }) + at(180, 241, .85, pek(p, 0, 0, -58, 40))),
-  kna: (p) => { const sko = (x) => at(x, 256, 1.2, sh('M-13 14 V-6 Q-13 -12 -5 -12 H10 Q32 -8 32 14Z', F.rav, 6.6)), benet = (x, y, k) => ror(`M${x} ${y} H${k} L${k + 6} 244`, p.skin, 27) + sko(k + 6) + ror(`M${x} ${y} H${k - 46}`, p.pants, 32); // shorts, thigh, knee and lower leg in one
-    return K.stol(80, 216) + benet(92, 200, 168) + figur(p, { hs: .86, huvud: [98, 88], hals: [90, 148], hoft: [84, 200], blick: 8, vb: null, hb: null, v: null, h: null }) + benet(92, 204, 212) + st('M208 194 Q221 197 222 211', INK, 6)
-      + K.arm(p, [106, 164], [156, 178], [204, 142], { handen: false }) + at(214, 134, .9, pek(p, 0, 0, 78, 38)) + K.golv(280); },
+  kna: (p) => { const a = { ...p, shirt: inne(p) }; // only the leg, bent, and a finger on the knee
+    return ror('M-30 120 H128 Q176 122 172 176 L160 246', p.skin, 60) + ror('M-30 120 H52', p.pants, 78) + at(158, 262, 1.05, sh('M-34 20 V-20 Q-34 -32 -22 -32 H26 Q34 -30 38 -14 Q84 -8 84 20Z', F.rav)) + st('M158 112 Q180 118 184 142', INK, 6)
+      + ror('M330 6 L262 58', a.shirt, 32) + at(238, 76, 1.45, pek(p, 0, 0, 142, 40)); },
   rygg: (p) => { const b = { ...p, shirt: p.skin }; return figur(p, { hs: .86, huvud: [150, 84], hals: [150, 126], hoft: [150, 214], v: null, h: null,
     pa: sh('M126 120 C88 124 78 150 84 188 L92 226 H208 L216 188 C222 150 212 124 174 120Z', p.skin) + sh('M90 212 H210 L204 242 Q178 250 150 246 Q122 250 96 242Z', p.pants) + st('M150 230 V246', INK, 6) + st('M150 146 V200 M114 158 Q126 172 116 188 M186 156 Q178 164 178 172', INK, 6), framfor: nacke(150, 84, p, .86) }) + K.arm(b, [94, 146], [54, 184], [58, 226]) + K.arm(b, [206, 146], [262, 166], [214, 194], { handen: false }) + pek(p, 206, 198, 186, 42); },
   har: Object.assign((p) => { const lock = sh('M84 62 C36 96 14 200 26 268 C44 288 84 288 100 268 C108 236 84 210 74 178 C64 146 70 110 98 78Z', p.hair) + st('M58 124 Q40 180 50 250 M66 196 Q76 226 74 256', INK, 5), hand = ror('M92 288 L66 254', p.shirt, 17) + ci(58, 238, 18, p.skin);

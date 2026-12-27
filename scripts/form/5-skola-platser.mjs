@@ -102,10 +102,14 @@ const rita = (p) => figur(p, { hals: [150, 158], huvud: [150, 98], hoft: [150, 2
   + arm(p, [177, 172], [230, 190], [208, 212]) + arm(p, [123, 172], [66, 190], [74, 226]);
 const sjunga = (p) => not(26, 58, .95, F.rod) + not(236, 62, .95, F.sjo) + figur(p, { face: 'ingen', v: [[94, 196], [66, 170]], h: [[206, 196], [234, 170]], framfor: at(150, 104, 1, blundar) }) + '';
 
+// open scissors that point to the left, a thumb and a finger through the loops: over the near side of the ring, under the far side
+const saxgrepp = (p, x, y, c = F.sjo) => { const h = `<g fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round">`, f = 'M88 -6 L38 -27 M88 8 L38 27', b = 'M48 -46 A19 19 0 0 0 48 -8 M48 8 A19 19 0 0 0 48 46';
+  return at(x, y, 1, sh('M4 -12 L-82 -36 Q-58 -2 -4 12Z', F.stal, 6) + sh('M4 12 L-82 36 Q-58 2 -4 -12Z', F.stal, 6) + st('M0 0 L30 17 M0 0 L30 -17', INK, 19) + ci(48, -27, 19, 'none', 21) + ci(48, 27, 19, 'none', 21) + h + '<path d="M4 2 L31 17 M4 -2 L31 -17"/><circle cx="48" cy="-27" r="19"/><circle cx="48" cy="27" r="19"/></g>' + ci(0, 0, 5, INK, 0)
+    + st(f, INK, 25) + ci(92, 0, 19, p.skin, 7) + st(f, p.skin, 12) + st(b, INK, 21) + h + `<path d="${b}"/></g>`); };
 const klippa = (p) => figur(p, { hals: [150, 150], huvud: [150, 90], hoft: [150, 214], vb: null, hb: null, v: null, h: null }) + K.bord(256)
-  + arm(p, [177, 164], [262, 180], [238, 210], { handen: false }) + arm(p, [123, 164], [38, 180], [44, 212], { handen: false })
-  + el(221, 213, 16, 19, p.skin, 7) + sh('M54 180 H150 V208 H106 V218 H150 V250 H54Z', F.ros, 7) + sax(178, 213, 0, .8) // the hand is seen through the loops
-  + ci(50, 214, 14, p.skin, 7) + ror('M54 208 L68 204', p.skin, 6);
+  + arm(p, [177, 164], [270, 178], [258, 206], { handen: false }) + arm(p, [123, 164], [30, 178], [30, 212], { handen: false })
+  + sh('M38 176 H132 V206 H88 V218 H132 V250 H38Z', F.ros, 7) + saxgrepp(p, 164, 212)
+  + ci(34, 214, 14, p.skin, 7) + ror('M38 208 L52 204', p.skin, 6);
 
 const liten = (p, x, y, o = {}) => at(x, y, 1, figur(p, { x: 0, hals: [0, 58], huvud: [0, 0], hoft: [0, 96], hb: [[40, 112], [2, 120]], vb: [[-40, 112], [-2, 120]], tar: [-1, 1], v: [[-34, 94], [-24, 106]], h: [[34, 94], [24, 106]], ...o }));
 const ryggen = (p, x, y) => at(x, y, 1, sh('M-38 112 C-42 70 -30 46 0 46 C30 46 42 70 38 112 Q0 124 -38 112Z', p.shirt)) + nacke(x, y, p);
@@ -129,9 +133,9 @@ const hoglasning = (p) => { const [a] = andra(p, 1); return K.golv(278, 14, 286)
   + figur(V({ skin: '#9a5f3a', hair: '#2a1a14', shirt: F.ros, pants: '#5a4a3f', har: 'krull', skagg: true }), { hals: [150, 132], huvud: [150, 78], hoft: [150, 206], face: 'skrattar', vb: [[128, 222], [122, 264]], hb: [[172, 222], [178, 264]], v: [[92, 190], [104, 178]], h: [[208, 190], [196, 178]], framfor: K.bok(150, 172, .76, F.rod) })
   + at(tofs(p) ? 60 : 53, 188, .6, liten(p, 0, 0, { blick: 9, hs: tofs(p) ? .85 : 1 })) + at(247, 188, .6, liten(a, 0, 0, { blick: -9, face: 'skrattar' })); };
 
-const sta_i_led = (p) => { const r = [p, ...andra(p, 2)], X = [tofs(p) ? 50 : 44, tofs(p) ? 110 : 102, tofs(p) ? 166 : 162], s = .56, l = V({ skin: '#c98a5c', hair: '#4a2a18', shirt: F.lila, pants: '#6b4a7a', har: 'knut' }); // each one holds the shoulder of the one in front, the grown-up first
-  let u = K.golv(278, 14, 286) + figur(l, { blick: 8, tar: [1, 1], s: .86, dx: 88, dy: 2, face: 'glad', v: null, h: [[196, 176], [204, 206]] });
-  [2, 1, 0].forEach((i) => { const d = i < 2 ? (X[i + 1] - X[i]) / s : 0; u += at(X[i], 120, s, figur(r[i], { x: 0, tar: [1, 1], hs: i || !tofs(p) ? 1 : .85, blick: 9, h: i < 2 ? [[42, 206], [d - 22, 192]] : [[50, 196], [82, 176]] })); });
+const sta_i_led = (p) => { const r = [p, ...andra(p, 3)], X = [44, 112, 180, 248], s = .62; // four in a row, a hand on the shoulder in front
+  let u = K.golv(277, 12, 284);
+  [3, 2, 1, 0].forEach((i) => { u += at(X[i], 100, s, figur(r[i], { x: 0, tar: [1, 1], hs: r[i].har === 'tofsar' ? .78 : .92, blick: 9, h: i < 3 ? [[44, 206], [82, 178]] : [[46, 210], [48, 240]] })); });
   return u; };
 const ga_till_skolan = (p) => sh('M16 284 Q90 270 150 252 H236 Q200 280 180 284Z', F.ljus, 6) + skola(192, 258, .74)
   + figur(p, { ...ga(96), s: tofs(p) ? .8 : .92, dx: tofs(p) ? -10 : -22, dy: 6, face: 'glad', v: [[62, 210], [84, 232]], h: [[146, 200], [166, 212]], bakom: 'h', framfor: rr(34, 164, 42, 66, 17, F.rod) + st('M46 206 H64', INK, 6) + st('M72 172 Q92 170 90 204', INK, 13) + st('M72 172 Q92 170 90 203', F.rod, 4) });

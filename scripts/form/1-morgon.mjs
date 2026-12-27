@@ -37,7 +37,9 @@ const kamma = (p) => at(-14, 43, .86, at(150, 128, 1.4, sh('M-62 -20 C-84 40 -84
   + at(246, 158, 1, st(TANDER, INK, 17) + st(TANDER, F.rod, 7) + rr(-50, -16, 100, 26, 11, F.rod), 82) + narm(p, [180, 268], [258, 292], [262, 180]) + nhand(p, 258, 164);
 kamma.p = BARN.sara;
 // nail scissors: `sax` from 8-saker with short blades, the pivot at 0,0
-const nagelsax = [[-27, 1], [27, -1]].map(([r, d]) => at(0, 0, 1, `<g transform="scale(${d} 1)">` + ror('M0 24 V60 M0 60 C-42 60 -42 136 0 136 C38 136 38 60 0 60', F.rod, 14) + sh('M-14 0 L-13 -50 Q-11 -72 -4 -80 Q20 -46 15 0 Q14 24 0 24 Q-14 24 -14 0Z', F.stal) + '</g>', r)).join('') + ci(0, 0, 8, F.sol, 6);
+const nagelsax = [[-34, 1], [34, -1]].map(([r, d]) => at(0, 0, 1, `<g transform="scale(${d} 1)">` + `<g transform="rotate(${-9 * d * Math.sign(r) * d * -1})">` + ror('M0 24 V60 M0 60 C-42 60 -42 136 0 136 C38 136 38 60 0 60', F.rod, 14) + '</g>' + sh('M-14 0 L-13 -50 Q-11 -72 -4 -80 Q14 -46 13 0 Q14 24 0 24 Q-14 24 -14 0Z', F.stal) + '</g>', r)).join('') + ci(0, 0, 8, F.sol, 6);
+// a hand with the fingers together and the thumb far out, so that its nail is free for the scissors; the nail's tip at 92,-92
+const tumhand = (p) => { const f = 'M-24 -58 L-32 -98 M-8 -62 L-10 -112 M9 -62 L12 -110 M25 -58 L32 -96 M20 -30 L52 -42 L86 -56', h = 'M-19 -54 H19 V-22 H-19Z M0 -30 V6'; return ror('M0 22 V74', p.shirt, 34) + st(f, INK, 33) + st(h, INK, 47) + at(98, -61, 1, rr(-9, -13, 18, 24, 7, VIT, 6), 68) + st(f, p.skin, 19) + st(h, p.skin, 33) + st('M86 -65 Q82 -57 90 -50', INK, 4); };
 // pyjamas and jumper on their shoulders, the neck at 0,0
 const plagg = (c, pa = '') => ror('M-24 12 L-38 56', c, 17) + ror('M24 12 L38 56', c, 17) + sh('M-15 -4 Q-32 0 -32 16 L-29 86 H29 L32 16 Q32 0 15 -4 Q0 12 -15 -4Z', c) + pa;
 
@@ -75,8 +77,7 @@ export const B = {
   torka_haret: (p) => nare(p, 'glad', { blick: 5 }) + ror('M206 268 L262 290 L266 176', p.shirt, 26) + at(230, 78, 1, ror('M22 24 L26 100', F.rod, 20) + sh('M-20 -28 H20 Q50 -26 50 0 Q50 26 20 28 H-20Z', F.rod) + sh('M-18 -22 L-38 -16 V16 L-18 22Z', F.stal) + ci(22, 0, 9, F.stal, 6), -12) + ci(266, 162, 17, p.skin)
     + st('M170 82 q-9 -8 -17 3 t-17 3 M180 100 q-9 -8 -17 3 t-17 3 M190 118 q-9 -8 -17 3 t-14 3', VIT, 7),
   kamma_har: kamma,
-  klippa_naglarna: (p) => at(86, 226, 1.02, K.oppenhand(p) + [[-32, -99, -12], [-10, -113, -3], [12, -111, 3], [34, -93, 14]].map(([x, y, r]) => at(x, y, 1, rr(-8, -9, 16, 18, 7, VIT, 4), r)).join(''))
-    + at(168, 116, .86, nagelsax, -76) + narm(p, [210, 326], [258, 274], [256, 212]) + st('M256 186 L244 108 M250 192 L220 172', INK, 30) + st('M256 186 L244 108 M250 192 L220 172', p.skin, 17) + nhand(p, 256, 196, 21) + st('M256 186 L250 156 M250 192 L234 181', p.skin, 17),
+  klippa_naglarna: (p) => at(60, 222, 1.06, tumhand(p)) + at(-11, -21, 1, ror('M256 350 L274 240 L270 150', p.shirt, 26) + at(212, 158, .64, nagelsax, 250) + st('M274 132 L254 116 M276 142 L268 160', INK, 28) + st('M274 132 L254 116 M276 142 L268 160', p.skin, 15) + nhand(p, 273, 136, 16)),
   snyta_sig: (p) => nara(p, 'sover') + el(150, 148, 13, 10, F.ros, 6) + ror('M78 262 L46 296 L110 196 M222 262 L254 296 L190 196', p.shirt, 24)
     + sh('M122 166 Q136 156 150 162 Q164 156 178 166 Q196 196 214 232 Q194 226 180 242 Q166 226 150 246 Q134 226 120 242 Q106 226 86 232 Q104 196 122 166Z', VIT) + st('M134 194 Q126 210 122 222 M150 200 V222 M166 194 Q174 210 178 222', INK, 5) + ci(112, 188, 17, p.skin) + ci(188, 188, 17, p.skin),
   nysa: (p) => at(3, 43, .86, nara(p, 'ingen', { lut: 6 }) + at(150, 128, 1.4, at(-3, -5, 1, knip) + kinder, 6))
@@ -95,9 +96,12 @@ export const B = {
   satta_plaster: (p) => ror('M-20 112 H122 Q180 112 180 170 V240', p.skin, 62) + ror('M-20 112 H40', p.pants, 76) + sko(198, 240, .8, F.sjo) + at(162, 122, 1, rr(-60, -21, 120, 42, 21, F.ros) + rr(-20, -21, 40, 42, 4, VIT, 6) + prickar([[-40, -6], [-40, 7], [40, -6], [40, 7]], INK, 3), 45)
     + ror([[66, -20], [70, 24], [112, 70]], p.shirt, 26) + ci(114, 74, 20, p.skin) + ror([[316, 60], [286, 110], [218, 166]], p.shirt, 26) + ci(212, 170, 20, p.skin),
   spola_toaletten: (p) => at(-46, 70, .75, toa(st('M112 182 Q118 172 150 171 Q186 172 184 182 Q178 191 150 190 Q132 189 134 183 Q140 179 156 181', VIT, 6))) + figur(p, { x: 204, huvud: [204, 108], hs: .82, blick: -7, v: [[146, 176], [92, 80]] }) + K.droppe(32, 172) + K.droppe(66, 156, 1.1) + K.droppe(100, 172),
-  byta_om: (p) => { const q = { ...p, shirt: p.skin }, a = F.lila, b = inte(p, F.rod, F.sol); return at(56, 178, 1, plagg(a, prickar([[-14, 30], [12, 40], [-10, 62], [16, 70]], F.sol, 5)), 0) + at(244, 150, 1, plagg(b, st('M-28 34 H28 M-28 54 H28', VIT, 8)))
-      + figur(q, { hals: [150, 164], huvud: [150, 98], hs: .92, bar: true, blick: 7, v: [[92, 186], [60, 172]], h: [[208, 180], [240, 146]],
-        pa: sh('M124 158 Q126 178 114 184 L113 216 H187 L186 184 Q174 178 176 158 L162 156 Q150 172 138 156Z', VIT, 7) + sh('M110 212 H190 L194 246 H156 L150 236 L144 246 H106Z', p.pants) }); },
+  byta_om: (p) => { const q = { ...p, shirt: p.skin }, a = F.lila, b = inte(p, F.rod, F.sol), T = p.har === 'tofsar', X = 122; // the pyjamas in a heap at the feet, the jumper on its way over the head
+    return K.golv(278, 14, 286) + figur(q, { hals: [X, 172], huvud: [X, 124], hs: T ? .74 : .82, sko: p.skin, v: null, h: null, hoft: [X, 220],
+        pa: at(X - 124, 0, 1, sh('M98 166 Q100 186 88 192 L87 220 H161 L160 192 Q148 186 150 166 L136 164 Q124 178 112 164Z', VIT, 7) + sh('M83 214 H165 L167 244 Q124 256 81 244Z', p.pants)) })
+      + [-1, 1].map((d) => arm(q, [X + d * 27, 182], [X + d * 78, 138], [X + d * 48, 74], { handen: false })).join('') + [-1, 1].map((d) => ror([[X + d * 44, 62], [X + d * 78, 28]], b, 24) + ci(X + d * 86, 20, 12, p.skin, 7)).join('')
+      + sh(`M${X - 26} 26 Q${X} 40 ${X + 26} 26 Q${X + 58} 32 ${X + 58} 58 L${X + 62} 86 Q${X} 100 ${X - 62} 86 L${X - 58} 58 Q${X - 58} 32 ${X - 26} 26Z`, b) + st(`M${X - 56} 62 Q${X} 76 ${X + 56} 62`, VIT, 9)
+      + sh('M196 274 Q194 250 212 248 L262 238 Q288 240 288 274Z', a) + st('M250 274 V262', INK, 6) + prickar([[270, 254], [276, 268], [262, 266]], F.sol, 5) + at(258, 224, .84, plagg(a, prickar([[-14, 30], [12, 36], [-10, 62], [16, 70]], F.sol, 5)), 74); },
   skor: sko(112, 104, 1.1) + sko(184, 220, 1.1),
   ryggsack: ror('M70 86 Q26 104 32 160 Q36 208 66 226', F.rav, 14) + ror('M230 86 Q274 104 268 160 Q264 208 234 226', F.rav, 14) + ror('M118 50 Q118 20 150 20 Q182 20 182 50', F.rav, 9) + rr(56, 40, 188, 236, 58, F.rod) + st('M98 106 H202', INK, 8) + rr(184, 100, 14, 28, 6, F.sol, 6) + rr(86, 160, 128, 86, 22, F.sol) + st('M86 192 H214', INK, 7) + rr(140, 184, 20, 22, 6, F.stal, 6),
   troja: ror('M92 86 L50 208', F.rod, 44) + ror('M208 86 L250 208', F.rod, 44) + st('M36 194 L70 206 M264 194 L230 206', INK, 7) + el(150, 48, 38, 14, '#8c2f2a', 6) + sh('M110 50 Q80 56 74 82 L78 258 Q78 270 90 270 H210 Q222 270 222 258 L226 82 Q220 56 190 50 Q150 92 110 50Z', F.rod)

@@ -51,7 +51,7 @@ const kloss = (x, y, c, w = 44) => rr(x - w / 2, y - 40, w, 40, 7, c, 7);
 const med = (cx, s, i) => at(cx - 150 * s, 272 * (1 - s), s, i(((x, y) => [(x - cx) / s + 150, (y - 272) / s + 272])));
 // two hands that hold each other: p's round hand, q's fingers around it; r = the direction q's arm comes from
 const grepp = (p, q, x, y, r = 0) => at(x, y, 1, ci(-9, 0, 12, p.skin, 7) + sh('M16 -13 C4 -17 -9 -16 -12 -10 Q-14 -5 -9 -4 Q-15 0 -9 4 Q-13 10 -6 11 C4 16 12 14 17 11Z', q.skin, 6) + st('M-8 -4 H1 M-8 4 H0', INK, 4.5), r);
-const burk = (x, y, s = 1) => at(x, y, s, rr(-27, -22, 54, 56, 13, F.is, 7) + ci(-9, 18, 10, F.bark, 5) + ci(10, 19, 10, F.bark, 5) + ci(1, 3, 10, F.bark, 5) + rr(-31, -38, 62, 19, 6, F.rod, 7)); // a jar of biscuits with its lid on
+const burk = (x, y, s = 1) => at(x, y, s, rr(-27, -22, 54, 56, 13, F.is, 7) + fl('M-23.5 -6 H23.5 V20 Q23.5 30.5 13 30.5 H-13 Q-23.5 30.5 -23.5 20Z', F.rod) + rr(-31, -38, 62, 19, 6, F.sol, 7)); // the jar of jam that 'kan_inte' cannot open
 export const B = {
   glad: (p) => narm(p, 'M84 270 L34 246 L32 196') + narm(p, 'M216 270 L266 246 L268 196') + nav(p, 32, 172) + nav(p, 268, 172) + nar(p, 'skrattar'),
   ledsen: (p) => nar(p, 'ledsen', '', { lut: -7 }) + K.droppe(110, 184, 1.35) + K.droppe(196, 172, 1.35),
@@ -78,9 +78,9 @@ export const B = {
   varm_om: (p) => K.solen(248, 52, 24) + nar(p, 'ingen', ogon() + oro() + kinder(F.rod, .65, 16) + tunga()) + K.droppe(80, 112, 1.3) + K.droppe(112, 66, 1.1) + K.droppe(222, 188, 1.3),
   kall_om: (p) => halv(figur(p, { hals: [150, 166], huvud: [150, 104], face: 'ingen', vb: null, hb: null, hoft: [150, 226], v: [[104, 224], [172, 196]], h: [[196, 224], [128, 196]] }) + at(150, 104, 1, ogon() + oro() + kinder(F.sjo, .55, 13) + sh('M-21 24 H21 V42 H-21Z', '#fff', 6) + st('M-20 33 l7 -4 l7 6 l6 -6 l7 6 l6 -6 l7 4', INK, 4)))
     + flinga(32, 48) + flinga(266, 60) + K.fart('M44 212 q-12 12 0 24 q12 12 0 24 M256 212 q12 12 0 24 q-12 12 0 24'),
-  kliar: (p) => at(-22.5, 6, 1.15, figur(p, { hals: [144, 166], huvud: [140, 102], lut: -4, face: 'ingen', hoft: [144, 228], v: null, h: null }) + at(140, 102, 1, ogon(8, 5) + oro(6) + st('M-9 32 q7 -9 14 0 q7 9 14 0', INK, 6.5), -4)
-    + ror([[169, 184], [222, 214], [256, 168]], p.skin, 20) + ci(259, 162, 14, p.skin, 7) + ror([[169, 184], [186, 194]], p.shirt, 20) + [[238, 201], [247, 184], [234, 186], [207, 199]].map(([x, y]) => ci(x, y, 5, F.rod, 0)).join('') // the sleeve is rolled up
-    + arm(p, [119, 184], [128, 236], [198, 229], { handen: false }) + at(211, 219, .8, nh(p, 0, 0, 38, -1)) + K.fart('M236 232 L248 222 M242 246 L256 234')),
+  kliar: (p) => at(-12, 4, 1.08, figur(p, { hals: [150, 160], huvud: [150, 94], hs: .96, lut: -4, face: 'ingen', hoft: [150, 226], v: null, h: null }) + at(150, 94, .96, ogon(-7, 5) + oro(-4) + st('M-14 32 q7 -9 14 0 q7 9 14 0', INK, 6.5), -4)
+    + ror([[122, 174], [70, 216], [178, 254]], p.skin, 17) + ci(184, 256, 14, p.skin, 7) + ror([[122, 174], [98, 193]], p.shirt, 18) + [[78, 214], [92, 228], [148, 240], [158, 252]].map(([x, y]) => ci(x, y, 5, F.rod, 0)).join('') // the sleeve is rolled up
+    + arm(p, [178, 174], [226, 208], [146, 216], { handen: false }) + at(134, 219, .66, nh(p, 0, 0, -72, -1)) + K.fart('M70 184 L58 176 M54 198 L41 194')),
   saga_hej: (p) => at(0, 37, .88, nar(p, 'skrattar', '', { lut: -5 })) + ror('M186 284 L238 254 L244 210', p.shirt, 30) + at(244, 184, .82, K.oppenhand(p, -1, false), 8) + K.fart('M272 66 Q283 76 285 92'),
   ge_present: (p) => { const s = .8, a = 82, b = 218, r = van(p); return K.golv(280) + barn(p, a, s, (q) => ({ blick: 7, face: 'glad', v: null, h: null })) + barn(r, b, s, (q) => ({ blick: -7, face: 'skrattar', v: null, h: null })) + K.paket(150, 212, .94)
     + med(a, s, (q) => arm(p, q(60, 200), q(66, 240), q(122, 232)) + arm(p, q(103, 200), q(112, 216), q(120, 204))) + med(b, s, (q) => arm(r, q(240, 200), q(234, 240), q(178, 232)) + arm(r, q(197, 200), q(188, 216), q(180, 204))); },
