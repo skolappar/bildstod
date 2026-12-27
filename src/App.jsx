@@ -8,6 +8,8 @@ import SchemaView from './views/SchemaView.jsx';
 import BibliotekView from './views/BibliotekView.jsx';
 import SpelView from './views/SpelView.jsx';
 import GuideView, { ArtikelView } from './views/GuideView.jsx';
+import TestaView from './views/TestaView.jsx';
+import BedomView from './views/BedomView.jsx';
 import OmView from './views/OmView.jsx';
 import AgentView from './views/AgentView.jsx';
 import BildView from './views/BildView.jsx';
@@ -115,6 +117,8 @@ export default function App({ path }) {
         {view === 'guide' && <GuideView />}
         {view === 'artikel' && <ArtikelView key={route.id} id={route.id} />}
         {view === 'agenter' && <AgentView />}
+        {view === 'testa' && <TestaView />}
+        {view === 'bedom' && <BedomView />}
         {view === 'om' && <OmView />}
         {(view === 'saknas' || view === 'visa') && (
           <div className="view page-head">
@@ -127,7 +131,7 @@ export default function App({ path }) {
 
       <footer className="sitefoot no-print">
         <nav aria-label="Fler sidor">
-          <a href={till('remsa')}>Gör en remsa</a><a href={till('bildschema')}>Färdiga bildscheman</a><a href={till('bibliotek')}>Bildbibliotek</a><a href={till('guide')}>Guide</a><a href={till('ark')}>A4-ark</a><a href={till('agenter')}>För appar och agenter</a><a href={till('om')}>Om sajten</a>
+          <a href={till('remsa')}>Gör en remsa</a><a href={till('bildschema')}>Färdiga bildscheman</a><a href={till('bibliotek')}>Bildbibliotek</a><a href={till('guide')}>Guide</a><a href={till('ark')}>A4-ark</a><a href={till('testa')}>Testa bilderna med ett barn</a><a href={till('agenter')}>För appar och agenter</a><a href={till('om')}>Om sajten</a>
         </nav>
         <p>Bilder: CC0, fria för allt. Ljud: fritt för icke-kommersiellt bruk (röst: OmniVoice, CC BY-NC).</p>
         <p>En systersajt till <a href="https://www.skolappar.org/">Skolappar</a>, gratis appar för skola och hem.</p>

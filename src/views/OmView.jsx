@@ -1,5 +1,5 @@
 import { katalog } from '../lib/katalog.js';
-import { symbolUrl } from '../lib/api.js';
+import { symbolUrl, till } from '../lib/api.js';
 import { ATTRIBUTION, LICENS } from '../lib/licens.js';
 
 export default function OmView() {
@@ -34,7 +34,8 @@ export default function OmView() {
 
       <section className="om-block">
         <h2>Så testar vi</h2>
-        <p>Varje bild har visats utan ord för någon som fått gissa vad den betyder. De som gissades fel ritas om, i omgångar. Testerna är hittills gjorda med AI och inte med barn, så säg gärna till om ett barn hos dig läser en bild på ett annat sätt.</p>
+        <p>Varje bild har visats utan ord för någon som fått gissa vad den betyder. De som gissades fel ritas om, i omgångar. De testerna är gjorda med AI, som sållar bort dåliga bilder men inte kan svara för ett barn. Därför frågar vi också barn: de vanligaste bilderna blir ”barntestade” först när minst 15 barn har sett dem och minst två av tre har sagt rätt.</p>
+        <p><a className="btn" href={till('testa')}>Testa bilderna med ett barn</a></p>
         <p>I dag finns {katalog.length} bilder. Målet är 10 000.</p>
       </section>
 
