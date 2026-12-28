@@ -26,7 +26,7 @@ export const FRAGOR = [
     a: 'Ja. Bilderna är CC0: du får använda, ändra, trycka och dela dem, även kommersiellt, utan att fråga och utan att ange källa. De upplästa orden är CC BY-NC, alltså fria för icke-kommersiellt bruk.',
   },
   {
-    q: 'Sparas det jag skriver?',
-    a: 'Nej, inte hos oss. Texten skickas till en AI som väljer bilder och kastas sedan. Remsor du sparar ligger i din egen webbläsare, och en delad länk innehåller själva remsan i länken. Skriv ändå ”barnet” i stället för namn.',
+    q: 'Sparas det jag skriver eller säger?',
+    a: 'Nej, inte hos oss. Det du säger blir text hos Shipholm i Sverige, och ljudet sparas inte. Texten skickas till en AI som väljer bilder och kastas sedan. När Kotten svarar läses svaret upp av en datorröst. Remsor du sparar ligger i din egen webbläsare, och en delad länk innehåller själva remsan i länken. Skriv ändå ”barnet” i stället för namn.',
   },
 ];

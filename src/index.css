@@ -626,3 +626,27 @@ progress::-moz-progress-bar { background: var(--accent, #23735a); }
   .figur-se img { width: 150px; padding: 6px; }
   .figur-prov { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* ---- talking with Kotten ---- */
+.kotten { max-width: 860px; margin: 0 auto; }
+.kotten h1 { font-size: clamp(1.4rem, 3.4vw, 2rem); }
+.kotten-scen { display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; align-items: center; margin-bottom: 14px; }
+.kotten-scen > img { width: clamp(110px, 26vw, 190px); height: auto; }
+.kotten-bubbla { position: relative; margin: 0 0 6px; padding: 16px 20px; border: 3px solid #3a2418; border-radius: 20px; background: #fff; color: #3a2418; font-size: clamp(1.1rem, 2.6vw, 1.45rem); font-weight: 700; line-height: 1.35; }
+.kotten-bubbla::before { content: ''; position: absolute; left: -12px; top: 50%; width: 18px; height: 18px; background: #fff; border: solid #3a2418; border-width: 0 0 3px 3px; transform: translateY(-50%) rotate(45deg); }
+.kotten-sagt { margin: 0; }
+.kotten-remsa h2 { font-size: 1.1rem; margin-bottom: 6px; }
+.remsa-kort.lases { outline: 5px solid var(--accent); outline-offset: 1px; border-radius: var(--radius); }
+.kotten-fot { display: flex; justify-content: center; margin: 18px 0 6px; }
+.kotten-mik { display: grid; justify-items: center; gap: 8px; border: 0; background: none; color: var(--ink); font-weight: 700; }
+.kotten-mik > span { display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: var(--primary); color: var(--pa-primary, #fff); }
+.kotten-mik.lyssnar > span { background: var(--red); color: #fff; box-shadow: 0 0 0 calc(6px + var(--n, 0) * 26px) color-mix(in srgb, var(--red) 28%, transparent); }
+.kotten-mik:disabled { cursor: default; }
+.kotten-mik:disabled > span { opacity: 0.45; }
+.kotten-byt { text-align: center; }
+.kotten-skriv { display: flex; gap: 8px; margin: 10px 0 18px; }
+.kotten-skriv input { flex: 1; min-width: 0; min-height: 48px; padding: 8px 14px; border: 2px solid var(--ink); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; font-size: 1.05rem; }
+.kotten-ing { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 8px 16px 8px 8px; border: 2px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--text); text-align: left; text-decoration: none; }
+.kotten-ing:hover { border-color: var(--primary); }
+.kotten-ing strong { display: block; color: var(--ink); font-size: 1.1rem; }
+.skriv-fel { margin: 4px 8px; color: var(--ink); }

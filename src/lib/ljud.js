@@ -38,12 +38,12 @@ function spela(src, force, klar) {
 const samma = (a, b) => String(a || '').trim().toLowerCase() === String(b || '').trim().toLowerCase();
 const inspelad = (p) => (harFras(p.text) ? import.meta.env.BASE_URL + 'ljud/fras/' + frasNamn(p.text) + '.mp3' : p.id && (!p.text?.trim() || samma(bildMed.get(p.id)?.namn, p.text)) ? ljudUrl(p.id) : null);
 const lasta = new Map();
-async function upplast(text) {
+async function upplast(text, vanta = 6000) {
   const t = text.trim();
   if (!lasta.has(t)) {
     const r = await fetch('https://api.shipholm.com/speak', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: /[.?!]$/.test(t) ? t : t + '.', voice: 'omni', speed: 0.9 }), signal: AbortSignal.timeout(6000),
+      body: JSON.stringify({ text: /[.?!]$/.test(t) ? t : t + '.', voice: 'omni', speed: 0.9 }), signal: AbortSignal.timeout(vanta),
     });
     if (!r.ok) throw new Error('speak ' + r.status);
     lasta.set(t, URL.createObjectURL(await r.blob()));
@@ -82,6 +82,38 @@ export async function sayRad(rad, text) {
   const nasta = () => { const f = filer.shift(); if (f) spela(f, true, nasta); };
   nasta();
 }
+// Kotten talks: a recorded line (src/lib/kotten.js) or a sentence of its own. Done when it has been said, or could not be.
+// forbered: fetch the voice first, so the text on the screen and the sound come together.
+const kottFil = (id) => import.meta.env.BASE_URL + 'ljud/kotten/' + id + '.mp3';
+export const forbered = (text) => (!on || lokalt() || !navigator.onLine ? Promise.resolve(null) : upplast(text, 9000).catch(() => null));
+export const sagRad = (id) => sagFil(kottFil(id));
+export function sagFil(src) {
+  return new Promise((klar) => {
+    if (!src || !on || typeof Audio === 'undefined') { klar(false); return; }
+    avbruten(); avbruten = () => klar(false);
+    spela(src, false, () => { avbruten = () => {}; klar(true); });
+  });
+}
+let avbruten = () => {}; // what waits for a line that is cut short
+// The whole strip, one step after the other. visar(i): which picture is being read; -1 when it is over.
+export async function lasRemsan(poster, visar) {
+  stop();
+  const min = tur;
+  let nu = min;
+  for (let i = 0; i < poster.length; i += 1) {
+    if (nu !== tur) return;
+    visar(i);
+    const p = poster[i];
+    let src = inspelad(p);
+    if (!src && p.text?.trim() && !lokalt() && navigator.onLine) src = await upplast(p.text).catch(() => null);
+    if (nu !== tur) return;
+    const sagt = new Promise((klar) => { spela(src || (p.id ? ljudUrl(p.id) : ''), true, klar); });
+    nu = tur;
+    await Promise.race([sagt, new Promise((r) => setTimeout(r, 9000))]);
+    await new Promise((r) => setTimeout(r, 350));
+  }
+  if (nu === tur) visar(-1);
+}
 // The files a strip needs, so it can be shown without a network later.
 export const filerFor = (poster) => poster.flatMap((p) => [p.id && bankUrl(p.id), inspelad(p) || (p.id && ljudUrl(p.id))]).filter(Boolean);
 
@@ -102,6 +134,7 @@ export function pling() {
 
 export function stop() {
   tur += 1;
+  avbruten(); avbruten = () => {};
   try { audio?.pause(); } catch { /* ignore */ }
 }
 

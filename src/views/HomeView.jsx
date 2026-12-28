@@ -20,6 +20,7 @@ export default function HomeView({ onSkriv, onOppna }) {
         <h1>Skriv vad som ska hända. Få bildstöd som barnet förstår.</h1>
         <p className="lead">Gratis bildscheman för hem, förskola och skola. Inget konto.</p>
         <Skriv onSend={onSkriv} />
+        <a className="kotten-ing" href={till('kotten')}><img src={till('kotten/hej.svg')} alt="" width="72" height="72" /><span><strong>Prata med Kotten</strong>Barnet berättar, Kotten frågar och bilderna dyker upp.</span></a>
         <div className="hero-prov">
           <p className="hero-text">”Vi åker till tandläkaren. Tandläkaren räknar dina tänder och sen äter vi glass.” blir:</p>
           <Rad poster={PROV} />

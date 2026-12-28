@@ -63,6 +63,7 @@ export function llmsTxt(site, katalog) {
 ## Gör och använd
 
 - [Gör ett bildschema av en text](${site}/remsa)
+- [Prata med Kotten](${site}/kotten): barnet berättar högt vad som ska hända, Kotten ställer en fråga i taget och remsan växer fram
 - [Pratkarta](${site}/prata): barnet trycker på bilder (jag, vill, juice) och hör meningen ”Jag vill ha juice”. 12 eller 24 rutor per sida, egna ord, går att skriva ut
 - [Barnets egen figur](${site}/figur): välj hud, hår, tröja, glasögon, hörapparat och rullstol, så är barnet självt med på bilderna. Figuren ritas och sparas i webbläsaren
 - [Färdiga bildscheman att skriva ut](${site}/bildschema): ${MALLAR.length} stycken
