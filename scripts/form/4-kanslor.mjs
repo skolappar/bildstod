@@ -91,9 +91,12 @@ export const B = {
   vanta_pa_sin_tur: (p) => K.golv(280) + ror('M32 44 L18 274 M150 44 L164 274', F.tra, 9) + ror('M24 40 H158', F.tra, 10) + st('M46 46 V222 M136 46 V222', INK, 6) + rr(34, 220, 114, 14, 6, F.rod, 7)
     + barn(van(p), 91, .66, (q) => ({ face: 'skrattar', hals: q(91, 164), hoft: q(91, 206), v: [q(58, 196), q(46, 172)], h: [q(124, 196), q(136, 172)], vb: [q(78, 226), q(74, 252)], hb: [q(104, 226), q(108, 252)] }))
     + barn(p, 230, .74, () => ({ face: 'lugn', blick: -9, v: [[118, 214], [142, 214]], h: [[182, 214], [158, 214]] })),
-  be_om_hjalp: (p) => K.golv(280) + barn(mamma, 78, .92, (q) => ({ hals: q(86, 152), huvud: q(84, 98), hoft: q(74, 216), lut: 8, blick: 8, face: 'lugn', v: [q(38, 196), q(44, 226)], h: null }))
-    + barn(p, 222, .78, (q) => ({ inre: ogon(-9, -3) + oro(-6) + gap(-8, 11, 12), v: null, h: null })) + burk(158, 214)
-    + med(222, .78, (q) => arm(p, q(243, 202), q(240, 236), q(186, 230)) + arm(p, q(201, 202), q(204, 186), q(176, 180))) + med(78, .92, (q) => arm(mamma, q(112, 170), q(112, 206), q(134, 222))),
+  be_om_hjalp: (p) => { const s = .72, m = 239, c = p.har === 'tofsar' ? 82 : 80; // the ball lies too high up: one hand stretches for it, the other asks the grown-up who is on the way
+    return K.golv(280, 10, 290) + rr(11, 66, 93, 16, 7, F.tra) + st('M22 84 V100 L40 84', INK, 7) + K.boll(48, 39, 26, p.shirt === F.rod ? F.sjo : F.rod)
+      + barn(mamma, m, .84, (q) => ({ hals: q(233, 162), huvud: q(229, 110), hoft: q(243, 222), lut: -7, blick: -8, face: 'glad', v: null, h: null, vb: [q(221, 246), q(207, 264)], hb: [q(261, 244), q(269, 262)], tar: [-1, -1] }))
+      + barn(p, c, s, (q) => ({ hals: q(c, 200), huvud: q(c + 8, 152), hoft: q(c, 238), lut: 8, inre: ogon(9, -4) + kinder() + gap(8, 11, 12), v: null, h: null }))
+      + med(m, .84, (q) => arm(mamma, q(211, 176), q(200, 208), q(181, 204)) + arm(mamma, q(257, 176), q(240, 222), q(190, 230)))
+      + med(c, s, (q) => arm(p, q(c - 20, 210), q(c - 58, 184), q(c - 54, 118))) + ror([[c + 20, 210], [c + 32, 232], [c + 46, 226]], p.shirt, 11) + at(c + 47, 226, .36, K.oppenhand(p, -1, false), 62); },
   hjalp_mig: (p) => K.golv(280) + barn(mamma, 226, .9, (q) => ({ hals: q(220, 154), huvud: q(230, 100), hoft: q(228, 218), lut: -7, blick: -8, face: 'lugn', v: null, h: [q(266, 196), q(262, 222)] }))
     + barn(p, 84, .86, (q) => ({ hals: q(80, 196), hoft: q(66, 246), lut: 5, inre: ogon(8, -3) + oro(6) + gap(8, 14, 14, 33), v: [q(38, 230), q(28, 262)], h: null, vb: [q(110, 252), q(150, 265)], hb: [q(128, 226), q(168, 265)], tar: [1, 1] }))
     + med(84, .86, (q) => arm(p, q(102, 214), q(130, 218), q(150, 198), { handen: false })) + med(226, .9, (q) => arm(mamma, q(196, 170), q(188, 198), q(164, 194), { handen: false })) + grepp(p, mamma, 156, 195, 10),
