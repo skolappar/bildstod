@@ -33,9 +33,9 @@ export default function KottenView({ remsa, andra, angra, kanAngra, onVisa }) {
   // Kotten says a line. A question is followed by listening: that is how people talk.
   async function sag(id, eget) {
     const min = (tur.current += 1);
+    setRad(eget ? null : id); setSvar(eget || ''); setLage('pratar'); // to read at once: the voice takes a second or three
     const src = eget ? await forbered(eget) : null;
     if (min !== tur.current) return;
-    setRad(eget ? null : id); setSvar(eget || ''); setLage('pratar');
     const hordes = await (eget ? sagFil(src) : sagRad(id));
     if (min !== tur.current) return;
     setLage('vila');
