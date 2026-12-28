@@ -32,9 +32,9 @@ self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keep = new Set([SHELL, DATA, MEDIA]);
     for (const key of await caches.keys()) if (!keep.has(key)) await caches.delete(key);
-    // Pictures kept from before Kottens form (their address had no f=).
+    // Pictures kept from an earlier drawing round (src/lib/api.js raises f= when many are redrawn).
     const media = await caches.open(MEDIA);
-    for (const q of await media.keys()) if (q.url.includes('/bilder/') && !q.url.includes('f=')) await media.delete(q);
+    for (const q of await media.keys()) if (q.url.includes('/bilder/') && !q.url.includes('f=4')) await media.delete(q);
     await self.clients.claim();
   })());
 });
