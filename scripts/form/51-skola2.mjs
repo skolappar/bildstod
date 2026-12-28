@@ -1,7 +1,7 @@
 // More of school: what one is told to do with one's hands, the rooms and things, and the music.
 import * as K from './kit.mjs';
 const { figur, huvud, F, INK, BARN, st, sh, fl, el, ci, rr, ror, at } = K;
-import { MUN, ogon, kinder, barn, armen, van, tofs, liten, inte, ga, ryggsack, skola, blek, nacke, not, apple, narm, hand, vrid, FROKEN, mamma, pappa } from './delar.mjs';
+import { frag, MUN, ogon, kinder, barn, armen, van, tofs, liten, inte, ga, ryggsack, skola, blek, nacke, not, apple, narm, hand, vrid, FROKEN, mamma, pappa } from './delar.mjs';
 
 const VIT = '#fff', golv = K.golv(280, 10, 290);
 const stor = (x, y, s, i, r = 0) => at(x, y, s, i.replace(/stroke-width="([\d.]+)"/g, (_, w) => `stroke-width="${+(w / s).toFixed(2)}"`), r);   // another size, the line as wide as everywhere else
@@ -49,8 +49,9 @@ const BILDER = {
   farglagga: (p) => rr(10, 14, 280, 262, 10, VIT) + fjarilen(VIT, F.rod) + st('M172 128 L206 86 M184 138 L230 88 M206 142 L238 110', F.sjo, 13) + sh('M154 132 C180 60 260 40 270 96 C276 136 230 156 158 156Z', 'none') + ror('M150 116 V228', F.brun, 9) + st('M146 106 Q136 70 118 60 M154 106 Q164 70 182 60', INK, 6) + narm(p, 'M262 330 L262 214') + vrid(-34, 212, 128, penna(F.sjo, 86, 13, F.sjo)) + pennhand(p, 256, 176, 1.2),
   arbetsbok: sh('M12 44 H288 V272 H12Z', F.orange) + sh('M24 32 H150 V256 H24Z M150 32 H276 V256 H150Z', VIT, 7) + [[1, 72], [2, 136], [3, 200]].map(([n, y]) => Array.from({ length: n }, (_, i) => apple(46 + i * 27, y, .56)).join('') + rr(116, y - 13, 24, 26, 4, n < 3 ? F.sol : VIT, 5)).join('')
     + sh('M168 92 L196 62 L224 92Z', F.rod, 6) + rr(174, 92, 44, 36, 2, F.gradde, 6) + ci(250, 66, 11, F.sol, 5) + st('M168 164 q12 -18 24 0 t24 0', INK, 7) + st('M218 166 q12 18 24 0 t22 0', F.gra, 5) + ci(184, 214, 17, F.sjo, 6) + `<rect x="212" y="198" width="32" height="32" rx="2" fill="none" stroke="${F.gra}" stroke-width="6"/>` + vrid(56, 206, 170, blyerts(84, 14)),
-  laxforhor: (p) => golv + K.pratbubbla(66, 12, 104, 66) + st('M84 34 q9 -13 18 0 t18 0 t18 0 t14 0 M84 58 q9 -13 18 0 t18 0', F.sjo, 7) + barn(p, 70, .84, (q) => ({ hs: tofs(p) ? .72 : .96, face: 'oppen', blick: 7, h: [q(112, 224), q(126, 196)] })) + vuxen(mamma, 226, .92, () => ({ face: 'glad', blick: -7, v: null, h: null }))
-    + sh('M168 164 Q194 154 220 168 Q246 154 272 164 V224 Q246 214 220 228 Q194 214 168 224Z', inte(p, F.rod, F.sjo)) + st('M220 168 V226', INK, 6) + rr(182, 178, 26, 18, 3, F.sol, 5) + armen(mamma, 226, .92, [198, 156], [168, 176], [170, 204]) + armen(mamma, 226, .92, [254, 156], [282, 178], [270, 204]),
+  // the grown-up holds the book and asks, the child answers right without seeing it
+  laxforhor: (p) => golv + K.pratbubbla(182, 8, 96, 62, 1) + st('M208 41 L224 55 L252 24', F.tall, 11) + K.pratbubbla(16, 8, 84, 62) + at(58, 43, .72, frag(0, 0)) + vuxen(mamma, 84, .8, () => ({ face: 'oppen', blick: 7, v: null, h: null }))
+    + barn(p, 226, .74, () => ({ hs: tofs(p) ? .72 : 1, face: 'glad', blick: -7 })) + at(104, 214, .8, K.bok(0, 0)) + ci(54, 222, 11, mamma.skin, 6) + ci(154, 222, 11, mamma.skin, 6),
   klassrad: (p) => { const [a, b] = andra(p, 2), bak = (k, x, d) => sh(`M${x - 44} 300 C${x - 44} 262 ${x - 24} 252 ${x} 252 C${x + 24} 252 ${x + 44} 262 ${x + 44} 300Z`, k.shirt) + ror(`M${x + d * 30} 274 L${x + d * 50} 238 L${x + d * 46} 196`, k.shirt, 15) + hand(k, x + d * 46, 194, .4, d * 4, -d) + nacke(x, 224, k, .6);
     return barn(p, 150, .86, (q) => ({ hals: q(150, 126), hoft: q(150, 180), huvud: q(150, 72), hs: tofs(p) ? .8 : .94, face: 'oppen', vb: null, hb: null, h: null, v: [q(100, 162), q(122, 172)] })) + ror('M74 190 V260 M226 190 V260', F.tra, 8) + rr(40, 172, 220, 24, 8, F.tra) + rr(186, 158, 48, 14, 5, F.brun, 7)
       + vrid(28, 216, 108, ror('M0 0 V46', F.ljus, 7) + rr(-30, -28, 60, 34, 8, F.brun)) + armen(p, 150, .86, [173, 138], [204, 166], [204, 136]) + bak(a, 66, -1) + bak(b, 234, 1); },
