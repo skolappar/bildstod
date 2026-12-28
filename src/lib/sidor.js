@@ -10,6 +10,7 @@ import { LICENS, SITE_NAMN } from './licens.js';
 const FASTA = {
   hem: ['Bildstöd gratis: skriv, få ett bildschema, skriv ut', 'Skriv på vanlig svenska vad som ska hända och få en remsa med bilder som barnet förstår. Gratis bildstöd för hem, förskola och skola, utan konto.'],
   remsa: ['Gör ett bildschema genom att skriva', 'Skriv vad som ska hända, så får du ett bildschema med en bild per steg. Byt bilder, skriv ut, visa på skärmen eller dela en länk. Gratis och utan konto.'],
+  prata: ['Pratkarta: barnet trycker på bilder, Kotten läser meningen', 'Gratis samtalskarta på svenska för barn som har svårt att prata. Tryck på jag, vill och juice, så hörs ”Jag vill ha juice”. Fungerar i mobil och surfplatta, utan konto.'],
   mallar: ['Färdiga bildscheman att skriva ut gratis', `${MALLAR.length} färdiga bildscheman och pektavlor: morgonrutin, kvällsrutin, toalett, handtvätt, skoldag, tandläkare, känslor. Skriv ut, ändra eller visa på skärmen.`],
   bibliotek: ['Bildbibliotek: fria bilder till bildstöd', 'Över tusen ritade bilder till bildstöd, alla med ordet uppläst på svenska. Sök, ladda ner och använd fritt i skola, hem och eget material (CC0).'],
   guide: ['Guide till bildstöd för lärare och föräldrar', 'Korta svar på vanliga frågor om bildstöd: hur många bilder ett schema ska ha, hur en först–sedan-tavla används och hur övergångar blir lättare.'],
@@ -22,7 +23,7 @@ const FASTA = {
   visa: ['Bildremsa', 'En bildremsa att visa på skärmen.'],
   saknas: ['Sidan finns inte', 'Den här sidan finns inte.'],
 };
-export const STIGAR = { remsa: 'remsa', mallar: 'bildschema', bibliotek: 'bibliotek', guide: 'guide', spel: 'spel', agenter: 'agenter', om: 'om', ark: 'ark', visa: 'visa', testa: 'testa', bedom: 'bedom' };
+export const STIGAR = { remsa: 'remsa', mallar: 'bildschema', bibliotek: 'bibliotek', guide: 'guide', spel: 'spel', agenter: 'agenter', om: 'om', ark: 'ark', visa: 'visa', prata: 'prata', testa: 'testa', bedom: 'bedom' };
 
 export function sidansNamn(v, katalog) {
   if (v.view === 'mall') { const m = mall(v.id); return [m.karta ? `${m.titel} Tavla med bilder att skriva ut` : `${m.titel} med bilder: gratis bildschema`, m.ingress]; }
@@ -122,7 +123,7 @@ export function sidinfo(v, { site, katalog, ljud = () => false, png = false }) {
 
 // Every address worth finding, in the order a person would look.
 export const allaVagar = (katalog) => [
-  { view: 'hem' }, { view: 'remsa' }, { view: 'mallar' }, ...MALLAR.map((m) => ({ view: 'mall', id: m.id })),
+  { view: 'hem' }, { view: 'remsa' }, { view: 'prata' }, { view: 'mallar' }, ...MALLAR.map((m) => ({ view: 'mall', id: m.id })),
   { view: 'guide' }, ...ARTIKLAR.map((a) => ({ view: 'artikel', id: a.id })),
   { view: 'bibliotek' }, ...KATEGORIER.map(([kategori]) => ({ view: 'bibliotek', kategori })),
   { view: 'spel' }, { view: 'testa' }, { view: 'om' }, { view: 'agenter' },

@@ -4,6 +4,7 @@ import RemsaView from './views/RemsaView.jsx';
 import MallarView from './views/MallarView.jsx';
 import MallView from './views/MallView.jsx';
 import VisaView from './views/VisaView.jsx';
+import PrataView from './views/PrataView.jsx';
 import SchemaView from './views/SchemaView.jsx';
 import BibliotekView from './views/BibliotekView.jsx';
 import SpelView from './views/SpelView.jsx';
@@ -24,6 +25,7 @@ import { vag } from './lib/vagar.js';
 const I = ({ d }) => <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>;
 const MENY = [
   ['remsa', 'Gör remsa', 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z', ['remsa', 'ark']],
+  ['prata', 'Prata', 'M4 5h16v11H11l-5 4v-4H4ZM8 9h8M8 12h5', ['prata']],
   ['bildschema', 'Färdiga', 'M4 5h4v5H4zM4 14h4v5H4zM12 7h8M12 16h8', ['mallar', 'mall']],
   ['bibliotek', 'Bilder', 'M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6M15 9h.01', ['bibliotek', 'bild']],
   ['spel', 'Spel', 'M4 4h7v7H4zM13 13h7v7h-7zM13 4h7v7h-7zM4 13h7v7H4z', ['spel']],
@@ -108,6 +110,7 @@ export default function App({ path }) {
       <main>
         {view === 'hem' && <HomeView onSkriv={(t) => { setStart(t); andra(null); ga('remsa'); }} onOppna={oppna} />}
         {view === 'remsa' && <RemsaView remsa={remsa} andra={andra} angra={angra} kanAngra={innan.length > 0} start={start} onStartad={() => setStart(null)} onVisa={visa} onArk={(s) => { setArk(s); ga('ark'); }} />}
+        {view === 'prata' && <PrataView />}
         {view === 'mallar' && <MallarView />}
         {view === 'mall' && <MallView key={route.id} id={route.id} onVisa={visa} onAndra={oppna} />}
         {view === 'ark' && <SchemaView incoming={ark} onConsumed={() => setArk(null)} />}
@@ -131,7 +134,7 @@ export default function App({ path }) {
 
       <footer className="sitefoot no-print">
         <nav aria-label="Fler sidor">
-          <a href={till('remsa')}>Gör en remsa</a><a href={till('bildschema')}>Färdiga bildscheman</a><a href={till('bibliotek')}>Bildbibliotek</a><a href={till('guide')}>Guide</a><a href={till('ark')}>A4-ark</a><a href={till('testa')}>Testa bilderna med ett barn</a><a href={till('agenter')}>För appar och agenter</a><a href={till('om')}>Om sajten</a>
+          <a href={till('remsa')}>Gör en remsa</a><a href={till('prata')}>Pratkarta</a><a href={till('bildschema')}>Färdiga bildscheman</a><a href={till('bibliotek')}>Bildbibliotek</a><a href={till('guide')}>Guide</a><a href={till('ark')}>A4-ark</a><a href={till('testa')}>Testa bilderna med ett barn</a><a href={till('agenter')}>För appar och agenter</a><a href={till('om')}>Om sajten</a>
         </nav>
         <p>Bilder: CC0, fria för allt. Ljud: fritt för icke-kommersiellt bruk (röst: OmniVoice, CC BY-NC).</p>
         <p>En systersajt till <a href="https://www.skolappar.org/">Skolappar</a>, gratis appar för skola och hem.</p>

@@ -63,6 +63,7 @@ export function llmsTxt(site, katalog) {
 ## Gör och använd
 
 - [Gör ett bildschema av en text](${site}/remsa)
+- [Pratkarta](${site}/prata): barnet trycker på bilder (jag, vill, juice) och hör meningen ”Jag vill ha juice”. 12 eller 24 rutor per sida, egna ord, går att skriva ut
 - [Färdiga bildscheman att skriva ut](${site}/bildschema): ${MALLAR.length} stycken
 - [Bildbibliotek](${site}/bibliotek): alla bilder, sökbara och per kategori. Varje bild har en egen sida, till exempel ${site}/bild/tandborste
 - [Spel med bilderna](${site}/spel)
