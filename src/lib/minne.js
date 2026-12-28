@@ -13,6 +13,11 @@ export function saveSchema(titel, data) {
 }
 export const deleteSaved = (id) => skriv(SPARADE, getSaved().filter((s) => s.id !== id));
 
+// Pratkartan: how many pictures a page shows, and the words the grown-up has added.
+const PRAT = 'bildstod:prat';
+export const lasPrat = () => { const p = las(PRAT, {}); return { liten: Boolean(p?.liten), egna: Array.isArray(p?.egna) ? p.egna.filter((e) => e?.b && e?.t).slice(0, 24) : [] }; };
+export const sparaPrat = (p) => skriv(PRAT, p);
+
 const VAL = 'bildstod:val';
 const nyckel = (text) => String(text || '').trim().toLowerCase();
 export function minnsVal(text, id) {

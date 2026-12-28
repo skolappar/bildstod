@@ -47,6 +47,17 @@ export default function HomeView({ onSkriv, onOppna }) {
         </div>
       </section>
 
+      <section className="section visa-prov">
+        <div>
+          <h2>Kottens pratkarta</h2>
+          <p>För barnet som har svårt att säga vad det vill. Barnet trycker på bilderna och Kotten läser hela meningen: ”Jag vill ha juice.”</p>
+          <p><a className="btn primary" href={till('prata')}>Öppna pratkartan</a></p>
+        </div>
+        <div className="nu-sedan" aria-hidden="true">
+          {[['jag', 'jag'], ['vill', 'vill'], ['juice', 'juice']].map(([id, t]) => <span key={id}>{t}<img src={symbolUrl(id)} alt="" width="104" height="104" loading="lazy" /></span>)}
+        </div>
+      </section>
+
       <section className="section">
         <h2>{katalog.length} fria bilder med uppläst ord</h2>
         <p>Alla är ritade i samma stil och fria att använda till vad du vill.</p>

@@ -4,6 +4,7 @@ import { useSyncExternalStore } from 'react';
 import { bildMed } from './katalog.js';
 import { frasNamn, harFras } from './fraser.js';
 import { symbolUrl } from './api.js';
+import { inspelad as pratFil } from './prat.js';
 
 export const ljudUrl = (id) => import.meta.env.BASE_URL + 'ljud/' + id + '.mp3';
 
@@ -18,12 +19,13 @@ export function say(id, { force = false } = {}) {
   if (id) spela(ljudUrl(id), force);
 }
 let tur = 0; // which press the sound belongs to: an answer that comes late is not played
-function spela(src, force) {
+function spela(src, force, klar) {
   tur += 1;
   if ((!on && !force) || typeof Audio === 'undefined') return;
   try {
     if (!audio) audio = new Audio();
     audio.pause();
+    audio.onended = audio.onerror = klar || null;
     audio.src = src;
     audio.currentTime = 0;
     const p = audio.play();
@@ -57,6 +59,28 @@ export async function sayPost(p, { force = false } = {}) {
   const min = (tur += 1);
   try { const src = await upplast(p.text); if (min === tur) spela(src, force); }
   catch { if (min === tur) say(p.id, { force }); }
+}
+// Pratkartan: one word, or the whole sentence. A sentence that is not recorded is read by Shipholm's
+// voice; without a network, or when the voice has been used enough for a day, the words are said one
+// after the other instead – the board is never silent.
+export const ordLjud = (w) => (samma(bildMed.get(w.b)?.namn, w.t) ? ljudUrl(w.b) : !w.eget && pratFil(w.t) ? import.meta.env.BASE_URL + 'ljud/prat/' + pratFil(w.t) + '.mp3' : null);
+export const meningLjud = (text) => (pratFil(text) ? import.meta.env.BASE_URL + 'ljud/prat/' + pratFil(text) + '.mp3' : null);
+export async function sayOrd(w) {
+  const fil = ordLjud(w);
+  if (fil) spela(fil, true); else await sayRad([w], w.t);
+}
+export async function sayRad(rad, text) {
+  if (!rad.length) return;
+  const fil = rad.length === 1 ? ordLjud(rad[0]) : meningLjud(text);
+  if (fil) { spela(fil, true); return; }
+  spela('', true); audio?.pause(); // the press belongs to this sentence: what was playing stops
+  const min = tur;
+  if (!lokalt() && navigator.onLine) {
+    try { const src = await upplast(text); if (min === tur) spela(src, true); return; } catch { if (min !== tur) return; }
+  }
+  const filer = rad.map((w) => ordLjud(w) || ljudUrl(w.b));
+  const nasta = () => { const f = filer.shift(); if (f) spela(f, true, nasta); };
+  nasta();
 }
 // The files a strip needs, so it can be shown without a network later.
 export const filerFor = (poster) => poster.flatMap((p) => [p.id && symbolUrl(p.id), inspelad(p) || (p.id && ljudUrl(p.id))]).filter(Boolean);
