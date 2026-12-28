@@ -41,6 +41,7 @@ Kottens bildstöd gör om det du säger eller skriver till en remsa med en bild 
 
 - **Gör en remsa** av vanlig svenska, byt bilder och ord, spara i webbläsaren.
 - **Färdiga bildscheman och tavlor** (`src/lib/mallar.js`), med egna sidor under `/bildschema/`.
+- **Prata med Kotten** (`/kotten`): barnet berättar högt, Kotten ställer en fråga i taget och en bild dyker upp för varje steg. Talet blir text hos Shipholm i Sverige och sparas inte. Berättar barnet att någon gör det illa svarar Kotten med fasta ord och Bris nummer.
 - **Barnets egen figur** (`/figur`): hud, hår, sjal, tröja, glasögon, hörapparat och rullstol, så att barnet självt är med på bilderna. Ritas och sparas i webbläsaren, skickas aldrig till servern.
 - **Visa för barnet** i helskärm: alla steg, nu och sedan, eller ett i taget, med timer och upplästa ord. Fungerar utan nät när sidan har öppnats en gång.
 - **Skriv ut** som ark, lodrät remsa, kort att klippa ut eller stora bilder.

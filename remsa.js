@@ -14,7 +14,8 @@ const STEG_PROMPT = `Du hjälper lärare och föräldrar att göra bildstöd: en
 Du får en text på vanlig svenska. Svara ENDAST med JSON:
 {"titel":"Till tandläkaren","dagar":[{"dag":"","steg":[{"text":"Åka buss","sok":["åka buss","buss"]}]}]}
 
-Så gör du stegen:
+`;
+const STEG_REGLER = `Så gör du stegen:
 - Ett steg är EN sak som händer eller ska göras, i rätt ordning. Inte en bild per ord.
 - Oftast 3 till 8 steg. En kort text får få steg.
 - En uppräkning (musik, engelska, lunch) blir ett steg per sak, med orden precis som de står: "Musik", "Engelska", "Lunch".
@@ -39,6 +40,7 @@ const VALJ_PROMPT = `Du väljer bilder till bildstöd för små barn. För varje
 Svara ENDAST med JSON: {"val":{"1":["id","id"],"2":[]}}
 - Skriv upp till 3 bild-id per steg, bäst först. Använd bara id ur stegets egen lista.
 - Första bilden ska visa det steget betyder, så att barnet förstår utan att läsa.
+- Läs hela remsan. Är barnet i en simhall betyder "Bada" en bassäng och inte ett badkar.
 - Passar ingen bild är listan tom. En bild som betyder något annat är sämre än ingen bild.`;
 
 function readJson(text) {
@@ -79,24 +81,31 @@ function readSteg(raw) {
   return { titel: clean(raw.titel, 60) || 'Bildremsa', dagar };
 }
 
-// ask(messages) -> text. nu: the strip on the screen ({ titel, dagar: [{ dag, poster }] }), when it is to be changed.
-export async function gorRemsa({ text, nu, manifest, ask }) {
-  const finns = nu?.dagar?.some((d) => d.poster?.length);
-  const nuKort = finns ? JSON.stringify({ titel: clean(nu.titel, 60), dagar: nu.dagar.slice(0, 7).map((d) => ({ dag: clean(d.dag, 20), steg: (d.poster || []).slice(0, 12).map((p) => ({ text: clean(p.text, 40) })) })) }) : '';
-  const fraga = [
-    { role: 'system', content: STEG_PROMPT + (finns ? ANDRA_PROMPT + nuKort : '') },
-    { role: 'user', content: text },
-  ];
-  let plan;
-  try { plan = readSteg(readJson(await ask(fraga))); }
+const harSteg = (nu) => Boolean(nu?.dagar?.some((d) => d.poster?.length));
+const kortRemsa = (nu) => JSON.stringify({ titel: clean(nu.titel, 60), dagar: nu.dagar.slice(0, 7).map((d) => ({ dag: clean(d.dag, 20), steg: (d.poster || []).slice(0, 12).map((p) => ({ text: clean(p.text, 40) })) })) });
+// An answer we could not read is asked for once more.
+async function fraga(ask, messages, las) {
+  try { return las(readJson(await ask(messages))); }
   catch (e) {
     if (e.status || e.name === 'TimeoutError') throw e;
-    plan = readSteg(readJson(await ask(fraga))); // an answer we could not read: ask once more
+    return las(readJson(await ask(messages)));
   }
+}
 
+// ask(messages) -> text. nu: the strip on the screen ({ titel, dagar: [{ dag, poster }] }), when it is to be changed.
+export async function gorRemsa({ text, nu, manifest, ask }) {
+  const plan = await fraga(ask, [
+    { role: 'system', content: STEG_PROMPT + STEG_REGLER + (harSteg(nu) ? ANDRA_PROMPT + kortRemsa(nu) : '') },
+    { role: 'user', content: text },
+  ], readSteg);
+  return medBilder({ plan, nu, manifest, ask });
+}
+
+// The steps get their pictures.
+async function medBilder({ plan, nu, manifest, ask }) {
   // A step that is already on the screen keeps the picture the person has (perhaps chosen by hand).
   const innan = new Map();
-  if (finns) for (const d of nu.dagar) for (const p of d.poster || []) innan.set(key(p.text), p);
+  if (harSteg(nu)) for (const d of nu.dagar) for (const p of d.poster || []) innan.set(key(p.text), p);
   const steg = plan.dagar.flatMap((d) => d.steg);
   const nya = steg.filter((s) => !innan.get(key(s.text))?.id);
   nya.forEach((s, i) => { s.nr = i + 1; s.kand = kandidater(manifest, s); });
@@ -106,7 +115,7 @@ export async function gorRemsa({ text, nu, manifest, ask }) {
   if (attValja.length) {
     try {
       const lista = attValja.map((s) => `${s.nr}. ${s.text}\n${s.kand.map(({ s: b }) => `   ${b.id} = ${b.namn}${b.sokord?.length ? ' (' + b.sokord.slice(0, 4).join(', ') + ')' : ''}`).join('\n')}`).join('\n');
-      val = readJson(await ask([{ role: 'system', content: VALJ_PROMPT }, { role: 'user', content: lista }])).val || {};
+      val = readJson(await ask([{ role: 'system', content: VALJ_PROMPT }, { role: 'user', content: `Hela remsan: ${plan.titel}: ${steg.map((s) => s.text).join(', ')}\n\n${lista}` }])).val || {};
     } catch (e) {
       if (e.status === 402) throw e;
       console.error('Picture choice without AI:', e.message);
@@ -143,4 +152,49 @@ export function ordmatchning(text, manifest) {
       poster: d.poster.map((p) => ({ ...p, alternativ: kandidater(manifest, { text: p.text, sok: [] }).map((k) => k.s.id).filter((id) => id !== p.id).slice(0, ALTERNATIV) })),
     })),
   };
+}
+
+// ---- Talking with Kotten: the same strip, made a little at a time while Kotten and the child talk.
+const KOTTEN_PROMPT = `Du är Kotten, en snäll och lugn liten kotte som hjälper ett barn att göra en remsa med bilder över vad som ska hända.
+Barnet är 3 till 9 år och pratar högt med dig. Ibland pratar en vuxen i stället. Texten du får kommer från taligenkänning och kan ha fel
+ord: gissa vad som menas ("sim hallen" är simhallen, "glas" efter badet är nog glass).
+Svara ENDAST med JSON:
+{"svar":"Vad kul, simhallen! Vad gör ni efter badet?","remsa":{"titel":"Till simhallen","dagar":[{"dag":"","steg":[{"text":"Åka buss","sok":["åka buss","buss"]}]}]},"oro":false}
+
+"svar" är det du säger högt:
+- En eller två korta meningar, högst 20 ord. Enkla ord, inga emojier, inga listor, inga citattecken.
+- Bekräfta kort det barnet sa. Ställ sedan högst EN fråga som för remsan vidare: vad som händer först, sedan eller sist.
+- Fråga bara om sådant som hör till remsan. Fråga ALDRIG efter namn, ålder, adress, skola eller andra personuppgifter.
+- Har remsan tre steg eller fler, eller säger barnet att det är klart, frågar du inte mer: säg att remsan är klar och att ni kan titta på den.
+- Lova inget och säg inget om remsan som inte stämmer. Du är en hjälpare i en app, inte en människa.
+- Pratar barnet om något annat svarar du vänligt med en mening och frågar vad som ska hända.
+
+"remsa" är HELA remsan som den ska se ut nu:
+- Steg som inte ska ändras skriver du med exakt samma "text" som i remsan nu. Lägg till nytt där det hör hemma i ordningen.
+- Säger barnet "nej", "ta bort" eller "i stället" ändrar du bara det.
+- Vill barnet göra en helt ny remsa börjar du om.
+- Sa barnet inget som ändrar remsan är "remsa" null. Lägg aldrig till steg som barnet inte har sagt.
+
+"oro" är true bara om det låter som att någon gör barnet illa, att barnet är i fara eller vill skada sig. Då är "remsa" null.
+En spruta, ett läkarbesök, att vara ledsen eller rädd för mörkret är inte "oro": prata lugnt om det och gör remsan.
+
+`;
+// The model decides, but these words are never left to it alone.
+const ORO = /(^|[^a-zåäö])((slå|slår|slog|slagit|sparkar|sparkade) (på )?mig|(gör|gjorde|göra) mig illa|vill (inte leva|dö)|skada mig själv|ta livet av|(rör|tar på) (min|mig på) (snopp|snippa)n?)(?![a-zåäö])/i;
+
+// historik: what was said before, [{ jag, kotten }], oldest first. The answer: { svar, oro, schema (null: as it was), saknas }.
+export async function prataMedKotten({ text, nu, historik = [], manifest, ask }) {
+  if (ORO.test(text)) return { svar: '', oro: true, schema: null, saknas: [] };
+  const sagt = historik.slice(-6).map((h) => `Barnet: ${clean(h?.jag, 300)}\nKotten: ${clean(h?.kotten, 220)}`).join('\n');
+  const ut = await fraga(ask, [
+    { role: 'system', content: KOTTEN_PROMPT + STEG_REGLER + `\n\nRemsan nu: ${harSteg(nu) ? kortRemsa(nu) : 'tom'}${sagt ? `\n\nSamtalet hittills:\n${sagt}` : ''}` },
+    { role: 'user', content: text },
+  ], (raw) => {
+    const svar = clean(raw.svar, 220);
+    if (raw.oro !== true && !svar) throw new Error('Kotten said nothing');
+    return { svar, oro: raw.oro === true, plan: raw.oro === true || !(raw.remsa?.dagar?.some?.((d) => d?.steg?.length) || raw.remsa?.steg?.length) ? null : readSteg(raw.remsa) };
+  });
+  if (!ut.plan) return { svar: ut.svar, oro: ut.oro, schema: null, saknas: [] };
+  const { saknas, ...schema } = await medBilder({ plan: ut.plan, nu, manifest, ask });
+  return { svar: ut.svar, oro: false, schema, saknas };
 }

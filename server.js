@@ -8,7 +8,7 @@ import { extname, join, resolve, sep } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { gissningar } from './gissningar.js';
 import { barntest, lasBedomare } from './barntest.js';
-import { gorRemsa, ordmatchning } from './remsa.js';
+import { gorRemsa, ordmatchning, prataMedKotten } from './remsa.js';
 import { handleMcp, handbookFromDb } from './mcp.js';
 import { sokBilder } from './src/lib/sok.js';
 import { kategoriNamn } from './src/lib/kategorier.js';
@@ -122,7 +122,7 @@ function searchSymbols(q) {
 }
 
 // Every question uses the owner's AI, so one visitor and one day have a limit. Kept in memory only.
-const PER_HOUR = 40, PER_DAY = 2000;
+const PER_HOUR = 60, PER_DAY = 2000;
 let asked = { day: '', total: 0, hour: 0, who: new Map() };
 function allowed(req) {
   const day = new Date().toISOString().slice(0, 10), hour = Math.floor(Date.now() / 3_600_000);
@@ -184,6 +184,28 @@ route('POST', '/api/chat', ({ body, req }) => {
   const text = String(body.meddelande || '').trim().slice(0, 2000);
   if (!text) throw fail(400, 'Skriv vad som ska hända.');
   return chat(text, body.nu && typeof body.nu === 'object' && Array.isArray(body.nu.dagar) ? body.nu : null, req);
+});
+// Kotten talks with the child and makes the strip a little at a time. The answer is what Kotten says (svar, or rad:
+// one of the recorded lines in src/lib/kotten.js) and the strip, or null when it stays as it was. Nothing said is kept.
+route('POST', '/api/kotten', async ({ body, req }) => {
+  const text = String(body.text || '').trim().slice(0, 1000);
+  if (!text) throw fail(400, 'Säg vad som ska hända.');
+  const nu = body.nu && typeof body.nu === 'object' && Array.isArray(body.nu.dagar) ? body.nu : null;
+  const historik = (Array.isArray(body.historik) ? body.historik : []).filter((h) => h && typeof h === 'object');
+  if (AI_ON && allowed(req)) {
+    try {
+      const { svar, oro, schema, saknas } = await prataMedKotten({ text, nu, historik, manifest, ask: askAI });
+      if (oro) return { rad: 'oro', schema: null };
+      for (const ord of saknas) if (/^[a-zåäöé -]{2,40}$/.test(ord)) missed.run(ord);
+      return { svar, schema };
+    } catch (e) {
+      console.error('Kotten without AI:', e.message);
+      if (e.status !== 402) return { rad: 'fel', schema: null };
+    }
+  }
+  if (nu?.dagar?.some((d) => d.poster?.length)) return { rad: 'trott', schema: null };
+  const { titel, dagar } = ordmatchning(text, manifest);
+  return dagar.length ? { rad: 'klar', schema: { titel, dagar } } : { rad: 'trott', schema: null };
 });
 // Words people needed and we had no picture for – what to draw next. Only words asked for several times.
 route('GET', '/api/saknade', () => db.prepare('select ord, antal from saknade where antal >= 3 order by antal desc, ord limit 200').all());
