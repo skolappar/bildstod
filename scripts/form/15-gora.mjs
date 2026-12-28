@@ -76,7 +76,7 @@ export const B = {
   kanna_tyg: (p) => { const b = [], n = 11; for (let i = 0; i < n; i++) b.push([32 + i * 23.6, 206], [32 + i * 23.6, 274]); b.push([30, 228], [28, 252], [270, 228], [272, 252]);
     const ludd = (g, c) => b.map(([x, y]) => ci(x, y, 14 + g, c, 0)).join('') + rr(30, 202, 240, 76, 8, c, 0); // a blanket, thick and fluffy
     return at(tofs(p) ? 36 : 30, 0, tofs(p) ? .76 : .8, nar(p, 'ingen', blund(0) + kinder() + le())) + ludd(7, INK) + ludd(0, F.rosa) + st([[42, 220], [76, 214], [58, 246], [92, 240], [84, 266], [124, 268], [190, 270], [232, 266], [250, 240]].map(([x, y]) => `M${x} ${y} q8 9 16 0`).join(' '), F.ros, 6)
-      + arm(p, [212, 198], [268, 196], [252, 230], { handen: false }) + palm(p, 250, 232, .86, -88, -1); },
+      + arm(p, [212, 198], [262, 204], [226, 226], { handen: false }) + palm(p, 214, 230, .66, -88, -1); },
   leta_sak: (p) => golv(278, 10, 290) + fatolj(236, 278) + skon(236, 110, .5) + at(-4, 73, .74, at(0, 0, 1, ror([[96, 200], [122, 250], [76, 250]], p.pants, 19) + at(76, 250, 1, sh('M-12 12 V-4 Q-12 -10 -4 -10 Q22 -10 24 12Z', F.rod, 7), 82))
     + figur(p, { hals: [160, 190], hoft: [94, 196], huvud: [194, 160], lut: 14, hs: .84, blick: 9, face: 'ingen', vb: null, hb: null, v: [[204, 224], [214, 260]], h: null, bakom: 'v', framfor: at(194, 160, .84, ogon(9, 7) + oro(5) + kinder(4) + st('M-4 34 H20', INK, 6.5), 14) })
     + arm(p, [152, 208], [146, 234], [156, 260]) + strumpfot(p, [90, 206], [84, 252], [32, 250], 82)),
