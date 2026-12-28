@@ -406,5 +406,46 @@
  "var_ar": {
   "for": "var",
   "say": "Var."
+ },
+ "keps": {
+  "for": "keps",
+  "say": "Keps."
+ },
+ "morgonrock": {
+  "for": "morgonrock",
+  "say": "morgonrock."
+ },
+ "baddrakt": {
+  "for": "baddräkt",
+  "say": "Baddräkt."
+ },
+ "undulat": {
+  "for": "undulat",
+  "say": "undulat!"
+ },
+ "senap": {
+  "for": "senap",
+  "say": "senap."
+ },
+ "spjalsang": {
+  "for": "spjälsäng",
+  "say": "spjälsäng!"
+ },
+ "istapp": {
+  "for": "istapp",
+  "say": "Istapp."
+ },
+ "skalbagge": {
+  "for": "skalbagge",
+  "say": "Skalbagge."
+ },
+ "kalsonger": {
+  "for": "kalsonger",
+  "say": "kalsonger.",
+  "speed": 0.85
+ },
+ "kladnypa": {
+  "for": "klädnypa",
+  "say": "klädnypa."
  }
 }

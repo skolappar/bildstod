@@ -1,5 +1,6 @@
 // Morning and evening, the bathroom, clothes. Drawn with the kit only.
 import * as K from './kit.mjs';
+import { B as SKOR } from './47-baby.mjs';
 const { F, INK, BARN, VUXEN, st, sh, fl, el, ci, rr, ror, at, figur, nara, huvud, arm } = K;
 
 // ---- helpers for this part
@@ -91,8 +92,7 @@ export const B = {
     + ror([[30, -20], [36, 40], [84, 114]], p.shirt, 26) + ci(86, 118, 20, p.skin) + ror([[270, -20], [270, 40], [236, 114]], p.shirt, 26) + ci(234, 120, 20, p.skin),
   hanga_upp_jackan: (p) => at(102, 68, .68, jackan(F.rod, '#8c2f2a')) + rr(126, 14, 160, 22, 10, F.tra) + ror('M188 28 V60 Q188 78 204 78 Q220 78 220 58', F.stal, 6) + ror('M192 98 L200 66 Q204 58 208 66 L216 98', F.rod, 4)
     + figur(p, { x: 88, huvud: [88, 112], hs: .82, blick: 7, h: [[140, 166], [170, 112]] }),
-  ta_av_skorna: (p) => K.golv() + K.stol(92, 210) + figur(p, { hals: [98, 150], hoft: [92, 202], huvud: [100, 88], hs: .88, blick: 8, sko: F.sol, vb: [[140, 212], [146, 262]], hb: [[146, 178], [186, 176]], tar: [1, 1], v: null, h: null })
-    + at(232, 168, 1.3, liten(0, 0), -14) + arm(p, [104, 168], [150, 206], [210, 200]) + arm(p, [118, 160], [168, 134], [208, 148]) + at(238, 257, 1.1, liten(0, 0)) + K.fart('M270 130 L282 120 M278 148 L290 144'),
+  ta_av_skorna: (p) => SKOR.ta_av_skorna(p),
   satta_plaster: (p) => ror('M-20 112 H122 Q180 112 180 170 V240', p.skin, 62) + ror('M-20 112 H40', p.pants, 76) + sko(198, 240, .8, F.sjo) + at(162, 122, 1, rr(-60, -21, 120, 42, 21, F.ros) + rr(-20, -21, 40, 42, 4, VIT, 6) + prickar([[-40, -6], [-40, 7], [40, -6], [40, 7]], INK, 3), 45)
     + ror([[66, -20], [70, 24], [112, 70]], p.shirt, 26) + ci(114, 74, 20, p.skin) + ror([[316, 60], [286, 110], [218, 166]], p.shirt, 26) + ci(212, 170, 20, p.skin),
   spola_toaletten: (p) => at(-46, 70, .75, toa(st('M112 182 Q118 172 150 171 Q186 172 184 182 Q178 191 150 190 Q132 189 134 183 Q140 179 156 181', VIT, 6))) + figur(p, { x: 204, huvud: [204, 108], hs: .82, blick: -7, v: [[146, 176], [92, 80]] }) + K.droppe(32, 172) + K.droppe(66, 156, 1.1) + K.droppe(100, 172),

@@ -5,7 +5,7 @@ export const KATEGORIER = [
   ['manniskor', 'Människor'], ['kroppen', 'Kroppen'], ['platser', 'Platser'], ['trafik', 'Trafik & resor'],
   ['mat', 'Mat & dryck'], ['foremal', 'Föremål'], ['teknik', 'Teknik'], ['fritid', 'Fritid & lek'],
   ['djur', 'Djur'], ['natur', 'Natur'], ['vader', 'Väder'], ['tid', 'Tid'], ['hogtider', 'Högtider'],
-  ['farg', 'Färger'], ['former', 'Former'],
+  ['begrepp', 'Motsatser, lägen & antal'], ['farg', 'Färger'], ['former', 'Former'],
 ];
 export const kategoriNamn = (id) => KATEGORIER.find(([k]) => k === id)?.[1] || id;
 
@@ -31,6 +31,7 @@ export const KATEGORI_TEXT = {
   vader: 'Bilder av väder och det man har på sig: sol, regn, snö, paraply och solglasögon.',
   tid: 'Bilder för tid: först och sedan, i dag, i morgon, morgon, natt, årstider och månader.',
   hogtider: 'Bilder av högtider och fest: födelsedag, jul, påsk, midsommar och lucia.',
+  begrepp: 'Bilder för hur något är, var det är och hur många: stor och liten, tung och lätt, på och under, ett till tio. Motsatserna visas bredvid varandra.',
   farg: 'Bilder av färgerna, en färg per bild.',
   former: 'Bilder av former: cirkel, kvadrat, triangel och andra.',
 };
