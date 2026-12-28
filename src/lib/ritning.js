@@ -62,16 +62,38 @@ import { B as b57 } from '../../scripts/form/57-lek.mjs';
 import { B as b58 } from '../../scripts/form/58-saga.mjs';
 import { B as b59 } from '../../scripts/form/59-resa.mjs';
 import { B as b60 } from '../../scripts/form/60-folk.mjs';
+import { B as b61 } from '../../scripts/form/61-fraser.mjs';
+import { B as b62 } from '../../scripts/form/62-stod.mjs';
+import { B as b63 } from '../../scripts/form/63-hygien.mjs';
+import { B as b64 } from '../../scripts/form/64-skada.mjs';
+import { B as b65 } from '../../scripts/form/65-verb3.mjs';
+import { B as b66 } from '../../scripts/form/66-verb4.mjs';
+import { B as b67 } from '../../scripts/form/67-skola3.mjs';
+import { B as b68 } from '../../scripts/form/68-former2.mjs';
+import { B as b69 } from '../../scripts/form/69-koksredskap.mjs';
+import { B as b70 } from '../../scripts/form/70-mat4.mjs';
+import { B as b72 } from '../../scripts/form/72-djur5.mjs';
+import { B as b74 } from '../../scripts/form/74-natur3.mjs';
+import { B as b75 } from '../../scripts/form/75-platser2.mjs';
+import { B as b77 } from '../../scripts/form/77-trafik2.mjs';
+import { B as b79 } from '../../scripts/form/79-familj2.mjs';
+import { B as b80 } from '../../scripts/form/80-kanslor3.mjs';
+import { B as b81 } from '../../scripts/form/81-sport2.mjs';
+import { B as b82 } from '../../scripts/form/82-lek2.mjs';
+import { B as b84 } from '../../scripts/form/84-klader3.mjs';
+import { B as b85 } from '../../scripts/form/85-hem5.mjs';
+import { B as b87 } from '../../scripts/form/87-vuxenliv.mjs';
+import { B as b88 } from '../../scripts/form/88-klockan.mjs';
 
-const B = Object.assign({}, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10, b11, b12, b13, b14, b15, b16, b17, b18, b19, b20, b21, b22, b23, b24, b25, b26, b27, b28, b29, b30, b31, b32, b33, b34, b35, b36, b37, b38, b39, b40, b41, b42, b43, b44, b45, b46, b47, b48, b49, b50, b51, b52, b53, b54, b55, b56, b57, b58, b59, b60);
+const B = Object.assign({}, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10, b11, b12, b13, b14, b15, b16, b17, b18, b19, b20, b21, b22, b23, b24, b25, b26, b27, b28, b29, b30, b31, b32, b33, b34, b35, b36, b37, b38, b39, b40, b41, b42, b43, b44, b45, b46, b47, b48, b49, b50, b51, b52, b53, b54, b55, b56, b57, b58, b59, b60, b61, b62, b63, b64, b65, b66, b67, b68, b69, b70, b72, b74, b75, b77, b79, b80, b81, b82, b84, b85, b87, b88);
 const ORD = (s) => new Set(s.split(' '));
 // In water, asleep or with goggles on: no glasses and no hearing aid.
-const UTAN = ORD('dusch bada schampo simning simhall simlarare dykning sova natt midnatt tvatta_ansiktet skyddsglasogon sova_over narkos koja badmossa tvatta_haret snorkla vattenrutschkana magnetrontgen operation tyngdtacke dromma');
+const UTAN = ORD('dusch bada schampo simning simhall simlarare dykning sova natt midnatt tvatta_ansiktet skyddsglasogon sova_over narkos koja badmossa tvatta_haret snorkla vattenrutschkana magnetrontgen operation tyngdtacke dromma tvattlapp somna sovmorgon vacka bubbelbad avslappnad kontaktlinser solbrand svimma armpuffar');
 // In another seat, on skis, or about standing or the body itself: no wheelchair.
-const UTAN_STOL = ORD('gunga sta_upp sta_rak lasa paus sitta_bredvid kurator hem fars_dag bilbalte matt_mage kliar fiska skatepark skidbacke lucia ta_pa_pyjamas huvud hud kryckor vinna rulltrappa cykla bilbarnstol sitta_still ligga_pa_sjukhus torka_sig vilse rakna_till_tio peppad tung hal_golv upp ner aka ramla snubbla dromma gosa smyga balansera aka_rutschkana ga_lugnt sta_still byta_plats springa_ivag ova lara_sig boja_sig sta_pa_ett_ben ta_pa_skorna ta_pa_strumpor ta_av_strumpor mata_langd magnetrontgen operation sjukgymnast psykolog underskoterska rumpa tar ont_i_benet ont_i_foten lugna_rummet tyngdtacke vara_ensam energi_slut andas_lugnt hopplos saknar sitta_i_ring sandlada studsmatta klatterstallning gungbrada bollhav vattenrutschkana snorkla brottning tyngdlyftning ansiktsmalning kalas mala_agg konfirmation fettisdagen pass sakerhetskontroll aka_buss aka_tag aka_bil aka_flygplan djupt_vatten prinsessa');
+const UTAN_STOL = ORD('gunga sta_upp sta_rak lasa paus sitta_bredvid kurator hem fars_dag bilbalte matt_mage kliar fiska skatepark skidbacke lucia ta_pa_pyjamas huvud hud kryckor vinna rulltrappa cykla bilbarnstol sitta_still ligga_pa_sjukhus torka_sig vilse rakna_till_tio peppad tung hal_golv upp ner aka ramla snubbla dromma gosa smyga balansera aka_rutschkana ga_lugnt sta_still byta_plats springa_ivag ova lara_sig boja_sig sta_pa_ett_ben ta_pa_skorna ta_pa_strumpor ta_av_strumpor mata_langd magnetrontgen operation sjukgymnast psykolog underskoterska rumpa tar ont_i_benet ont_i_foten lugna_rummet tyngdtacke vara_ensam energi_slut andas_lugnt hopplos saknar sitta_i_ring sandlada studsmatta klatterstallning gungbrada bollhav vattenrutschkana snorkla brottning tyngdlyftning ansiktsmalning kalas mala_agg konfirmation fettisdagen pass sakerhetskontroll aka_buss aka_tag aka_bil aka_flygplan djupt_vatten prinsessa inte_springa en_i_taget torka_rumpan bubbelbad tvatta_fotterna svimma stukad_fot magsjuk diarre stampa marschera skynda_sig jaga kullerbytta sta_pa_hander hjula hoppa_pa_ett_ben hoppa_jamfota krypa_under hoppa_over hanga vacka somna radda ridskola cykelvag barnsate_pa_cykel kliva_pa kliva_av rullstolsramp barnbarn alva sjojungfru envis lat rasande utmattad hemlangtan avslappnad ishockey curling vindsurfa agility rugby baseboll amerikansk_fotboll padel bandy parkour cheerleading breakdance armpuffar knaskydd hejarklack uppvarmning hoppborg berg_och_dalbana kull hoppa_hage picknick lagereld solbada sovmorgon spannande');
 // The picture is about hair, or shows the head from the side or without a headscarf: the bank's own child stays.
-const OM_HAR = ORD('kamma_har borsta_haret torka_haret har frisor panna ogonbryn ora nasa haka nacke rygg svalja vissla lukta_blomma kla_av kla_pa balett horapparat titta_i_orat harspanne harsnodd tvatta_haret nasspray loss');
-const UTAN_SJAL = ORD('dusch bada schampo');
+const OM_HAR = ORD('kamma_har borsta_haret torka_haret har frisor panna ogonbryn ora nasa haka nacke rygg svalja vissla lukta_blomma kla_av kla_pa balett horapparat titta_i_orat harspanne harsnodd tvatta_haret nasspray loss flata_haret tofs klippa_haret balsam luktar_illa luktar_gott prins');
+const UTAN_SJAL = ORD('dusch bada schampo bubbelbad');
 const BEBIS = ORD('bebis byta_bloja');
 
 // p: the child (skin, hair, har, shirt, pants, glasogon, horapparat, rullstol). null: the picture has no child, or stays as it is.
