@@ -12,7 +12,7 @@ const svg = (id) => readFileSync(`public/bilder/${id}.svg`, 'utf8');
 // Looking up the machine's fonts is most of the time, so only for the pictures with writing in them.
 const png = (s, bredd) => new Resvg(s, { fitTo: { mode: 'width', value: bredd }, background: '#ffffff', font: { loadSystemFonts: s.includes('<text') } }).render().asPng();
 
-// The drawn surfaces lie outside JavaScript's own memory, so nothing tells it to clean up: all 1,170 were kept
+// The drawn surfaces lie outside JavaScript's own memory, so nothing tells it to clean up: all 1,170 (then) were kept
 // until the end (2 GB), more than the build has. Cleaning after every twentieth keeps it low.
 setFlagsFromString('--expose-gc');
 const stada = runInNewContext('gc');

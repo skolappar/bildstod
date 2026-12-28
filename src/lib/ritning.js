@@ -38,15 +38,18 @@ import { B as b33 } from '../../scripts/form/33-platser2.mjs';
 import { B as b34 } from '../../scripts/form/34-trafik.mjs';
 import { B as b35 } from '../../scripts/form/35-idrott.mjs';
 import { B as b36 } from '../../scripts/form/36-fritid.mjs';
+import { B as b37 } from '../../scripts/form/37-varden.mjs';
+import { B as b38 } from '../../scripts/form/38-hemma3.mjs';
+import { B as b39 } from '../../scripts/form/39-samspel.mjs';
 
-const B = Object.assign({}, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10, b11, b12, b13, b14, b15, b16, b17, b18, b19, b20, b21, b22, b23, b24, b25, b26, b27, b28, b29, b30, b31, b32, b33, b34, b35, b36);
+const B = Object.assign({}, b1, b2, b3, b4, b5, b6, b7, b8, b9, b10, b11, b12, b13, b14, b15, b16, b17, b18, b19, b20, b21, b22, b23, b24, b25, b26, b27, b28, b29, b30, b31, b32, b33, b34, b35, b36, b37, b38, b39);
 const ORD = (s) => new Set(s.split(' '));
 // In water, asleep or with goggles on: no glasses and no hearing aid.
-const UTAN = ORD('dusch bada schampo simning simhall simlarare dykning sova natt midnatt tvatta_ansiktet skyddsglasogon');
+const UTAN = ORD('dusch bada schampo simning simhall simlarare dykning sova natt midnatt tvatta_ansiktet skyddsglasogon sova_over narkos koja');
 // In another seat, on skis, or about standing or the body itself: no wheelchair.
-const UTAN_STOL = ORD('gunga sta_upp sta_rak lasa paus sitta_bredvid kurator hem fars_dag bilbalte matt_mage kliar fiska skatepark skidbacke lucia ta_pa_pyjamas huvud hud');
+const UTAN_STOL = ORD('gunga sta_upp sta_rak lasa paus sitta_bredvid kurator hem fars_dag bilbalte matt_mage kliar fiska skatepark skidbacke lucia ta_pa_pyjamas huvud hud kryckor vinna rulltrappa cykla bilbarnstol sitta_still ligga_pa_sjukhus torka_sig vilse rakna_till_tio peppad');
 // The picture is about hair, or shows the head from the side or without a headscarf: the bank's own child stays.
-const OM_HAR = ORD('kamma_har borsta_haret torka_haret har frisor panna ogonbryn ora nasa haka nacke rygg svalja vissla lukta_blomma kla_av balett');
+const OM_HAR = ORD('kamma_har borsta_haret torka_haret har frisor panna ogonbryn ora nasa haka nacke rygg svalja vissla lukta_blomma kla_av kla_pa balett horapparat titta_i_orat');
 const UTAN_SJAL = ORD('dusch bada schampo');
 const BEBIS = ORD('bebis byta_bloja');
 
