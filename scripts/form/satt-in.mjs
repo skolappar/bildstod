@@ -5,8 +5,8 @@ import { BARN, svg } from './kit.mjs';
 const delning = JSON.parse(readFileSync(new URL('./delning.json', import.meta.url)));
 const LIKA = JSON.parse(readFileSync(new URL('./lika.json', import.meta.url)));             // words that share a picture: id -> the id it is drawn as
 const barn = Object.values(BARN);
-// Coordinates with one decimal are plenty on a surface of 300.
-const kort = (s) => s.replace(/-?\d+\.\d{2,}/g, (n) => String(+(+n).toFixed(1)));
+// Coordinates with one decimal are plenty on a surface of 300; a scale needs three (0.96 must not become 1).
+const kort = (s) => s.replace(/scale\([^)]*\)|-?\d*\.\d{2,}/g, (n) => (n[0] === 's' ? n.replace(/-?\d*\.\d{4,}/g, (m) => String(+(+m).toFixed(3))) : String(+(+n).toFixed(1))));
 export async function alla() {
   const ut = {}; let nr = 0;
   for (const [del, rad] of Object.entries(delning)) {
