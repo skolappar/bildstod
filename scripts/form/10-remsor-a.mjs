@@ -35,16 +35,20 @@ const borsta = (p) => { const c = inte(p, F.lila, F.tall), q = { ...p, har: 'lug
     + ror('M252 206 V278', c, 16) + rr(232, 86, 40, 132, 20, c) + ci(256, 246, 17, p.skin); };
 borsta.p = BARN.nils;
 
+// Taking off and putting on: the same place twice, top to bottom – dressed beside an empty basket, and in vest and shorts with the clothes in it.
+const kladbyte = (p, pa) => {
+    const c = p.shirt, m = inte(p, F.rod, F.sjo), s = .49, rad = (y, x, i) => at(x - 150 * s, y - 272 * s, s, i);
+    const korg = (y, i) => at(222, y, 1, i + sh('M-46 -46 H46 L38 2 H-38Z', F.tra, 7) + st('M-42 -24 H42', INK, 5) + st('M-15 -42 V-2 M15 -42 V-2', INK, 4));
+    const ute = figur(p, { face: 'glad', pa: st('M150 176 V232', INK, 7) }) + ror('M122 170 Q150 188 178 170', m, 15) + ror('M168 176 V212', m, 14);
+    const inne = figur({ ...p, shirt: VIT, pants: p.skin }, { face: 'skrattar', bar: true, kort: true, h: [[204, 196], [214, 160]], pa: rr(116, 214, 68, 32, 8, inte({ shirt: p.skin }, F.sjo, F.lila), 9) + st('M150 232 V246', INK, 7) });
+    const klader = sh('M-38 -44 C-46 -74 -20 -84 0 -78 C26 -86 46 -68 38 -44Z', c, 7) + st('M-8 -76 Q0 -62 14 -76', INK, 5) + ror('M30 -56 L52 -44 L54 -20', c, 13) + ror('M-30 -52 L-40 -46 L-40 -14', m, 11);
+    const kladd = (y) => rad(y, 92, ute) + korg(y - 4, ''), avkladd = (y) => rad(y, 92, inne) + korg(y - 4, klader);
+    return rr(8, 6, 284, 140, 16, pa ? VIT : F.is) + (pa ? avkladd : kladd)(138) + rr(8, 154, 284, 140, 16, pa ? F.is : VIT) + (pa ? kladd : avkladd)(286);
+};
+
 export const B = {
-  kla_pa: (p) => { const c = p.pants, q = { ...p, pants: p.skin }, t = (x, y, d = 1) => at(x, y, 1, sh(`M${-12 * d} 12 V-4 Q${-12 * d} -10 ${-4 * d} -10 Q${22 * d} -10 ${24 * d} 12Z`, p.skin, 7)); // stands on one bare leg, the other one is on its way down into the trousers
-    return K.golv(278, 30, 270) + t(212, 264) + ror('M108 204 L104 254', p.skin, 21) + t(104, 264, -1) + el(178, 216, 46, 13, INK) + ror('M140 200 L186 226', p.skin, 23) + figur(q, { hals: [124, 146], hoft: [124, 190], huvud: [124, 86], hs: .92, blick: 6, vb: null, hb: null, v: null, h: null, face: 'glad', pa: sh('M82 186 Q124 198 166 186 L166 216 Q146 212 138 226 H108 Q100 212 82 216Z', VIT, 7) })
-      + sh('M132 216 Q178 238 224 216 L238 256 Q218 266 196 260 L184 240 L176 270 Q152 276 130 268Z', c) + st('M133 230 Q178 252 226 230', INK, 5)
-      + arm(p, [97, 160], [92, 210], [134, 218]) + arm(p, [151, 160], [210, 176], [224, 214]); },
-  kla_av: (p) => { const q = { ...p, shirt: VIT }, T = p.har === 'tofsar', X = 104, s = .74, c = p.shirt, f = (x, y) => [+((x - X) / s + 150).toFixed(1), +((y - 276) / s + 274).toFixed(1)]; // the sweater is off the head, upside down and inside out, only the sleeves are left on the wrists; the hair flies; what was worn goes in the laundry basket
-    return K.golv(280, 10, 290) + at(X - 150 * s, 276 - 274 * s, s, at(150, T ? 112 : 110, T ? .84 : .94, sh('M-50 -30 L-58 -72 L-32 -62 L-26 -86 L0 -72 L22 -88 L30 -64 L58 -74 L50 -30Z', p.hair)) + figur(q, { hals: [150, 168], hoft: [150, 222], huvud: [150, T ? 112 : 110], hs: T ? .84 : .94, face: 'skrattar', sko: p.skin, kort: true, v: null, h: null })
-        + [-1, 1].map((d) => arm(q, [150 + d * 27, 182], f(X + d * 76, 152), f(X + d * 74, 40), { kort: true })).join(''))
-      + [-1, 1].map((d) => ror([[X + d * 22, 76], [X + d * 52, 74], [X + d * 72, 58]], c, 18) + st(`M${X + d * 60} 52 L${X + d * 78} 70`, INK, 5)).join('') + sh(`M${X - 42} 14 Q${X} 22 ${X + 42} 14 L${X + 41} 76 Q${X} 86 ${X - 41} 76Z`, c) + el(X, 79, 20, 7, c) + el(X, 80, 12, 2, INK, 4) + st(`M${X - 42} 28 Q${X} 36 ${X + 42} 28`, INK, 5) + st(`M${X - 27} 50 L${X - 30} 74 M${X + 27} 50 L${X + 30} 74`, INK, 4.5) + rr(X - 7, 52, 14, 16, 2, VIT, 4.5)
-      + at(242, 278, .33, at(-150, -282, 1, B.tvattkorg.replace(/stroke-width="([\d.]+)"/g, (_, w) => `stroke-width="${+(w * 1.9).toFixed(1)}"`))) + at(174, 264, .85, sh('M-22 -26 H0 Q4 -10 20 -8 Q32 2 24 13 H-10 Q-24 10 -22 -26Z', VIT, 7) + st('M-20 -15 H-1', F.sol, 7)); },
+  kla_pa: (p) => kladbyte(p, true),
+  kla_av: (p) => kladbyte(p, false),
   borsta_haret: borsta,
   kran: rr(258, 66, 28, 112, 10, F.stal) + ror('M262 122 H156 Q98 122 98 178', F.stal, 46) + ror('M182 92 V62', F.stal, 14) + rr(124, 26, 116, 36, 18, F.rod) + rr(62, 172, 72, 26, 8, F.stal) + st('M150 112 H226', VIT, 8)
     + sh('M98 214 C90 234 74 244 74 262 C74 276 84 284 98 284 C112 284 122 276 122 262 C122 244 106 234 98 214Z', F.sjo) + st('M88 262 Q88 270 95 272', VIT, 6),
