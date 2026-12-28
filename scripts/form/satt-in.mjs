@@ -3,6 +3,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { BARN, svg } from './kit.mjs';
 const delning = JSON.parse(readFileSync(new URL('./delning.json', import.meta.url)));
+const LIKA = JSON.parse(readFileSync(new URL('./lika.json', import.meta.url)));             // words that share a picture: id -> the id it is drawn as
 const barn = Object.values(BARN);
 // Coordinates with one decimal are plenty on a surface of 300.
 const kort = (s) => s.replace(/-?\d+\.\d{2,}/g, (n) => String(+(+n).toFixed(1)));
@@ -15,6 +16,7 @@ export async function alla() {
       ut[id] = kort(svg(typeof b === 'function' ? b(b.p || barn[nr++ % barn.length]) : b));
     }
   }
+  for (const [id, av] of Object.entries(LIKA)) ut[id] = ut[av];
   return ut;
 }
 if (import.meta.url === `file://${process.argv[1]}`) {
