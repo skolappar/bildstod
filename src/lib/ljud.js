@@ -83,7 +83,6 @@ export async function sayRad(rad, text) {
   nasta();
 }
 // Kotten talks: a recorded line (src/lib/kotten.js) or a sentence of its own. Done when it has been said, or could not be.
-// forbered: fetch the voice first, so the text on the screen and the sound come together.
 const kottFil = (id) => import.meta.env.BASE_URL + 'ljud/kotten/' + id + '.mp3';
 export const forbered = (text) => (!on || lokalt() || !navigator.onLine ? Promise.resolve(null) : upplast(text, 9000).catch(() => null));
 export const sagRad = (id) => sagFil(kottFil(id));

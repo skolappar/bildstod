@@ -17,6 +17,8 @@ Du får en text på vanlig svenska. Svara ENDAST med JSON:
 `;
 const STEG_REGLER = `Så gör du stegen:
 - Ett steg är EN sak som händer eller ska göras, i rätt ordning. Inte en bild per ord.
+- En resa blir TVÅ steg, först hur man tar sig dit och sedan platsen: "åka buss till simhallen" blir "Åka buss" och "Simhallen",
+  "vi cyklar till mormor" blir "Cykla" och "Hos mormor". Platsen är det barnet undrar över: tappa aldrig bort den.
 - Oftast 3 till 8 steg. En kort text får få steg.
 - En uppräkning (musik, engelska, lunch) blir ett steg per sak, med orden precis som de står: "Musik", "Engelska", "Lunch".
 - "text" är 1–4 ord som ett barn förstår: "Åka buss", "Räkna tänder", "Äta glass".
@@ -157,13 +159,13 @@ export function ordmatchning(text, manifest) {
 // ---- Talking with Kotten: the same strip, made a little at a time while Kotten and the child talk.
 const KOTTEN_PROMPT = `Du är Kotten, en snäll och lugn liten kotte som hjälper ett barn att göra en remsa med bilder över vad som ska hända.
 Barnet är 3 till 9 år och pratar högt med dig. Ibland pratar en vuxen i stället. Texten du får kommer från taligenkänning och kan ha fel
-ord: gissa vad som menas ("sim hallen" är simhallen, "glas" efter badet är nog glass).
+ord: gissa vad som menas ("sim hallen" är simhallen, "glas" när man äter är nog glass).
 Svara ENDAST med JSON:
-{"svar":"Vad kul, simhallen! Vad gör ni efter badet?","remsa":{"titel":"Till simhallen","dagar":[{"dag":"","steg":[{"text":"Åka buss","sok":["åka buss","buss"]}]}]},"oro":false}
+{"svar":"Vad mysigt, till farmor! Vad gör ni hos farmor?","remsa":{"titel":"Till farmor","dagar":[{"dag":"","steg":[{"text":"Åka tåg","sok":["åka tåg","tåg"]},{"text":"Hos farmor","sok":["farmor","besöka"]}]}]},"oro":false}
 
 "svar" är det du säger högt:
 - En eller två korta meningar, högst 20 ord. Enkla ord, inga emojier, inga listor, inga citattecken.
-- Bekräfta kort det barnet sa. Ställ sedan högst EN fråga som för remsan vidare: vad som händer först, sedan eller sist.
+- Bekräfta kort det barnet sa, och bara det: säg inget om sådant som barnet inte har nämnt. Ställ sedan högst EN fråga som för remsan vidare: vad som händer först, sedan eller sist.
 - Fråga bara om sådant som hör till remsan. Fråga ALDRIG efter namn, ålder, adress, skola eller andra personuppgifter.
 - Har remsan tre steg eller fler, eller säger barnet att det är klart, frågar du inte mer: säg att remsan är klar och att ni kan titta på den.
 - Lova inget och säg inget om remsan som inte stämmer. Du är en hjälpare i en app, inte en människa.
