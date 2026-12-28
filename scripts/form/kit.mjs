@@ -18,6 +18,8 @@ export const rr = (x, y, w, h, r, f, s = W) => `<rect x="${x}" y="${y}" width="$
 export const ror = (d, c, w = 14) => st(d, INK, w + 13) + st(d, c, w);                                                                                               // a tube: a coloured line with an outline
 export const at = (x, y, s, i, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${i}</g>`;                                                     // move, turn, scale (keep s between .7 and 1.4, or the line gets another width)
 export const spegla = (i, x = 150) => `<g transform="translate(${2 * x} 0) scale(-1 1)">${i}</g>`;
+// Coordinates with one decimal are plenty on a surface of 300; a scale needs three (0.96 must not become 1).
+export const kort = (s) => s.replace(/scale\([^)]*\)|-?\d*\.\d{2,}/g, (n) => (n[0] === 's' ? n.replace(/-?\d*\.\d{4,}/g, (m) => String(+(+m).toFixed(3))) : String(+(+n).toFixed(1))));
 export const svg = (i) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">${i}</svg>`;
 
 // ---- people
@@ -68,17 +70,19 @@ const HAR = {
   tofsar: ['M-60 -8 C-97 -26 -105 26 -82 48 C-72 40 -66 20 -58 10Z M60 -8 C97 -26 105 26 82 48 C72 40 66 20 58 10Z', 'M-65 4 C-72 -40 -34 -58 6 -84 C18 -64 72 -46 65 4 C54 -6 40 -14 4 -34 C-24 -12 -50 -6 -65 4Z'],
   knut: ['', 'M-65 4 C-72 -40 -40 -54 -20 -62 C-34 -92 40 -96 22 -62 C44 -54 72 -40 65 4 C54 -6 40 -14 4 -34 C-24 -12 -50 -6 -65 4Z'],
   krull: ['', 'M-64 6 C-80 0 -80 -18 -68 -24 C-76 -42 -58 -56 -44 -52 C-42 -68 -18 -74 -8 -66 C0 -84 6 -88 10 -84 C14 -76 14 -72 18 -66 C34 -72 46 -62 46 -52 C62 -54 76 -40 68 -24 C80 -18 80 0 64 6 C56 -2 50 -14 44 -26 C16 -16 -18 -16 -44 -26 C-50 -14 -56 -2 -64 6Z'],
+  sjal: ['', 'M-74 10 C-82 -48 -40 -80 0 -80 C40 -80 82 -48 74 10 C76 42 68 62 50 76 Q0 90 -50 76 C-68 62 -76 42 -74 10Z M-56 8 C-56 34 -34 50 0 50 C34 50 56 34 56 8 C56 -22 38 -42 0 -42 C-38 -42 -56 -22 -56 8Z'],
   inget: ['', ''],
 };
+const HORAPPARAT = sh('M58 -8 C66 -18 82 -12 80 6 Q79 20 68 24 Q74 6 58 -8Z', F.sjo, 5) + st('M68 22 Q62 26 58 16', INK, 5);
 // A head on its own, centred on the face. lut = degrees, blick = where the eyes look, s = scale.
 export const huvud = (x, y, p, f = 'glad', { lut = 0, blick = 0, s = 1 } = {}) => {
   if (p.kotte) return at(x, y, s, sh('M0 -128 C34 -106 80 -56 80 -4 C80 45 42 72 0 72 C-42 72 -80 45 -80 -4 C-80 -56 -34 -106 0 -128Z', F.bark)
     + st('M-31 -92 Q-16 -74 0 -92 Q16 -74 31 -92 M-56 -62 Q-38 -42 -19 -62 Q0 -42 19 -62 Q38 -42 56 -62', '#6b3f1c', 6) + fl('M0 -48 C44 -48 62 -20 62 8 C62 42 34 58 0 58 C-34 58 -62 42 -62 8 C-62 -20 -44 -48 0 -48Z', F.ljus) + min(f, true, blick), lut);
   const [bak, fram] = HAR[p.har || 'lugg'];
-  return at(x, y, s, (bak && sh(bak, p.hair)) + ci(-65, 10, 10, p.skin) + ci(65, 10, 10, p.skin) + sh('M0 -56 C44 -56 64 -26 64 4 C64 38 38 56 0 56 C-38 56 -64 38 -64 4 C-64 -26 -44 -56 0 -56Z', p.skin)
+  return at(x, y, s, (bak && sh(bak, p.hair)) + (p.har === 'sjal' ? '' : ci(-65, 10, 10, p.skin) + ci(65, 10, 10, p.skin)) + sh('M0 -56 C44 -56 64 -26 64 4 C64 38 38 56 0 56 C-38 56 -64 38 -64 4 C-64 -26 -44 -56 0 -56Z', p.skin)
     + (p.skagg ? sh('M-63 10 C-62 40 -38 57 0 57 C38 57 62 40 63 10 C52 22 36 18 26 17 Q0 10 -26 17 C-36 18 -52 22 -63 10Z', p.hair, 6) : '') + (fram && sh(fram, p.hair))
     + (p.skagg ? fl('M-20 24 Q0 20 20 24 Q18 44 0 44 Q-18 44 -20 24Z', p.skin) : '') + (p.skagg ? min(f, false, blick).replace(kinder, '') : min(f, false, blick)) // a blush on top of a beard looks like a mask
-    + (p.glasogon ? ci(-25, 4, 19, 'none', 5.5) + ci(25, 4, 19, 'none', 5.5) + st('M-6 2 Q0 -3 6 2', INK, 5.5) : '') + (p.horapparat ? sh('M58 -4 q14 -4 14 12 q0 12 -10 12', F.sjo, 5) : ''), lut);
+    + (p.glasogon ? ci(-25, 4, 19, 'none', 5.5) + ci(25, 4, 19, 'none', 5.5) + st('M-6 2 Q0 -3 6 2', INK, 5.5) : '') + (p.horapparat && p.har !== 'sjal' ? HORAPPARAT : ''), lut);
 };
 const mitt = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 // An arm from shoulder over elbow to hand: sleeve to the wrist, a round hand. kort: a short sleeve.
@@ -87,6 +91,9 @@ export const arm = (p, axel, armbage, hand, { kort = false, handen = true } = {}
   const h = handen ? ci(hand[0], hand[1], 12, p.skin, 7) : '';
   return kort && !p.kotte ? ror([axel, armbage, hand], p.skin, w - 2) + ror([axel, mitt(axel, armbage, .8)], p.shirt, w + 2) + h : ror([axel, armbage, hand], p.shirt, w) + h;
 };
+// A wheelchair from the front, under a figure with its hips at x,y: [behind the body, in front of the legs]. Feet and floor as when standing.
+export const rullstol = (x, y) => [st(`M${x - 40} ${y - 46} H${x - 54} M${x + 40} ${y - 46} H${x + 54}`, INK, 14) + rr(x - 48, y - 52, 96, 76, 12, F.natt)
+  + [-1, 1].map((d) => el(x + d * 61, 230, 12, 44, INK, 0) + el(x + d * 61, 230, 5, 34, F.stal, 0)).join('') + rr(x - 54, y + 8, 108, 15, 7, F.natt), rr(x - 36, 268, 72, 10, 5, F.stal, 5)];
 export const ben = (p, hoft, kna, fot, tar = 1, { sko = F.rav, bar = false } = {}) => ror([hoft, kna, fot], bar ? p.skin : p.pants, p.kotte ? 10 : 19)
   + at(fot[0], fot[1], 1, sh(`M${-12 * tar} 12 V-4 Q${-12 * tar} -10 ${-4 * tar} -10 Q${22 * tar} -10 ${24 * tar} 12Z`, p.kotte ? p.skin : bar ? p.skin : sko, 7));
 // The whole figure. Everything is in picture coordinates; leave out what should be as when standing.
@@ -94,6 +101,8 @@ export const ben = (p, hoft, kna, fot, tar = 1, { sko = F.rav, bar = false } = {
 // v = the arm on the left of the picture, h = on the right. Arms are in front of the body unless named in bakom ('vh' = both).
 // A standing child: feet at y 272, face at y 104, mouth at y 134 (Kotten: face 150, mouth 180; an adult: face 78, mouth 100).
 export const mun = (p) => (p.kotte ? 180 : p.vuxen ? 100 : 134);
+// Does this body stand or walk? Then a wheelchair fits under it.
+export const star = (hals, hoft, vf, hf) => hoft[1] > 196 && hoft[1] < 240 && Math.abs(hoft[0] - hals[0]) < 26 && hoft[1] - hals[1] > 34 && [vf, hf].every((f) => f[1] > 244 && f[1] < 284 && Math.abs(f[0] - hoft[0]) < 84);
 export function figur(p, o = {}) {
   const x = o.x ?? 150, vux = p.vuxen, hals = o.hals || [x, vux ? 132 : 168], hoft = o.hoft || [x, vux ? 206 : 222], hu = o.huvud || [hals[0], hals[1] - (vux ? 54 : p.kotte ? 18 : 64)];
   const br = vux ? 40 : 36, ut = [hoft[0] - hals[0], hoft[1] - hals[1]], L = Math.hypot(...ut) || 1, n = [-ut[1] / L, ut[0] / L]; // n points to the left of the body
@@ -103,11 +112,15 @@ export function figur(p, o = {}) {
   const va = o.v === null ? '' : a('v', av, -1), ha = o.h === null ? '' : a('h', ah, 1), bak = o.bakom ?? (p.kotte ? 'vh' : '');
   const t = o.tar || [-1, 1], hv = pu(hoft, 16, -2), hh = pu(hoft, -16, -2), fy = 262, bo = { sko: o.sko, bar: o.bar };
   const vb = o.vb || [[hv[0] - 1, (hv[1] + fy) / 2], [hv[0] - 2, fy]], hb = o.hb || [[hh[0] + 1, (hh[1] + fy) / 2], [hh[0] + 2, fy]];
-  const benen = (o.vb === null ? '' : ben(p, hv, vb[0], vb[1], t[0], bo)) + (o.hb === null ? '' : ben(p, hh, hb[0], hb[1], t[1], bo));
+
+  // In a wheelchair where one would stand, walk or run; in bed, in the bath, on a chair or in the air without it.
+  const rull = p.rullstol && !vux && o.vb !== null && o.hb !== null && star(hals, hoft, vb[1], hb[1]);
+  const [stolB, stolF] = rull ? rullstol(hoft[0], hoft[1]) : ['', ''], sitt = (h, d) => ben(p, h, [h[0] + d * 2, 240], [h[0] + d, 256], d, bo);
   const c = [pu(hals, 17, -10), pu(hals, br, 6), pu(hoft, br + 5, -14), pu(hoft, br + 3, 10), pu(hoft, 0, 20), pu(hoft, -(br + 3), 10), pu(hoft, -(br + 5), -14), pu(hals, -br, 6), pu(hals, -17, -10)].map((q) => q.join(' '));
   const bal = p.kotte ? '' : o.klanning ? sh(`M${c[0]} Q${c[1]} ${c[2]} L${pu(hoft, br + 22, 34).join(' ')} Q${pu(hoft, 0, 48).join(' ')} ${pu(hoft, -(br + 22), 34).join(' ')} L${c[6]} Q${c[7]} ${c[8]}Z`, p.shirt) : sh(`M${c[0]} C${c[1]} ${c[2]} ${c[3]} Q${c[4]} ${c[5]} C${c[6]} ${c[7]} ${c[8]}Z`, p.shirt);
   const hd = huvud(hu[0], hu[1], p, o.face || 'glad', { lut: o.lut || 0, blick: o.blick || 0, s: (o.hs || 1) * (vux ? .84 : 1) });
-  const inre = (bak.includes('v') ? va : '') + (bak.includes('h') ? ha : '') + (o.bakhuvud ? hd : '') + benen + bal + (o.pa || '') + (o.bakhuvud ? '' : hd) + (o.framfor || '') + (bak.includes('v') ? '' : va) + (bak.includes('h') ? '' : ha);
+  const benen = rull ? stolB + sitt(hv, -1) + sitt(hh, 1) + stolF : (o.vb === null ? '' : ben(p, hv, vb[0], vb[1], t[0], bo)) + (o.hb === null ? '' : ben(p, hh, hb[0], hb[1], t[1], bo));
+  const inre = (bak.includes('v') ? va : '') + (bak.includes('h') ? ha : '') + (o.bakhuvud ? hd : '') + benen + bal + (rull ? el(hv[0] - 2, hv[1] + 10, 19, 14, p.pants, 7) + el(hh[0] + 2, hh[1] + 10, 19, 14, p.pants, 7) : '') + (o.pa || '') + (o.bakhuvud ? '' : hd) + (o.framfor || '') + (bak.includes('v') ? '' : va) + (bak.includes('h') ? '' : ha);
   return o.s ? at(150 * (1 - o.s) + (o.dx || 0), 272 * (1 - o.s) + (o.dy || 0), o.s, inre) : inre;
 }
 // Sara's bunches (har 'tofsar') are wide: a standing Sara needs x between 114 and 186, or hs .85.

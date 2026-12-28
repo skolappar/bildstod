@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Utskrift from './Utskrift.jsx';
 import { packa } from '../lib/dela.js';
 import { till } from '../lib/api.js';
+import { kodIBruk } from '../lib/figur.js';
 
 // What to do with a strip, the same everywhere: show it, print it, share it.
 export default function Knappar({ schema, onVisa, children }) {
@@ -9,12 +10,12 @@ export default function Knappar({ schema, onVisa, children }) {
   const [svar, setSvar] = useState('');
 
   async function dela() {
-    const url = window.location.origin + till('visa') + '#r=' + packa(schema);
+    const url = window.location.origin + till('visa') + '#r=' + packa(schema) + (kodIBruk() ? '&f=' + kodIBruk() : '');
     // A phone has its own way to share; on a computer the link is copied.
     if (navigator.share && window.matchMedia('(pointer: coarse)').matches) {
       try { await navigator.share({ title: schema.titel, url }); return; } catch (e) { if (e.name === 'AbortError') return; }
     }
-    try { await navigator.clipboard.writeText(url); setSvar('Länken är kopierad. Den som öppnar den ser remsan.'); }
+    try { await navigator.clipboard.writeText(url); setSvar(`Länken är kopierad. Den som öppnar den ser remsan${kodIBruk() ? ' med er figur' : ''}.`); }
     catch { window.prompt('Kopiera länken:', url); }
   }
 

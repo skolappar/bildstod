@@ -1,5 +1,6 @@
 // Part 2: at home – the chores, the clothes for the cold, the bathroom and the rooms.
 import * as K from './kit.mjs';
+import { nacke } from './delar.mjs';
 const { F, INK, sh, fl, el, ci, rr, ror, st, at } = K;
 
 // A figure of size s with its middle at cx; every point (hands, feet, neck …) is given in picture coordinates.
@@ -34,12 +35,6 @@ const sittkatt = (x, y) => at(x, y, 1, ror('M34 -14 Q58 -20 46 -58', F.rav, 9)  
 const sock = (c) => sh('M-28 -92 H28 V10 Q30 24 52 34 Q76 46 64 72 Q56 88 30 82 Q-28 68 -28 20Z', c) + fl('M-24 -44 H24 V-26 H-24Z M-24 -8 H24 V10 H-24Z', '#fff') + sh('M-32 -98 H32 V-68 H-32Z', '#fff');
 const stovel = sh('M-34 -112 H34 V28 Q36 38 58 44 Q84 52 84 88 H-34Z', F.sol) + rr(-42, 84, 134, 24, 10, F.rod) + st('M-32 -84 H32', INK, 7) + st('M-12 -58 V20', '#fff', 8);
 const vante = sh('M-36 58 V-10 C-40 -76 48 -76 46 -10 C46 -2 46 2 46 6 C60 -14 88 -2 76 22 C66 42 46 40 40 58Z', F.rod) + st('M-32 2 L-16 -14 L0 2 L16 -14 L32 2', '#fff', 8) + rr(-46, 54, 96, 32, 12, F.gradde) + st('M-20 64 V76 M2 64 V76 M24 64 V76', INK, 5);
-// the back of a head, as in 5-skola-platser
-const nacke = (x, y, p, s = 1) => at(x, y, s, (p.har === 'tofsar' ? sh('M-60 -8 C-104 -26 -112 26 -86 48 C-74 40 -66 20 -58 10Z M60 -8 C104 -26 112 26 86 48 C74 40 66 20 58 10Z', p.hair) : '')
-  + ci(-64, 10, 10, p.skin) + ci(64, 10, 10, p.skin) + (p.har === 'page' ? '' : sh('M0 -56 C44 -56 64 -26 64 4 C64 38 38 58 0 58 C-38 58 -64 38 -64 4 C-64 -26 -44 -56 0 -56Z', p.skin))
-  + sh(p.har === 'krull' ? 'M-60 22 C-80 16 -84 -2 -72 -10 C-82 -30 -64 -48 -48 -48 C-44 -66 -20 -74 -8 -66 C0 -84 6 -88 10 -84 C14 -76 14 -72 18 -66 C34 -72 48 -62 50 -48 C66 -46 80 -28 72 -10 C84 -2 80 16 60 22 C54 38 40 32 34 34 C22 44 12 34 0 38 C-12 34 -22 44 -34 34 C-40 32 -54 38 -60 22Z'
-    : p.har === 'page' ? 'M-62 56 C-78 30 -74 -20 -50 -44 C-36 -60 -14 -66 4 -84 C20 -64 40 -58 52 -44 C76 -20 78 30 62 56 Q0 66 -62 56Z' : 'M-63 12 C-72 -40 -34 -58 6 -84 C18 -64 72 -46 63 12 C58 24 50 30 40 36 L26 28 L14 40 L0 30 L-14 40 L-26 28 L-40 36 C-50 30 -58 24 -63 12Z', p.hair));
-
 export const B = {
   laga_mat: (p) => K.golv(276, 14, 286) + rr(172, 192, 112, 84, 10, F.stal) + rr(190, 224, 76, 36, 8, F.natt, 7) + ci(196, 209, 5, INK, 0) + ci(228, 209, 5, INK, 0) + ci(260, 209, 5, INK, 0)
     + ror('M178 160 H278', F.gra, 6) + sh('M186 142 H270 V176 Q270 190 256 190 H200 Q186 190 186 176Z', F.rod) + el(228, 142, 42, 13, F.sol) + ror('M174 78 L222 142', F.tra, 8) + anga(242, 116) + anga(266, 108)

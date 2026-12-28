@@ -15,7 +15,8 @@ const fig = (p, s, o) => {
     return ror([h, k, f], p.pants, 19) + at(f[0], f[1], 1, sh(`M${-12 * t} 12 V-4 Q${-12 * t} -10 ${-4 * t} -10 Q${22 * t} -10 ${24 * t} 12Z`, sko, 7), b[2] || 0); };
   const par = (a) => a && a.map(q), bol = [nv(hals, hoft, 17, -10), nv(hals, hoft, 36, 6), nv(hoft, hals, -41, 14), nv(hoft, hals, -39, -10), nv(hoft, hals, 0, -20), nv(hoft, hals, 39, -10), nv(hoft, hals, 41, 14), nv(hals, hoft, -36, 6), nv(hals, hoft, -17, -10)].map((c) => c.map((v) => v.toFixed(1)).join(' '));
   const mage = o.vast ? sh(`M${bol[0]} C${bol[1]} ${bol[2]} ${bol[3]} Q${bol[4]} ${bol[5]} C${bol[6]} ${bol[7]} ${bol[8]}Z`, o.vast) + st([nv(hals, hoft, 0, 4), nv(hoft, hals, 0, -14)], INK, 5) + st([nv(hals, hoft, 20, 34), nv(hals, hoft, -20, 34)], INK, 6) : '';
-  return at(150 * (1 - s), 150 * (1 - s), s, (o.bak || '') + lem(o.vb, 1, t[0]) + lem(o.hb, -1, t[1]) + figur(p, { hs, hals, hoft, huvud: hu, face: o.inre ? 'ingen' : o.face || 'glad', blick: o.blick, lut: o.lut, vb: null, hb: null, v: par(o.v) || null, h: par(o.h) || null, bakom: o.bakom, pa: mage,
+  const rull = p.rullstol && o.vb && o.hb && K.star(hals, hoft, q(o.vb[1]), q(o.hb[1]));
+  return at(150 * (1 - s), 150 * (1 - s), s, (o.bak || '') + (rull ? '' : lem(o.vb, 1, t[0]) + lem(o.hb, -1, t[1])) + figur(p, { hs, hals, hoft, huvud: hu, face: o.inre ? 'ingen' : o.face || 'glad', blick: o.blick, lut: o.lut, vb: rull ? undefined : null, hb: rull ? undefined : null, v: par(o.v) || null, h: par(o.h) || null, bakom: o.bakom, pa: mage,
     framfor: o.inre || o.hatt ? at(hu[0], hu[1], hs, (o.inre || '') + (o.hatt || ''), o.lut || 0) : '' }));
 };
 const armar = (p, s, o, d, ...pt) => { const q = ([x, y]) => [(x - 150) / s + 150, (y - 150) / s + 150]; return at(150 * (1 - s), 150 * (1 - s), s, arm(p, q(ax(o, s, d)), ...pt.map(q))); };   // an arm on top of the thing

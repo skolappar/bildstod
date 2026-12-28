@@ -30,7 +30,10 @@ export const barn = (p, cx, s, g = () => ({})) => {
   return at(cx - 150 * s, 272 * (1 - s), s, figur(p, o));
 };
 export const armen = (p, cx, s, ...pt) => { const o = Array.isArray(pt.at(-1)) ? {} : pt.pop(); return at(cx - 150 * s, 272 * (1 - s), s, arm(p, ...pt.map(([x, y]) => [(x - cx) / s + 150, (y - 272) / s + 272]), o)); }; // an arm on top, in picture coordinates
-export const van = (p) => (p.skin === BARN.omar.skin ? BARN.alva : p.skin === BARN.alva.skin && p.hair === BARN.alva.hair ? BARN.omar : p.hair === BARN.mei.hair || p.har === 'tofsar' ? BARN.nils : BARN.mei); // a friend who looks different
+const VANNER = [BARN.omar, BARN.alva, BARN.mei, BARN.nils], femman = Object.values(BARN);
+export const van = (p) => (!femman.some((b) => b.skin === p.skin && b.hair === p.hair && b.har === p.har) // a child somebody made themselves (src/lib/figur.js): the friend least like it
+  ? VANNER.map((b) => [b, (b.shirt !== p.shirt) * 4 + (b.skin !== p.skin) * 2 + (b.har !== p.har) * 2 + (b.hair !== p.hair)]).sort((a, b) => b[1] - a[1])[0][0]
+  : p.skin === BARN.omar.skin ? BARN.alva : p.skin === BARN.alva.skin && p.hair === BARN.alva.hair ? BARN.omar : p.hair === BARN.mei.hair || p.har === 'tofsar' ? BARN.nils : BARN.mei); // a friend who looks different
 export const tofs = (p) => p.har === 'tofsar';
 export const liten = (p, x, y, o = {}) => at(x, y, 1, figur(p, { x: 0, hals: [0, 58], huvud: [0, 0], hoft: [0, 96], hb: [[40, 112], [2, 120]], vb: [[-40, 112], [-2, 120]], tar: [-1, 1], v: [[-34, 94], [-24, 106]], h: [[34, 94], [24, 106]], ...o })); // cross-legged
 export const inom = (i, s = .96, y = 150) => at(150 * (1 - s), y * (1 - s), s, i);
@@ -69,8 +72,9 @@ export const pek = (p, x, y, v, l = 38) => vrid(v, x, y, ror(`M6 -5 H${l}`, p.sk
 // A head from behind.
 export const nacke = (x, y, p, s = 1) => at(x, y, s, (tofs(p) ? sh('M-60 -8 C-104 -26 -112 26 -86 48 C-74 40 -66 20 -58 10Z M60 -8 C104 -26 112 26 86 48 C74 40 66 20 58 10Z', p.hair) : '') // a head from behind
   + ci(-64, 10, 10, p.skin) + ci(64, 10, 10, p.skin) + (p.har === 'page' ? '' : sh('M0 -56 C44 -56 64 -26 64 4 C64 38 38 58 0 58 C-38 58 -64 38 -64 4 C-64 -26 -44 -56 0 -56Z', p.skin))
-  + sh(p.har === 'krull' ? 'M-60 22 C-80 16 -84 -2 -72 -10 C-82 -30 -64 -48 -48 -48 C-44 -66 -20 -74 -8 -66 C0 -84 6 -88 10 -84 C14 -76 14 -72 18 -66 C34 -72 48 -62 50 -48 C66 -46 80 -28 72 -10 C84 -2 80 16 60 22 C54 38 40 32 34 34 C22 44 12 34 0 38 C-12 34 -22 44 -34 34 C-40 32 -54 38 -60 22Z'
-    : p.har === 'page' ? 'M-62 56 C-78 30 -74 -20 -50 -44 C-36 -60 -14 -66 4 -84 C20 -64 40 -58 52 -44 C76 -20 78 30 62 56 Q0 66 -62 56Z' : 'M-63 12 C-72 -40 -34 -58 6 -84 C18 -64 72 -46 63 12 C58 24 50 30 40 36 L26 28 L14 40 L0 30 L-14 40 L-26 28 L-40 36 C-50 30 -58 24 -63 12Z', p.hair));
+  + (p.har === 'sjal' ? sh('M0 -74 C48 -74 76 -40 76 2 C76 36 66 58 50 70 Q0 82 -50 70 C-66 58 -76 36 -76 2 C-76 -40 -48 -74 0 -74Z', p.hair) + st('M-14 -48 Q6 -30 26 -44 M-30 52 Q0 62 30 52', INK, 5)
+    : p.har === 'inget' ? st('M-12 -34 Q0 -40 12 -34', INK, 5) : sh(p.har === 'krull' ? 'M-60 22 C-80 16 -84 -2 -72 -10 C-82 -30 -64 -48 -48 -48 C-44 -66 -20 -74 -8 -66 C0 -84 6 -88 10 -84 C14 -76 14 -72 18 -66 C34 -72 48 -62 50 -48 C66 -46 80 -28 72 -10 C84 -2 80 16 60 22 C54 38 40 32 34 34 C22 44 12 34 0 38 C-12 34 -22 44 -34 34 C-40 32 -54 38 -60 22Z'
+    : p.har === 'page' ? 'M-62 56 C-78 30 -74 -20 -50 -44 C-36 -60 -14 -66 4 -84 C20 -64 40 -58 52 -44 C76 -20 78 30 62 56 Q0 66 -62 56Z' : 'M-63 12 C-72 -40 -34 -58 6 -84 C18 -64 72 -46 63 12 C58 24 50 30 40 36 L26 28 L14 40 L0 30 L-14 40 L-26 28 L-40 36 C-50 30 -58 24 -63 12Z', p.hair)));
 
 // The body: the part in full colour, the same drawing around it pale. blek washes a drawing out: every colour first towards its own grey, then towards white.
 export const blekt = (hex) => { const h = hex.length === 4 ? '#' + [...hex.slice(1)].map((c) => c + c).join('') : hex, c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), g = c[0] * .3 + c[1] * .59 + c[2] * .11;

@@ -5,6 +5,7 @@ import MallarView from './views/MallarView.jsx';
 import MallView from './views/MallView.jsx';
 import VisaView from './views/VisaView.jsx';
 import PrataView from './views/PrataView.jsx';
+import FigurView from './views/FigurView.jsx';
 import SchemaView from './views/SchemaView.jsx';
 import BibliotekView from './views/BibliotekView.jsx';
 import SpelView from './views/SpelView.jsx';
@@ -16,6 +17,7 @@ import AgentView from './views/AgentView.jsx';
 import BildView from './views/BildView.jsx';
 import { till } from './lib/api.js';
 import { koden, packa, packaUpp } from './lib/dela.js';
+import { figurKod, lana, useFigur } from './lib/figur.js';
 import { bildMed, finns } from './lib/katalog.js';
 import { setLjud, useLjud } from './lib/ljud.js';
 import { SITE_URL } from './lib/licens.js';
@@ -45,6 +47,7 @@ export default function App({ path }) {
   const [start, setStart] = useState(null); // written on the start page, to be made on /remsa
   const [ark, setArk] = useState(null);
   const ljud = useLjud();
+  useFigur(); // the pictures are drawn anew when the figure changes
   const view = route.view;
 
   // Typing in a card is not a step of its own to undo.
@@ -60,6 +63,8 @@ export default function App({ path }) {
     window.addEventListener('hashchange', back);
     return () => { window.removeEventListener('popstate', back); window.removeEventListener('hashchange', back); };
   }, []);
+  // A shared strip shows the child it was made for.
+  useEffect(() => { if (route.view === 'visa' && route.kod && !window.history.state?.inne) lana(figurKod(window.location.hash)); }, [route]);
   useEffect(() => { document.title = sidinfo(route, { site: SITE_URL, katalog: bildMed }).titel; }, [route.view, route.id, route.kategori]);
 
   const ga = useCallback((mal) => {
@@ -111,6 +116,7 @@ export default function App({ path }) {
         {view === 'hem' && <HomeView onSkriv={(t) => { setStart(t); andra(null); ga('remsa'); }} onOppna={oppna} />}
         {view === 'remsa' && <RemsaView remsa={remsa} andra={andra} angra={angra} kanAngra={innan.length > 0} start={start} onStartad={() => setStart(null)} onVisa={visa} onArk={(s) => { setArk(s); ga('ark'); }} />}
         {view === 'prata' && <PrataView />}
+        {view === 'figur' && <FigurView />}
         {view === 'mallar' && <MallarView />}
         {view === 'mall' && <MallView key={route.id} id={route.id} onVisa={visa} onAndra={oppna} />}
         {view === 'ark' && <SchemaView incoming={ark} onConsumed={() => setArk(null)} />}
@@ -134,7 +140,7 @@ export default function App({ path }) {
 
       <footer className="sitefoot no-print">
         <nav aria-label="Fler sidor">
-          <a href={till('remsa')}>Gör en remsa</a><a href={till('prata')}>Pratkarta</a><a href={till('bildschema')}>Färdiga bildscheman</a><a href={till('bibliotek')}>Bildbibliotek</a><a href={till('guide')}>Guide</a><a href={till('ark')}>A4-ark</a><a href={till('testa')}>Testa bilderna med ett barn</a><a href={till('agenter')}>För appar och agenter</a><a href={till('om')}>Om sajten</a>
+          <a href={till('remsa')}>Gör en remsa</a><a href={till('prata')}>Pratkarta</a><a href={till('figur')}>Din figur</a><a href={till('bildschema')}>Färdiga bildscheman</a><a href={till('bibliotek')}>Bildbibliotek</a><a href={till('guide')}>Guide</a><a href={till('ark')}>A4-ark</a><a href={till('testa')}>Testa bilderna med ett barn</a><a href={till('agenter')}>För appar och agenter</a><a href={till('om')}>Om sajten</a>
         </nav>
         <p>Bilder: CC0, fria för allt. Ljud: fritt för icke-kommersiellt bruk (röst: OmniVoice, CC BY-NC).</p>
         <p>En systersajt till <a href="https://www.skolappar.org/">Skolappar</a>, gratis appar för skola och hem.</p>

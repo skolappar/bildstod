@@ -600,3 +600,29 @@ progress::-moz-progress-bar { background: var(--accent, #23735a); }
   .prat-ruta { font-size: 13pt; }
   .prat-ruta img { max-width: 100%; width: auto; flex: 1 1 0; min-height: 0; aspect-ratio: auto; }
 }
+
+/* ---- the child's own figure ---- */
+.figur-yta { display: grid; grid-template-columns: minmax(240px, 340px) 1fr; gap: 20px 36px; align-items: start; }
+.figur-se { position: sticky; top: 84px; display: grid; justify-items: center; align-content: center; gap: 10px; min-height: 300px; }
+.figur-se img { width: 100%; height: auto; padding: 12px; background: #fff; border: 3px solid #3a2418; border-radius: 20px; }
+.figur-val { display: grid; gap: 16px; }
+.figur-rad h2 { font-size: 1rem; margin: 0 0 6px; }
+.figur-rad > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.figur-farg { width: 48px; height: 48px; padding: 0; border: 3px solid var(--bg); border-radius: 50%; background: var(--f); box-shadow: 0 0 0 2px var(--line); }
+.figur-har { width: 72px; height: 72px; padding: 2px; border: 2px solid var(--line); border-radius: 16px; background: #fff; }
+.figur-har img { display: block; width: 100%; height: 100%; }
+.figur-farg[aria-pressed='true'] { box-shadow: 0 0 0 4px var(--primary); }
+.figur-har[aria-pressed='true'] { border-color: var(--primary); box-shadow: 0 0 0 2px var(--primary); }
+.figur .chip { min-height: 48px; padding: 8px 18px; font-size: 1rem; }
+.figur-lage { margin: 20px 0 10px; font-weight: 600; color: var(--ink); }
+.figur-prov { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.figur-prov li { display: grid; gap: 6px; font-weight: 700; text-align: center; color: var(--ink); }
+.figur-prov img { width: 100%; height: auto; padding: 8px; background: #fff; border: 1.5px solid var(--line); border-radius: var(--radius); }
+.figur-tips { display: flex; align-items: center; gap: 10px; }
+.figur-tips img { flex: none; background: #fff; border: 1.5px solid var(--line); border-radius: 12px; }
+@media (max-width: 760px) {
+  .figur-yta { grid-template-columns: 1fr; gap: 14px; }
+  .figur-se { top: 57px; z-index: 5; grid-template-columns: auto 1fr; justify-items: start; align-items: center; min-height: 150px; margin: 0 -14px; padding: 8px 14px; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .figur-se img { width: 150px; padding: 6px; }
+  .figur-prov { grid-template-columns: repeat(3, 1fr); }
+}

@@ -50,7 +50,9 @@ Personer ritas aldrig för hand. De byggs av ritlådan `scripts/form/kit.mjs`: d
 
 - Hel figur. Närbild när det händer i ansiktet (*nysa, känslor*).
 - Fem barn med olika hudton och hår turas om, så att fler känner igen sig. Kläderna säger inte vilket kön barnet har.
-- Hjälpmedel som rullstol och hörapparat ska synas i vanliga bilder, inte bara i ordet för dem. (Inte gjort än.)
+- Barnet kan vara med självt: på sidan *Din figur* väljer man hud, hår, sjal, tröja, glasögon, hörapparat och rullstol, och
+  alla bilder med ett barn ritas om i webbläsaren (`src/lib/figur.js`, `src/lib/ritning.js`). Valet skickas aldrig till servern.
+- Hjälpmedel som rullstol och hörapparat ska synas även i de vanliga bilderna, inte bara i ordet för dem. (Inte gjort än.)
 - Vuxen och barn skiljs genom längd.
 - En känsla är ett helt ansikte med axlar och hand när de hjälper.
 

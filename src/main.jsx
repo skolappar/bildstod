@@ -1,8 +1,10 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
+import { figurKod, lana } from './lib/figur.js';
 import './index.css';
 
+lana(figurKod(window.location.hash)); // a shared strip can carry the child's figure
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />

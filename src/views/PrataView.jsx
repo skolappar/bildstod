@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import BytBild from '../components/BytBild.jsx';
-import { symbolUrl, till } from '../lib/api.js';
+import { bankUrl, symbolUrl, till } from '../lib/api.js';
 import { meningLjud, ordLjud, sayOrd, sayRad, stop } from '../lib/ljud.js';
 import { lasPrat, sparaPrat } from '../lib/minne.js';
 import { egetOrd, KLASSER, LITEN, mening, SIDOR, VANLIGA } from '../lib/prat.js';
@@ -94,7 +94,7 @@ export default function PrataView() {
   useEffect(() => { setVal(lasPrat()); if (window.location.hash === '#stor') setStor(true); return stop; }, []);
   useVaken(stor);
   const byt = (v) => { setVal(v); sparaPrat(v); };
-  const filer = useMemo(() => [...new Set([...SIDOR.flatMap((s) => [symbolUrl(s.b), ...s.ord.flatMap((w) => [symbolUrl(w.b), ordLjud(w)])]), ...VANLIGA.map(meningLjud)])].filter(Boolean), []);
+  const filer = useMemo(() => [...new Set([...SIDOR.flatMap((s) => [bankUrl(s.b), ...s.ord.flatMap((w) => [bankUrl(w.b), ordLjud(w)])]), ...VANLIGA.map(meningLjud)])].filter(Boolean), []);
   useEffect(() => { if (stor) sparaFiler(filer); }, [stor, filer]);
   useEffect(() => {
     if (!stor) return undefined;
@@ -119,6 +119,7 @@ export default function PrataView() {
         </div>
         <p>Börja gärna med 12. När du byter till 24 ligger de första kvar på samma plats.</p>
         <Egna val={val} onVal={byt} />
+        <p><a href={till('figur')}>Gör barnets egen figur</a>, så är det barnet som är med på bilderna.</p>
         <p className="muted small">Dina val sparas bara i den här webbläsaren. En ovanlig mening skickas som text till vår röst för att läsas upp. Den sparas inte.</p>
         <p><button type="button" className="btn" onClick={() => window.print()}>Skriv ut sidan som karta</button></p>
       </section>

@@ -32,8 +32,10 @@ const rander = (c) => st('M112 158 Q150 168 188 158 M107 182 Q150 192 193 182 M1
 // two adults, the one in front full, the sister or brother pale behind
 const slakt = (vem, foralder, o = {}, bakom = '', S = .95) => golv + blek(vuxen(foralder, 218, .86, () => ({ blick: -4 }))) + (bakom ? at(96 - 150 * S, 272 * (1 - S), S, bakom) : '') + vuxen(vem, 96, S, (q) => ({ blick: 4, h: [q(146, 184), q(186, 172)], ...o }));
 // siblings: the same skin and hair as the child, another hair style
-const syst = (p) => ({ ...(p.kotte ? BARN.alva : p), har: tofs(p) ? 'lang' : 'tofsar', shirt: inte(p, F.rod, F.sol), pants: F.natt });
-const brod = (p) => ({ ...(p.kotte ? BARN.alva : p), har: p.har === 'lugg' ? 'krull' : 'lugg', shirt: inte(p, F.blad, F.rod), pants: F.natt });
+// A brother or sister looks like the child, but has no glasses, hearing aid or wheelchair of the child's.
+const sjalv = (p) => ({ ...(p.kotte ? BARN.alva : p), glasogon: false, horapparat: false, rullstol: false, ...(p.har === 'sjal' && { hair: BARN.mei.hair }) });
+const syst = (p) => ({ ...sjalv(p), har: tofs(p) ? 'lang' : 'tofsar', shirt: inte(p, F.rod, F.sol), pants: F.natt });
+const brod = (p) => ({ ...sjalv(p), har: p.har === 'lugg' ? 'krull' : 'lugg', shirt: inte(p, F.blad, F.rod), pants: F.natt });
 
 // ---- people at work
 const vast = (v = true) => (v ? sh('M133 122 C112 138 105 192 107 216 Q150 232 193 216 C195 192 188 138 167 122 L150 152Z', F.sol) + st('M150 152 V224', INK, 6) + st('M108 194 Q150 206 192 194', INK, 19) + st('M110 194 Q150 206 190 194', F.stal, 9)
