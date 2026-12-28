@@ -71,3 +71,8 @@ export const nacke = (x, y, p, s = 1) => at(x, y, s, (tofs(p) ? sh('M-60 -8 C-10
   + ci(-64, 10, 10, p.skin) + ci(64, 10, 10, p.skin) + (p.har === 'page' ? '' : sh('M0 -56 C44 -56 64 -26 64 4 C64 38 38 58 0 58 C-38 58 -64 38 -64 4 C-64 -26 -44 -56 0 -56Z', p.skin))
   + sh(p.har === 'krull' ? 'M-60 22 C-80 16 -84 -2 -72 -10 C-82 -30 -64 -48 -48 -48 C-44 -66 -20 -74 -8 -66 C0 -84 6 -88 10 -84 C14 -76 14 -72 18 -66 C34 -72 48 -62 50 -48 C66 -46 80 -28 72 -10 C84 -2 80 16 60 22 C54 38 40 32 34 34 C22 44 12 34 0 38 C-12 34 -22 44 -34 34 C-40 32 -54 38 -60 22Z'
     : p.har === 'page' ? 'M-62 56 C-78 30 -74 -20 -50 -44 C-36 -60 -14 -66 4 -84 C20 -64 40 -58 52 -44 C76 -20 78 30 62 56 Q0 66 -62 56Z' : 'M-63 12 C-72 -40 -34 -58 6 -84 C18 -64 72 -46 63 12 C58 24 50 30 40 36 L26 28 L14 40 L0 30 L-14 40 L-26 28 L-40 36 C-50 30 -58 24 -63 12Z', p.hair));
+
+// The body: the part in full colour, the same drawing around it pale. blek washes a drawing out: every colour first towards its own grey, then towards white.
+export const blekt = (hex) => { const h = hex.length === 4 ? '#' + [...hex.slice(1)].map((c) => c + c).join('') : hex, c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)), g = c[0] * .3 + c[1] * .59 + c[2] * .11;
+  return '#' + c.map((v) => Math.round(255 - (255 - (v * .6 + g * .4)) * .29).toString(16).padStart(2, '0')).join(''); };
+export const blek = (i) => i.replaceAll(INK, '#a69e98').replace(/#[0-9a-f]{6}\b|#[0-9a-f]{3}\b/gi, (h) => (h === '#a69e98' ? h : blekt(h)));

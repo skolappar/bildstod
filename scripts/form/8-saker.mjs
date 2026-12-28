@@ -1,16 +1,11 @@
 // Things and parts of the body.
 import * as K from './kit.mjs';
 const { INK, F, BARN, st, sh, fl, el, ci, rr, ror, at, figur, nara, huvud } = K;
+import { blek, nacke, tofs } from './delar.mjs';
 
 // A part of the kit in another size, with the line kept as wide as everywhere else.
 const stor = (x, y, s, i) => at(x, y, s, i.replace(/stroke-width="([\d.]+)"/g, (_, w) => `stroke-width="${+(w / s).toFixed(2)}"`));
 const vrid = (a, x, y, i) => at(x, y, 1, i, a);
-// A hand that points: the fist at x,y, the finger in the direction v (degrees, 0 = right).
-const pek = (p, x, y, v, l = 38) => vrid(v, x, y, ror(`M6 -5 H${l}`, p.skin, 10) + ci(0, 0, 17, p.skin, 7) + st('M-2 6 H9', INK, 5));
-// a sleeve that shows against the skin and the shorts
-const inne = (p) => (p.shirt === F.sol ? F.rod : F.sol);
-// A small open hand, the fingers in the direction v.
-const spret = (p, x, y, v) => { const f = 'M4 -10 L26 -24 M8 -3 L34 -8 M8 4 L34 9 M4 10 L24 25 M-4 -12 L4 -32'; return vrid(v, x, y, st(f, INK, 22) + ci(0, 0, 17, p.skin, 8) + st(f, p.skin, 10) + ci(0, 0, 14, p.skin, 0)); };
 
 // ---- a cube seen a little from above and from the right
 const kub = (x, y, s, c, d = 26) => sh(`M${x} ${y} L${x + d} ${y - d} H${x + s + d} L${x + s} ${y}Z`, c) + sh(`M${x + s} ${y} L${x + s + d} ${y - d} V${y + s - d} L${x + s} ${y + s}Z`, c) + rr(x, y, s, s, 5, c);
@@ -29,22 +24,18 @@ const lader = (x, y, r) => {
     + sh('M' + a.map((v) => q(v, .36)).join(' L') + 'Z', F.natt) + a.map((v) => sh(`M${q(v, .68)} L${q(v + 19, .86)} L${q(v + 15, 1)} Q${q(v, 1.035)} ${q(v - 15, 1)} L${q(v - 19, .86)}Z`, F.natt)).join('') + ci(x, y, r, 'none');
 };
 
+const orat = (p, ora) => at(96, 154, ora, stor(0, 0, 1, sh('M22 34 C16 58 -14 60 -16 36 C-18 18 -44 4 -44 -22 C-44 -52 -16 -66 8 -60 C36 -52 40 -20 30 0 C24 12 24 22 22 34Z', p.skin, 8 / ora) + st('M-26 -16 C-26 -46 12 -50 14 -24 C15 -8 -4 -8 -4 8 M4 26 Q10 20 8 8', INK, 6.5 / ora)));
 // ---- a child from the side, facing right, close to. ora = the size of the ear, nasa = how far the nose goes
-const profil = (p, { ora = .6, nasa = 16 } = {}) => {
+export const profil = (p, { ora = .6, nasa = 16, haka = false } = {}) => { // haka: a chin that is seen
   const krull = p.har === 'krull', lang = ['page', 'lang'].includes(p.har);
   const bak = lang ? sh('M52 70 C2 120 6 210 26 238 H112 V120Z', p.hair) : p.har === 'tofsar' ? sh('M48 124 C4 96 6 190 36 214 C48 196 58 176 64 158Z', p.hair) : '';
   const lugg = krull ? 'M34 172 C10 160 10 128 26 118 C12 94 30 66 54 66 C56 40 88 30 104 42 C116 20 150 24 156 44 C182 38 204 58 200 80 C214 96 200 112 186 108 C178 124 154 126 146 112 C134 126 116 130 104 122 C92 146 84 172 62 184 C50 188 40 184 34 172Z'
     : 'M36 176 C12 96 52 56 128 14 C168 38 212 60 214 106 C186 104 166 96 152 82 C140 104 120 118 98 122 C92 150 82 172 62 186 C50 190 40 188 36 176Z';
   return bak + ror('M118 226 V262', p.skin, 40) + sh('M26 290 C28 262 60 250 96 246 Q120 262 146 246 C182 250 208 262 210 290Z', p.shirt)
-    + sh(`M120 46 C178 46 208 78 210 122 C218 ${132 - nasa * .1} ${210 + nasa * .7} ${134 - nasa * .2} ${214 + nasa * .8} ${136 - nasa * .1} C${222 + nasa} 142 ${222 + nasa} 166 ${210 + nasa * .7} 170 C${206 + nasa * .5} 173 214 172 206 168 C214 204 184 236 128 236 C70 236 34 200 34 146 C34 88 70 46 120 46Z`, p.skin)
-    + sh(lugg, p.hair) + el(174, 136, 13, 16.5, INK, 0) + ci(170, 130, 5, '#fff', 0) + el(172, 180, 12, 8, F.ros, 0).replace('/>', ' opacity=".55"/>') + st('M208 190 Q196 202 182 200', INK, 7) 
-    + at(96, 154, ora, stor(0, 0, 1, sh('M22 34 C16 58 -14 60 -16 36 C-18 18 -44 4 -44 -22 C-44 -52 -16 -66 8 -60 C36 -52 40 -20 30 0 C24 12 24 22 22 34Z', p.skin, 8 / ora) + st('M-26 -16 C-26 -46 12 -50 14 -24 C15 -8 -4 -8 -4 8 M4 26 Q10 20 8 8', INK, 6.5 / ora)));
+    + sh(`M120 46 C178 46 208 78 210 122 C218 ${132 - nasa * .1} ${210 + nasa * .7} ${134 - nasa * .2} ${214 + nasa * .8} ${136 - nasa * .1} C${222 + nasa} 142 ${222 + nasa} 166 ${210 + nasa * .7} 170 C${206 + nasa * .5} 173 214 172 206 168 ${haka ? 'C208 176 203 182 203 190 C224 194 226 228 200 236 C184 241 160 237 128 236' : 'C214 204 184 236 128 236'} C70 236 34 200 34 146 C34 88 70 46 120 46Z`, p.skin)
+    + sh(lugg, p.hair) + el(174, 136, 13, 16.5, INK, 0) + ci(170, 130, 5, '#fff', 0) + el(172, 180, 12, 8, F.ros, 0).replace('/>', ' opacity=".55"/>') + st(haka ? 'M202 184 Q192 194 178 190' : 'M208 190 Q196 202 182 200', INK, 7) 
+    + orat(p, ora);
 };
-
-// ---- the back of a head, over the face of the figure
-const nacke = (x, y, p, s = 1) => at(x, y, s, p.har === 'krull'
-  ? sh('M-58 34 C-74 30 -78 10 -68 2 C-80 -10 -78 -26 -66 -28 C-74 -46 -56 -58 -43 -54 C-40 -70 -18 -74 -8 -66 C0 -84 6 -88 10 -84 C14 -76 14 -72 18 -66 C34 -72 46 -62 46 -52 C62 -54 76 -40 68 -24 C80 -18 80 -2 68 4 C76 16 70 32 57 34 C52 50 36 54 26 48 C14 60 -12 60 -24 49 C-38 56 -52 48 -58 34Z', p.hair)
-  : sh('M-65 4 C-72 -40 -34 -58 6 -84 C18 -64 72 -46 65 4 C66 34 44 52 26 50 Q12 62 0 50 Q-12 62 -26 50 C-46 52 -66 34 -65 4Z', p.hair) + st('M-30 -26 Q-34 0 -28 20 M32 -24 Q36 0 30 20', INK, 5));
 
 export const B = {
   bok: stor(150, 156, 1.86, K.bok(0, 0)),
@@ -80,22 +71,22 @@ export const B = {
   hiss: (p) => rr(12, 14, 222, 268, 10, F.gra) + rr(26, 40, 194, 240, 4, F.gradde) + at(3, 52, .8, figur(p)) + rr(26, 40, 32, 240, 3, F.stal) + rr(188, 40, 32, 240, 3, F.stal) + rr(240, 98, 50, 108, 14, F.stal) + ci(265, 128, 16, F.sol, 6) + ci(265, 176, 16, '#fff', 6) + sh('M258 132 L265 122 L272 132Z M258 172 L265 182 L272 172Z', INK, 4),
   oga: (p) => st('M34 118 L14 84 M72 76 L56 42 M118 52 L112 16 M182 52 L188 16 M228 76 L244 42 M266 118 L286 84', INK, 9) + sh('M12 172 C48 76 98 46 150 46 C202 46 252 76 288 172 C244 238 200 258 150 258 C100 258 56 238 12 172Z', p.skin) + sh('M24 174 C64 110 106 86 150 86 C194 86 236 110 276 174 C236 224 194 242 150 242 C106 242 64 224 24 174Z', '#fff')
     + ci(150, 164, 62, F.brun) + ci(150, 164, 32, INK, 0) + ci(130, 142, 15, '#fff', 0),
-  ora: (p) => profil(p, { ora: 1.16 }) + K.arm(p, [176, 280], [226, 266], [196, 236], { handen: false }) + pek(p, 176, 230, 212, 46),
-  nasa: (p) => profil(p, { nasa: 28 }) + K.arm(p, [172, 278], [262, 268], [270, 220], { handen: false }) + pek(p, 266, 210, 250, 40),
+  ora: (p) => blek(profil(p, { ora: 1.16 })) + orat(p, 1.16),
+  nasa: (p) => blek(profil(p, { nasa: 34 })) + fl('M210 122 C218 129 234 127 241 133 C256 142 256 166 234 170 C227 173 214 172 206 168 Q190 146 210 122Z', p.skin) + st('M210 122 C218 128.600 233.800 127.200 241.200 132.600 C256 142 256 166 233.800 170 C227 173 214 172 206 168', INK, 8) + st('M218 160 Q222 152 230 156', INK, 6),
   mun: sh('M16 142 C50 96 98 60 128 70 Q150 78 172 70 C202 60 250 96 284 142 C250 212 204 246 150 246 C96 246 50 212 16 142Z', F.rod) + sh('M48 140 Q100 116 150 122 Q200 116 252 140 C226 186 192 208 150 208 C108 208 74 186 48 140Z', '#8c2f2a', 7) + sh('M66 133 Q108 118 150 122 Q192 118 234 133 Q226 152 212 154 H88 Q74 152 66 133Z', '#fff', 6) + st('M108 124 V152 M150 124 V152 M192 124 V152', INK, 5) + sh('M96 192 Q120 170 150 178 Q180 170 204 192 Q180 208 150 208 Q120 208 96 192Z', F.ros, 6),
   tand: sh('M150 48 C178 16 252 18 254 96 C256 150 226 168 222 232 C218 292 178 292 172 238 C168 196 132 196 128 238 C122 292 82 292 78 232 C74 168 44 150 46 96 C48 18 122 16 150 48Z', '#fff') + st('M150 48 Q162 60 180 60', INK, 7) + st('M78 104 Q76 74 98 62', F.is, 12),
   hand: (p) => at(146, 178, 1.28, K.oppenhand(p)),
   fot: (p) => sh('M92 76 V160 C92 186 54 200 52 236 Q52 268 84 268 H232 Q286 268 278 232 Q268 206 236 200 C196 190 178 180 178 150 V76Z', p.skin) + el(260, 240, 27, 26, p.skin) + el(226, 252, 16, 17, p.skin) + el(200, 254, 14, 15, p.skin) + el(177, 256, 12, 13, p.skin) + el(157, 258, 10, 11, p.skin) + st('M268 226 Q280 234 276 246', INK, 5) + st('M112 196 Q124 188 134 198', INK, 6) + rr(74, 18, 122, 70, 16, p.pants) + st('M78 62 H192', INK, 6),
-  mage: (p) => figur(p, { hs: .84, huvud: [150, 82], hals: [150, 134], hoft: [150, 214], v: null, h: null, // the shirt is held up, the belly keeps to the body
-    pa: sh('M112 160 C104 184 102 206 106 224 H194 C198 206 196 184 188 160Z', p.skin) + sh('M103 216 Q150 230 197 216 Q198 226 194 236 Q150 246 106 236 Q102 226 103 216Z', p.pants) + sh('M133 124 C118 130 112 144 109 164 Q120 174 131 167 Q141 160 150 167 Q160 174 170 167 Q181 160 191 164 C188 144 182 130 167 124 Q150 134 133 124Z', p.shirt) + st('M144 196 Q150 203 156 196', INK, 7) })
-    + K.arm(p, [122, 148], [78, 182], [116, 170]) + K.arm(p, [178, 148], [228, 190], [206, 198], { handen: false }) + at(198, 198, .8, pek(p, 0, 0, 180, 38)),
-  arm: (p) => at(p.har === 'tofsar' ? 20 : 10, 0, 1.04, figur(p, { x: 104, hs: .82, huvud: [104, 110], h: null, v: null, blick: 8 }) + ror([[130, 184], [182, 200], [234, 172]], p.skin, 19) + ci(240, 168, 15, p.skin, 7) // the sleeve is rolled up to the shoulder
-    + ror([[130, 184], [146, 189]], p.shirt, 20) + st('M145 178 L140 198', INK, 5) + K.arm(p, [78, 184], [82, 238], [168, 243], { handen: false }) + at(180, 241, .85, pek(p, 0, 0, -58, 40))),
-  kna: (p) => { const a = { ...p, shirt: inne(p) }; // only the leg, bent, and a finger on the knee
-    return ror('M-30 120 H128 Q176 122 172 176 L160 246', p.skin, 60) + ror('M-30 120 H52', p.pants, 78) + at(158, 262, 1.05, sh('M-34 20 V-20 Q-34 -32 -22 -32 H26 Q34 -30 38 -14 Q84 -8 84 20Z', F.rav)) + st('M158 112 Q180 118 184 142', INK, 6)
-      + ror('M330 6 L262 58', a.shirt, 32) + at(238, 76, 1.45, pek(p, 0, 0, 142, 40)); },
-  rygg: (p) => { const b = { ...p, shirt: p.skin }; return figur(p, { hs: .86, huvud: [150, 84], hals: [150, 126], hoft: [150, 214], v: null, h: null,
-    pa: sh('M126 120 C88 124 78 150 84 188 L92 226 H208 L216 188 C222 150 212 124 174 120Z', p.skin) + sh('M90 212 H210 L204 242 Q178 250 150 246 Q122 250 96 242Z', p.pants) + st('M150 230 V246', INK, 6) + st('M150 146 V200 M114 158 Q126 172 116 188 M186 156 Q178 164 178 172', INK, 6), framfor: nacke(150, 84, p, .86) }) + K.arm(b, [94, 146], [54, 184], [58, 226]) + K.arm(b, [206, 146], [262, 166], [214, 194], { handen: false }) + pek(p, 206, 198, 186, 42); },
-  har: Object.assign((p) => { const lock = sh('M84 62 C36 96 14 200 26 268 C44 288 84 288 100 268 C108 236 84 210 74 178 C64 146 70 110 98 78Z', p.hair) + st('M58 124 Q40 180 50 250 M66 196 Q76 226 74 256', INK, 5), hand = ror('M92 288 L66 254', p.shirt, 17) + ci(58, 238, 18, p.skin);
-    return nara({ ...p, har: 'lugg' }) + lock + K.spegla(lock) + sh('M156 10 C108 36 66 60 64 116 C96 112 124 92 156 60 C182 92 204 112 236 116 C234 60 184 40 156 10Z', p.hair) + st('M132 44 Q104 60 90 86 M168 44 Q196 60 210 86', INK, 5) + hand + K.spegla(hand); }, { p: BARN.alva }),
+  mage: (p) => blek(ror('M150 128 V160', p.skin, 30) + ror('M106 180 L56 226 L100 236 M194 180 L244 226 L200 236', p.shirt, 32)) + sh('M100 196 C86 226 84 252 92 286 H208 C216 252 214 226 200 196Z', p.skin) + st('M141 244 Q150 254 159 244', INK, 7)   // the shirt is held up
+    + blek(sh('M84 306 L90 272 Q150 288 210 272 L216 306Z', p.pants) + sh('M126 152 C96 154 82 170 84 206 Q104 218 124 209 Q150 200 176 209 Q196 218 216 206 C218 170 204 154 174 152 Q150 168 126 152Z', p.shirt) + ci(98, 214, 19, p.skin) + ci(202, 214, 19, p.skin) + huvud(150, 92, p, 'glad', { s: .96 })),
+  arm: (p) => at(-6, 0, 1, blek(ror('M112 150 V186', p.skin, 28)) + ror('M144 208 L206 254 L242 186', p.skin, 36)   // the whole arm, from the shoulder to the wrist: it comes out of the armhole
+    + blek(sh('M34 306 C30 250 34 198 60 186 L92 176 Q112 194 132 176 L148 181 C136 200 138 226 160 246 L162 306Z', p.shirt) + huvud(tofs(p) ? 114 : 100, 98, p, 'glad', { s: tofs(p) ? .92 : 1, blick: 7 }) + at(250, 176, .74, K.oppenhand(p, -1, false), 12))),
+  kna: (p) => { const d = 'M150 194 H176 Q206 194 206 222 V228', smal = (c, w) => st(d, c, w).replace('stroke-linecap="round"', 'stroke-linecap="butt"'); // a child on a stool from the side, the knee nearest to us
+    return blek(ror('M62 232 V272 M128 232 V272', F.tra, 8) + rr(44, 216, 104, 18, 9, F.tra) + figur(p, { hs: .86, huvud: [104, 83], hals: [98, 134], hoft: [90, 188], blick: 8, vb: null, hb: null, v: null, h: null })
+        + ror('M100 194 H176 Q206 194 206 222 V258', p.skin, 44) + at(204, 262, 1, sh('M-30 20 V-4 Q-30 -16 -18 -16 H20 Q28 -14 32 -2 Q66 2 66 20Z', F.rav)))
+      + smal(INK, 58) + smal(p.skin, 44) + st('M186 186 Q202 192 204 210', INK, 6) + blek(sh('M70 172 Q74 164 86 164 H150 L154 224 H84 Q64 224 66 200Z', p.pants) + K.arm(p, [104, 152], [104, 188], [136, 184])); },
+  rygg: (p) => blek(ror('M96 184 L62 232 L66 276 M204 184 L238 232 L234 276', p.skin, 30)) + sh('M122 156 C84 160 70 176 78 212 L90 280 H210 L222 212 C230 176 216 160 178 156Z', p.skin) + st('M150 184 V258 M108 192 Q122 208 112 228 M192 192 Q178 208 188 228', INK, 6)
+    + blek(sh('M84 306 L88 268 Q150 280 212 268 L216 306Z', p.pants) + nacke(150, 96, p, .98)),
+  har: Object.assign((p) => { const lock = sh('M84 62 C36 96 14 200 26 268 C44 288 84 288 100 268 C108 236 84 210 74 178 C64 146 70 110 98 78Z', p.hair) + st('M58 124 Q40 180 50 250 M66 196 Q76 226 74 256', INK, 5);
+    return blek(nara({ ...p, har: 'lugg' })) + lock + K.spegla(lock) + sh('M156 10 C108 36 66 60 64 116 C96 112 124 92 156 60 C182 92 204 112 236 116 C234 60 184 40 156 10Z', p.hair) + st('M132 44 Q104 60 90 86 M168 44 Q196 60 210 86', INK, 5); }, { p: BARN.alva }),
 };
