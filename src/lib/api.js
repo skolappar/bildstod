@@ -1,11 +1,14 @@
 // API helpers + a fallback so the screen works even before the server answers.
+import { egenBild } from './figur.js';
 import { katalog } from './katalog.js';
 
 // An address in the app, wherever it is served from.
 export const till = (stig = '') => import.meta.env.BASE_URL + stig;
 const base = till('api/');
 // f: the form the pictures are drawn in. Raised when many are redrawn at once, so that nobody sees old and new mixed.
-export const symbolUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg?f=9';
+export const bankUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg?f=9';
+// The picture to show: with the child's own figure in it when there is one (src/lib/figur.js).
+export const symbolUrl = (id) => egenBild(id) || bankUrl(id);
 
 export async function json(path, opts) {
   const r = await fetch(base + path, opts);

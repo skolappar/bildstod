@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { chat, till } from '../lib/api.js';
+import { chat, symbolUrl, till } from '../lib/api.js';
+import { kodIBruk } from '../lib/figur.js';
 import { deleteSaved, getSaved, medEgnaVal, saveSchema } from '../lib/minne.js';
 import { MALLAR } from '../lib/mallar.js';
 import Remsa from '../components/Remsa.jsx';
@@ -95,6 +96,8 @@ export default function RemsaView({ remsa, andra, angra, kanAngra, start, onStar
           <button type="button" className="btn ghost" onClick={() => { andra(null); setSvar(''); }} disabled={busy}>Ny remsa</button>
         </Knappar>
       )}
+
+      {klar && <p className="figur-tips small no-print"><img src={symbolUrl('vinka')} alt="" width="56" height="56" /><a href={till('figur')}>{kodIBruk() ? 'Ändra figuren på bilderna' : 'Gör barnets egen figur, så är barnet med på bilderna'}</a></p>}
 
       <Skriv onSend={(t) => send(t)} busy={busy} andrar={klar} rensa={rensa} />
       <p className="muted small no-print">En AI läser texten och väljer bilder, och en datorröst kan läsa upp den. Vi sparar den inte. Skriv ”barnet” i stället för namn.</p>

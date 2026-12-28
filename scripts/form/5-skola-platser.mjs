@@ -1,5 +1,6 @@
 // School, jobs and places.
 import * as K from './kit.mjs';
+import { nacke } from './delar.mjs';
 const { figur, huvud, arm, F, INK, BARN, VUXEN, st, sh, fl, el, ci, rr, ror, at } = K;
 
 // ---- people
@@ -7,10 +8,6 @@ const V = (o) => ({ ...VUXEN.mamma, skagg: false, glasogon: false, ...o });
 const andra = (p, n) => Object.values(BARN).filter((b) => b.hair !== p.hair && b.har !== 'tofsar').slice(0, n); // other children than p
 const tofs = (p) => p.har === 'tofsar';
 const pahuvud = (i, x = 150, y = 78) => at(x, y, .84, i);                                                        // something on an adult's head
-const nacke = (x, y, p, s = 1) => at(x, y, s, (tofs(p) ? sh('M-60 -8 C-104 -26 -112 26 -86 48 C-74 40 -66 20 -58 10Z M60 -8 C104 -26 112 26 86 48 C74 40 66 20 58 10Z', p.hair) : '') // a head from behind
-  + ci(-64, 10, 10, p.skin) + ci(64, 10, 10, p.skin) + (p.har === 'page' ? '' : sh('M0 -56 C44 -56 64 -26 64 4 C64 38 38 58 0 58 C-38 58 -64 38 -64 4 C-64 -26 -44 -56 0 -56Z', p.skin))
-  + sh(p.har === 'krull' ? 'M-60 22 C-80 16 -84 -2 -72 -10 C-82 -30 -64 -48 -48 -48 C-44 -66 -20 -74 -8 -66 C0 -84 6 -88 10 -84 C14 -76 14 -72 18 -66 C34 -72 48 -62 50 -48 C66 -46 80 -28 72 -10 C84 -2 80 16 60 22 C54 38 40 32 34 34 C22 44 12 34 0 38 C-12 34 -22 44 -34 34 C-40 32 -54 38 -60 22Z'
-    : p.har === 'page' ? 'M-62 56 C-78 30 -74 -20 -50 -44 C-36 -60 -14 -66 4 -84 C20 -64 40 -58 52 -44 C76 -20 78 30 62 56 Q0 66 -62 56Z' : 'M-63 12 C-72 -40 -34 -58 6 -84 C18 -64 72 -46 63 12 C58 24 50 30 40 36 L26 28 L14 40 L0 30 L-14 40 L-26 28 L-40 36 C-50 30 -58 24 -63 12Z', p.hair));
 const blundar = st('M-37 6 Q-25 -6 -13 6 M13 6 Q25 -6 37 6', INK, 6.5) + fl('M-51 24 a9 6 0 1 0 18 0 a9 6 0 1 0 -18 0Z M33 24 a9 6 0 1 0 18 0 a9 6 0 1 0 -18 0Z', F.ros, .55) + el(0, 31, 13, 14, '#8c2f2a', 6) + fl('M-8 39 Q0 31 8 39 Q0 45 -8 39Z', F.ros);
 const ga = (x) => ({ x, blick: 7, hoft: [x - 4, 222], vb: [[x - 28, 246], [x - 52, 260]], hb: [[x + 22, 238], [x + 36, 262]], tar: [1, 1] });
 

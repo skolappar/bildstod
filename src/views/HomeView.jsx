@@ -58,6 +58,17 @@ export default function HomeView({ onSkriv, onOppna }) {
         </div>
       </section>
 
+      <section className="section visa-prov">
+        <div>
+          <h2>Barnet självt på bilderna</h2>
+          <p>Välj hud, hår och tröja, och glasögon, hörapparat eller rullstol om barnet har det. Sedan är det barnet som borstar tänderna och går till skolan. Figuren stannar i din webbläsare.</p>
+          <p><a className="btn primary" href={till('figur')}>Gör barnets figur</a></p>
+        </div>
+        <div className="nu-sedan" aria-hidden="true">
+          {['vinka', 'ga_till_skolan'].map((id) => <span key={id}><img src={symbolUrl(id)} alt="" width="130" height="130" loading="lazy" /></span>)}
+        </div>
+      </section>
+
       <section className="section">
         <h2>{katalog.length} fria bilder med uppläst ord</h2>
         <p>Alla är ritade i samma stil och fria att använda till vad du vill.</p>
