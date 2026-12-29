@@ -9053,6 +9053,21 @@
   ]
  },
  {
+  "id": "skrubba",
+  "namn": "Skrubba",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skrubba",
+   "skura",
+   "gnugga",
+   "rengöra",
+   "gryta",
+   "skurborste",
+   "göra rent",
+   "fläck"
+  ]
+ },
+ {
   "id": "duka_av",
   "namn": "Duka av",
   "kategori": "instruktioner",
@@ -10145,6 +10160,35 @@
    "fråga",
    "förklara",
    "undrar"
+  ]
+ },
+ {
+  "id": "har_plats",
+  "namn": "Här",
+  "kategori": "kommunikation",
+  "sokord": [
+   "här",
+   "den här platsen",
+   "hos mig",
+   "nu",
+   "hit",
+   "på den här platsen",
+   "precis här"
+  ]
+ },
+ {
+  "id": "dar",
+  "namn": "Där",
+  "kategori": "kommunikation",
+  "sokord": [
+   "där",
+   "borta",
+   "den platsen",
+   "långt",
+   "dit",
+   "där borta",
+   "långt bort",
+   "på den platsen"
   ]
  },
  {
@@ -11358,6 +11402,22 @@
    "tvätta kläder",
    "sköljmedel",
    "tvättflaska"
+  ]
+ },
+ {
+  "id": "skoljmedel",
+  "namn": "Sköljmedel",
+  "kategori": "vardag",
+  "sokord": [
+   "sköljmedel",
+   "tvätt",
+   "flaska",
+   "mjuk",
+   "kläder",
+   "mjuk tvätt",
+   "mjukgörare",
+   "mjuka handdukar",
+   "lukta gott"
   ]
  },
  {
@@ -14542,6 +14602,23 @@
   ]
  },
  {
+  "id": "modellbygge",
+  "namn": "Modellbygge",
+  "kategori": "fritid",
+  "sokord": [
+   "modellbygge",
+   "modell",
+   "lim",
+   "bygga",
+   "flygplan",
+   "bygga modell",
+   "modellflygplan",
+   "limma",
+   "plastmodell",
+   "bygga flygplan"
+  ]
+ },
+ {
   "id": "parlplattor",
   "namn": "Pärlplatta",
   "kategori": "fritid",
@@ -15275,6 +15352,22 @@
   ]
  },
  {
+  "id": "harddisk",
+  "namn": "Hårddisk",
+  "kategori": "teknik",
+  "sokord": [
+   "hårddisk",
+   "lagring",
+   "data",
+   "extern",
+   "fil",
+   "extern hårddisk",
+   "spara filer",
+   "säkerhetskopia",
+   "backup"
+  ]
+ },
+ {
   "id": "smartklocka",
   "namn": "Smartklocka",
   "kategori": "teknik",
@@ -15284,6 +15377,23 @@
    "armband",
    "steg",
    "digital"
+  ]
+ },
+ {
+  "id": "minneskort",
+  "namn": "Minneskort",
+  "kategori": "teknik",
+  "sokord": [
+   "minneskort",
+   "minne",
+   "kamera",
+   "lagring",
+   "kort",
+   "sd-kort",
+   "kort till kameran",
+   "kamerakort",
+   "lagra bilder",
+   "spara foton"
   ]
  },
  {
@@ -15476,6 +15586,22 @@
    "nyckel",
    "säkerhet",
    "lås"
+  ]
+ },
+ {
+  "id": "stjamjarn",
+  "namn": "Stämjärn",
+  "kategori": "foremal",
+  "sokord": [
+   "stämjärn",
+   "verktyg",
+   "snickra",
+   "trä",
+   "mejsel",
+   "hugga i trä",
+   "träslöjd",
+   "träklubba",
+   "tälja ur"
   ]
  },
  {
@@ -29683,6 +29809,1915 @@
    "11.30",
    "23.30",
    "halvtimme"
+  ]
+ },
+ {
+  "id": "kanel",
+  "namn": "Kanel",
+  "kategori": "mat",
+  "sokord": [
+   "kanel",
+   "kanelstång",
+   "kanelstänger",
+   "malen kanel",
+   "krydda",
+   "socker och kanel"
+  ]
+ },
+ {
+  "id": "ingefara",
+  "namn": "Ingefära",
+  "kategori": "mat",
+  "sokord": [
+   "ingefära",
+   "ingefärsrot",
+   "rot",
+   "färsk ingefära",
+   "krydda"
+  ]
+ },
+ {
+  "id": "persilja",
+  "namn": "Persilja",
+  "kategori": "mat",
+  "sokord": [
+   "persilja",
+   "bladpersilja",
+   "ört",
+   "kryddört",
+   "krydda"
+  ]
+ },
+ {
+  "id": "dill",
+  "namn": "Dill",
+  "kategori": "mat",
+  "sokord": [
+   "dill",
+   "dillkrona",
+   "krondill",
+   "ört",
+   "kryddört",
+   "krydda"
+  ]
+ },
+ {
+  "id": "basilika",
+  "namn": "Basilika",
+  "kategori": "mat",
+  "sokord": [
+   "basilika",
+   "färsk basilika",
+   "ört",
+   "kryddört",
+   "örtkruka",
+   "pesto"
+  ]
+ },
+ {
+  "id": "graslok",
+  "namn": "Gräslök",
+  "kategori": "mat",
+  "sokord": [
+   "gräslök",
+   "klippa gräslök",
+   "ört",
+   "kryddört",
+   "krydda"
+  ]
+ },
+ {
+  "id": "chili",
+  "namn": "Chili",
+  "kategori": "mat",
+  "sokord": [
+   "chili",
+   "chilifrukt",
+   "chilipeppar",
+   "stark mat",
+   "starkt",
+   "krydda"
+  ]
+ },
+ {
+  "id": "selleri",
+  "namn": "Selleri",
+  "kategori": "mat",
+  "sokord": [
+   "selleri",
+   "blekselleri",
+   "stjälkselleri",
+   "selleristjälk",
+   "grönsak"
+  ]
+ },
+ {
+  "id": "sparris",
+  "namn": "Sparris",
+  "kategori": "mat",
+  "sokord": [
+   "sparris",
+   "grön sparris",
+   "sparrisknippe",
+   "grönsak"
+  ]
+ },
+ {
+  "id": "rodkal",
+  "namn": "Rödkål",
+  "kategori": "mat",
+  "sokord": [
+   "rödkål",
+   "lila kål",
+   "kålhuvud",
+   "kål",
+   "julmat",
+   "grönsak"
+  ]
+ },
+ {
+  "id": "grona_bonor",
+  "namn": "Gröna bönor",
+  "kategori": "mat",
+  "sokord": [
+   "gröna bönor",
+   "haricots verts",
+   "brytbönor",
+   "skärbönor",
+   "bönor",
+   "grönsak"
+  ]
+ },
+ {
+  "id": "grapefrukt",
+  "namn": "Grapefrukt",
+  "kategori": "mat",
+  "sokord": [
+   "grapefrukt",
+   "grape",
+   "blodgrape",
+   "citrusfrukt",
+   "frukt",
+   "besk"
+  ]
+ },
+ {
+  "id": "lime",
+  "namn": "Lime",
+  "kategori": "mat",
+  "sokord": [
+   "lime",
+   "limefrukt",
+   "limeklyfta",
+   "citrusfrukt",
+   "sur",
+   "frukt"
+  ]
+ },
+ {
+  "id": "clementin",
+  "namn": "Clementin",
+  "kategori": "mat",
+  "sokord": [
+   "clementin",
+   "klementin",
+   "mandarin",
+   "satsuma",
+   "skala clementin",
+   "klyftor",
+   "frukt"
+  ]
+ },
+ {
+  "id": "granatapple",
+  "namn": "Granatäpple",
+  "kategori": "mat",
+  "sokord": [
+   "granatäpple",
+   "granatäppelkärnor",
+   "kärnor",
+   "frukt",
+   "röd frukt"
+  ]
+ },
+ {
+  "id": "fikon",
+  "namn": "Fikon",
+  "kategori": "mat",
+  "sokord": [
+   "fikon",
+   "färska fikon",
+   "fikonträd",
+   "frukt"
+  ]
+ },
+ {
+  "id": "krusbar",
+  "namn": "Krusbär",
+  "kategori": "mat",
+  "sokord": [
+   "krusbär",
+   "gröna krusbär",
+   "krusbärsbuske",
+   "trädgårdsbär",
+   "bär"
+  ]
+ },
+ {
+  "id": "vinbar",
+  "namn": "Vinbär",
+  "kategori": "mat",
+  "sokord": [
+   "vinbär",
+   "röda vinbär",
+   "vinbärsbuske",
+   "trädgårdsbär",
+   "bär"
+  ]
+ },
+ {
+  "id": "bjornbar",
+  "namn": "Björnbär",
+  "kategori": "mat",
+  "sokord": [
+   "björnbär",
+   "svarta bär",
+   "björnbärsbuske",
+   "plocka björnbär",
+   "bär"
+  ]
+ },
+ {
+  "id": "hjortron",
+  "namn": "Hjortron",
+  "kategori": "mat",
+  "sokord": [
+   "hjortron",
+   "hjortronsylt",
+   "plocka hjortron",
+   "orange bär",
+   "myr",
+   "bär"
+  ]
+ },
+ {
+  "id": "rabarber",
+  "namn": "Rabarber",
+  "kategori": "mat",
+  "sokord": [
+   "rabarber",
+   "rabarberstjälk",
+   "rabarberpaj",
+   "rabarberkräm",
+   "sur",
+   "trädgård"
+  ]
+ },
+ {
+  "id": "jordnotter",
+  "namn": "Jordnötter",
+  "kategori": "mat",
+  "sokord": [
+   "jordnötter",
+   "jordnöt",
+   "nötter",
+   "nötallergi",
+   "jordnötssmör",
+   "snacks"
+  ]
+ },
+ {
+  "id": "mandel",
+  "namn": "Mandel",
+  "kategori": "mat",
+  "sokord": [
+   "mandel",
+   "mandlar",
+   "sötmandel",
+   "skållad mandel",
+   "nötter",
+   "nötallergi"
+  ]
+ },
+ {
+  "id": "valnot",
+  "namn": "Valnöt",
+  "kategori": "mat",
+  "sokord": [
+   "valnöt",
+   "valnötter",
+   "valnötskärna",
+   "knäcka nötter",
+   "nöt",
+   "nötter",
+   "nötallergi"
+  ]
+ },
+ {
+  "id": "havregryn",
+  "namn": "Havregryn",
+  "kategori": "mat",
+  "sokord": [
+   "havregryn",
+   "havre",
+   "gryn",
+   "havregrynsgröt",
+   "flingor",
+   "koka gröt"
+  ]
+ },
+ {
+  "id": "valross",
+  "namn": "Valross",
+  "kategori": "djur",
+  "sokord": [
+   "valross",
+   "betar",
+   "morrhår",
+   "isflak",
+   "arktis",
+   "havsdjur"
+  ]
+ },
+ {
+  "id": "spackhuggare",
+  "namn": "Späckhuggare",
+  "kategori": "djur",
+  "sokord": [
+   "späckhuggare",
+   "orca",
+   "svartvit val",
+   "val",
+   "valar",
+   "havsdjur"
+  ]
+ },
+ {
+  "id": "rocka",
+  "namn": "Rocka",
+  "kategori": "djur",
+  "sokord": [
+   "rocka",
+   "stingrocka",
+   "djävulsrocka",
+   "manta",
+   "platt fisk",
+   "havsdjur"
+  ]
+ },
+ {
+  "id": "svardfisk",
+  "namn": "Svärdfisk",
+  "kategori": "djur",
+  "sokord": [
+   "svärdfisk",
+   "fisk med svärd",
+   "havsfisk",
+   "fisk",
+   "havsdjur"
+  ]
+ },
+ {
+  "id": "gadda",
+  "namn": "Gädda",
+  "kategori": "djur",
+  "sokord": [
+   "gädda",
+   "rovfisk",
+   "insjöfisk",
+   "fiska gädda",
+   "fisk",
+   "sjön"
+  ]
+ },
+ {
+  "id": "abborre",
+  "namn": "Abborre",
+  "kategori": "djur",
+  "sokord": [
+   "abborre",
+   "insjöfisk",
+   "randig fisk",
+   "fiska abborre",
+   "meta",
+   "fisk"
+  ]
+ },
+ {
+  "id": "clownfisk",
+  "namn": "Clownfisk",
+  "kategori": "djur",
+  "sokord": [
+   "clownfisk",
+   "anemonfisk",
+   "randig fisk",
+   "orange fisk",
+   "akvariefisk",
+   "korallrev"
+  ]
+ },
+ {
+  "id": "blasfisk",
+  "namn": "Blåsfisk",
+  "kategori": "djur",
+  "sokord": [
+   "blåsfisk",
+   "igelkottsfisk",
+   "kulfisk",
+   "taggig fisk",
+   "rund fisk",
+   "havsdjur"
+  ]
+ },
+ {
+  "id": "sjoborre",
+  "namn": "Sjöborre",
+  "kategori": "djur",
+  "sokord": [
+   "sjöborre",
+   "taggar",
+   "taggig",
+   "havsbotten",
+   "trampa på sjöborre",
+   "havsdjur"
+  ]
+ },
+ {
+  "id": "korall",
+  "namn": "Korall",
+  "kategori": "djur",
+  "sokord": [
+   "korall",
+   "koraller",
+   "korallrev",
+   "havsbotten",
+   "under vattnet",
+   "havsdjur"
+  ]
+ },
+ {
+  "id": "krafta",
+  "namn": "Kräfta",
+  "kategori": "djur",
+  "sokord": [
+   "kräfta",
+   "kräftor",
+   "flodkräfta",
+   "signalkräfta",
+   "klor",
+   "fiska kräftor",
+   "skaldjur"
+  ]
+ },
+ {
+  "id": "kameleont",
+  "namn": "Kameleont",
+  "kategori": "djur",
+  "sokord": [
+   "kameleont",
+   "byta färg",
+   "reptil",
+   "kräldjur",
+   "ödla",
+   "terrarium"
+  ]
+ },
+ {
+  "id": "huggorm",
+  "namn": "Huggorm",
+  "kategori": "djur",
+  "sokord": [
+   "huggorm",
+   "giftig orm",
+   "ormbett",
+   "sicksack",
+   "orm",
+   "reptil",
+   "kräldjur"
+  ]
+ },
+ {
+  "id": "grodyngel",
+  "namn": "Grodyngel",
+  "kategori": "djur",
+  "sokord": [
+   "grodyngel",
+   "yngel",
+   "grodans liv",
+   "bli groda",
+   "grodbarn",
+   "damm"
+  ]
+ },
+ {
+  "id": "vandrande_pinne",
+  "namn": "Vandrande pinne",
+  "kategori": "djur",
+  "sokord": [
+   "vandrande pinne",
+   "insekt",
+   "kamouflage",
+   "terrarium",
+   "husdjur",
+   "kryp"
+  ]
+ },
+ {
+  "id": "syrsa",
+  "namn": "Syrsa",
+  "kategori": "djur",
+  "sokord": [
+   "syrsa",
+   "syrsor",
+   "syrsan spelar",
+   "insekt",
+   "kryp",
+   "småkryp"
+  ]
+ },
+ {
+  "id": "grasugga",
+  "namn": "Gråsugga",
+  "kategori": "djur",
+  "sokord": [
+   "gråsugga",
+   "gråsuggor",
+   "småkryp",
+   "kryp",
+   "under stenen",
+   "många ben"
+  ]
+ },
+ {
+  "id": "fjarilspuppa",
+  "namn": "Fjärilspuppa",
+  "kategori": "djur",
+  "sokord": [
+   "fjärilspuppa",
+   "puppa",
+   "kokong",
+   "larv blir fjäril",
+   "bli fjäril",
+   "förvandling",
+   "insekt"
+  ]
+ },
+ {
+  "id": "tax",
+  "namn": "Tax",
+  "kategori": "djur",
+  "sokord": [
+   "tax",
+   "lång hund",
+   "korta ben",
+   "hundras",
+   "liten hund",
+   "hund",
+   "husdjur"
+  ]
+ },
+ {
+  "id": "pudel",
+  "namn": "Pudel",
+  "kategori": "djur",
+  "sokord": [
+   "pudel",
+   "klippt hund",
+   "lockig hund",
+   "hundras",
+   "hund",
+   "husdjur"
+  ]
+ },
+ {
+  "id": "schafer",
+  "namn": "Schäfer",
+  "kategori": "djur",
+  "sokord": [
+   "schäfer",
+   "polishund",
+   "vakthund",
+   "brukshund",
+   "hundras",
+   "hund"
+  ]
+ },
+ {
+  "id": "t_rex",
+  "namn": "T-rex",
+  "kategori": "djur",
+  "sokord": [
+   "t-rex",
+   "tyrannosaurus",
+   "tyrannosaurus rex",
+   "dinosaurie",
+   "dino",
+   "köttätare"
+  ]
+ },
+ {
+  "id": "triceratops",
+  "namn": "Triceratops",
+  "kategori": "djur",
+  "sokord": [
+   "triceratops",
+   "tre horn",
+   "dinosaurie",
+   "dino",
+   "växtätare"
+  ]
+ },
+ {
+  "id": "flygodla",
+  "namn": "Flygödla",
+  "kategori": "djur",
+  "sokord": [
+   "flygödla",
+   "flygödlor",
+   "pteranodon",
+   "pterodactylus",
+   "dinosaurie",
+   "dino"
+  ]
+ },
+ {
+  "id": "mammut",
+  "namn": "Mammut",
+  "kategori": "djur",
+  "sokord": [
+   "mammut",
+   "ullig mammut",
+   "istiden",
+   "urtidsdjur",
+   "utdött djur",
+   "betar"
+  ]
+ },
+ {
+  "id": "skapbil",
+  "namn": "Skåpbil",
+  "kategori": "trafik",
+  "sokord": [
+   "skåpbil",
+   "paketbil",
+   "budbil",
+   "transportbil",
+   "leveransbil",
+   "van"
+  ]
+ },
+ {
+  "id": "husbil",
+  "namn": "Husbil",
+  "kategori": "trafik",
+  "sokord": [
+   "husbil",
+   "campingbil",
+   "bo i bilen",
+   "semesterbil",
+   "åka husbil"
+  ]
+ },
+ {
+  "id": "husvagn",
+  "namn": "Husvagn",
+  "kategori": "trafik",
+  "sokord": [
+   "husvagn",
+   "campingvagn",
+   "camping",
+   "släpvagn",
+   "semester"
+  ]
+ },
+ {
+  "id": "skordetroska",
+  "namn": "Skördetröska",
+  "kategori": "trafik",
+  "sokord": [
+   "skördetröska",
+   "tröska",
+   "skörda",
+   "bondgård",
+   "sädesfält",
+   "vete"
+  ]
+ },
+ {
+  "id": "bulldozer",
+  "namn": "Bulldozer",
+  "kategori": "trafik",
+  "sokord": [
+   "bulldozer",
+   "schaktmaskin",
+   "bandschaktare",
+   "byggmaskin",
+   "skyffla jord",
+   "arbetsfordon"
+  ]
+ },
+ {
+  "id": "angvalt",
+  "namn": "Ångvält",
+  "kategori": "trafik",
+  "sokord": [
+   "ångvält",
+   "vält",
+   "asfalt",
+   "vägarbete",
+   "vägvält",
+   "byggmaskin"
+  ]
+ },
+ {
+  "id": "gaffeltruck",
+  "namn": "Gaffeltruck",
+  "kategori": "trafik",
+  "sokord": [
+   "gaffeltruck",
+   "truck",
+   "lyfta pall",
+   "lager",
+   "lasttruck",
+   "lastpall"
+  ]
+ },
+ {
+  "id": "tankbil",
+  "namn": "Tankbil",
+  "kategori": "trafik",
+  "sokord": [
+   "tankbil",
+   "bensinbil",
+   "mjölkbil",
+   "oljebil",
+   "lastbil med tank"
+  ]
+ },
+ {
+  "id": "racerbil",
+  "namn": "Racerbil",
+  "kategori": "trafik",
+  "sokord": [
+   "racerbil",
+   "formelbil",
+   "tävlingsbil",
+   "racing",
+   "snabb bil",
+   "biltävling"
+  ]
+ },
+ {
+  "id": "elbil",
+  "namn": "Elbil",
+  "kategori": "trafik",
+  "sokord": [
+   "elbil",
+   "ladda bilen",
+   "laddstolpe",
+   "laddstation",
+   "el",
+   "elektrisk bil"
+  ]
+ },
+ {
+  "id": "motorbat",
+  "namn": "Motorbåt",
+  "kategori": "trafik",
+  "sokord": [
+   "motorbåt",
+   "snabb båt",
+   "utombordare",
+   "båtmotor",
+   "åka båt"
+  ]
+ },
+ {
+  "id": "segelbat",
+  "namn": "Segelbåt",
+  "kategori": "trafik",
+  "sokord": [
+   "segelbåt",
+   "segla",
+   "segel",
+   "båt med segel",
+   "segling"
+  ]
+ },
+ {
+  "id": "roddbat",
+  "namn": "Roddbåt",
+  "kategori": "trafik",
+  "sokord": [
+   "roddbåt",
+   "ro",
+   "åror",
+   "eka",
+   "båt"
+  ]
+ },
+ {
+  "id": "gummibat",
+  "namn": "Gummibåt",
+  "kategori": "trafik",
+  "sokord": [
+   "gummibåt",
+   "uppblåsbar båt",
+   "blåsa upp båt",
+   "paddla",
+   "badbåt"
+  ]
+ },
+ {
+  "id": "flotte",
+  "namn": "Flotte",
+  "kategori": "trafik",
+  "sokord": [
+   "flotte",
+   "timmerflotte",
+   "stockar",
+   "segla på flotte",
+   "bygga flotte"
+  ]
+ },
+ {
+  "id": "godstag",
+  "namn": "Godståg",
+  "kategori": "trafik",
+  "sokord": [
+   "godståg",
+   "tåg med last",
+   "godsvagn",
+   "vagnar",
+   "lok",
+   "tåg"
+  ]
+ },
+ {
+  "id": "anglok",
+  "namn": "Ånglok",
+  "kategori": "trafik",
+  "sokord": [
+   "ånglok",
+   "lok",
+   "ångtåg",
+   "gammalt tåg",
+   "lokomotiv",
+   "museitåg"
+  ]
+ },
+ {
+  "id": "linbana",
+  "namn": "Linbana",
+  "kategori": "trafik",
+  "sokord": [
+   "linbana",
+   "kabinbana",
+   "gondol",
+   "bergbana",
+   "åka linbana"
+  ]
+ },
+ {
+  "id": "skidlift",
+  "namn": "Skidlift",
+  "kategori": "trafik",
+  "sokord": [
+   "skidlift",
+   "sittlift",
+   "lift",
+   "åka lift",
+   "skidbacke",
+   "slalom"
+  ]
+ },
+ {
+  "id": "lastcykel",
+  "namn": "Lastcykel",
+  "kategori": "trafik",
+  "sokord": [
+   "lastcykel",
+   "lådcykel",
+   "cykel med låda",
+   "skjutsa barn",
+   "åka i lådan"
+  ]
+ },
+ {
+  "id": "trehjuling",
+  "namn": "Trehjuling",
+  "kategori": "trafik",
+  "sokord": [
+   "trehjuling",
+   "trehjulig cykel",
+   "liten cykel",
+   "cykel för små barn",
+   "cykla"
+  ]
+ },
+ {
+  "id": "springcykel",
+  "namn": "Springcykel",
+  "kategori": "trafik",
+  "sokord": [
+   "springcykel",
+   "balanscykel",
+   "cykel utan pedaler",
+   "sparka sig fram",
+   "första cykeln"
+  ]
+ },
+ {
+  "id": "tandemcykel",
+  "namn": "Tandemcykel",
+  "kategori": "trafik",
+  "sokord": [
+   "tandemcykel",
+   "tandem",
+   "cykel för två",
+   "cykla ihop",
+   "parcykel"
+  ]
+ },
+ {
+  "id": "vattenskoter",
+  "namn": "Vattenskoter",
+  "kategori": "trafik",
+  "sokord": [
+   "vattenskoter",
+   "vattenfordon",
+   "köra på vattnet",
+   "åka vattenskoter",
+   "skoter på vatten"
+  ]
+ },
+ {
+  "id": "ufo",
+  "namn": "UFO",
+  "kategori": "trafik",
+  "sokord": [
+   "ufo",
+   "flygande tefat",
+   "rymdskepp",
+   "rymden",
+   "utomjordingar",
+   "rymdfarkost"
+  ]
+ },
+ {
+  "id": "forskare",
+  "namn": "Forskare",
+  "kategori": "manniskor",
+  "sokord": [
+   "forskare",
+   "vetenskapsman",
+   "labb",
+   "laboratorium",
+   "experiment",
+   "forska",
+   "kemist"
+  ]
+ },
+ {
+  "id": "programmerare",
+  "namn": "Programmerare",
+  "kategori": "manniskor",
+  "sokord": [
+   "programmerare",
+   "koda",
+   "programmera",
+   "datorer",
+   "utvecklare",
+   "jobba med data"
+  ]
+ },
+ {
+  "id": "journalist",
+  "namn": "Journalist",
+  "kategori": "manniskor",
+  "sokord": [
+   "journalist",
+   "reporter",
+   "intervju",
+   "nyheter",
+   "tidning",
+   "intervjua"
+  ]
+ },
+ {
+  "id": "forfattare",
+  "namn": "Författare",
+  "kategori": "manniskor",
+  "sokord": [
+   "författare",
+   "skriva böcker",
+   "skriva sagor",
+   "hitta på berättelser",
+   "skribent"
+  ]
+ },
+ {
+  "id": "soldat",
+  "namn": "Soldat",
+  "kategori": "manniskor",
+  "sokord": [
+   "soldat",
+   "militär",
+   "armé",
+   "försvaret",
+   "uniform",
+   "lumpen",
+   "göra honnör"
+  ]
+ },
+ {
+  "id": "tradgardsmastare",
+  "namn": "Trädgårdsmästare",
+  "kategori": "manniskor",
+  "sokord": [
+   "trädgårdsmästare",
+   "klippa häck",
+   "klippa buskar",
+   "sköta trädgården",
+   "växter",
+   "häcksax"
+  ]
+ },
+ {
+  "id": "smed",
+  "namn": "Smed",
+  "kategori": "manniskor",
+  "sokord": [
+   "smed",
+   "smida",
+   "smedja",
+   "järn",
+   "städ",
+   "hammare"
+  ]
+ },
+ {
+  "id": "skraddare",
+  "namn": "Skräddare",
+  "kategori": "manniskor",
+  "sokord": [
+   "skräddare",
+   "sömmerska",
+   "sy kläder",
+   "symaskin",
+   "måttband",
+   "laga kläder"
+  ]
+ },
+ {
+  "id": "dansare",
+  "namn": "Dansare",
+  "kategori": "manniskor",
+  "sokord": [
+   "dansare",
+   "dansa",
+   "dansös",
+   "dansuppvisning",
+   "scen",
+   "dansartist"
+  ]
+ },
+ {
+  "id": "skadespelare",
+  "namn": "Skådespelare",
+  "kategori": "manniskor",
+  "sokord": [
+   "skådespelare",
+   "spela teater",
+   "teater",
+   "skådis",
+   "scen",
+   "spela en roll"
+  ]
+ },
+ {
+  "id": "clown",
+  "namn": "Clown",
+  "kategori": "manniskor",
+  "sokord": [
+   "clown",
+   "cirkus",
+   "pajas",
+   "röd näsa",
+   "rolig",
+   "clownen"
+  ]
+ },
+ {
+  "id": "trollkarl",
+  "namn": "Trollkarl",
+  "kategori": "manniskor",
+  "sokord": [
+   "trollkarl",
+   "trolla",
+   "magiker",
+   "trollkonstnär",
+   "kanin i hatten",
+   "trollspö"
+  ]
+ },
+ {
+  "id": "fotbollsspelare",
+  "namn": "Fotbollsspelare",
+  "kategori": "manniskor",
+  "sokord": [
+   "fotbollsspelare",
+   "spela fotboll",
+   "fotboll",
+   "sparka boll",
+   "spelare",
+   "fotbollslag"
+  ]
+ },
+ {
+  "id": "malvakt",
+  "namn": "Målvakt",
+  "kategori": "manniskor",
+  "sokord": [
+   "målvakt",
+   "rädda bollen",
+   "stå i mål",
+   "målvaktshandskar",
+   "fotbollsmål",
+   "kasta sig"
+  ]
+ },
+ {
+  "id": "sangare",
+  "namn": "Sångare",
+  "kategori": "manniskor",
+  "sokord": [
+   "sångare",
+   "sångerska",
+   "sjunga",
+   "artist",
+   "konsert",
+   "popstjärna",
+   "mikrofon"
+  ]
+ },
+ {
+  "id": "dirigent",
+  "namn": "Dirigent",
+  "kategori": "manniskor",
+  "sokord": [
+   "dirigent",
+   "dirigera",
+   "orkester",
+   "taktpinne",
+   "leda musiken",
+   "konsert"
+  ]
+ },
+ {
+  "id": "flygvardinna",
+  "namn": "Flygvärdinna",
+  "kategori": "manniskor",
+  "sokord": [
+   "flygvärdinna",
+   "flygvärd",
+   "kabinpersonal",
+   "jobba på flygplan",
+   "dricka på planet",
+   "flyg"
+  ]
+ },
+ {
+  "id": "lokforare",
+  "namn": "Lokförare",
+  "kategori": "manniskor",
+  "sokord": [
+   "lokförare",
+   "tågförare",
+   "köra tåg",
+   "tåg",
+   "lok"
+  ]
+ },
+ {
+  "id": "skogshuggare",
+  "namn": "Skogshuggare",
+  "kategori": "manniskor",
+  "sokord": [
+   "skogshuggare",
+   "hugga träd",
+   "fälla träd",
+   "skogsarbetare",
+   "yxa",
+   "hugga ved"
+  ]
+ },
+ {
+  "id": "dykare",
+  "namn": "Dykare",
+  "kategori": "manniskor",
+  "sokord": [
+   "dykare",
+   "dyka",
+   "dykardräkt",
+   "under vattnet",
+   "dykmask",
+   "sportdykare"
+  ]
+ },
+ {
+  "id": "hemtjanst",
+  "namn": "Hemtjänst",
+  "kategori": "manniskor",
+  "sokord": [
+   "hemtjänst",
+   "hemtjänsten",
+   "hjälp hemma",
+   "matlåda",
+   "hjälp till äldre",
+   "undersköterska"
+  ]
+ },
+ {
+  "id": "diskare",
+  "namn": "Diskare",
+  "kategori": "manniskor",
+  "sokord": [
+   "diskare",
+   "diska",
+   "diskplockare",
+   "restaurangkök",
+   "disk",
+   "jobba i köket"
+  ]
+ },
+ {
+  "id": "gravmaskinist",
+  "namn": "Grävmaskinist",
+  "kategori": "manniskor",
+  "sokord": [
+   "grävmaskinist",
+   "köra grävmaskin",
+   "grävmaskin",
+   "maskinförare",
+   "gräva",
+   "bygge"
+  ]
+ },
+ {
+  "id": "arkitekt",
+  "namn": "Arkitekt",
+  "kategori": "manniskor",
+  "sokord": [
+   "arkitekt",
+   "rita hus",
+   "husritning",
+   "ritning",
+   "modell av hus",
+   "planera hus"
+  ]
+ },
+ {
+  "id": "raddningsdykare",
+  "namn": "Räddningsdykare",
+  "kategori": "manniskor",
+  "sokord": [
+   "räddningsdykare",
+   "ytbärgare",
+   "sjöräddning",
+   "räddningshelikopter",
+   "rädda i vattnet",
+   "räddare"
+  ]
+ },
+ {
+  "id": "saxofon",
+  "namn": "Saxofon",
+  "kategori": "fritid",
+  "sokord": [
+   "saxofon",
+   "sax",
+   "spela saxofon",
+   "jazz",
+   "blåsinstrument",
+   "saxofonist"
+  ]
+ },
+ {
+  "id": "cello",
+  "namn": "Cello",
+  "kategori": "fritid",
+  "sokord": [
+   "cello",
+   "spela cello",
+   "stråkinstrument",
+   "cellist",
+   "stor fiol",
+   "stråke"
+  ]
+ },
+ {
+  "id": "harpa",
+  "namn": "Harpa",
+  "kategori": "fritid",
+  "sokord": [
+   "harpa",
+   "spela harpa",
+   "stränginstrument",
+   "harpist",
+   "strängar"
+  ]
+ },
+ {
+  "id": "dragspel",
+  "namn": "Dragspel",
+  "kategori": "fritid",
+  "sokord": [
+   "dragspel",
+   "spela dragspel",
+   "bälg",
+   "accordion",
+   "handklaver",
+   "dragspelare"
+  ]
+ },
+ {
+  "id": "munspel",
+  "namn": "Munspel",
+  "kategori": "fritid",
+  "sokord": [
+   "munspel",
+   "spela munspel",
+   "blåsa i munspel",
+   "harmonika",
+   "blues"
+  ]
+ },
+ {
+  "id": "blockflojt",
+  "namn": "Blockflöjt",
+  "kategori": "fritid",
+  "sokord": [
+   "blockflöjt",
+   "flöjt",
+   "spela blockflöjt",
+   "blåsa i flöjt",
+   "blåsinstrument",
+   "musikskola"
+  ]
+ },
+ {
+  "id": "trombon",
+  "namn": "Trombon",
+  "kategori": "fritid",
+  "sokord": [
+   "trombon",
+   "spela trombon",
+   "dragbasun",
+   "basun",
+   "bleckblås",
+   "blåsinstrument"
+  ]
+ },
+ {
+  "id": "tuba",
+  "namn": "Tuba",
+  "kategori": "fritid",
+  "sokord": [
+   "tuba",
+   "spela tuba",
+   "bleckblås",
+   "blåsinstrument",
+   "blåsorkester",
+   "stort horn"
+  ]
+ },
+ {
+  "id": "elgitarr",
+  "namn": "Elgitarr",
+  "kategori": "fritid",
+  "sokord": [
+   "elgitarr",
+   "elektrisk gitarr",
+   "spela elgitarr",
+   "gitarrförstärkare",
+   "rock",
+   "rockband"
+  ]
+ },
+ {
+  "id": "ukulele",
+  "namn": "Ukulele",
+  "kategori": "fritid",
+  "sokord": [
+   "ukulele",
+   "spela ukulele",
+   "liten gitarr",
+   "fyra strängar",
+   "stränginstrument"
+  ]
+ },
+ {
+  "id": "xylofon",
+  "namn": "Xylofon",
+  "kategori": "fritid",
+  "sokord": [
+   "xylofon",
+   "klockspel",
+   "spela xylofon",
+   "klubbor",
+   "slagverk",
+   "regnbågsxylofon"
+  ]
+ },
+ {
+  "id": "triangel_instrument",
+  "namn": "Triangel (instrument)",
+  "kategori": "fritid",
+  "sokord": [
+   "triangel",
+   "spela triangel",
+   "pling",
+   "slagverk",
+   "rytminstrument",
+   "slå på triangel"
+  ]
+ },
+ {
+  "id": "maracas",
+  "namn": "Maracas",
+  "kategori": "fritid",
+  "sokord": [
+   "maracas",
+   "skaka maracas",
+   "skallror",
+   "rytminstrument",
+   "rumbakulor",
+   "rytmägg",
+   "slagverk"
+  ]
+ },
+ {
+  "id": "tamburin",
+  "namn": "Tamburin",
+  "kategori": "fritid",
+  "sokord": [
+   "tamburin",
+   "spela tamburin",
+   "skaka tamburin",
+   "bjällror",
+   "rytminstrument",
+   "handtrumma"
+  ]
+ },
+ {
+  "id": "cymbaler",
+  "namn": "Cymbaler",
+  "kategori": "fritid",
+  "sokord": [
+   "cymbaler",
+   "cymbal",
+   "slå ihop cymbaler",
+   "bäcken",
+   "slagverk",
+   "skräll"
+  ]
+ },
+ {
+  "id": "keyboard",
+  "namn": "Keyboard",
+  "kategori": "fritid",
+  "sokord": [
+   "keyboard",
+   "synt",
+   "elpiano",
+   "spela keyboard",
+   "klaviatur",
+   "synthesizer"
+  ]
+ },
+ {
+  "id": "orgel",
+  "namn": "Orgel",
+  "kategori": "fritid",
+  "sokord": [
+   "orgel",
+   "kyrkorgel",
+   "piporgel",
+   "orgelpipor",
+   "spela orgel",
+   "organist",
+   "kyrkomusik"
+  ]
+ },
+ {
+  "id": "noter",
+  "namn": "Noter",
+  "kategori": "fritid",
+  "sokord": [
+   "noter",
+   "notställ",
+   "läsa noter",
+   "notblad",
+   "nothäfte",
+   "musiknoter",
+   "melodi"
+  ]
+ },
+ {
+  "id": "konsert",
+  "namn": "Konsert",
+  "kategori": "fritid",
+  "sokord": [
+   "konsert",
+   "gå på konsert",
+   "band",
+   "scen",
+   "livemusik",
+   "rockkonsert",
+   "lyssna på band"
+  ]
+ },
+ {
+  "id": "karaoke",
+  "namn": "Karaoke",
+  "kategori": "fritid",
+  "sokord": [
+   "karaoke",
+   "sjunga karaoke",
+   "sjunga i mikrofon",
+   "sångtext på skärm",
+   "sjunga till musik"
+  ]
+ },
+ {
+  "id": "disko",
+  "namn": "Disko",
+  "kategori": "fritid",
+  "sokord": [
+   "disko",
+   "diskotek",
+   "dansgolv",
+   "discokula",
+   "gå på disko",
+   "skoldisko",
+   "dansa på disko"
+  ]
+ },
+ {
+  "id": "radio",
+  "namn": "Radio",
+  "kategori": "teknik",
+  "sokord": [
+   "radio",
+   "lyssna på radio",
+   "radioapparat",
+   "radioprogram",
+   "antenn",
+   "nyheter på radio"
+  ]
+ },
+ {
+  "id": "skivspelare",
+  "namn": "Skivspelare",
+  "kategori": "teknik",
+  "sokord": [
+   "skivspelare",
+   "grammofon",
+   "vinylskiva",
+   "spela skivor",
+   "lp-skiva",
+   "vinylspelare"
+  ]
+ },
+ {
+  "id": "speldosa",
+  "namn": "Speldosa",
+  "kategori": "fritid",
+  "sokord": [
+   "speldosa",
+   "ballerina i ask",
+   "veva speldosa",
+   "smyckeskrin med musik",
+   "musikdosa",
+   "vev"
+  ]
+ },
+ {
+  "id": "luciatag",
+  "namn": "Luciatåg",
+  "kategori": "hogtider",
+  "sokord": [
+   "luciatåg",
+   "lucia",
+   "gå i luciatåg",
+   "tärna",
+   "stjärngosse",
+   "luciafirande",
+   "13 december"
+  ]
+ },
+ {
+  "id": "losenord",
+  "namn": "Lösenord",
+  "kategori": "teknik",
+  "sokord": [
+   "lösenord",
+   "kod",
+   "logga in",
+   "skriva lösenord",
+   "låst dator",
+   "inloggning",
+   "hemlig kod"
+  ]
+ },
+ {
+  "id": "internet",
+  "namn": "Internet",
+  "kategori": "teknik",
+  "sokord": [
+   "internet",
+   "nätet",
+   "webben",
+   "surfa på nätet",
+   "söka på nätet",
+   "webbsida",
+   "uppkopplad"
+  ]
+ },
+ {
+  "id": "e_post",
+  "namn": "E-post",
+  "kategori": "teknik",
+  "sokord": [
+   "e-post",
+   "mejl",
+   "mail",
+   "skicka mejl",
+   "mejla",
+   "elektronisk post",
+   "snabel-a"
+  ]
+ },
+ {
+  "id": "sms",
+  "namn": "Sms",
+  "kategori": "teknik",
+  "sokord": [
+   "sms",
+   "meddelande",
+   "skicka sms",
+   "textmeddelande",
+   "chatta",
+   "messa",
+   "skriva på mobilen"
+  ]
+ },
+ {
+  "id": "emoji",
+  "namn": "Emoji",
+  "kategori": "teknik",
+  "sokord": [
+   "emoji",
+   "emojis",
+   "smiley",
+   "glad gubbe",
+   "skicka emoji",
+   "känslogubbar",
+   "gul gubbe"
+  ]
+ },
+ {
+  "id": "titta_pa_video",
+  "namn": "Titta på video",
+  "kategori": "teknik",
+  "sokord": [
+   "titta på video",
+   "video",
+   "se på film",
+   "filmklipp",
+   "klipp på surfplattan",
+   "spela upp",
+   "titta på padda"
+  ]
+ },
+ {
+  "id": "spela_in",
+  "namn": "Spela in",
+  "kategori": "teknik",
+  "sokord": [
+   "spela in",
+   "filma",
+   "filma med mobilen",
+   "göra en film",
+   "inspelning",
+   "spela in video",
+   "ta video"
+  ]
+ },
+ {
+  "id": "ljud_av",
+  "namn": "Ljud av",
+  "kategori": "teknik",
+  "sokord": [
+   "ljud av",
+   "stäng av ljudet",
+   "utan ljud",
+   "tyst läge",
+   "mute",
+   "ljudlös",
+   "ljudet är av"
+  ]
+ },
+ {
+  "id": "hoja_ljudet",
+  "namn": "Höja ljudet",
+  "kategori": "teknik",
+  "sokord": [
+   "höja ljudet",
+   "höj ljudet",
+   "högre ljud",
+   "volym upp",
+   "höja volymen",
+   "starkare ljud",
+   "jag hör inte"
+  ]
+ },
+ {
+  "id": "sanka_ljudet",
+  "namn": "Sänka ljudet",
+  "kategori": "teknik",
+  "sokord": [
+   "sänka ljudet",
+   "sänk ljudet",
+   "lägre ljud",
+   "volym ner",
+   "sänka volymen",
+   "för högt",
+   "skruva ner"
+  ]
+ },
+ {
+  "id": "tv",
+  "namn": "Tv",
+  "kategori": "teknik",
+  "sokord": [
+   "tv",
+   "teve",
+   "television",
+   "platt-tv",
+   "tv-apparat",
+   "tv-bänk",
+   "tv-program"
+  ]
+ },
+ {
+  "id": "forlangningssladd",
+  "namn": "Förlängningssladd",
+  "kategori": "teknik",
+  "sokord": [
+   "förlängningssladd",
+   "skarvsladd",
+   "grenuttag",
+   "förgreningsdosa",
+   "grenkontakt",
+   "sladd med uttag"
+  ]
+ },
+ {
+  "id": "qr_kod",
+  "namn": "QR-kod",
+  "kategori": "teknik",
+  "sokord": [
+   "qr-kod",
+   "skanna kod",
+   "scanna",
+   "rutig kod",
+   "läsa av kod",
+   "skanna med mobilen",
+   "qr"
+  ]
+ },
+ {
+  "id": "selfie",
+  "namn": "Selfie",
+  "kategori": "teknik",
+  "sokord": [
+   "selfie",
+   "ta en selfie",
+   "ta kort på sig själv",
+   "bild med kompis",
+   "självporträtt",
+   "foto med mobilen"
+  ]
+ },
+ {
+  "id": "vr_glasogon",
+  "namn": "VR-glasögon",
+  "kategori": "teknik",
+  "sokord": [
+   "vr-glasögon",
+   "vr",
+   "vr-headset",
+   "virtuell verklighet",
+   "vr-spel",
+   "3d-glasögon"
+  ]
+ },
+ {
+  "id": "skarmtid",
+  "namn": "Skärmtid",
+  "kategori": "teknik",
+  "sokord": [
+   "skärmtid",
+   "tid på surfplattan",
+   "tid med skärm",
+   "hur länge får jag spela",
+   "padda-tid",
+   "begränsa skärmtid",
+   "speltid"
+  ]
+ },
+ {
+  "id": "verktygslada",
+  "namn": "Verktygslåda",
+  "kategori": "foremal",
+  "sokord": [
+   "verktygslåda",
+   "verktyg",
+   "låda med verktyg",
+   "hammare och skiftnyckel",
+   "laga saker",
+   "snickra",
+   "verktygsväska"
+  ]
+ },
+ {
+  "id": "skruvdragare",
+  "namn": "Skruvdragare",
+  "kategori": "foremal",
+  "sokord": [
+   "skruvdragare",
+   "skruva med maskin",
+   "skruvmaskin",
+   "batteridriven skruvmejsel",
+   "dra i skruv",
+   "elskruvmejsel"
+  ]
+ },
+ {
+  "id": "motorsag",
+  "namn": "Motorsåg",
+  "kategori": "foremal",
+  "sokord": [
+   "motorsåg",
+   "såga träd",
+   "såga ved",
+   "skogsarbete",
+   "fälla träd",
+   "såga stock"
+  ]
+ },
+ {
+  "id": "hyvel",
+  "namn": "Hyvel",
+  "kategori": "foremal",
+  "sokord": [
+   "hyvel",
+   "hyvla",
+   "hyvla trä",
+   "träslöjd",
+   "hyvelspån",
+   "snickare",
+   "slöjdhyvel"
+  ]
+ },
+ {
+  "id": "malarroller",
+  "namn": "Målarroller",
+  "kategori": "foremal",
+  "sokord": [
+   "målarroller",
+   "roller",
+   "rolla",
+   "måla väggen",
+   "väggfärg",
+   "måla om",
+   "färgtråg"
+  ]
+ },
+ {
+  "id": "limpistol",
+  "namn": "Limpistol",
+  "kategori": "foremal",
+  "sokord": [
+   "limpistol",
+   "smältlim",
+   "varmlim",
+   "limstav",
+   "limma",
+   "pyssla",
+   "varm limpistol"
   ]
  }
 ]

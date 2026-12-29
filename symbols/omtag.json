@@ -398,6 +398,11 @@
   "for": "skelett",
   "say": "Skelett."
  },
+ "skoljmedel": {
+  "for": "sköljmedel",
+  "say": "Sköljmedel.",
+  "speed": 0.85
+ },
  "skolresa": {
   "for": "skolresa",
   "say": "skolresa."
@@ -467,6 +472,10 @@
   "for": "sushi",
   "say": "Sushi."
  },
+ "syrsa": {
+  "for": "syrsa",
+  "say": "Syrsa."
+ },
  "ta": {
   "for": "tå",
   "say": "Tå!"
@@ -502,6 +511,11 @@
  "triangel": {
   "for": "triangel",
   "say": "triangel."
+ },
+ "triceratops": {
+  "for": "triceratops",
+  "say": "tri-seratops.",
+  "speed": 0.85
  },
  "trottoar": {
   "for": "trottoar",
