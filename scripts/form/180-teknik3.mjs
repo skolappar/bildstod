@@ -1,7 +1,6 @@
 // Phones and screens, third part: the thing large, the sign on the screen very large; what goes through the phone is a bubble on its way.
 import * as K from './kit.mjs';
 import { barn, armen, van, tofs, inte, blek, nacke, palm, pek, vrid, not } from './delar.mjs';
-import { B as DJUR } from './7-djur.mjs';
 import { B as SAGA } from './58-saga.mjs';
 const { huvud, F, INK, VUXEN, st, sh, fl, el, ci, rr, ror, at, fart } = K;
 const VIT = '#fff', { mormor } = VUXEN, golv = K.golv(280, 10, 290);
@@ -75,5 +74,7 @@ export const B = {
   stanga_av_mobilen: (p) => { const lur = (y, c, i) => rr(200, y + 48, 22, 42, 6, F.rod, 7) + rr(24, y + 20, 184, 98, 19, F.natt) + rr(48, y + 33, 130, 72, 6, c, 6) + i + ci(193, y + 69, 5, F.stal, 4), finger = (y) => arma(p, `M340 ${y + 84} L286 ${y + 78}`, 34) + at(262, y + 74, 1.12, pek(p, 0, 0, 183, 34));   // lit, then black: the button at the end of the phone
     return ruta('av', 8, fl('M10 8 H290 V146 H10Z', F.gradde) + lur(8, VIT, [F.rod, F.sol, F.blad, F.sjo, F.lila, F.rav, F.tall, F.ros].map((c, k) => rr(56 + (k % 4) * 30, 48 + Math.floor(k / 4) * 32, 23, 23, 6, c, 5)).join('')) + finger(8)) + ruta('pa', 154, fl('M10 154 H290 V292 H10Z', F.gradde) + lur(154, INK, '') + finger(154)); },
   mobilladdare: st('M84 190 V220 C84 292 170 296 188 236 C204 180 120 168 122 224 C124 290 250 296 250 220 V178', INK, 20) + st('M84 190 V220 C84 292 170 296 188 236 C204 180 120 168 122 224 C124 290 250 296 250 220 V178', VIT, 8) + st('M58 50 V14 M110 50 V14', INK, 21) + st('M58 50 V15 M110 50 V15', F.stal, 8) + rr(22, 44, 124, 134, 26, VIT) + rr(68, 176, 32, 20, 5, F.stal, 7) + sh('M92 66 L58 116 H80 L72 156 L110 104 H88Z', F.sol, 7) + rr(232, 132, 36, 52, 8, VIT) + rr(238, 106, 24, 28, 4, F.stal, 7) + blek(mobil(212, 8, 76, 106, '')),
-  skarmdump: (() => { const kat = (x, y, s) => bild(x, y, s, DJUR.katt, .75); return mobil(14, 10, 158, 260, kat(93, 138, .4), F.sjo) + st('M66 60 H42 V84 M120 60 H144 V84 M42 196 V220 H66 M144 196 V220 H120', VIT, 8) + vrid(8, 214, 194, rr(-68, -82, 136, 170, 5, VIT) + rr(-52, -66, 104, 118, 3, F.sjo, 6) + kat(0, -8, .34)) + zick(222, 54, 46, 22, 9, F.sol) + ci(222, 54, 13, VIT, 0); })(),
+  // both buttons at once: a white flash round the screen, and the same page as a small picture on its way to the corner
+  skarmdump: (p) => { const sida = (x, y, s, w) => at(x, y, s, rr(-46, -80, 92, 160, 5, F.is, w) + rr(-46, -80, 92, 28, 5, F.rav, w) + stor(0, -14, 1.1, blomma(0, 0, 1, 26), 0) + st('M-32 42 H32 M-32 60 H10', F.gra, 9)), tryck = (d) => { const i = arma(p, 'M330 92 L296 92', 32) + at(274, 92, 1, pek(p, 0, 0, 180, 34)); return d ? i : K.spegla(i); };
+    return rr(62, 56, 26, 76, 7, F.rod, 7) + rr(212, 56, 26, 76, 7, F.rod, 7) + rr(76, 8, 148, 256, 22, F.natt) + rr(88, 26, 124, 204, 8, VIT, 6) + sida(150, 128, 1, 0) + ci(150, 247, 6, F.stal, 4) + tryck(0) + tryck(1) + vrid(6, 238, 220, rr(-40, -62, 80, 124, 6, VIT, 7) + sida(0, 0, .64, 0)) + fart('M170 186 L184 198 M156 204 L176 216'); },
 };
