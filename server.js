@@ -45,7 +45,9 @@ async function loadManifest() {
 const manifest = await loadManifest();
 // Keep the table in sync with the files on disk: clear and re-insert on every start,
 // so newly generated symbols appear without a manual migration.
-try { db.exec('delete from bilder;'); } catch { /* fresh */ }
+// One transaction for all of it: a write of its own per row waits for the disk 6,000 times (42 s live).
+db.exec('begin');
+db.exec('delete from bilder;');
 const insBild = db.prepare('insert or replace into bilder (id, namn, kategori, sokord) values (?, ?, ?, ?)');
 for (const s of manifest) insBild.run(s.id, s.namn, s.kategori, (s.sokord || []).join(' '));
 try {
@@ -53,6 +55,7 @@ try {
   const insFts = db.prepare('insert into bilder_fts (id, namn, sokord, kategori) values (?, ?, ?, ?)');
   for (const s of manifest) insFts.run(s.id, s.namn, (s.sokord || []).join(' '), s.kategori);
 } catch { /* no FTS */ }
+db.exec('commit');
 console.log(`Bildbibliotek: ${manifest.length} bilder inlästa.`);
 
 // ---- The open library: stable addresses for every picture and its sound
