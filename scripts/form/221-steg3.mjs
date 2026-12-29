@@ -43,10 +43,10 @@ export const B = {
     + at(92, 74, 1, sh('M-78 -12 C-82 40 -50 72 -14 74 H14 C50 72 82 40 78 -12Z', F.sjo) + el(0, -12, 78, 26, F.is) + sh('M-52 -14 Q0 -26 60 -20 Q80 -16 77 -6 Q60 14 0 12 Q-46 8 -52 -14Z', F.sol, 6) + st('M-52 26 Q-40 48 -20 56', VIT, 7), 50)
     + arma(p, 'M-20 150 L16 124') + greppv(p, 40, 98, 20, 1.2) + st('M152 114 V170', VIT, 7),
 
-  // two oven gloves slide the pale cake into the oven
-  satta_in_i_ugnen: () => rr(16, 10, 268, 232, 14, F.stal) + [70, 124, 176, 230].map((x) => ci(x, 34, 10, F.natt, 6)).join('') + rr(40, 58, 220, 140, 10, F.orange) + fl('M56 74 H244 V182 H56Z', F.sol) + st('M46 160 H254', INK, 5) + st('M94 96 q-10 -8 0 -18 M150 96 q-10 -8 0 -18 M206 96 q-10 -8 0 -18', F.rod, 7)
-    + sh('M40 198 H260 L290 246 H10Z', F.gra) + sh('M66 210 H234 L246 232 H54Z', F.natt, 6) + sh('M76 128 H224 L212 184 Q210 194 198 194 H102 Q90 194 88 184Z', F.sjo) + el(150, 130, 76, 19, F.is) + el(150, 134, 60, 11, F.gradde, 6)
-    + [1, -1].map((d) => { const i = arma(mamma, 'M62 330 L70 262', 36) + at(74, 196, 1, sh('M-26 34 V-14 Q-26 -44 -4 -44 Q16 -44 18 -26 Q30 -44 42 -34 Q48 -22 30 -4 L22 12 V34Z', F.rod) + st('M-14 6 L6 26 M-12 -20 L10 2', VIT, 6) + rr(-34, 28, 64, 24, 9, F.gradde), 8); return d > 0 ? i : K.spegla(i); }).join('') + K.fart('M126 262 V286 M150 254 V282 M174 262 V286'),
+  // pale buns, half-way into the oven, which is still dark
+  satta_in_i_ugnen: () => { const bulle = (x, y, s) => at(x, y, s, sh('M-26 8 C-28 -10 -14 -18 0 -18 C14 -18 28 -10 26 8 Q24 14 14 14 H-14 Q-24 14 -26 8Z', F.gradde, 6) + st('M-9 -10 L-5 2 M7 -10 L11 2', F.ljus, 5)); return rr(16, 8, 268, 214, 14, F.stal) + [70, 124, 176, 230].map((x) => ci(x, 30, 10, F.natt, 6)).join('') + rr(38, 52, 224, 142, 10, INK) + rr(54, 66, 192, 114, 4, F.natt, 0) + st('M54 88 H246 M54 112 H246', INK, 5)
+    + sh('M40 194 H260 L292 238 H8Z', F.gra) + sh('M96 118 H204 L246 224 H54Z', F.stal) + sh('M106 128 H194 L230 212 H70Z', F.gra, 5) + [[124, 145, .68], [176, 145, .68], [118, 174, .86], [182, 174, .86], [106, 204, 1], [194, 204, 1]].map((b) => bulle(...b)).join('')
+    + [1, -1].map((d) => { const i = arma(mamma, 'M46 330 L52 272', 36) + at(54, 214, 1, sh('M-26 34 V-14 Q-26 -44 -4 -44 Q16 -44 18 -26 Q30 -44 42 -34 Q48 -22 30 -4 L22 12 V34Z', F.rod) + st('M-14 6 L6 26 M-12 -20 L10 2', VIT, 6) + rr(-34, 28, 64, 24, 9, F.gradde), 8); return d > 0 ? i : K.spegla(i); }).join('') + K.fart('M118 288 L126 246 M150 292 V244 M182 288 L174 246'); },
 
   // chocolate batter on a wooden spoon, the bowl beside
   slicka_skeden: (p) => { const T = tofs(p), a = T ? [6, 78, .72] : [-40, 20, .95], x = T ? 222 : 236, y = T ? 164 : 142;

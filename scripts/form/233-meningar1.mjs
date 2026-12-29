@@ -1,7 +1,7 @@
 // Sentences about the family: who does what. The one who does it and what is done are equally large; the setting is one thing at most.
 // The relatives look as in 19-familj and 157-familj3 (the helpers are copied from there), the dog and the cat as in 7-djur.
 import * as K from './kit.mjs';
-import { armen, tofs, inte, ogon, kinder, blund, not, nh, mamma, pappa, MUN } from './delar.mjs';
+import { armen, tofs, inte, liten, ogon, kinder, blund, not, nh, mamma, pappa, MUN } from './delar.mjs';
 import * as D from './54-djur3.mjs';
 const { figur, huvud, F, INK, BARN, VUXEN, st, sh, fl, el, ci, rr, ror, at } = K;
 const VIT = '#fff', { mormor } = VUXEN, GRA = '#e3e1dd', golv = K.golv(278, 12, 288);
@@ -47,6 +47,7 @@ const blomma = (x, y, c, l) => ror(`M${x} ${y} V${y + l}`, F.tall, 5) + sh(`M${x
 const popp = (x, y, s = 1, r = 0) => at(x, y, s, sh('M-8 22 C-30 30 -38 4 -24 -4 C-32 -26 -6 -34 2 -20 C18 -34 38 -16 26 0 C38 18 14 32 4 20 Q-2 26 -8 22Z', F.gradde, 7) + st('M-8 2 Q0 -8 8 4', F.sol, 7), r);
 const fisk = (x, y, r = 0, s = 1) => at(x, y, s, sh('M-26 0 L-52 -20 V20Z', F.rav, 7) + sh('M-32 0 C-14 -26 22 -24 38 0 C22 24 -14 26 -32 0Z', F.rav, 7) + ci(18, -5, 5, INK, 0) + st('M2 -14 Q-6 0 2 14', INK, 5), r);
 const bulle = (x, y, s = 1) => at(x, y, s, el(0, 0, 24, 17, F.tra, 7) + st('M14 2 Q12 -9 0 -9 Q-13 -8 -12 2 Q-8 9 2 6 Q6 1 0 -1', F.brun, 5));
+const nalle = ror('M-14 30 L-32 40 M14 30 L30 42', F.tra, 13) + sh('M-18 20 Q-28 52 0 54 Q28 52 18 20Z', F.tra) + ror('M-9 52 L-14 68 M9 52 L14 68', F.tra, 13) + ci(-20, -22, 9, F.tra, 7) + ci(20, -22, 9, F.tra, 7) + el(0, 0, 29, 27, F.tra) + el(0, 9, 13, 10, F.gradde, 0) + ci(-11, -5, 4.5, INK, 0) + ci(11, -5, 4.5, INK, 0) + el(0, 5, 5, 3.5, INK, 0);   // as in 13-vardag
 const lastbil = (x, y) => at(x, y, 1, rr(-46, -30, 58, 38, 6, F.sol, 7) + sh('M14 8 V-22 H32 L48 -4 V8Z', F.sjo, 7) + rr(-48, 6, 98, 12, 5, F.gra, 6) + ci(-26, 20, 13, F.natt, 6) + ci(28, 20, 13, F.natt, 6) + ci(-26, 20, 4, VIT, 0) + ci(28, 20, 4, VIT, 0));
 const sko = (x, y, s = 1, r = 0) => at(x, y, s, sh('M-66 26 V-34 Q-64 -46 -52 -44 Q-34 -34 -14 -46 Q-4 -50 2 -40 Q16 -14 46 -8 Q72 -2 72 26Z', F.rod) + rr(-72, 20, 150, 18, 9, VIT, 7) + st('M-4 -30 L14 -42 M8 -16 L26 -28 M22 -6 L38 -18', INK, 14) + st('M-4 -30 L14 -42 M8 -16 L26 -28 M22 -6 L38 -18', VIT, 5) + st('M-54 -16 H-28', VIT, 8), r);
 
@@ -67,9 +68,10 @@ export const B = {
     + armen(FARFAR, 150, 1.06, [119, 162], [78, 192], [132, 204]) + armen(FARFAR, 150, 1.06, [181, 162], [222, 192], [168, 204]),
   bebisen_skrattar: (p) => { const b = spad(p); return at(150, 3, 1, sh('M-46 160 C-74 190 -78 262 -40 270 H40 C78 262 74 190 46 160Z', F.sol) + ror('M-44 186 L-96 172 L-116 128 M44 186 L96 172 L116 128', F.sol, 20) + ci(-120, 116, 15, b.skin, 7) + ci(120, 116, 15, b.skin, 7) + ror('M-30 254 L-66 246 M30 254 L66 246', F.sol, 26) + el(-88, 238, 16, 21, b.skin, 7, -28) + el(88, 238, 16, 21, b.skin, 7, 28))
     + huvud(150, 106, b, 'ingen', { s: 1.32 }) + at(150, 106, 1.32, lock(p) + kinder() + st('M-39 6 Q-26 -12 -13 6 M13 6 Q26 -12 39 6', INK, 6.5) + sh('M-28 16 Q0 22 28 16 Q28 50 0 50 Q-28 50 -28 16Z', MUN, 6) + fl('M-17 42 Q0 28 17 42 Q8 47.5 0 47.5 Q-8 47.5 -17 42Z', F.ros) + rr(-7, 19, 14, 10, 3, VIT, 0)) + K.fart('M36 70 L22 58 M28 96 H10 M264 70 L278 58 M272 96 H290'); },
-  barnen_leker: (p) => { const [a, b] = van3(p), s = .66, sitter = (q, x, d) => { const P = (u, v) => [x + u * s * d, 276 + (v - 272) * s]; return fg({ ...q, rullstol: false }, { cx: x, s, hals: P(-6, 176), hoft: P(-20, 236), huvud: P(-6, 112), blick: 7 * d, face: 'skrattar', vb: [P(36, 248), P(4, 266)], hb: [P(24, 262), P(-14, 266)], tar: [d, d], ...(d > 0 ? { v: [P(-52, 210), P(-34, 236)], h: null } : { h: [P(-52, 210), P(-34, 236)], v: null }) }); };
-    return golv + at(0, -38, 1, fg(p, { cx: 150, s, v: [[106, 180], [116, 104]], h: [[194, 180], [184, 104]], face: 'skrattar' })) + K.boll(150, 50, 34, inte(p, F.rod, F.sol)) + sitter(a, 56, 1) + sitter(b, 244, -1) + [[132, 276, F.sjo], [168, 276, F.blad], [150, 241, F.lila]].map(([x, y, c]) => rr(x - 17, y - 34, 34, 34, 6, c, 7)).join('')
-      + armen(a, 56, s, [70, 222], [96, 240], [128, 224]) + armen(b, 244, s, [230, 222], [204, 240], [172, 224]); },
+  barnen_leker: (p) => { const [a, b] = van3(p), s = .66, sitt = (q, x, y, o) => at(x, y, s, liten({ ...q, rullstol: false }, 0, 0, { face: 'skrattar', ...o })), kloss = (x, y, c) => rr(x - 15, y - 30, 30, 30, 6, c, 7);   // all three on the floor, each with a toy of its own
+    return el(150, 212, 138, 72, F.lila) + sitt(p, 150, 62, { v: [[-50, 106], [-30, 146]], h: [[50, 106], [30, 146]] }) + kloss(133, 206, F.rod) + kloss(167, 206, F.blad) + kloss(150, 176, F.sol)
+      + sitt(a, 60, 136, { v: [[-38, 92], [-30, 112]], h: null, blick: 5 }) + at(110, 248, .84, lastbil(0, 0)) + armen(a, 60, s, [77, 180], [104, 196], [104, 220])
+      + sitt(b, 238, 136, { v: null, h: null, blick: -4 }) + stor(238, 208, .74, nalle) + armen(b, 238, s, [220, 180], [198, 208], [224, 226]) + armen(b, 238, s, [256, 180], [278, 208], [252, 226]); },
   barnen_dansar: (p) => { const [a, b] = van3(p), d = (q, x, y, s, r) => { const P = (u, v) => [x + u * s * r, y + v * s]; return fg(q, { cx: x, s, hals: P(-4, -104), hoft: P(4, -50), huvud: P(-10, -168), lut: -9 * r, face: 'skrattar', ...(r > 0 ? { v: [P(-52, -112), P(-66, -156)], h: [P(50, -92), P(72, -124)], vb: [P(-14, -28), P(-12, -10)], hb: [P(40, -36), P(62, -20)] } : { h: [P(-52, -112), P(-66, -156)], v: [P(50, -92), P(72, -124)], hb: [P(-14, -28), P(-12, -10)], vb: [P(40, -36), P(62, -20)] }), tar: [r, r] }); };
     return el(150, 236, 140, 50, F.lila) + at(34, 60, .95, not(-14, 0, 1, F.rod)) + at(258, 56, .95, not(-22, 0, 1, F.sol)) + d(p, 148, 214, .7, 1) + d(a, 72, 276, .66, 1) + d(b, 228, 276, .66, -1); },
   mamma_kor_bil: (() => { const m = mamma, s = .84; return golv + sh('M44 158 L82 48 Q86 34 102 34 H194 Q208 34 214 46 L262 158Z', F.rod) + sh('M68 156 L98 58 Q100 52 108 52 H188 Q196 52 200 60 L236 156Z', F.is, 7)

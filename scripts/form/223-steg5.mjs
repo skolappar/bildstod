@@ -1,7 +1,7 @@
 // Cleaning and jobs at home, step by step: close to, the hands and the thing in the middle of the step. The washing machine
 // is the same one, in the same place, in every picture it is in.
 import * as K from './kit.mjs';
-import { barn, armen, blek, pek, inte, tofs } from './delar.mjs';
+import { barn, armen, blek, pek, inte, ga, tofs } from './delar.mjs';
 import { arma, grepp, greppv, nyp, flat } from './221-steg3.mjs';
 import { B as B7 } from './7-djur.mjs';
 import { B as B8 } from './8-saker.mjs';
@@ -61,10 +61,11 @@ export const B = {
   starta_tvattmaskinen: (p) => maskin(ci(124, 166, 66, F.is) + at(102, 150, .9, tshirt(F.rod), -24) + at(158, 146, .95, sock(F.sol, VIT), 30) + sh('M56 178 Q78 162 102 178 T148 178 T192 178 Q182 234 124 236 Q66 234 56 178Z', F.sjo, 7) + bubbla(98, 204, 11) + bubbla(134, 200, 13) + bubbla(160, 210, 8) + ring(124, 166, 74, F.stal), F.blad) + ci(198, 41, 18, F.blad)
     + st('M198 14 V9 M174 26 L166 20 M172 54 L164 60 M222 24 L228 18', F.blad, 7) + arma(p, 'M330 176 L276 116') + at(258, 98, 1.25, pek(p, 0, 0, -138, 54)) + fart('M46 254 Q38 262 30 258 M206 254 Q214 262 222 258'),
 
-  // one peg off, one left; the basket under
-  ta_ner_tvatten: (p) => { const c = inte(p, F.rod, F.sjo); return st('M6 34 Q150 58 294 30', INK, 8) + nypa(26, 37) + nypa(48, 40) + sh('M48 236 Q50 204 80 212 Q98 190 124 206 Q152 188 176 208 Q206 198 216 236Z', F.sol, 7) + st('M88 212 Q104 220 102 236 M150 204 Q166 214 164 236', INK, 5)
-    + at(134, 124, 1, ror('M-54 -48 L-74 44', c, 32) + sh('M-26 -78 Q-60 -80 -60 -52 L-52 62 Q6 76 56 62 L62 -30 Q60 -50 32 -52 Q4 -40 -26 -78Z', c) + ror('M52 -28 L88 38', c, 32) + st('M-54 28 Q4 42 58 28 M-54 4 Q4 18 60 4', VIT, 10), 0) + nypa(98, 46, 8)
-    + sh('M36 236 H234 L218 288 H52Z', F.tra) + rr(24, 224, 222, 24, 11, F.ljus) + st('M52 268 H218', INK, 5) + arma(p, 'M330 108 L272 78') + nypa(196, 54, -24) + nyp(p, 202, 62, 18) + arma(p, 'M330 236 L272 196') + grepp(p, 234, 172, 20, 1.15) + fart('M168 74 V60 M182 88 V72'); },
+  // the line is empty but for the pegs, the last sweater goes down to the folded pile
+  ta_ner_tvatten: (p) => { const c = inte(p, F.rod, F.sjo), hog = [[218, F.is], [200, F.blad], [182, F.gradde]]; return at(0, -2, 1, ci(48, 104, 21, F.sol) + st('M48 72 V64 M48 136 V144 M16 104 H8 M80 104 H88 M71 81 L77 75 M25 81 L19 75 M71 127 L77 133 M25 127 L19 133', F.sol, 7)) + st('M6 26 Q150 52 294 22', INK, 8) + [[30, 31], [72, 37], [116, 40], [160, 40], [252, 31]].map(([x, y]) => nypa(x, y)).join('')
+    + hog.map(([y, k]) => rr(24, y - 8, 92, 24, 10, k, 7) + st(`M38 ${y + 4} H74`, INK, 5)).join('')
+    + at(182, 166, .92, ror('M-54 -48 L-72 40', c, 32) + sh('M-26 -78 Q-60 -80 -60 -52 L-52 82 Q6 96 56 82 L62 -30 Q60 -50 32 -52 Q4 -40 -26 -78Z', c) + ror('M52 -28 L80 42', c, 32) + st('M-54 28 Q4 42 58 28 M-54 4 Q4 18 60 4', VIT, 10), 0)
+    + sh('M18 240 H246 L230 290 H34Z', F.tra) + rr(6, 226, 252, 24, 11, F.ljus) + st('M36 270 H228', INK, 5) + arma(p, 'M336 146 L272 112') + grepp(p, 230, 102, 14, 1.15) + fart('M134 70 V86 M184 58 V80'); },
 
   // the dryer is orange and warm, on top of the washing machine
   lagga_i_torktumlaren: (p) => { const c = inte(p, F.sjo, F.tall); return varme(70, 46) + varme(124, 46) + varme(178, 46) + rr(14, 54, 220, 186, 16, F.orange) + rr(30, 68, 44, 16, 6, VIT, 5) + ci(208, 78, 9, VIT, 6) + rr(14, 244, 220, 70, 14, VIT) + rr(30, 258, 56, 20, 6, F.stal, 6) + ci(204, 268, 10, F.sjo, 6) + ci(172, 268, 5, INK, 0)
@@ -123,9 +124,10 @@ export const B = {
   // one more chair on top of the others
   stapla_stolar: (p) => K.golv(290, 30, 270) + [242, 224, 206].map((y, i) => stolen(122 + i * 4, y, .92)).join('') + stolen(166, 90, .92) + arma(p, 'M-20 10 L48 32') + greppv(p, 92, 46, 16, 1.1) + arma(p, 'M336 40 L276 74') + grepp(p, 234, 92, -20, 1.1) + fart('M150 152 V172 M176 152 V178 M202 152 V172'),
 
-  // the folded paper comes out of the box by the gate
-  hamta_tidningen: (p) => rr(8, 270, 284, 20, 8, F.blad) + ror('M92 190 V272', F.tra, 18) + sh('M14 190 V96 Q14 40 68 40 H124 Q170 40 170 96 V190Z', F.sjo) + ror('M40 40 V14', F.stal, 5) + sh('M40 10 H78 V36 H40Z', F.rod, 6) + rr(34, 92, 118, 74, 10, INK) + at(166, 130, 1, sh('M-78 -40 H72 Q82 -40 82 -28 V30 Q82 40 72 40 H-78Z', F.stal, 7) + sh('M-78 -40 H62 Q72 -40 72 -30 V28 Q72 38 62 38 H-78Z', VIT, 7) + rr(-20, -28, 80, 16, 2, INK, 0) + rr(-20, -4, 38, 32, 2, F.is, 5) + fl('M-17 14 Q-2 4 15 12 V25 H-17Z', F.blad) + st('M28 0 H58 M28 13 H58 M28 26 H50', F.gra, 6), 4)
-    + rr(26, 84, 40, 92, 8, F.sjo, 0) + st('M66 92 V166', INK, 8) + arma(p, 'M330 230 L278 176') + grepp(p, 254, 144, 14, 1.3) + fart('M196 72 H222 M206 56 H238'),
+  // away from the box, which stands open and empty, the paper under the arm
+  hamta_tidningen: (p) => rr(6, 270, 288, 20, 8, F.blad) + ror('M46 176 V272', F.tra, 16) + sh('M8 178 V112 Q8 78 40 78 H62 Q94 78 94 112 V178Z', F.sjo) + sh('M44 178 V114 Q44 78 69 78 Q94 78 94 114 V178Z', INK, 7) + sh('M44 178 H94 L118 200 H66Z', F.sjo, 7) + ror('M24 80 V56', F.stal, 5) + sh('M24 40 H54 V60 H24Z', F.rod, 6)
+    + barn(p, 196, .94, () => ({ ...ga, v: null, h: null })) + armen(p, 196, .94, [171, 190], [150, 212], [140, 234]) + at(214, 220, 1, sh('M-64 -30 H60 Q70 -30 70 -20 V24 Q70 34 60 34 H-64Z', F.stal, 7) + sh('M-64 -34 H52 Q60 -34 60 -26 V20 Q60 28 52 28 H-64Z', VIT, 7) + rr(-54, -25, 100, 12, 2, INK, 0) + rr(-54, -7, 36, 27, 2, F.is, 5) + fl('M-51 10 Q-38 0 -21 8 V17 H-51Z', F.blad), -10)
+    + armen(p, 196, .94, [218, 190], [206, 224], [236, 238]) + fart('M112 140 H132 M108 158 H126 M122 230 H104'),
 
   // in from the cold with the arms full, to the stove
   bara_in_ved: (p) => { const x = tofs(p) ? 114 : 112, s = .94; return lit(B175.vedkamin, .48, 230, 280, { ay: 286, w: .9 }) + rr(8, 24, 76, 254, 6, F.is) + prick([[26, 60, 5], [44, 96, 5], [24, 140, 5], [40, 184, 5], [56, 54, 4]], VIT) + fl('M12 236 Q40 222 80 236 V274 H12Z', VIT) + rr(8, 24, 76, 254, 6, 'none') + K.golv(280, 8, 292)
