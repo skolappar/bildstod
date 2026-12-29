@@ -39109,5 +39109,7421 @@
    "klockan",
    "tid"
   ]
+ },
+ {
+  "id": "noll",
+  "namn": "Noll",
+  "kategori": "begrepp",
+  "sokord": [
+   "noll",
+   "0",
+   "nolla",
+   "ingenting",
+   "inga kvar",
+   "siffran noll",
+   "tomt"
+  ]
+ },
+ {
+  "id": "elva",
+  "namn": "Elva",
+  "kategori": "begrepp",
+  "sokord": [
+   "elva",
+   "11",
+   "elva stycken",
+   "talet elva",
+   "siffran 11",
+   "antal"
+  ]
+ },
+ {
+  "id": "tolv",
+  "namn": "Tolv",
+  "kategori": "begrepp",
+  "sokord": [
+   "tolv",
+   "12",
+   "tolv stycken",
+   "talet tolv",
+   "siffran 12",
+   "antal"
+  ]
+ },
+ {
+  "id": "tretton",
+  "namn": "Tretton",
+  "kategori": "begrepp",
+  "sokord": [
+   "tretton",
+   "13",
+   "tretton stycken",
+   "talet tretton",
+   "siffran 13",
+   "antal"
+  ]
+ },
+ {
+  "id": "fjorton",
+  "namn": "Fjorton",
+  "kategori": "begrepp",
+  "sokord": [
+   "fjorton",
+   "14",
+   "fjorton stycken",
+   "talet fjorton",
+   "siffran 14",
+   "antal"
+  ]
+ },
+ {
+  "id": "femton",
+  "namn": "Femton",
+  "kategori": "begrepp",
+  "sokord": [
+   "femton",
+   "15",
+   "femton stycken",
+   "talet femton",
+   "siffran 15",
+   "antal"
+  ]
+ },
+ {
+  "id": "sexton",
+  "namn": "Sexton",
+  "kategori": "begrepp",
+  "sokord": [
+   "sexton",
+   "16",
+   "sexton stycken",
+   "talet sexton",
+   "siffran 16",
+   "antal"
+  ]
+ },
+ {
+  "id": "sjutton",
+  "namn": "Sjutton",
+  "kategori": "begrepp",
+  "sokord": [
+   "sjutton",
+   "17",
+   "sjutton stycken",
+   "talet sjutton",
+   "siffran 17",
+   "antal"
+  ]
+ },
+ {
+  "id": "arton",
+  "namn": "Arton",
+  "kategori": "begrepp",
+  "sokord": [
+   "arton",
+   "18",
+   "arton stycken",
+   "talet arton",
+   "siffran 18",
+   "antal"
+  ]
+ },
+ {
+  "id": "nitton",
+  "namn": "Nitton",
+  "kategori": "begrepp",
+  "sokord": [
+   "nitton",
+   "19",
+   "nitton stycken",
+   "talet nitton",
+   "siffran 19",
+   "antal"
+  ]
+ },
+ {
+  "id": "tjugo",
+  "namn": "Tjugo",
+  "kategori": "begrepp",
+  "sokord": [
+   "tjugo",
+   "20",
+   "tjugo stycken",
+   "talet tjugo",
+   "tiotal",
+   "räkna tiohopp",
+   "tjugotal"
+  ]
+ },
+ {
+  "id": "trettio",
+  "namn": "Trettio",
+  "kategori": "begrepp",
+  "sokord": [
+   "trettio",
+   "30",
+   "trettio stycken",
+   "talet trettio",
+   "tiotal",
+   "räkna tiohopp"
+  ]
+ },
+ {
+  "id": "fyrtio",
+  "namn": "Fyrtio",
+  "kategori": "begrepp",
+  "sokord": [
+   "fyrtio",
+   "40",
+   "fyrtio stycken",
+   "talet fyrtio",
+   "tiotal",
+   "räkna tiohopp"
+  ]
+ },
+ {
+  "id": "femtio",
+  "namn": "Femtio",
+  "kategori": "begrepp",
+  "sokord": [
+   "femtio",
+   "50",
+   "femtio stycken",
+   "talet femtio",
+   "tiotal",
+   "räkna tiohopp"
+  ]
+ },
+ {
+  "id": "sextio",
+  "namn": "Sextio",
+  "kategori": "begrepp",
+  "sokord": [
+   "sextio",
+   "60",
+   "sextio stycken",
+   "talet sextio",
+   "tiotal",
+   "räkna tiohopp"
+  ]
+ },
+ {
+  "id": "sjuttio",
+  "namn": "Sjuttio",
+  "kategori": "begrepp",
+  "sokord": [
+   "sjuttio",
+   "70",
+   "sjuttio stycken",
+   "talet sjuttio",
+   "tiotal",
+   "räkna tiohopp"
+  ]
+ },
+ {
+  "id": "attio",
+  "namn": "Åttio",
+  "kategori": "begrepp",
+  "sokord": [
+   "åttio",
+   "80",
+   "åttio stycken",
+   "talet åttio",
+   "tiotal",
+   "räkna tiohopp"
+  ]
+ },
+ {
+  "id": "nittio",
+  "namn": "Nittio",
+  "kategori": "begrepp",
+  "sokord": [
+   "nittio",
+   "90",
+   "nittio stycken",
+   "talet nittio",
+   "tiotal",
+   "räkna tiohopp"
+  ]
+ },
+ {
+  "id": "hundra",
+  "namn": "Hundra",
+  "kategori": "begrepp",
+  "sokord": [
+   "hundra",
+   "100",
+   "ett hundra",
+   "hundratal",
+   "hundraplatta",
+   "tio tior",
+   "talet hundra"
+  ]
+ },
+ {
+  "id": "tusen",
+  "namn": "Tusen",
+  "kategori": "begrepp",
+  "sokord": [
+   "tusen",
+   "1000",
+   "ett tusen",
+   "tusental",
+   "tusenkub",
+   "tio hundra",
+   "jättemånga"
+  ]
+ },
+ {
+  "id": "forsta",
+  "namn": "Första",
+  "kategori": "begrepp",
+  "sokord": [
+   "första",
+   "etta",
+   "först",
+   "första plats",
+   "förstaplats",
+   "nummer ett",
+   "1:a"
+  ]
+ },
+ {
+  "id": "andra",
+  "namn": "Andra",
+  "kategori": "begrepp",
+  "sokord": [
+   "andra",
+   "tvåa",
+   "andra plats",
+   "andraplats",
+   "nummer två",
+   "2:a"
+  ]
+ },
+ {
+  "id": "tredje",
+  "namn": "Tredje",
+  "kategori": "begrepp",
+  "sokord": [
+   "tredje",
+   "trea",
+   "tredje plats",
+   "tredjeplats",
+   "nummer tre",
+   "3:e"
+  ]
+ },
+ {
+  "id": "udda_tal",
+  "namn": "Udda tal",
+  "kategori": "begrepp",
+  "sokord": [
+   "udda tal",
+   "udda",
+   "ojämna tal",
+   "ojämnt",
+   "en blir över",
+   "1 3 5"
+  ]
+ },
+ {
+  "id": "jamna_tal",
+  "namn": "Jämna tal",
+  "kategori": "begrepp",
+  "sokord": [
+   "jämna tal",
+   "jämnt",
+   "jämna",
+   "jämna par",
+   "tvåhopp",
+   "2 4 6"
+  ]
+ },
+ {
+  "id": "damma",
+  "namn": "Damma",
+  "kategori": "instruktioner",
+  "sokord": [
+   "damma",
+   "dammar",
+   "dammvippa",
+   "torka damm",
+   "damma av",
+   "damma hyllan",
+   "städa"
+  ]
+ },
+ {
+  "id": "skaka_mattan",
+  "namn": "Skaka mattan",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skaka mattan",
+   "skaka mattor",
+   "skaka av mattan",
+   "piska mattan",
+   "damma av mattan",
+   "vädra mattan",
+   "matta",
+   "städa"
+  ]
+ },
+ {
+  "id": "lagga_i_tvattkorgen",
+  "namn": "Lägga i tvättkorgen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lägga i tvättkorgen",
+   "lägga i tvätten",
+   "smutstvätt",
+   "smutsiga kläder",
+   "lägg kläderna i tvättkorgen",
+   "tvättkorg",
+   "lägga i tvätt"
+  ]
+ },
+ {
+  "id": "ta_ut_tvatten",
+  "namn": "Ta ut tvätten",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ta ut tvätten",
+   "tömma tvättmaskinen",
+   "ta ut ur tvättmaskinen",
+   "ta ut kläderna",
+   "tvätten är klar",
+   "plocka ur tvättmaskinen"
+  ]
+ },
+ {
+  "id": "para_ihop_strumpor",
+  "namn": "Para ihop strumpor",
+  "kategori": "instruktioner",
+  "sokord": [
+   "para ihop strumpor",
+   "para strumpor",
+   "sortera strumpor",
+   "hitta strumppar",
+   "likadana strumpor",
+   "strumppar",
+   "vika strumpor"
+  ]
+ },
+ {
+  "id": "lagga_in_klader",
+  "namn": "Lägga in kläder",
+  "kategori": "instruktioner",
+  "sokord": [
+   "lägga in kläder",
+   "lägga undan kläder",
+   "lägga in tvätten",
+   "lägg kläderna i lådan",
+   "byrålåda",
+   "städa undan kläder",
+   "lägga kläder i byrån"
+  ]
+ },
+ {
+  "id": "fylla_diskmaskinen",
+  "namn": "Fylla diskmaskinen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "fylla diskmaskinen",
+   "ladda diskmaskinen",
+   "plocka in i diskmaskinen",
+   "ställa in disken",
+   "sätta in disk",
+   "smutsig disk",
+   "plocka in disken"
+  ]
+ },
+ {
+  "id": "torka_av_spisen",
+  "namn": "Torka av spisen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "torka av spisen",
+   "torka spisen",
+   "rengöra spisen",
+   "göra ren spisen",
+   "tvätta spisen",
+   "städa köket"
+  ]
+ },
+ {
+  "id": "oppna_brevet",
+  "namn": "Öppna brevet",
+  "kategori": "instruktioner",
+  "sokord": [
+   "öppna brevet",
+   "öppna brev",
+   "öppna post",
+   "läsa brevet",
+   "öppna kuvertet",
+   "ta ut brevet",
+   "kuvert"
+  ]
+ },
+ {
+  "id": "ladda_mobilen",
+  "namn": "Ladda mobilen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ladda mobilen",
+   "ladda telefonen",
+   "sätta i laddaren",
+   "sätta mobilen på laddning",
+   "mobilladdare",
+   "ladda batteriet",
+   "mobilen är urladdad"
+  ]
+ },
+ {
+  "id": "fylla_badkaret",
+  "namn": "Fylla badkaret",
+  "kategori": "instruktioner",
+  "sokord": [
+   "fylla badkaret",
+   "tappa upp ett bad",
+   "tappa upp badvatten",
+   "spola i badvatten",
+   "fylla badet",
+   "hälla upp ett bad",
+   "dags att bada"
+  ]
+ },
+ {
+  "id": "dra_ur_proppen",
+  "namn": "Dra ur proppen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dra ur proppen",
+   "dra ut proppen",
+   "släppa ut badvattnet",
+   "tömma badkaret",
+   "badkarspropp",
+   "propp",
+   "ta ur proppen",
+   "badet är slut"
+  ]
+ },
+ {
+  "id": "satta_pa_kranen",
+  "namn": "Sätta på kranen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "sätta på kranen",
+   "öppna kranen",
+   "vrida på kranen",
+   "sätta på vattnet",
+   "skruva på kranen",
+   "spola vatten"
+  ]
+ },
+ {
+  "id": "stanga_av_kranen",
+  "namn": "Stänga av kranen",
+  "kategori": "instruktioner",
+  "sokord": [
+   "stänga av kranen",
+   "stänga kranen",
+   "vrida av kranen",
+   "stänga av vattnet",
+   "skruva av kranen",
+   "spara vatten"
+  ]
+ },
+ {
+  "id": "kavla_upp_armarna",
+  "namn": "Kavla upp ärmarna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "kavla upp ärmarna",
+   "dra upp ärmarna",
+   "vika upp ärmarna",
+   "kavla upp",
+   "kavla ärmarna",
+   "ärm",
+   "ärmar"
+  ]
+ },
+ {
+  "id": "knappa_upp",
+  "namn": "Knäppa upp",
+  "kategori": "instruktioner",
+  "sokord": [
+   "knäppa upp",
+   "knäppa upp jackan",
+   "öppna knapparna",
+   "öppna koftan",
+   "knäppa upp skjortan",
+   "ta upp knapparna",
+   "knappar"
+  ]
+ },
+ {
+  "id": "dra_upp_byxorna",
+  "namn": "Dra upp byxorna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dra upp byxorna",
+   "dra på byxorna",
+   "dra upp brallorna",
+   "byxor upp",
+   "upp med byxorna",
+   "ta på byxor",
+   "klä på sig"
+  ]
+ },
+ {
+  "id": "dra_ner_byxorna",
+  "namn": "Dra ner byxorna",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dra ner byxorna",
+   "dra ned byxorna",
+   "byxor ner",
+   "ner med byxorna",
+   "ta av byxor",
+   "dra ner brallorna",
+   "ta ner byxorna"
+  ]
+ },
+ {
+  "id": "blasa_pa_maten",
+  "namn": "Blåsa på maten",
+  "kategori": "instruktioner",
+  "sokord": [
+   "blåsa på maten",
+   "blåsa på soppan",
+   "maten är het",
+   "kyla maten",
+   "låta maten svalna",
+   "blås så det svalnar",
+   "varm mat"
+  ]
+ },
+ {
+  "id": "skara_kottet",
+  "namn": "Skära köttet",
+  "kategori": "instruktioner",
+  "sokord": [
+   "skära köttet",
+   "skära kött",
+   "dela köttet",
+   "äta med kniv och gaffel",
+   "kniv och gaffel",
+   "skära upp maten",
+   "skära maten",
+   "biff"
+  ]
+ },
+ {
+  "id": "ta_en_tugga",
+  "namn": "Ta en tugga",
+  "kategori": "instruktioner",
+  "sokord": [
+   "ta en tugga",
+   "ta en bit",
+   "bita av",
+   "smaka en tugga",
+   "tugga",
+   "äta en macka",
+   "tuggor"
+  ]
+ },
+ {
+  "id": "dricka_med_sugror",
+  "namn": "Dricka med sugrör",
+  "kategori": "instruktioner",
+  "sokord": [
+   "dricka med sugrör",
+   "dricka ur sugrör",
+   "suga i sugrör",
+   "sugrör",
+   "dricka saft",
+   "dricka juice"
+  ]
+ },
+ {
+  "id": "oppna_mjolkpaketet",
+  "namn": "Öppna mjölkpaketet",
+  "kategori": "instruktioner",
+  "sokord": [
+   "öppna mjölkpaketet",
+   "öppna mjölken",
+   "skruva av korken",
+   "öppna mjölk",
+   "öppna paketet",
+   "mjölkkork"
+  ]
+ },
+ {
+  "id": "halla_upp_flingor",
+  "namn": "Hälla upp flingor",
+  "kategori": "instruktioner",
+  "sokord": [
+   "hälla upp flingor",
+   "hälla flingor",
+   "ta flingor",
+   "flingor i skålen",
+   "göra frukost",
+   "hälla upp frukost",
+   "frukostflingor"
+  ]
+ },
+ {
+  "id": "torka_av_skorna_pa_mattan",
+  "namn": "Torka av skorna på mattan",
+  "kategori": "instruktioner",
+  "sokord": [
+   "torka av skorna på mattan",
+   "torka av fötterna",
+   "torka fötterna på mattan",
+   "dörrmatta",
+   "leriga skor",
+   "smutsiga skor",
+   "torka skorna"
+  ]
+ },
+ {
+  "id": "sitta_pa_toaletten",
+  "namn": "Sitta på toaletten",
+  "kategori": "vardag",
+  "sokord": [
+   "sitta på toaletten",
+   "sitta på toa",
+   "sätta sig på toaletten",
+   "gå på toa",
+   "sitta på toan",
+   "toalettbesök",
+   "sitt på toaletten"
+  ]
+ },
+ {
+  "id": "sitta_pa_pottan",
+  "namn": "Sitta på pottan",
+  "kategori": "vardag",
+  "sokord": [
+   "sitta på pottan",
+   "sitta på potta",
+   "gå på pottan",
+   "potträning",
+   "sätta sig på pottan",
+   "pottan",
+   "sitt på pottan"
+  ]
+ },
+ {
+  "id": "riva_av_papper",
+  "namn": "Riva av papper",
+  "kategori": "vardag",
+  "sokord": [
+   "riva av papper",
+   "ta toapapper",
+   "riva papper",
+   "ta papper",
+   "dra av toalettpapper",
+   "riva av toapapper"
+  ]
+ },
+ {
+  "id": "falla_upp_locket",
+  "namn": "Fälla upp locket",
+  "kategori": "vardag",
+  "sokord": [
+   "fälla upp locket",
+   "fälla upp toalettlocket",
+   "öppna locket",
+   "lyfta locket",
+   "upp med locket",
+   "toalock",
+   "öppna toaletten"
+  ]
+ },
+ {
+  "id": "falla_ner_locket",
+  "namn": "Fälla ner locket",
+  "kategori": "vardag",
+  "sokord": [
+   "fälla ner locket",
+   "fälla ned locket",
+   "stänga locket",
+   "stänga toalettlocket",
+   "ner med locket",
+   "toalock",
+   "stänga toaletten"
+  ]
+ },
+ {
+  "id": "trycka_pa_tvalen",
+  "namn": "Trycka på tvålen",
+  "kategori": "vardag",
+  "sokord": [
+   "trycka på tvålen",
+   "ta tvål",
+   "pumpa tvål",
+   "tvål på handen",
+   "flytande tvål",
+   "tvålpump",
+   "trycka fram tvål"
+  ]
+ },
+ {
+  "id": "skolja_handerna",
+  "namn": "Skölja händerna",
+  "kategori": "vardag",
+  "sokord": [
+   "skölja händerna",
+   "skölj händerna",
+   "skölja av tvålen",
+   "spola av händerna",
+   "skölja bort tvål",
+   "vatten på händerna"
+  ]
+ },
+ {
+  "id": "torka_handerna",
+  "namn": "Torka händerna",
+  "kategori": "vardag",
+  "sokord": [
+   "torka händerna",
+   "torka händer",
+   "torka av händerna",
+   "torka sig om händerna",
+   "handduk",
+   "torra händer"
+  ]
+ },
+ {
+  "id": "skolja_haret",
+  "namn": "Skölja håret",
+  "kategori": "vardag",
+  "sokord": [
+   "skölja håret",
+   "skölja ur schampot",
+   "skölja bort schampo",
+   "spola håret",
+   "skölja ur håret",
+   "duscha håret",
+   "tvätta håret"
+  ]
+ },
+ {
+  "id": "skolja_munnen",
+  "namn": "Skölja munnen",
+  "kategori": "vardag",
+  "sokord": [
+   "skölja munnen",
+   "skölj munnen",
+   "skölja ur munnen",
+   "gurgla",
+   "spotta ut",
+   "vatten i munnen",
+   "skölja efter tandborstning"
+  ]
+ },
+ {
+  "id": "tandkram_pa_borsten",
+  "namn": "Tandkräm på borsten",
+  "kategori": "vardag",
+  "sokord": [
+   "tandkräm på borsten",
+   "ta tandkräm",
+   "tandkräm på tandborsten",
+   "lägga på tandkräm",
+   "trycka ut tandkräm",
+   "tandkrämstub"
+  ]
+ },
+ {
+  "id": "hjalp_med_tandborstningen",
+  "namn": "Hjälp med tandborstningen",
+  "kategori": "vardag",
+  "sokord": [
+   "hjälp med tandborstningen",
+   "hjälpa till att borsta tänderna",
+   "vuxen borstar tänderna",
+   "borsta barnets tänder",
+   "mamma borstar tänderna",
+   "få hjälp att borsta tänderna",
+   "tandborstning"
+  ]
+ },
+ {
+  "id": "byta_binda",
+  "namn": "Byta binda",
+  "kategori": "vardag",
+  "sokord": [
+   "byta binda",
+   "byta mensbinda",
+   "sätta fast bindan",
+   "ny binda",
+   "mens",
+   "mensskydd",
+   "binda i trosan"
+  ]
+ },
+ {
+  "id": "rakhyvel",
+  "namn": "Rakhyvel",
+  "kategori": "vardag",
+  "sokord": [
+   "rakhyvel",
+   "hyvel",
+   "raka sig",
+   "raka benen",
+   "raka skägget",
+   "rakblad",
+   "rakning"
+  ]
+ },
+ {
+  "id": "eltandborste",
+  "namn": "Eltandborste",
+  "kategori": "vardag",
+  "sokord": [
+   "eltandborste",
+   "elektrisk tandborste",
+   "eltandborsten",
+   "borsta tänderna",
+   "tandborste med batteri",
+   "eldriven tandborste"
+  ]
+ },
+ {
+  "id": "duschkram",
+  "namn": "Duschkräm",
+  "kategori": "vardag",
+  "sokord": [
+   "duschkräm",
+   "duschtvål",
+   "duschgel",
+   "tvål i duschen",
+   "kroppstvål",
+   "tvåla in sig",
+   "duscha"
+  ]
+ },
+ {
+  "id": "tvattsvamp",
+  "namn": "Tvättsvamp",
+  "kategori": "vardag",
+  "sokord": [
+   "tvättsvamp",
+   "badsvamp",
+   "svamp att tvätta sig med",
+   "svamp till badet",
+   "tvätta kroppen",
+   "tvätta sig",
+   "duschsvamp"
+  ]
+ },
+ {
+  "id": "badanka",
+  "namn": "Badanka",
+  "kategori": "vardag",
+  "sokord": [
+   "badanka",
+   "gummianka",
+   "anka i badet",
+   "badleksak",
+   "plastanka",
+   "gul anka",
+   "leksak i badkaret"
+  ]
+ },
+ {
+  "id": "hargele",
+  "namn": "Hårgelé",
+  "kategori": "vardag",
+  "sokord": [
+   "hårgelé",
+   "gelé i håret",
+   "hårgel",
+   "vax i håret",
+   "hårvax",
+   "fixa håret",
+   "taggigt hår",
+   "styla håret"
+  ]
+ },
+ {
+  "id": "harband",
+  "namn": "Hårband",
+  "kategori": "vardag",
+  "sokord": [
+   "hårband",
+   "pannband",
+   "band i håret",
+   "brett hårband",
+   "hårband av tyg",
+   "håll undan håret"
+  ]
+ },
+ {
+  "id": "diadem",
+  "namn": "Diadem",
+  "kategori": "vardag",
+  "sokord": [
+   "diadem",
+   "hårbåge",
+   "hårbygel",
+   "diadem med rosett",
+   "håruppsättning",
+   "smycke i håret"
+  ]
+ },
+ {
+  "id": "pappershandduk",
+  "namn": "Pappershandduk",
+  "kategori": "vardag",
+  "sokord": [
+   "pappershandduk",
+   "papper att torka händerna med",
+   "torkpapper",
+   "handpapper",
+   "pappershanddukar",
+   "hushållspapper",
+   "torka händerna med papper"
+  ]
+ },
+ {
+  "id": "handtork",
+  "namn": "Handtork",
+  "kategori": "vardag",
+  "sokord": [
+   "handtork",
+   "händtork",
+   "handtorkare",
+   "blåsa händerna torra",
+   "varmluftstork",
+   "torka händerna med luft",
+   "fläkt på toaletten"
+  ]
+ },
+ {
+  "id": "vatservetter",
+  "namn": "Våtservetter",
+  "kategori": "vardag",
+  "sokord": [
+   "våtservetter",
+   "våtservett",
+   "våta servetter",
+   "tvättservetter",
+   "torka med våtservett",
+   "rengöringsservetter",
+   "våtdukar"
+  ]
+ },
+ {
+  "id": "toalettstol_med_stod",
+  "namn": "Toalettstol med stöd",
+  "kategori": "vardag",
+  "sokord": [
+   "toalettstol med stöd",
+   "toalett med armstöd",
+   "handikapptoalett",
+   "toastöd",
+   "toalettstöd",
+   "anpassad toalett",
+   "handtag vid toaletten",
+   "stöd på toaletten"
+  ]
+ },
+ {
+  "id": "lugna_ner_sig",
+  "namn": "Lugna ner sig",
+  "kategori": "behov",
+  "sokord": [
+   "lugna ner sig",
+   "lugna sig",
+   "lugna ner dig",
+   "varva ner",
+   "bli lugn",
+   "ta det lugnt",
+   "andas"
+  ]
+ },
+ {
+  "id": "krama_nallen",
+  "namn": "Krama nallen",
+  "kategori": "behov",
+  "sokord": [
+   "krama nallen",
+   "krama gosedjur",
+   "kramdjur",
+   "gosa med nallen",
+   "nalle",
+   "mysa med nallen",
+   "tröst"
+  ]
+ },
+ {
+  "id": "lyssna_pa_musik",
+  "namn": "Lyssna på musik",
+  "kategori": "behov",
+  "sokord": [
+   "lyssna på musik",
+   "lyssna",
+   "musik",
+   "höra musik",
+   "hörlurar",
+   "lugn musik",
+   "låtar"
+  ]
+ },
+ {
+  "id": "ta_pa_horlurar",
+  "namn": "Ta på hörlurar",
+  "kategori": "behov",
+  "sokord": [
+   "ta på hörlurar",
+   "sätta på hörlurar",
+   "ha hörlurar",
+   "hörselkåpor",
+   "sätta på hörselkåpor",
+   "stänga ute ljud"
+  ]
+ },
+ {
+  "id": "tacket_over_huvudet",
+  "namn": "Täcket över huvudet",
+  "kategori": "behov",
+  "sokord": [
+   "täcket över huvudet",
+   "gömma sig under täcket",
+   "under täcket",
+   "dra täcket över sig",
+   "vara i fred",
+   "mörkt och tyst"
+  ]
+ },
+ {
+  "id": "ga_undan",
+  "namn": "Gå undan",
+  "kategori": "behov",
+  "sokord": [
+   "gå undan",
+   "gå iväg",
+   "gå därifrån",
+   "dra sig undan",
+   "gå till en lugn plats",
+   "ta en paus",
+   "komma bort från bråket"
+  ]
+ },
+ {
+  "id": "tyngdvast",
+  "namn": "Tyngdväst",
+  "kategori": "behov",
+  "sokord": [
+   "tyngdväst",
+   "viktväst",
+   "väst med tyngder",
+   "tung väst",
+   "tyngd",
+   "hjälpmedel",
+   "lugnande väst"
+  ]
+ },
+ {
+  "id": "massage",
+  "namn": "Massage",
+  "kategori": "behov",
+  "sokord": [
+   "massage",
+   "massera",
+   "bli masserad",
+   "ryggmassage",
+   "klia på ryggen",
+   "avslappning",
+   "skön beröring"
+  ]
+ },
+ {
+  "id": "gunga_lugnt",
+  "namn": "Gunga lugnt",
+  "kategori": "behov",
+  "sokord": [
+   "gunga lugnt",
+   "gunga sakta",
+   "gunga stilla",
+   "gunga försiktigt",
+   "gunga för att lugna sig",
+   "vagga"
+  ]
+ },
+ {
+  "id": "hard_kram",
+  "namn": "Hård kram",
+  "kategori": "behov",
+  "sokord": [
+   "hård kram",
+   "krama hårt",
+   "stor kram",
+   "björnkram",
+   "krama om",
+   "djupt tryck",
+   "kram"
+  ]
+ },
+ {
+  "id": "lukta_pa_en_blomma",
+  "namn": "Lukta på en blomma",
+  "kategori": "behov",
+  "sokord": [
+   "lukta på en blomma",
+   "lukta på blomman",
+   "dofta",
+   "andas in",
+   "känna doften",
+   "blomma",
+   "andningsövning"
+  ]
+ },
+ {
+  "id": "sitta_i_knat",
+  "namn": "Sitta i knät",
+  "kategori": "behov",
+  "sokord": [
+   "sitta i knät",
+   "sitta i famnen",
+   "i knät",
+   "knä",
+   "vara nära",
+   "famn",
+   "mysa"
+  ]
+ },
+ {
+  "id": "dricka_lite_vatten",
+  "namn": "Dricka lite vatten",
+  "kategori": "behov",
+  "sokord": [
+   "dricka lite vatten",
+   "dricka vatten",
+   "ta en klunk",
+   "en klunk vatten",
+   "vattenpaus",
+   "lite vatten"
+  ]
+ },
+ {
+  "id": "sittsack",
+  "namn": "Sittsäck",
+  "kategori": "behov",
+  "sokord": [
+   "sittsäck",
+   "saccosäck",
+   "sitta i sittsäcken",
+   "mjuk fåtölj",
+   "mysplats",
+   "sittpuff"
+  ]
+ },
+ {
+  "id": "lavalampa",
+  "namn": "Lavalampa",
+  "kategori": "behov",
+  "sokord": [
+   "lavalampa",
+   "lampa",
+   "bubbellampa",
+   "titta på bubblor",
+   "lugnande lampa",
+   "mysbelysning"
+  ]
+ },
+ {
+  "id": "for_varmt",
+  "namn": "För varmt",
+  "kategori": "behov",
+  "sokord": [
+   "för varmt",
+   "jag är för varm",
+   "det är för varmt",
+   "varmt i rummet",
+   "svettas",
+   "hett",
+   "kvavt"
+  ]
+ },
+ {
+  "id": "for_kallt",
+  "namn": "För kallt",
+  "kategori": "behov",
+  "sokord": [
+   "för kallt",
+   "jag fryser",
+   "det är för kallt",
+   "kallt i rummet",
+   "det drar",
+   "fönstret är öppet",
+   "frysa"
+  ]
+ },
+ {
+  "id": "for_trangt",
+  "namn": "För trångt",
+  "kategori": "behov",
+  "sokord": [
+   "för trångt",
+   "trångt",
+   "får inte plats",
+   "det är för trångt",
+   "för liten plats",
+   "instängd",
+   "klämd"
+  ]
+ },
+ {
+  "id": "luktar_for_starkt",
+  "namn": "Luktar för starkt",
+  "kategori": "behov",
+  "sokord": [
+   "luktar för starkt",
+   "stark lukt",
+   "för mycket lukt",
+   "parfym",
+   "luktkänslig",
+   "det luktar för mycket",
+   "stark doft"
+  ]
+ },
+ {
+  "id": "kittlas",
+  "namn": "Kittlas",
+  "kategori": "behov",
+  "sokord": [
+   "kittlas",
+   "det kittlas",
+   "kittlig",
+   "killar",
+   "det killar",
+   "kittla under foten",
+   "fjäder"
+  ]
+ },
+ {
+  "id": "sticks",
+  "namn": "Sticks",
+  "kategori": "behov",
+  "sokord": [
+   "sticks",
+   "det sticks",
+   "stickig tröja",
+   "kliar",
+   "det kliar",
+   "stickiga kläder",
+   "obekväm tröja"
+  ]
+ },
+ {
+  "id": "behover_hjalp_nu",
+  "namn": "Behöver hjälp nu",
+  "kategori": "behov",
+  "sokord": [
+   "behöver hjälp nu",
+   "hjälp",
+   "jag behöver hjälp nu",
+   "hjälp mig",
+   "akut hjälp",
+   "kom fort",
+   "ropa på hjälp"
+  ]
+ },
+ {
+  "id": "behover_ga_ut",
+  "namn": "Behöver gå ut",
+  "kategori": "behov",
+  "sokord": [
+   "behöver gå ut",
+   "jag vill ut",
+   "måste ut",
+   "gå ut",
+   "behöver frisk luft",
+   "jag behöver gå ut"
+  ]
+ },
+ {
+  "id": "behover_ata",
+  "namn": "Behöver äta",
+  "kategori": "behov",
+  "sokord": [
+   "behöver äta",
+   "jag är hungrig",
+   "jag behöver äta",
+   "vill ha mat",
+   "hungrig",
+   "mat nu"
+  ]
+ },
+ {
+  "id": "behover_dricka",
+  "namn": "Behöver dricka",
+  "kategori": "behov",
+  "sokord": [
+   "behöver dricka",
+   "jag är törstig",
+   "jag behöver dricka",
+   "vill ha vatten",
+   "törstig",
+   "något att dricka"
+  ]
+ },
+ {
+  "id": "ont_i_ogat",
+  "namn": "Ont i ögat",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i ögat",
+   "ögat gör ont",
+   "svider i ögat",
+   "rött öga",
+   "skräp i ögat",
+   "ögoninflammation"
+  ]
+ },
+ {
+  "id": "ont_i_nacken",
+  "namn": "Ont i nacken",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i nacken",
+   "nacken gör ont",
+   "nackspärr",
+   "stel nacke",
+   "nackont"
+  ]
+ },
+ {
+  "id": "ont_i_knat",
+  "namn": "Ont i knät",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i knät",
+   "knät gör ont",
+   "knäont",
+   "slagit knät",
+   "ont i knäet"
+  ]
+ },
+ {
+  "id": "ont_i_handen",
+  "namn": "Ont i handen",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i handen",
+   "handen gör ont",
+   "ont i handflatan",
+   "slagit handen",
+   "skadad hand"
+  ]
+ },
+ {
+  "id": "ont_i_axeln",
+  "namn": "Ont i axeln",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i axeln",
+   "axeln gör ont",
+   "axelont",
+   "ont i skuldran"
+  ]
+ },
+ {
+  "id": "ont_i_fingret",
+  "namn": "Ont i fingret",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i fingret",
+   "fingret gör ont",
+   "slagit fingret",
+   "ömt finger",
+   "skadat finger"
+  ]
+ },
+ {
+  "id": "ont_i_brostet",
+  "namn": "Ont i bröstet",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i bröstet",
+   "bröstet gör ont",
+   "bröstsmärta",
+   "trycker över bröstet",
+   "ont i bröstkorgen"
+  ]
+ },
+ {
+  "id": "ont_i_rumpan",
+  "namn": "Ont i rumpan",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i rumpan",
+   "rumpan gör ont",
+   "ont i stjärten",
+   "slagit rumpan",
+   "ramlat på rumpan"
+  ]
+ },
+ {
+  "id": "ont_i_tan",
+  "namn": "Ont i tån",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont i tån",
+   "tån gör ont",
+   "slagit tån",
+   "ont i stortån",
+   "nageltrång"
+  ]
+ },
+ {
+  "id": "ont_lite",
+  "namn": "Ont lite",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont lite",
+   "lite ont",
+   "gör lite ont",
+   "liten smärta",
+   "nästan inte ont"
+  ]
+ },
+ {
+  "id": "ont_mycket",
+  "namn": "Ont mycket",
+  "kategori": "kroppen",
+  "sokord": [
+   "ont mycket",
+   "jätteont",
+   "gör mycket ont",
+   "stor smärta",
+   "väldigt ont"
+  ]
+ },
+ {
+  "id": "gor_inte_ont_langre",
+  "namn": "Gör inte ont längre",
+  "kategori": "kroppen",
+  "sokord": [
+   "gör inte ont längre",
+   "ont har gått över",
+   "bra igen",
+   "inte ont",
+   "känns bättre",
+   "läkt"
+  ]
+ },
+ {
+  "id": "svullen",
+  "namn": "Svullen",
+  "kategori": "kroppen",
+  "sokord": [
+   "svullen",
+   "svullet",
+   "svullnad",
+   "tjockt finger",
+   "svullet finger",
+   "svullna"
+  ]
+ },
+ {
+  "id": "utslag",
+  "namn": "Utslag",
+  "kategori": "kroppen",
+  "sokord": [
+   "utslag",
+   "röda prickar",
+   "hudutslag",
+   "prickar på armen",
+   "kliande utslag",
+   "nässelutslag"
+  ]
+ },
+ {
+  "id": "skavsar",
+  "namn": "Skavsår",
+  "kategori": "kroppen",
+  "sokord": [
+   "skavsår",
+   "skor som skaver",
+   "skaver",
+   "ont i hälen",
+   "blåsa på hälen",
+   "sår på hälen"
+  ]
+ },
+ {
+  "id": "kramp",
+  "namn": "Kramp",
+  "kategori": "kroppen",
+  "sokord": [
+   "kramp",
+   "kramp i vaden",
+   "kramp i benet",
+   "sendrag",
+   "ont i vaden",
+   "muskelkramp"
+  ]
+ },
+ {
+  "id": "hes",
+  "namn": "Hes",
+  "kategori": "kroppen",
+  "sokord": [
+   "hes",
+   "hes röst",
+   "tappat rösten",
+   "ingen röst",
+   "halsont",
+   "väsa"
+  ]
+ },
+ {
+  "id": "nastappt",
+  "namn": "Nästäppt",
+  "kategori": "kroppen",
+  "sokord": [
+   "nästäppt",
+   "täppt näsa",
+   "täppt i näsan",
+   "kan inte andas genom näsan",
+   "snuvig",
+   "förkyld"
+  ]
+ },
+ {
+  "id": "svart_att_andas",
+  "namn": "Svårt att andas",
+  "kategori": "kroppen",
+  "sokord": [
+   "svårt att andas",
+   "får ingen luft",
+   "andnöd",
+   "tungt att andas",
+   "trångt i bröstet",
+   "andfådd"
+  ]
+ },
+ {
+  "id": "hicka",
+  "namn": "Hicka",
+  "kategori": "kroppen",
+  "sokord": [
+   "hicka",
+   "har hicka",
+   "hickar",
+   "få hicka",
+   "hick"
+  ]
+ },
+ {
+  "id": "flisa_i_fingret",
+  "namn": "Flisa i fingret",
+  "kategori": "kroppen",
+  "sokord": [
+   "flisa i fingret",
+   "sticka i fingret",
+   "flisa",
+   "trästicka",
+   "ta ut en sticka",
+   "sticka"
+  ]
+ },
+ {
+  "id": "getingstick",
+  "namn": "Getingstick",
+  "kategori": "kroppen",
+  "sokord": [
+   "getingstick",
+   "stucken av en geting",
+   "geting stack",
+   "stick",
+   "insektsstick",
+   "bistick"
+  ]
+ },
+ {
+  "id": "fastingbett",
+  "namn": "Fästingbett",
+  "kategori": "kroppen",
+  "sokord": [
+   "fästingbett",
+   "fästing på huden",
+   "ta bort fästing",
+   "biten av en fästing",
+   "fästing",
+   "borrelia"
+  ]
+ },
+ {
+  "id": "bula",
+  "namn": "Bula",
+  "kategori": "kroppen",
+  "sokord": [
+   "bula",
+   "bula i pannan",
+   "slagit huvudet",
+   "slagit i pannan",
+   "knöl",
+   "bula i huvudet"
+  ]
+ },
+ {
+  "id": "klamma_fingret",
+  "namn": "Klämma fingret",
+  "kategori": "kroppen",
+  "sokord": [
+   "klämma fingret",
+   "klämt fingret",
+   "klämma sig",
+   "fingret i dörren",
+   "klämma sig i dörren",
+   "klämd"
+  ]
+ },
+ {
+  "id": "blandade_kanslor",
+  "namn": "Blandade känslor",
+  "kategori": "kanslor",
+  "sokord": [
+   "blandade känslor",
+   "både glad och ledsen",
+   "dubbla känslor",
+   "glad och ledsen samtidigt",
+   "känna olika saker",
+   "kluven"
+  ]
+ },
+ {
+  "id": "overlycklig",
+  "namn": "Överlycklig",
+  "kategori": "kanslor",
+  "sokord": [
+   "överlycklig",
+   "jätteglad",
+   "superglad",
+   "lycklig",
+   "gråta av glädje",
+   "hoppa av glädje",
+   "överlyckligt"
+  ]
+ },
+ {
+  "id": "radd_for_blod",
+  "namn": "Rädd för blod",
+  "kategori": "kanslor",
+  "sokord": [
+   "rädd för blod",
+   "rädd när det blöder",
+   "blodrädd",
+   "blöder",
+   "blodskräck",
+   "tål inte blod"
+  ]
+ },
+ {
+  "id": "upprord",
+  "namn": "Upprörd",
+  "kategori": "kanslor",
+  "sokord": [
+   "upprörd",
+   "arg och ledsen",
+   "jätteupprörd",
+   "ur balans",
+   "utom sig",
+   "upprört",
+   "jag blev upprörd"
+  ]
+ },
+ {
+  "id": "angrar_sig",
+  "namn": "Ångrar sig",
+  "kategori": "kanslor",
+  "sokord": [
+   "ångrar sig",
+   "ångra sig",
+   "ångrar",
+   "dåligt samvete",
+   "det var dumt gjort",
+   "vill göra om",
+   "ånger"
+  ]
+ },
+ {
+  "id": "tveksam",
+  "namn": "Tveksam",
+  "kategori": "kanslor",
+  "sokord": [
+   "tveksam",
+   "tveka",
+   "tvekar",
+   "osäker på om jag vill",
+   "känna efter först",
+   "vågar inte riktigt",
+   "vet inte om jag vill"
+  ]
+ },
+ {
+  "id": "osaker",
+  "namn": "Osäker",
+  "kategori": "kanslor",
+  "sokord": [
+   "osäker",
+   "vet inte",
+   "inte säker",
+   "vågar inte riktigt",
+   "tvivlar",
+   "osäkert",
+   "tvekar"
+  ]
+ },
+ {
+  "id": "sjalvsaker",
+  "namn": "Självsäker",
+  "kategori": "kanslor",
+  "sokord": [
+   "självsäker",
+   "säker på sig själv",
+   "bra självförtroende",
+   "tro på sig själv",
+   "jag kan",
+   "trygg i sig själv",
+   "stark"
+  ]
+ },
+ {
+  "id": "imponerad",
+  "namn": "Imponerad",
+  "kategori": "kanslor",
+  "sokord": [
+   "imponerad",
+   "wow",
+   "vad bra",
+   "häftigt",
+   "imponerande",
+   "beundra",
+   "så duktig"
+  ]
+ },
+ {
+  "id": "overgiven",
+  "namn": "Övergiven",
+  "kategori": "kanslor",
+  "sokord": [
+   "övergiven",
+   "lämnad",
+   "lämnad ensam",
+   "ensam kvar",
+   "alla gick",
+   "bortglömd",
+   "ensam"
+  ]
+ },
+ {
+  "id": "lurad",
+  "namn": "Lurad",
+  "kategori": "kanslor",
+  "sokord": [
+   "lurad",
+   "bli lurad",
+   "någon lurade mig",
+   "blåst",
+   "skoja med någon",
+   "tom present",
+   "spratt"
+  ]
+ },
+ {
+  "id": "trostad",
+  "namn": "Tröstad",
+  "kategori": "kanslor",
+  "sokord": [
+   "tröstad",
+   "bli tröstad",
+   "få tröst",
+   "känns bättre",
+   "tröst",
+   "bli omhållen",
+   "någon tröstar mig"
+  ]
+ },
+ {
+  "id": "uppgiven",
+  "namn": "Uppgiven",
+  "kategori": "kanslor",
+  "sokord": [
+   "uppgiven",
+   "ge upp",
+   "orkar inte mer",
+   "det går inte",
+   "har gett upp",
+   "hopplöst",
+   "modlös"
+  ]
+ },
+ {
+  "id": "snopen",
+  "namn": "Snopen",
+  "kategori": "kanslor",
+  "sokord": [
+   "snopen",
+   "besviken",
+   "snopet",
+   "det blev inget",
+   "förvånad och besviken",
+   "ballongen sprack",
+   "vad hände"
+  ]
+ },
+ {
+  "id": "morgontrott",
+  "namn": "Morgontrött",
+  "kategori": "kanslor",
+  "sokord": [
+   "morgontrött",
+   "trött på morgonen",
+   "nyvaken",
+   "svårt att vakna",
+   "sömnig",
+   "morgonsur",
+   "morgon"
+  ]
+ },
+ {
+  "id": "hungrig_och_arg",
+  "namn": "Hungrig och arg",
+  "kategori": "kanslor",
+  "sokord": [
+   "hungrig och arg",
+   "hangry",
+   "arg av hunger",
+   "sur och hungrig",
+   "arg för att jag är hungrig",
+   "behöver mat",
+   "lågt blodsocker"
+  ]
+ },
+ {
+  "id": "overstimulerad",
+  "namn": "Överstimulerad",
+  "kategori": "kanslor",
+  "sokord": [
+   "överstimulerad",
+   "för många intryck",
+   "överbelastad",
+   "för mycket på en gång",
+   "för mycket ljud och ljus",
+   "överväldigad",
+   "intryck"
+  ]
+ },
+ {
+  "id": "explodera_av_ilska",
+  "namn": "Explodera av ilska",
+  "kategori": "kanslor",
+  "sokord": [
+   "explodera av ilska",
+   "jättearg",
+   "rasande",
+   "få ett utbrott",
+   "explodera",
+   "flippa ur",
+   "koka av ilska",
+   "tappa humöret"
+  ]
+ },
+ {
+  "id": "lugn_igen",
+  "namn": "Lugn igen",
+  "kategori": "kanslor",
+  "sokord": [
+   "lugn igen",
+   "ha lugnat sig",
+   "lugn nu",
+   "det gick över",
+   "bli lugn",
+   "inte arg längre",
+   "känns bra igen"
+  ]
+ },
+ {
+  "id": "radd_for_morker",
+  "namn": "Rädd för mörker",
+  "kategori": "kanslor",
+  "sokord": [
+   "rädd för mörker",
+   "mörkrädd",
+   "rädd när det är mörkt",
+   "rädd på natten",
+   "mörkt",
+   "vill ha lampan tänd"
+  ]
+ },
+ {
+  "id": "radd_for_hundar",
+  "namn": "Rädd för hundar",
+  "kategori": "kanslor",
+  "sokord": [
+   "rädd för hundar",
+   "hundrädd",
+   "rädd för hunden",
+   "vill inte träffa hundar",
+   "hund",
+   "gömma sig för hunden"
+  ]
+ },
+ {
+  "id": "radd_for_aska",
+  "namn": "Rädd för åska",
+  "kategori": "kanslor",
+  "sokord": [
+   "rädd för åska",
+   "åskrädd",
+   "rädd för blixtar",
+   "åska",
+   "blixt",
+   "oväder",
+   "rädd när det åskar"
+  ]
+ },
+ {
+  "id": "hojdradd",
+  "namn": "Höjdrädd",
+  "kategori": "kanslor",
+  "sokord": [
+   "höjdrädd",
+   "rädd för höjder",
+   "högt upp",
+   "vågar inte klättra",
+   "svindel",
+   "rädd att ramla",
+   "höjdskräck"
+  ]
+ },
+ {
+  "id": "radd_for_sprutor",
+  "namn": "Rädd för sprutor",
+  "kategori": "kanslor",
+  "sokord": [
+   "rädd för sprutor",
+   "spruträdd",
+   "stickrädd",
+   "rädd för vaccin",
+   "spruta",
+   "rädd för nålar",
+   "vill inte ta spruta"
+  ]
+ },
+ {
+  "id": "scenskrack",
+  "namn": "Scenskräck",
+  "kategori": "kanslor",
+  "sokord": [
+   "scenskräck",
+   "rampfeber",
+   "nervös på scenen",
+   "rädd att stå på scen",
+   "uppträda",
+   "rädd för publik",
+   "nervös"
+  ]
+ },
+ {
+  "id": "vad_kostar_det",
+  "namn": "Vad kostar det?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vad kostar det?",
+   "vad kostar det",
+   "hur mycket kostar den",
+   "pris",
+   "prislapp",
+   "köpa",
+   "affär",
+   "pengar"
+  ]
+ },
+ {
+  "id": "hur_mar_du",
+  "namn": "Hur mår du?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "hur mår du?",
+   "hur mår du",
+   "hur är det",
+   "mår du bra",
+   "hur känns det",
+   "hur är läget",
+   "fråga om känslor"
+  ]
+ },
+ {
+  "id": "var_ar_toaletten",
+  "namn": "Var är toaletten?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är toaletten?",
+   "var är toaletten",
+   "var ligger toan",
+   "hitta toaletten",
+   "var finns wc",
+   "behöver gå på toa",
+   "toalett"
+  ]
+ },
+ {
+  "id": "kan_du_hjalpa_mig",
+  "namn": "Kan du hjälpa mig?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du hjälpa mig?",
+   "kan du hjälpa mig",
+   "be om hjälp",
+   "jag behöver hjälp",
+   "hjälp mig",
+   "öppna burken",
+   "det går inte"
+  ]
+ },
+ {
+  "id": "jag_behover_mer_tid",
+  "namn": "Jag behöver mer tid",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag behöver mer tid",
+   "mer tid",
+   "jag är inte klar",
+   "vänta på mig",
+   "behöver längre tid",
+   "stressa mig inte"
+  ]
+ },
+ {
+  "id": "jag_har_en_fraga",
+  "namn": "Jag har en fråga",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har en fråga",
+   "fråga",
+   "räcka upp handen",
+   "jag undrar",
+   "får jag fråga",
+   "ställa en fråga"
+  ]
+ },
+ {
+  "id": "jag_har_en_ide",
+  "namn": "Jag har en idé",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har en idé",
+   "idé",
+   "förslag",
+   "jag kom på något",
+   "komma på",
+   "jag vet vad vi kan göra",
+   "snilleblixt"
+  ]
+ },
+ {
+  "id": "vanta_lite",
+  "namn": "Vänta lite",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vänta lite",
+   "ett ögonblick",
+   "strax",
+   "vänta en stund",
+   "kan du vänta",
+   "snart"
+  ]
+ },
+ {
+  "id": "prata_langsammare",
+  "namn": "Prata långsammare",
+  "kategori": "kommunikation",
+  "sokord": [
+   "prata långsammare",
+   "tala långsamt",
+   "för snabbt",
+   "sakta ner",
+   "ta det lugnt när du pratar",
+   "långsamt"
+  ]
+ },
+ {
+  "id": "prata_hogre",
+  "namn": "Prata högre",
+  "kategori": "kommunikation",
+  "sokord": [
+   "prata högre",
+   "jag hör inte",
+   "tala högre",
+   "för tyst",
+   "höj rösten",
+   "hör dåligt"
+  ]
+ },
+ {
+  "id": "skriv_det",
+  "namn": "Skriv det",
+  "kategori": "kommunikation",
+  "sokord": [
+   "skriv det",
+   "skriv ner det",
+   "kan du skriva",
+   "skriva upp",
+   "papper och penna",
+   "skriv åt mig"
+  ]
+ },
+ {
+  "id": "visa_mig",
+  "namn": "Visa mig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "visa mig",
+   "får jag se",
+   "låt mig se",
+   "jag vill se",
+   "vad har du där",
+   "titta"
+  ]
+ },
+ {
+  "id": "visa_med_bild",
+  "namn": "Visa med bild",
+  "kategori": "kommunikation",
+  "sokord": [
+   "visa med bild",
+   "visa en bild",
+   "bildstöd",
+   "bildkort",
+   "peka på bilden",
+   "använd bilder"
+  ]
+ },
+ {
+  "id": "det_var_inte_jag",
+  "namn": "Det var inte jag",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det var inte jag",
+   "inte jag",
+   "jag gjorde det inte",
+   "inte mitt fel",
+   "oskyldig",
+   "någon annan gjorde det"
+  ]
+ },
+ {
+  "id": "det_var_jag",
+  "namn": "Det var jag",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det var jag",
+   "jag gjorde det",
+   "mitt fel",
+   "erkänna",
+   "jag råkade",
+   "säga som det är",
+   "råkade ha sönder"
+  ]
+ },
+ {
+  "id": "jag_angrar_mig",
+  "namn": "Jag ångrar mig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag ångrar mig",
+   "ändra mig",
+   "byta val",
+   "jag vill ha den andra",
+   "jag har ändrat mig",
+   "ångra"
+  ]
+ },
+ {
+  "id": "jag_ar_allergisk",
+  "namn": "Jag är allergisk",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är allergisk",
+   "allergi",
+   "tål inte",
+   "jag tål inte katt",
+   "pälsdjursallergi",
+   "kliar",
+   "utslag"
+  ]
+ },
+ {
+  "id": "jag_haller_med",
+  "namn": "Jag håller med",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag håller med",
+   "jag tycker som du",
+   "samma åsikt",
+   "vi tycker lika",
+   "precis",
+   "överens"
+  ]
+ },
+ {
+  "id": "jag_haller_inte_med",
+  "namn": "Jag håller inte med",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag håller inte med",
+   "jag tycker inte som du",
+   "olika åsikt",
+   "vi tycker olika",
+   "inte överens",
+   "tycka annorlunda"
+  ]
+ },
+ {
+  "id": "vems_ar_det",
+  "namn": "Vems är det?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vems är det?",
+   "vems är det",
+   "vem äger den",
+   "vems är vanten",
+   "borttappad",
+   "upphittad",
+   "tillhör"
+  ]
+ },
+ {
+  "id": "vems_tur_ar_det",
+  "namn": "Vems tur är det?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vems tur är det?",
+   "vems tur är det",
+   "vem är det som börjar",
+   "vem ska slå",
+   "är det min tur",
+   "turordning",
+   "spela spel"
+  ]
+ },
+ {
+  "id": "hur_manga",
+  "namn": "Hur många?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "hur många?",
+   "hur många",
+   "räkna",
+   "antal",
+   "hur många är det",
+   "hur många blir det",
+   "räkna bollar"
+  ]
+ },
+ {
+  "id": "vilken",
+  "namn": "Vilken?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vilken?",
+   "vilken",
+   "vilken vill du ha",
+   "vilken av dem",
+   "välja",
+   "välj en",
+   "den eller den"
+  ]
+ },
+ {
+  "id": "vill_du_leka",
+  "namn": "Vill du leka?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vill du leka?",
+   "vill du leka",
+   "ska vi leka",
+   "vill du vara med",
+   "leka med mig",
+   "spela boll",
+   "bjuda in till lek",
+   "kompis"
+  ]
+ },
+ {
+  "id": "jag_saknar_dig",
+  "namn": "Jag saknar dig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag saknar dig",
+   "sakna",
+   "längta",
+   "längtar efter mormor",
+   "ledsen",
+   "jag vill träffa dig",
+   "hemlängtan"
+  ]
+ },
+ {
+  "id": "och",
+  "namn": "Och",
+  "kategori": "begrepp",
+  "sokord": [
+   "och",
+   "plus",
+   "båda sakerna",
+   "tillsammans med",
+   "samt",
+   "äpple och banan"
+  ]
+ },
+ {
+  "id": "ocksa",
+  "namn": "Också",
+  "kategori": "begrepp",
+  "sokord": [
+   "också",
+   "jag med",
+   "jag vill också",
+   "även",
+   "likadant",
+   "lika som kompisen"
+  ]
+ },
+ {
+  "id": "bara_en",
+  "namn": "Bara en",
+  "kategori": "begrepp",
+  "sokord": [
+   "bara en",
+   "endast en",
+   "ta en",
+   "inte fler",
+   "en kaka",
+   "max en",
+   "en var"
+  ]
+ },
+ {
+  "id": "nastan",
+  "namn": "Nästan",
+  "kategori": "begrepp",
+  "sokord": [
+   "nästan",
+   "inte riktigt",
+   "nära",
+   "nästan framme",
+   "når nästan",
+   "lite till"
+  ]
+ },
+ {
+  "id": "lagom",
+  "namn": "Lagom",
+  "kategori": "begrepp",
+  "sokord": [
+   "lagom",
+   "precis lagom",
+   "alldeles lagom",
+   "inte för mycket",
+   "inte för lite",
+   "tillräckligt",
+   "perfekt"
+  ]
+ },
+ {
+  "id": "inte_an",
+  "namn": "Inte än",
+  "kategori": "begrepp",
+  "sokord": [
+   "inte än",
+   "inte ännu",
+   "inte färdig",
+   "inte klar än",
+   "vänta",
+   "snart klar",
+   "kakan är inte klar"
+  ]
+ },
+ {
+  "id": "lange",
+  "namn": "Länge",
+  "kategori": "begrepp",
+  "sokord": [
+   "länge",
+   "lång tid",
+   "vänta länge",
+   "tar lång tid",
+   "lång stund",
+   "många minuter"
+  ]
+ },
+ {
+  "id": "en_kort_stund",
+  "namn": "En kort stund",
+  "kategori": "begrepp",
+  "sokord": [
+   "en kort stund",
+   "kort tid",
+   "liten stund",
+   "en liten stund",
+   "går fort",
+   "strax",
+   "några minuter"
+  ]
+ },
+ {
+  "id": "overallt",
+  "namn": "Överallt",
+  "kategori": "begrepp",
+  "sokord": [
+   "överallt",
+   "på alla ställen",
+   "var som helst",
+   "runt omkring",
+   "över hela rummet",
+   "bollar överallt"
+  ]
+ },
+ {
+  "id": "nagon",
+  "namn": "Någon",
+  "kategori": "begrepp",
+  "sokord": [
+   "någon",
+   "någon är där",
+   "någon kommer",
+   "en person",
+   "vem är det",
+   "någon vid dörren"
+  ]
+ },
+ {
+  "id": "manga",
+  "namn": "Många",
+  "kategori": "begrepp",
+  "sokord": [
+   "många",
+   "massor",
+   "en massa",
+   "flera",
+   "jättemånga",
+   "mängd"
+  ]
+ },
+ {
+  "id": "bada_tva",
+  "namn": "Båda",
+  "kategori": "begrepp",
+  "sokord": [
+   "båda",
+   "båda två",
+   "bägge",
+   "alla två",
+   "både och",
+   "jag vill ha båda"
+  ]
+ },
+ {
+  "id": "varannan",
+  "namn": "Varannan",
+  "kategori": "begrepp",
+  "sokord": [
+   "varannan",
+   "varannan pärla",
+   "vartannat",
+   "turvis",
+   "mönster",
+   "var annan"
+  ]
+ },
+ {
+  "id": "resten",
+  "namn": "Resten",
+  "kategori": "begrepp",
+  "sokord": [
+   "resten",
+   "det som är kvar",
+   "det andra",
+   "kvar",
+   "det som blev över",
+   "allt utom en bit"
+  ]
+ },
+ {
+  "id": "till",
+  "namn": "Till",
+  "kategori": "begrepp",
+  "sokord": [
+   "till",
+   "till mig",
+   "till dig",
+   "fram till",
+   "rulla till",
+   "kommer till"
+  ]
+ },
+ {
+  "id": "fran",
+  "namn": "Från",
+  "kategori": "begrepp",
+  "sokord": [
+   "från",
+   "från mig",
+   "ifrån",
+   "bort från",
+   "rulla iväg",
+   "kommer från"
+  ]
+ },
+ {
+  "id": "utanfor",
+  "namn": "Utanför",
+  "kategori": "begrepp",
+  "sokord": [
+   "utanför",
+   "utanför staketet",
+   "på utsidan",
+   "utom",
+   "inte inne",
+   "utsida"
+  ]
+ },
+ {
+  "id": "innanfor",
+  "namn": "Innanför",
+  "kategori": "begrepp",
+  "sokord": [
+   "innanför",
+   "innanför staketet",
+   "på insidan",
+   "inuti",
+   "inne i hagen",
+   "insida"
+  ]
+ },
+ {
+  "id": "langst_upp",
+  "namn": "Längst upp",
+  "kategori": "begrepp",
+  "sokord": [
+   "längst upp",
+   "högst upp",
+   "överst",
+   "översta hyllan",
+   "allra högst",
+   "topp"
+  ]
+ },
+ {
+  "id": "langst_ner",
+  "namn": "Längst ner",
+  "kategori": "begrepp",
+  "sokord": [
+   "längst ner",
+   "längst ned",
+   "nederst",
+   "underst",
+   "nedersta hyllan",
+   "allra lägst",
+   "botten"
+  ]
+ },
+ {
+  "id": "mitt_emot",
+  "namn": "Mitt emot",
+  "kategori": "begrepp",
+  "sokord": [
+   "mitt emot",
+   "mittemot",
+   "sitta mitt emot",
+   "ansikte mot ansikte",
+   "på andra sidan bordet",
+   "mot varandra"
+  ]
+ },
+ {
+  "id": "framat",
+  "namn": "Framåt",
+  "kategori": "begrepp",
+  "sokord": [
+   "framåt",
+   "köra framåt",
+   "fram",
+   "rakt fram",
+   "åka framåt",
+   "vidare"
+  ]
+ },
+ {
+  "id": "bakat",
+  "namn": "Bakåt",
+  "kategori": "begrepp",
+  "sokord": [
+   "bakåt",
+   "backa",
+   "köra bakåt",
+   "åka baklänges",
+   "tillbaka",
+   "back"
+  ]
+ },
+ {
+  "id": "horn",
+  "namn": "Hörn",
+  "kategori": "begrepp",
+  "sokord": [
+   "hörn",
+   "bordshörn",
+   "hörnet",
+   "i hörnet",
+   "spetsigt hörn",
+   "bordets hörn"
+  ]
+ },
+ {
+  "id": "kant",
+  "namn": "Kant",
+  "kategori": "begrepp",
+  "sokord": [
+   "kant",
+   "bordskant",
+   "kanten",
+   "längs kanten",
+   "rand",
+   "ytterkant"
+  ]
+ },
+ {
+  "id": "mogen",
+  "namn": "Mogen",
+  "kategori": "begrepp",
+  "sokord": [
+   "mogen",
+   "mogen frukt",
+   "mogen banan",
+   "gul banan",
+   "färdig att äta"
+  ]
+ },
+ {
+  "id": "omogen",
+  "namn": "Omogen",
+  "kategori": "begrepp",
+  "sokord": [
+   "omogen",
+   "omogen frukt",
+   "grön banan",
+   "inte mogen",
+   "för hård att äta",
+   "kart"
+  ]
+ },
+ {
+  "id": "rutten",
+  "namn": "Rutten",
+  "kategori": "begrepp",
+  "sokord": [
+   "rutten",
+   "ruttet äpple",
+   "dålig frukt",
+   "möglig",
+   "skämd",
+   "gammal mat",
+   "mask i äpplet"
+  ]
+ },
+ {
+  "id": "ra",
+  "namn": "Rå",
+  "kategori": "begrepp",
+  "sokord": [
+   "rå",
+   "rått",
+   "rått kött",
+   "inte stekt",
+   "otillagad",
+   "kött"
+  ]
+ },
+ {
+  "id": "stekt",
+  "namn": "Stekt",
+  "kategori": "begrepp",
+  "sokord": [
+   "stekt",
+   "steka",
+   "stekt kött",
+   "stekt biff",
+   "tillagad",
+   "i stekpannan"
+  ]
+ },
+ {
+  "id": "fryst",
+  "namn": "Fryst",
+  "kategori": "begrepp",
+  "sokord": [
+   "fryst",
+   "frusen",
+   "djupfryst",
+   "frysa in",
+   "fryst jordgubbe",
+   "frysta bär",
+   "i frysen"
+  ]
+ },
+ {
+  "id": "sot_smak",
+  "namn": "Söt (smak)",
+  "kategori": "begrepp",
+  "sokord": [
+   "söt",
+   "sött",
+   "smakar sött",
+   "söt smak",
+   "socker",
+   "sött godis"
+  ]
+ },
+ {
+  "id": "sur_smak",
+  "namn": "Sur (smak)",
+  "kategori": "begrepp",
+  "sokord": [
+   "sur",
+   "sur smak",
+   "surt",
+   "smakar surt",
+   "syrlig",
+   "sur citron"
+  ]
+ },
+ {
+  "id": "salt_smak",
+  "namn": "Salt (smak)",
+  "kategori": "begrepp",
+  "sokord": [
+   "salt",
+   "salt smak",
+   "smakar salt",
+   "salt mat",
+   "för salt",
+   "salta",
+   "kringla"
+  ]
+ },
+ {
+  "id": "besk",
+  "namn": "Besk",
+  "kategori": "begrepp",
+  "sokord": [
+   "besk",
+   "beskt",
+   "bitter",
+   "bittert",
+   "smakar beskt",
+   "smakar illa"
+  ]
+ },
+ {
+  "id": "stark_mat",
+  "namn": "Stark (mat)",
+  "kategori": "begrepp",
+  "sokord": [
+   "stark",
+   "stark mat",
+   "starkt",
+   "kryddig",
+   "kryddstark",
+   "det bränner i munnen",
+   "chili",
+   "het mat"
+  ]
+ },
+ {
+  "id": "krispig",
+  "namn": "Krispig",
+  "kategori": "begrepp",
+  "sokord": [
+   "krispig",
+   "krispigt",
+   "frasig",
+   "knaprig",
+   "spröd",
+   "knäckebröd som smular"
+  ]
+ },
+ {
+  "id": "skrynklig",
+  "namn": "Skrynklig",
+  "kategori": "begrepp",
+  "sokord": [
+   "skrynklig",
+   "skrynkligt",
+   "skrynklig tröja",
+   "ostruken",
+   "veckad",
+   "behöver strykas"
+  ]
+ },
+ {
+  "id": "dyr",
+  "namn": "Dyr",
+  "kategori": "begrepp",
+  "sokord": [
+   "dyr",
+   "dyrt",
+   "kostar mycket",
+   "mycket pengar",
+   "för dyrt",
+   "högt pris"
+  ]
+ },
+ {
+  "id": "billig",
+  "namn": "Billig",
+  "kategori": "begrepp",
+  "sokord": [
+   "billig",
+   "billigt",
+   "kostar lite",
+   "lite pengar",
+   "lågt pris",
+   "bra pris"
+  ]
+ },
+ {
+  "id": "stark",
+  "namn": "Stark",
+  "kategori": "begrepp",
+  "sokord": [
+   "stark",
+   "orkar lyfta",
+   "stora muskler",
+   "lyfta tungt",
+   "kraftig",
+   "styrka"
+  ]
+ },
+ {
+  "id": "svag",
+  "namn": "Svag",
+  "kategori": "begrepp",
+  "sokord": [
+   "svag",
+   "orkar inte",
+   "orkar inte lyfta",
+   "för tungt",
+   "inte stark",
+   "kraftlös"
+  ]
+ },
+ {
+  "id": "vild",
+  "namn": "Vild",
+  "kategori": "begrepp",
+  "sokord": [
+   "vild",
+   "vild häst",
+   "vildhäst",
+   "otämjd",
+   "galopperar",
+   "springer fritt"
+  ]
+ },
+ {
+  "id": "tam",
+  "namn": "Tam",
+  "kategori": "begrepp",
+  "sokord": [
+   "tam",
+   "tam häst",
+   "tämjd",
+   "snällt djur",
+   "van vid människor",
+   "husdjur",
+   "klappa hästen"
+  ]
+ },
+ {
+  "id": "glittrig",
+  "namn": "Glittrig",
+  "kategori": "begrepp",
+  "sokord": [
+   "glittrig",
+   "glittrigt",
+   "glittrande",
+   "glitterskor",
+   "glänser",
+   "paljetter"
+  ]
+ },
+ {
+  "id": "sjalvlysande",
+  "namn": "Självlysande",
+  "kategori": "begrepp",
+  "sokord": [
+   "självlysande",
+   "lyser i mörkret",
+   "självlysande stjärnor",
+   "glöder",
+   "lyser själv"
+  ]
+ },
+ {
+  "id": "los_knut",
+  "namn": "Lös (knut)",
+  "kategori": "begrepp",
+  "sokord": [
+   "lös",
+   "lös knut",
+   "löst knuten",
+   "skosnöret sitter löst",
+   "knyta om",
+   "för löst",
+   "knuten går upp"
+  ]
+ },
+ {
+  "id": "hart_knuten",
+  "namn": "Hårt knuten",
+  "kategori": "begrepp",
+  "sokord": [
+   "hårt knuten",
+   "hård knut",
+   "sitter hårt",
+   "skosnöret sitter hårt",
+   "dubbelknut",
+   "för hårt"
+  ]
+ },
+ {
+  "id": "flyta",
+  "namn": "Flyta",
+  "kategori": "begrepp",
+  "sokord": [
+   "flyta",
+   "flyter",
+   "ligger på vattnet",
+   "på ytan",
+   "badanka"
+  ]
+ },
+ {
+  "id": "sjunka",
+  "namn": "Sjunka",
+  "kategori": "begrepp",
+  "sokord": [
+   "sjunka",
+   "sjunker",
+   "till botten",
+   "under vattnet",
+   "sten i vattnet"
+  ]
+ },
+ {
+  "id": "rakna_ihop",
+  "namn": "Räkna ihop",
+  "kategori": "skola",
+  "sokord": [
+   "räkna ihop",
+   "lägga ihop",
+   "addera",
+   "addition",
+   "tillsammans",
+   "summa",
+   "hur många blir det"
+  ]
+ },
+ {
+  "id": "dela_lika",
+  "namn": "Dela lika",
+  "kategori": "skola",
+  "sokord": [
+   "dela lika",
+   "lika många",
+   "dela rättvist",
+   "rättvist",
+   "lika mycket var",
+   "division",
+   "dela upp"
+  ]
+ },
+ {
+  "id": "tiotal",
+  "namn": "Tiotal",
+  "kategori": "skola",
+  "sokord": [
+   "tiotal",
+   "tior",
+   "tiostav",
+   "tio ental",
+   "positionssystem",
+   "platsvärde"
+  ]
+ },
+ {
+  "id": "ental",
+  "namn": "Ental",
+  "kategori": "skola",
+  "sokord": [
+   "ental",
+   "ettor",
+   "lösa kuber",
+   "positionssystem",
+   "platsvärde"
+  ]
+ },
+ {
+  "id": "symmetri",
+  "namn": "Symmetri",
+  "kategori": "skola",
+  "sokord": [
+   "symmetri",
+   "symmetrisk",
+   "spegelbild",
+   "spegellinje",
+   "symmetrilinje",
+   "lika på båda sidor"
+  ]
+ },
+ {
+  "id": "mata_med_linjal",
+  "namn": "Mäta",
+  "kategori": "skola",
+  "sokord": [
+   "mäta",
+   "mäter",
+   "mäta med linjal",
+   "hur lång är den",
+   "längd",
+   "mätning"
+  ]
+ },
+ {
+  "id": "meter",
+  "namn": "Meter",
+  "kategori": "skola",
+  "sokord": [
+   "meter",
+   "en meter",
+   "100 centimeter",
+   "meterstock",
+   "meterlinjal",
+   "längd",
+   "måttenhet"
+  ]
+ },
+ {
+  "id": "centimeter",
+  "namn": "Centimeter",
+  "kategori": "skola",
+  "sokord": [
+   "centimeter",
+   "cm",
+   "en centimeter",
+   "längd",
+   "linjal",
+   "måttenhet"
+  ]
+ },
+ {
+  "id": "kilo",
+  "namn": "Kilo",
+  "kategori": "skola",
+  "sokord": [
+   "kilo",
+   "kg",
+   "kilogram",
+   "ett kilo",
+   "vikt",
+   "väga",
+   "måttenhet"
+  ]
+ },
+ {
+  "id": "liter",
+  "namn": "Liter",
+  "kategori": "skola",
+  "sokord": [
+   "liter",
+   "en liter",
+   "volym",
+   "litermått",
+   "hur mycket ryms",
+   "måttenhet"
+  ]
+ },
+ {
+  "id": "vinkel",
+  "namn": "Vinkel",
+  "kategori": "skola",
+  "sokord": [
+   "vinkel",
+   "vinklar",
+   "spetsig vinkel",
+   "hörn",
+   "grader",
+   "geometri"
+  ]
+ },
+ {
+  "id": "omkrets",
+  "namn": "Omkrets",
+  "kategori": "skola",
+  "sokord": [
+   "omkrets",
+   "runt om",
+   "kanten",
+   "mäta runt",
+   "sidorna tillsammans",
+   "geometri"
+  ]
+ },
+ {
+  "id": "area",
+  "namn": "Area",
+  "kategori": "skola",
+  "sokord": [
+   "area",
+   "yta",
+   "ytan",
+   "hur stor yta",
+   "kvadratcentimeter",
+   "rutor",
+   "geometri"
+  ]
+ },
+ {
+  "id": "tabell",
+  "namn": "Tabell",
+  "kategori": "skola",
+  "sokord": [
+   "tabell",
+   "rader och kolumner",
+   "kolumn",
+   "fylla i tabell",
+   "statistik",
+   "avprickning"
+  ]
+ },
+ {
+  "id": "tredjedel",
+  "namn": "Tredjedel",
+  "kategori": "skola",
+  "sokord": [
+   "tredjedel",
+   "en tredjedel",
+   "1/3",
+   "tre lika delar",
+   "dela i tre",
+   "bråk"
+  ]
+ },
+ {
+  "id": "vaxel",
+  "namn": "Växel",
+  "kategori": "skola",
+  "sokord": [
+   "växel",
+   "få växel",
+   "växelpengar",
+   "pengar tillbaka",
+   "få tillbaka pengar",
+   "affären",
+   "kassan"
+  ]
+ },
+ {
+  "id": "pris",
+  "namn": "Pris",
+  "kategori": "skola",
+  "sokord": [
+   "pris",
+   "prislapp",
+   "vad kostar det",
+   "kostar",
+   "kostnad",
+   "hur mycket kostar den"
+  ]
+ },
+ {
+  "id": "ett_mynt",
+  "namn": "Mynt",
+  "kategori": "skola",
+  "sokord": [
+   "mynt",
+   "ett mynt",
+   "enkrona",
+   "krona",
+   "slant",
+   "peng",
+   "pengar"
+  ]
+ },
+ {
+  "id": "sedel",
+  "namn": "Sedel",
+  "kategori": "skola",
+  "sokord": [
+   "sedel",
+   "sedlar",
+   "hundralapp",
+   "papperspeng",
+   "peng",
+   "pengar",
+   "kontanter"
+  ]
+ },
+ {
+  "id": "hundrarutan",
+  "namn": "Hundrarutan",
+  "kategori": "skola",
+  "sokord": [
+   "hundrarutan",
+   "hundraruta",
+   "talen till hundra",
+   "räkna till hundra",
+   "1 till 100",
+   "tal i rutor"
+  ]
+ },
+ {
+  "id": "kulram",
+  "namn": "Kulram",
+  "kategori": "skola",
+  "sokord": [
+   "kulram",
+   "räkna med kulor",
+   "räkneram",
+   "abakus",
+   "räkna",
+   "matematik"
+  ]
+ },
+ {
+  "id": "tiokompisar",
+  "namn": "Tiokompisar",
+  "kategori": "skola",
+  "sokord": [
+   "tiokompisar",
+   "tiokompis",
+   "tillsammans tio",
+   "talkamrater",
+   "sju och tre",
+   "tian"
+  ]
+ },
+ {
+  "id": "rakna_pa_fingrarna",
+  "namn": "Räkna på fingrarna",
+  "kategori": "skola",
+  "sokord": [
+   "räkna på fingrarna",
+   "räkna med fingrarna",
+   "fingerräkning",
+   "räkna",
+   "hur många fingrar"
+  ]
+ },
+ {
+  "id": "uppskatta",
+  "namn": "Uppskatta",
+  "kategori": "skola",
+  "sokord": [
+   "uppskatta",
+   "uppskattning",
+   "ungefär hur många",
+   "gissa antal",
+   "hur många tror du",
+   "höfta"
+  ]
+ },
+ {
+  "id": "koordinater",
+  "namn": "Koordinater",
+  "kategori": "skola",
+  "sokord": [
+   "koordinater",
+   "koordinatsystem",
+   "x-axel",
+   "y-axel",
+   "punkt i rutnät",
+   "graf"
+  ]
+ },
+ {
+  "id": "ringa_in",
+  "namn": "Ringa in",
+  "kategori": "skola",
+  "sokord": [
+   "ringa in",
+   "ringa in rätt svar",
+   "ringa runt",
+   "göra en ring",
+   "rita en ring runt",
+   "inringad"
+  ]
+ },
+ {
+  "id": "stryka_under",
+  "namn": "Stryka under",
+  "kategori": "skola",
+  "sokord": [
+   "stryka under",
+   "understryka",
+   "understruken",
+   "streck under",
+   "dra ett streck under ordet"
+  ]
+ },
+ {
+  "id": "stryka_over",
+  "namn": "Stryka över",
+  "kategori": "skola",
+  "sokord": [
+   "stryka över",
+   "överstruken",
+   "stryka",
+   "stryk den som inte passar",
+   "dra ett streck över"
+  ]
+ },
+ {
+  "id": "kryssa_i",
+  "namn": "Kryssa i",
+  "kategori": "skola",
+  "sokord": [
+   "kryssa i",
+   "kryssa",
+   "sätta kryss",
+   "kryssruta",
+   "kryssa för",
+   "fylla i rutan"
+  ]
+ },
+ {
+  "id": "dra_streck",
+  "namn": "Dra streck",
+  "kategori": "skola",
+  "sokord": [
+   "dra streck",
+   "dra ett streck",
+   "streck mellan",
+   "dra linje",
+   "koppla ihop bilderna"
+  ]
+ },
+ {
+  "id": "para_ihop",
+  "namn": "Para ihop",
+  "kategori": "skola",
+  "sokord": [
+   "para ihop",
+   "hitta paret",
+   "bilda par",
+   "matcha",
+   "lika",
+   "två som hör ihop"
+  ]
+ },
+ {
+  "id": "fylla_i",
+  "namn": "Fylla i",
+  "kategori": "skola",
+  "sokord": [
+   "fylla i",
+   "fylla i luckan",
+   "lucktext",
+   "vilken bokstav saknas",
+   "skriva i rutan"
+  ]
+ },
+ {
+  "id": "skriva_sitt_namn",
+  "namn": "Skriva sitt namn",
+  "kategori": "skola",
+  "sokord": [
+   "skriva sitt namn",
+   "skriva namn",
+   "mitt namn",
+   "namn på pappret",
+   "skriv ditt namn"
+  ]
+ },
+ {
+  "id": "spara_bokstaver",
+  "namn": "Spåra bokstäver",
+  "kategori": "skola",
+  "sokord": [
+   "spåra bokstäver",
+   "spåra",
+   "följa prickarna",
+   "bokstavsspårning",
+   "träna bokstäver",
+   "forma bokstäver"
+  ]
+ },
+ {
+  "id": "rimma",
+  "namn": "Rimma",
+  "kategori": "skola",
+  "sokord": [
+   "rimma",
+   "rim",
+   "ord som rimmar",
+   "hus mus",
+   "rimord",
+   "låter lika"
+  ]
+ },
+ {
+  "id": "stavelse",
+  "namn": "Stavelse",
+  "kategori": "skola",
+  "sokord": [
+   "stavelse",
+   "stavelser",
+   "klappa stavelser",
+   "dela upp ord",
+   "klappa ordet",
+   "avstava"
+  ]
+ },
+ {
+  "id": "punkt",
+  "namn": "Punkt",
+  "kategori": "skola",
+  "sokord": [
+   "punkt",
+   "punkt efter meningen",
+   "sätta punkt",
+   "skiljetecken",
+   "slut på meningen"
+  ]
+ },
+ {
+  "id": "fragetecken",
+  "namn": "Frågetecken",
+  "kategori": "skola",
+  "sokord": [
+   "frågetecken",
+   "frågemening",
+   "skiljetecken",
+   "tecken efter fråga"
+  ]
+ },
+ {
+  "id": "utropstecken",
+  "namn": "Utropstecken",
+  "kategori": "skola",
+  "sokord": [
+   "utropstecken",
+   "utrop",
+   "skiljetecken",
+   "uppmaning"
+  ]
+ },
+ {
+  "id": "kommatecken",
+  "namn": "Kommatecken",
+  "kategori": "skola",
+  "sokord": [
+   "kommatecken",
+   "komma",
+   "skiljetecken",
+   "sätta komma"
+  ]
+ },
+ {
+  "id": "stor_bokstav",
+  "namn": "Stor bokstav",
+  "kategori": "skola",
+  "sokord": [
+   "stor bokstav",
+   "versal",
+   "stora bokstäver",
+   "börja med stor bokstav",
+   "stora a"
+  ]
+ },
+ {
+  "id": "liten_bokstav",
+  "namn": "Liten bokstav",
+  "kategori": "skola",
+  "sokord": [
+   "liten bokstav",
+   "gemen",
+   "små bokstäver",
+   "gemener",
+   "lilla a"
+  ]
+ },
+ {
+  "id": "skrivstil",
+  "namn": "Skrivstil",
+  "kategori": "skola",
+  "sokord": [
+   "skrivstil",
+   "skriva skrivstil",
+   "handstil",
+   "sammanbunden stil",
+   "öglor"
+  ]
+ },
+ {
+  "id": "berattelse",
+  "namn": "Berättelse",
+  "kategori": "skola",
+  "sokord": [
+   "berättelse",
+   "saga",
+   "sagobok",
+   "skriva en berättelse",
+   "historia",
+   "läsa en saga"
+  ]
+ },
+ {
+  "id": "dikt",
+  "namn": "Dikt",
+  "kategori": "skola",
+  "sokord": [
+   "dikt",
+   "dikter",
+   "vers",
+   "poesi",
+   "skriva en dikt",
+   "poem"
+  ]
+ },
+ {
+  "id": "rubrik",
+  "namn": "Rubrik",
+  "kategori": "skola",
+  "sokord": [
+   "rubrik",
+   "överskrift",
+   "titel",
+   "skriva en rubrik",
+   "namn på texten"
+  ]
+ },
+ {
+  "id": "sida_bok",
+  "namn": "Sida (bok)",
+  "kategori": "skola",
+  "sokord": [
+   "sida",
+   "boksida",
+   "sida i boken",
+   "bokuppslag",
+   "vilken sida",
+   "blad"
+  ]
+ },
+ {
+  "id": "vanda_blad",
+  "namn": "Vända blad",
+  "kategori": "skola",
+  "sokord": [
+   "vända blad",
+   "bläddra",
+   "nästa sida",
+   "vända sida",
+   "bläddra i boken"
+  ]
+ },
+ {
+  "id": "lasa_for_klassen",
+  "namn": "Läsa för klassen",
+  "kategori": "skola",
+  "sokord": [
+   "läsa för klassen",
+   "läsa högt",
+   "läsa upp",
+   "högläsning för klassen",
+   "läsa inför andra"
+  ]
+ },
+ {
+  "id": "titta_pa_tavlan",
+  "namn": "Titta på tavlan",
+  "kategori": "skola",
+  "sokord": [
+   "titta på tavlan",
+   "titta fram",
+   "se på tavlan",
+   "blicken mot tavlan",
+   "tavlan"
+  ]
+ },
+ {
+  "id": "sangsamling",
+  "namn": "Sångsamling",
+  "kategori": "skola",
+  "sokord": [
+   "sångsamling",
+   "sjunga tillsammans",
+   "sångstund",
+   "musiksamling",
+   "sjunga på samlingen",
+   "gitarr och sång"
+  ]
+ },
+ {
+  "id": "vilostund",
+  "namn": "Vilostund",
+  "kategori": "skola",
+  "sokord": [
+   "vilostund",
+   "vila",
+   "vilan",
+   "sovstund",
+   "sova middag",
+   "vila på madrass"
+  ]
+ },
+ {
+  "id": "utelek",
+  "namn": "Utelek",
+  "kategori": "skola",
+  "sokord": [
+   "utelek",
+   "leka ute",
+   "ute på gården",
+   "utevistelse",
+   "leka i sandlådan",
+   "gå ut och leka"
+  ]
+ },
+ {
+  "id": "inelek",
+  "namn": "Inelek",
+  "kategori": "skola",
+  "sokord": [
+   "inelek",
+   "leka inne",
+   "fri lek inne",
+   "leka inomhus",
+   "innelek"
+  ]
+ },
+ {
+  "id": "valja_lek",
+  "namn": "Välja lek",
+  "kategori": "skola",
+  "sokord": [
+   "välja lek",
+   "välja aktivitet",
+   "aktivitetstavla",
+   "lektavla",
+   "vad vill du leka",
+   "fri lek"
+  ]
+ },
+ {
+  "id": "matvagn",
+  "namn": "Matvagn",
+  "kategori": "skola",
+  "sokord": [
+   "matvagn",
+   "vagnen med mat",
+   "serveringsvagn",
+   "hämta matvagnen",
+   "lunchvagn",
+   "rullvagn"
+  ]
+ },
+ {
+  "id": "fruktstund",
+  "namn": "Fruktstund",
+  "kategori": "skola",
+  "sokord": [
+   "fruktstund",
+   "äta frukt",
+   "frukt",
+   "fruktpaus",
+   "dela frukt",
+   "mellanmål"
+  ]
+ },
+ {
+  "id": "bygglek",
+  "namn": "Bygglek",
+  "kategori": "skola",
+  "sokord": [
+   "bygglek",
+   "bygga",
+   "bygga med klossar",
+   "byggrummet",
+   "bygga tillsammans",
+   "konstruktionslek"
+  ]
+ },
+ {
+  "id": "rorelselek",
+  "namn": "Rörelselek",
+  "kategori": "skola",
+  "sokord": [
+   "rörelselek",
+   "hoppa",
+   "röra på sig",
+   "rörelse",
+   "gymnastik på förskolan",
+   "hopplek",
+   "rockringar"
+  ]
+ },
+ {
+  "id": "sagostund",
+  "namn": "Sagostund",
+  "kategori": "skola",
+  "sokord": [
+   "sagostund",
+   "lyssna på saga",
+   "läsa saga",
+   "sagoläsning",
+   "läsvila",
+   "bokstund"
+  ]
+ },
+ {
+  "id": "sagopase",
+  "namn": "Sagopåse",
+  "kategori": "skola",
+  "sokord": [
+   "sagopåse",
+   "sagopåsar",
+   "berätta saga med figurer",
+   "sagofigurer",
+   "påse med figurer",
+   "flanosaga"
+  ]
+ },
+ {
+  "id": "hamta_regnklader",
+  "namn": "Hämta regnkläder",
+  "kategori": "skola",
+  "sokord": [
+   "hämta regnkläder",
+   "ta regnkläderna",
+   "regnjacka",
+   "regnställ",
+   "klä på sig för regn",
+   "galonkläder"
+  ]
+ },
+ {
+  "id": "ta_pa_overallen",
+  "namn": "Ta på overallen",
+  "kategori": "skola",
+  "sokord": [
+   "ta på overallen",
+   "ta på overall",
+   "klä på sig overallen",
+   "vinteroverall",
+   "klä på sig",
+   "overall på"
+  ]
+ },
+ {
+  "id": "ta_pa_stovlarna",
+  "namn": "Ta på stövlarna",
+  "kategori": "skola",
+  "sokord": [
+   "ta på stövlarna",
+   "ta på stövlar",
+   "stövlar på",
+   "dra på stövlarna",
+   "gummistövlar",
+   "klä på sig"
+  ]
+ },
+ {
+  "id": "lamna_pa_forskolan",
+  "namn": "Lämna på förskolan",
+  "kategori": "skola",
+  "sokord": [
+   "lämna på förskolan",
+   "lämning",
+   "lämna på dagis",
+   "bli lämnad",
+   "gå till förskolan",
+   "komma till förskolan"
+  ]
+ },
+ {
+  "id": "vinka_i_fonstret",
+  "namn": "Vinka i fönstret",
+  "kategori": "skola",
+  "sokord": [
+   "vinka i fönstret",
+   "vinka hejdå",
+   "vinkafönstret",
+   "vinka till mamma",
+   "säga hejdå",
+   "vinka av"
+  ]
+ },
+ {
+  "id": "saga_hejda_till_mamma",
+  "namn": "Säga hejdå till mamma",
+  "kategori": "skola",
+  "sokord": [
+   "säga hejdå till mamma",
+   "hejdåkram",
+   "krama mamma",
+   "mamma går",
+   "hejdå mamma",
+   "lämning"
+  ]
+ },
+ {
+  "id": "torkskap",
+  "namn": "Torkskåp",
+  "kategori": "skola",
+  "sokord": [
+   "torkskåp",
+   "torka kläder",
+   "hänga in blöta kläder",
+   "torka overallen",
+   "blöta kläder",
+   "torkrum"
+  ]
+ },
+ {
+  "id": "namnskylt",
+  "namn": "Namnskylt",
+  "kategori": "skola",
+  "sokord": [
+   "namnskylt",
+   "min krok",
+   "min plats",
+   "namnlapp",
+   "namn på hyllan",
+   "skylt med namn"
+  ]
+ },
+ {
+  "id": "vattenlek",
+  "namn": "Vattenlek",
+  "kategori": "skola",
+  "sokord": [
+   "vattenlek",
+   "leka med vatten",
+   "plaska",
+   "hälla vatten",
+   "vattenbalja",
+   "balja"
+  ]
+ },
+ {
+  "id": "sandlek",
+  "namn": "Sandlek",
+  "kategori": "skola",
+  "sokord": [
+   "sandlek",
+   "leka med sand",
+   "göra sandkakor",
+   "sandkaka",
+   "gräva i sanden",
+   "baka i sanden"
+  ]
+ },
+ {
+  "id": "mala_med_fingrarna",
+  "namn": "Måla med fingrarna",
+  "kategori": "skola",
+  "sokord": [
+   "måla med fingrarna",
+   "fingerfärg",
+   "fingermålning",
+   "måla med händerna",
+   "kladda med färg"
+  ]
+ },
+ {
+  "id": "saga_och_spika",
+  "namn": "Såga och spika",
+  "kategori": "skola",
+  "sokord": [
+   "såga och spika",
+   "snickra",
+   "snickarrummet",
+   "snickarbänk",
+   "såga",
+   "träarbete"
+  ]
+ },
+ {
+  "id": "dagens_hjalpare",
+  "namn": "Dagens hjälpare",
+  "kategori": "skola",
+  "sokord": [
+   "dagens hjälpare",
+   "dagens värd",
+   "hjälpreda",
+   "dukvärd",
+   "matvärd",
+   "hjälpa till idag"
+  ]
+ },
+ {
+  "id": "halla_i_repet",
+  "namn": "Hålla i repet",
+  "kategori": "skola",
+  "sokord": [
+   "hålla i repet",
+   "gå på led",
+   "gårep",
+   "promenadrep",
+   "gå tillsammans",
+   "hålla i snöret"
+  ]
+ },
+ {
+  "id": "dela_pa_godis",
+  "namn": "Dela på godis",
+  "kategori": "socialt",
+  "sokord": [
+   "dela på godis",
+   "bjuda på godis",
+   "dela med sig",
+   "godispåse",
+   "ge godis",
+   "smaka båda",
+   "lördagsgodis"
+  ]
+ },
+ {
+  "id": "bli_ovanner",
+  "namn": "Bli ovänner",
+  "kategori": "socialt",
+  "sokord": [
+   "bli ovänner",
+   "ovänner",
+   "osams",
+   "bråka",
+   "vara osams",
+   "inte vänner",
+   "arga på varandra",
+   "konflikt"
+  ]
+ },
+ {
+  "id": "viskas",
+  "namn": "Viskas",
+  "kategori": "socialt",
+  "sokord": [
+   "viskas",
+   "viska om någon",
+   "tissla och tassla",
+   "hemlisar",
+   "prata bakom ryggen",
+   "utanför",
+   "skvallra"
+  ]
+ },
+ {
+  "id": "sla",
+  "namn": "Slå",
+  "kategori": "socialt",
+  "sokord": [
+   "slå",
+   "slår",
+   "slåss",
+   "slag",
+   "inte slå",
+   "boxa till",
+   "våld",
+   "göra illa"
+  ]
+ },
+ {
+  "id": "sparkas",
+  "namn": "Sparkas",
+  "kategori": "socialt",
+  "sokord": [
+   "sparkas",
+   "sparka någon",
+   "sparkar",
+   "sparka på benet",
+   "inte sparkas",
+   "göra illa",
+   "spark"
+  ]
+ },
+ {
+  "id": "dra_i_haret",
+  "namn": "Dra i håret",
+  "kategori": "socialt",
+  "sokord": [
+   "dra i håret",
+   "dra någon i håret",
+   "luggas",
+   "lugga",
+   "rycka i håret",
+   "göra illa",
+   "dra i tofsen"
+  ]
+ },
+ {
+  "id": "nypas",
+  "namn": "Nypas",
+  "kategori": "socialt",
+  "sokord": [
+   "nypas",
+   "nypa",
+   "nyper",
+   "nyp",
+   "nypas i armen",
+   "knipa",
+   "göra illa"
+  ]
+ },
+ {
+  "id": "klosas",
+  "namn": "Klösas",
+  "kategori": "socialt",
+  "sokord": [
+   "klösas",
+   "klösa",
+   "klöser",
+   "rivas",
+   "riva någon",
+   "klösmärke",
+   "naglar",
+   "göra illa"
+  ]
+ },
+ {
+  "id": "kasta_saker_pa_nagon",
+  "namn": "Kasta saker på någon",
+  "kategori": "socialt",
+  "sokord": [
+   "kasta saker på någon",
+   "kasta på någon",
+   "kasta saker",
+   "kasta klossar",
+   "slänga saker",
+   "kasta hårt",
+   "inte kasta"
+  ]
+ },
+ {
+  "id": "forstora_for_andra",
+  "namn": "Förstöra för andra",
+  "kategori": "socialt",
+  "sokord": [
+   "förstöra för andra",
+   "förstöra",
+   "ha sönder",
+   "sparka sönder",
+   "riva andras torn",
+   "förstöra leken",
+   "sabba"
+  ]
+ },
+ {
+  "id": "ta_utan_att_fraga",
+  "namn": "Ta utan att fråga",
+  "kategori": "socialt",
+  "sokord": [
+   "ta utan att fråga",
+   "ta saker",
+   "rycka åt sig",
+   "ta någons leksak",
+   "sno",
+   "ta från någon",
+   "inte ta",
+   "norpa"
+  ]
+ },
+ {
+  "id": "fraga_forst",
+  "namn": "Fråga först",
+  "kategori": "socialt",
+  "sokord": [
+   "fråga först",
+   "fråga om lov",
+   "får jag låna",
+   "be om att få låna",
+   "be om lov",
+   "låna leksak",
+   "fråga innan"
+  ]
+ },
+ {
+  "id": "titta_i_ogonen",
+  "namn": "Titta i ögonen",
+  "kategori": "socialt",
+  "sokord": [
+   "titta i ögonen",
+   "ögonkontakt",
+   "se på varandra",
+   "titta på den som pratar",
+   "blick",
+   "möta blicken",
+   "titta på mig"
+  ]
+ },
+ {
+  "id": "avbryta",
+  "namn": "Avbryta",
+  "kategori": "socialt",
+  "sokord": [
+   "avbryta",
+   "avbryter",
+   "prata när andra pratar",
+   "inte avbryta",
+   "låt mig prata klart",
+   "bryta in",
+   "tränga sig på i samtal"
+  ]
+ },
+ {
+  "id": "prata_i_mun_pa_varandra",
+  "namn": "Prata i mun på varandra",
+  "kategori": "socialt",
+  "sokord": [
+   "prata i mun på varandra",
+   "alla pratar samtidigt",
+   "prata samtidigt",
+   "prata i munnen på varandra",
+   "en i taget",
+   "högljutt",
+   "pratigt"
+  ]
+ },
+ {
+  "id": "beratta_en_hemlighet",
+  "namn": "Berätta en hemlighet",
+  "kategori": "socialt",
+  "sokord": [
+   "berätta en hemlighet",
+   "hemlighet",
+   "viska en hemlighet",
+   "hemlis",
+   "säga något hemligt",
+   "anförtro sig",
+   "hålla hemligt"
+  ]
+ },
+ {
+  "id": "halsa_pa",
+  "namn": "Hälsa på",
+  "kategori": "socialt",
+  "sokord": [
+   "hälsa på",
+   "besöka",
+   "gå på besök",
+   "komma på besök",
+   "hälsa på mormor",
+   "hälsa på någon",
+   "vara gäst",
+   "besök"
+  ]
+ },
+ {
+  "id": "tacka_nej",
+  "namn": "Tacka nej",
+  "kategori": "socialt",
+  "sokord": [
+   "tacka nej",
+   "nej tack",
+   "säga nej tack",
+   "vill inte ha",
+   "avböja",
+   "jag är mätt",
+   "inte mer"
+  ]
+ },
+ {
+  "id": "tacka_ja",
+  "namn": "Tacka ja",
+  "kategori": "socialt",
+  "sokord": [
+   "tacka ja",
+   "ja tack",
+   "säga ja tack",
+   "vill gärna ha",
+   "gärna",
+   "ta emot",
+   "ja det vill jag"
+  ]
+ },
+ {
+  "id": "appladera",
+  "namn": "Applådera",
+  "kategori": "socialt",
+  "sokord": [
+   "applådera",
+   "applåd",
+   "applåder",
+   "klappa händerna",
+   "klappa i händerna",
+   "heja",
+   "bravo"
+  ]
+ },
+ {
+  "id": "klappa_pa_axeln",
+  "namn": "Klappa på axeln",
+  "kategori": "socialt",
+  "sokord": [
+   "klappa på axeln",
+   "klapp på axeln",
+   "bra gjort",
+   "lägga handen på axeln",
+   "knacka på axeln",
+   "uppmuntra",
+   "berömma"
+  ]
+ },
+ {
+  "id": "hjalpa_nagon_upp",
+  "namn": "Hjälpa någon upp",
+  "kategori": "socialt",
+  "sokord": [
+   "hjälpa någon upp",
+   "hjälpa upp",
+   "räcka en hand",
+   "ramlat",
+   "hjälpa någon som ramlat",
+   "resa sig",
+   "vara schysst"
+  ]
+ },
+ {
+  "id": "vara_ledsen_tillsammans",
+  "namn": "Vara ledsen tillsammans",
+  "kategori": "socialt",
+  "sokord": [
+   "vara ledsen tillsammans",
+   "ledsna tillsammans",
+   "gråta tillsammans",
+   "sörja",
+   "sorg",
+   "dela sorgen",
+   "trösta varandra"
+  ]
+ },
+ {
+  "id": "bli_bortvald",
+  "namn": "Bli bortvald",
+  "kategori": "socialt",
+  "sokord": [
+   "bli bortvald",
+   "bortvald",
+   "inte få vara med",
+   "utanför",
+   "utfryst",
+   "ensam",
+   "vald sist",
+   "utesluten"
+  ]
+ },
+ {
+  "id": "valja_lag",
+  "namn": "Välja lag",
+  "kategori": "socialt",
+  "sokord": [
+   "välja lag",
+   "dela in lag",
+   "lagindelning",
+   "välja lagkamrater",
+   "bli vald",
+   "göra lag",
+   "laguttagning",
+   "västar"
+  ]
+ },
+ {
+  "id": "satellit",
+  "namn": "Satellit",
+  "kategori": "teknik",
+  "sokord": [
+   "satellit",
+   "rymden",
+   "satelliter",
+   "rymdfarkost",
+   "sond",
+   "gps",
+   "omloppsbana"
+  ]
+ },
+ {
+  "id": "teleskop",
+  "namn": "Teleskop",
+  "kategori": "teknik",
+  "sokord": [
+   "teleskop",
+   "stjärnkikare",
+   "kikare",
+   "titta på månen",
+   "titta på stjärnor",
+   "astronomi",
+   "rymden"
+  ]
+ },
+ {
+  "id": "rymdstation",
+  "namn": "Rymdstation",
+  "kategori": "teknik",
+  "sokord": [
+   "rymdstation",
+   "rymden",
+   "iss",
+   "astronaut",
+   "bo i rymden",
+   "rymdskepp",
+   "rymdbas"
+  ]
+ },
+ {
+  "id": "rymddrakt",
+  "namn": "Rymddräkt",
+  "kategori": "teknik",
+  "sokord": [
+   "rymddräkt",
+   "astronautdräkt",
+   "rymdkläder",
+   "astronaut",
+   "rymdhjälm",
+   "dräkt",
+   "rymden"
+  ]
+ },
+ {
+  "id": "saturnus",
+  "namn": "Saturnus",
+  "kategori": "teknik",
+  "sokord": [
+   "saturnus",
+   "planet",
+   "planeten med ringar",
+   "ringar",
+   "solsystemet",
+   "rymden",
+   "planeter"
+  ]
+ },
+ {
+  "id": "komet",
+  "namn": "Komet",
+  "kategori": "teknik",
+  "sokord": [
+   "komet",
+   "svans",
+   "himlakropp",
+   "rymden",
+   "asteroid",
+   "meteor",
+   "rymdsten"
+  ]
+ },
+ {
+  "id": "solpanel",
+  "namn": "Solpanel",
+  "kategori": "teknik",
+  "sokord": [
+   "solpanel",
+   "solceller",
+   "solenergi",
+   "sol på taket",
+   "solkraft",
+   "el från solen",
+   "solpaneler",
+   "miljö"
+  ]
+ },
+ {
+  "id": "vindkraftverk",
+  "namn": "Vindkraftverk",
+  "kategori": "teknik",
+  "sokord": [
+   "vindkraftverk",
+   "vindkraft",
+   "vindsnurra",
+   "vindmölla",
+   "el från vinden",
+   "vindenergi",
+   "propeller",
+   "miljö"
+  ]
+ },
+ {
+  "id": "elstolpe",
+  "namn": "Elstolpe",
+  "kategori": "teknik",
+  "sokord": [
+   "elstolpe",
+   "elledning",
+   "ledningsstolpe",
+   "telefonstolpe",
+   "kraftledning",
+   "elektricitet",
+   "ström",
+   "stolpe"
+  ]
+ },
+ {
+  "id": "starta_om",
+  "namn": "Starta om",
+  "kategori": "teknik",
+  "sokord": [
+   "starta om",
+   "omstart",
+   "börja om",
+   "stänga av och sätta på",
+   "startknapp",
+   "dator",
+   "på och av"
+  ]
+ },
+ {
+  "id": "datorn_kranglar",
+  "namn": "Datorn krånglar",
+  "kategori": "teknik",
+  "sokord": [
+   "datorn krånglar",
+   "datorn fungerar inte",
+   "datorn är trasig",
+   "dator",
+   "datorfel",
+   "det funkar inte",
+   "hänger sig",
+   "arg på datorn"
+  ]
+ },
+ {
+  "id": "batteriet_ar_slut",
+  "namn": "Batteriet är slut",
+  "kategori": "teknik",
+  "sokord": [
+   "batteriet är slut",
+   "slut på batteri",
+   "urladdad",
+   "dött batteri",
+   "måste ladda",
+   "låg batterinivå",
+   "mobilen är död"
+  ]
+ },
+ {
+  "id": "fullt_batteri",
+  "namn": "Fullt batteri",
+  "kategori": "teknik",
+  "sokord": [
+   "fullt batteri",
+   "fulladdad",
+   "färdigladdad",
+   "laddat klart",
+   "mobilen är laddad",
+   "hundra procent",
+   "batteri"
+  ]
+ },
+ {
+  "id": "inget_internet",
+  "namn": "Inget internet",
+  "kategori": "teknik",
+  "sokord": [
+   "inget internet",
+   "inget wifi",
+   "ingen uppkoppling",
+   "nätet är nere",
+   "ingen täckning",
+   "offline",
+   "internet fungerar inte"
+  ]
+ },
+ {
+  "id": "pausa",
+  "namn": "Pausa",
+  "kategori": "teknik",
+  "sokord": [
+   "pausa",
+   "paus",
+   "stoppa filmen",
+   "pausknapp",
+   "vänta",
+   "film",
+   "stanna videon"
+  ]
+ },
+ {
+  "id": "spela_upp",
+  "namn": "Spela upp",
+  "kategori": "teknik",
+  "sokord": [
+   "spela upp",
+   "play",
+   "starta filmen",
+   "sätta igång",
+   "playknapp",
+   "titta på film",
+   "spela video"
+  ]
+ },
+ {
+  "id": "spola_framat",
+  "namn": "Spola framåt",
+  "kategori": "teknik",
+  "sokord": [
+   "spola framåt",
+   "spola",
+   "snabbspola",
+   "hoppa framåt",
+   "spola fram",
+   "film",
+   "snabbt framåt"
+  ]
+ },
+ {
+  "id": "zooma",
+  "namn": "Zooma",
+  "kategori": "teknik",
+  "sokord": [
+   "zooma",
+   "förstora",
+   "göra större",
+   "zooma in",
+   "två fingrar",
+   "dra isär",
+   "förstora bilden"
+  ]
+ },
+ {
+  "id": "svepa",
+  "namn": "Svepa",
+  "kategori": "teknik",
+  "sokord": [
+   "svepa",
+   "swipa",
+   "dra med fingret",
+   "bläddra",
+   "nästa bild",
+   "surfplatta",
+   "svep"
+  ]
+ },
+ {
+  "id": "lasa_mobilen",
+  "namn": "Låsa mobilen",
+  "kategori": "teknik",
+  "sokord": [
+   "låsa mobilen",
+   "skärmlås",
+   "låst mobil",
+   "låsa telefonen",
+   "lås",
+   "lösenord",
+   "kod",
+   "mobilen är låst"
+  ]
+ },
+ {
+  "id": "textning",
+  "namn": "Textning",
+  "kategori": "teknik",
+  "sokord": [
+   "textning",
+   "undertexter",
+   "text på film",
+   "textad film",
+   "undertext",
+   "läsa på tv",
+   "textremsa"
+  ]
+ },
+ {
+  "id": "podcast",
+  "namn": "Podcast",
+  "kategori": "teknik",
+  "sokord": [
+   "podcast",
+   "podd",
+   "poddradio",
+   "lyssna på podd",
+   "spela in podd",
+   "mikrofon",
+   "prata i mikrofon"
+  ]
+ },
+ {
+  "id": "gilla",
+  "namn": "Gilla",
+  "kategori": "teknik",
+  "sokord": [
+   "gilla",
+   "hjärta",
+   "like",
+   "gilla-knapp",
+   "tycka om",
+   "gilla en bild",
+   "trycka på hjärtat"
+  ]
+ },
+ {
+  "id": "rostmeddelande",
+  "namn": "Röstmeddelande",
+  "kategori": "teknik",
+  "sokord": [
+   "röstmeddelande",
+   "ljudmeddelande",
+   "röstmemo",
+   "spela in meddelande",
+   "skicka ljud",
+   "prata in",
+   "telefonsvarare"
+  ]
+ },
+ {
+  "id": "3d_skrivare",
+  "namn": "3D-skrivare",
+  "kategori": "teknik",
+  "sokord": [
+   "3d-skrivare",
+   "3d-printer",
+   "skriva ut i 3d",
+   "3d-utskrift",
+   "printer",
+   "skrivare",
+   "tillverka figur"
+  ]
+ },
+ {
+  "id": "tandlakarspegel",
+  "namn": "Tandläkarspegel",
+  "kategori": "vardag",
+  "sokord": [
+   "tandläkarspegel",
+   "liten spegel",
+   "spegel i munnen",
+   "titta på tänderna",
+   "undersöka tänderna",
+   "munspegel",
+   "hos tandläkaren"
+  ]
+ },
+ {
+  "id": "salivsug",
+  "namn": "Salivsug",
+  "kategori": "vardag",
+  "sokord": [
+   "salivsug",
+   "suga upp saliv",
+   "sugen",
+   "spottsug",
+   "slang i munnen",
+   "suga spott",
+   "hos tandläkaren"
+  ]
+ },
+ {
+  "id": "tandavtryck",
+  "namn": "Tandavtryck",
+  "kategori": "vardag",
+  "sokord": [
+   "tandavtryck",
+   "avtryck av tänderna",
+   "bita i massa",
+   "gipsavtryck",
+   "avtryckssked",
+   "tandreglering",
+   "tandställning"
+  ]
+ },
+ {
+  "id": "lustgas",
+  "namn": "Lustgas",
+  "kategori": "vardag",
+  "sokord": [
+   "lustgas",
+   "mask på näsan",
+   "lugnande gas",
+   "andas in gas",
+   "näsmask",
+   "lugn hos tandläkaren"
+  ]
+ },
+ {
+  "id": "fa_en_leksak_efterat",
+  "namn": "Få en leksak efteråt",
+  "kategori": "vardag",
+  "sokord": [
+   "få en leksak efteråt",
+   "belöning",
+   "välja en leksak",
+   "skattlåda",
+   "present efter tandläkaren",
+   "duktig hos tandläkaren",
+   "få en pryl"
+  ]
+ },
+ {
+  "id": "frisorkappa",
+  "namn": "Frisörkappa",
+  "kategori": "vardag",
+  "sokord": [
+   "frisörkappa",
+   "klippkappa",
+   "cape",
+   "kappa hos frisören",
+   "skydd vid klippning",
+   "frisörcape",
+   "klippa sig"
+  ]
+ },
+ {
+  "id": "klippmaskin",
+  "namn": "Klippmaskin",
+  "kategori": "vardag",
+  "sokord": [
+   "klippmaskin",
+   "hårklippare",
+   "rakapparat för hår",
+   "hårtrimmer",
+   "trimmer",
+   "snagga",
+   "klippa håret kort",
+   "raka håret"
+  ]
+ },
+ {
+  "id": "klippa_luggen",
+  "namn": "Klippa luggen",
+  "kategori": "vardag",
+  "sokord": [
+   "klippa luggen",
+   "lugg",
+   "klippa håret",
+   "kort lugg",
+   "håret i ögonen",
+   "hos frisören",
+   "blunda när man klipper"
+  ]
+ },
+ {
+  "id": "prova_glasogon",
+  "namn": "Prova glasögon",
+  "kategori": "vardag",
+  "sokord": [
+   "prova glasögon",
+   "nya glasögon",
+   "välja glasögon",
+   "optiker",
+   "bågar",
+   "provar glasögon",
+   "titta i spegeln"
+  ]
+ },
+ {
+  "id": "mata_foten",
+  "namn": "Mäta foten",
+  "kategori": "vardag",
+  "sokord": [
+   "mäta foten",
+   "skostorlek",
+   "mäta fötterna",
+   "fotmått",
+   "vilken storlek",
+   "hur stor är foten",
+   "skoaffär"
+  ]
+ },
+ {
+  "id": "prova_skor",
+  "namn": "Prova skor",
+  "kategori": "vardag",
+  "sokord": [
+   "prova skor",
+   "nya skor",
+   "köpa skor",
+   "passar skorna",
+   "skoaffär",
+   "provar skor",
+   "testa skor"
+  ]
+ },
+ {
+  "id": "provrum",
+  "namn": "Provrum",
+  "kategori": "vardag",
+  "sokord": [
+   "provrum",
+   "prova kläder",
+   "omklädningsrum i affären",
+   "provhytt",
+   "draperi",
+   "byta om i affären",
+   "klädaffär"
+  ]
+ },
+ {
+  "id": "kundkorg",
+  "namn": "Kundkorg",
+  "kategori": "vardag",
+  "sokord": [
+   "kundkorg",
+   "korg",
+   "handlingskorg",
+   "varukorg",
+   "handla mat",
+   "matkorg",
+   "bära varor"
+  ]
+ },
+ {
+  "id": "koa_i_kassan",
+  "namn": "Köa i kassan",
+  "kategori": "vardag",
+  "sokord": [
+   "köa i kassan",
+   "kö",
+   "stå i kö",
+   "vänta i kassan",
+   "betala i affären",
+   "vänta på sin tur",
+   "kassakö"
+  ]
+ },
+ {
+  "id": "vaga_frukt",
+  "namn": "Väga frukt",
+  "kategori": "vardag",
+  "sokord": [
+   "väga frukt",
+   "väga bananer",
+   "våg i affären",
+   "fruktvåg",
+   "hur mycket väger det",
+   "väga varor",
+   "köpa frukt"
+  ]
+ },
+ {
+  "id": "skanna_varor",
+  "namn": "Skanna varor",
+  "kategori": "vardag",
+  "sokord": [
+   "skanna varor",
+   "självscanning",
+   "scanna",
+   "skanner",
+   "streckkod",
+   "blippa varor",
+   "läsa av varan",
+   "självutcheckning"
+  ]
+ },
+ {
+  "id": "lanekort",
+  "namn": "Lånekort",
+  "kategori": "vardag",
+  "sokord": [
+   "lånekort",
+   "bibliotekskort",
+   "lånekort på biblioteket",
+   "kort för att låna böcker",
+   "låna bok",
+   "bibblan"
+  ]
+ },
+ {
+  "id": "duscha_fore_badet",
+  "namn": "Duscha före badet",
+  "kategori": "vardag",
+  "sokord": [
+   "duscha före badet",
+   "duscha innan man badar",
+   "tvätta sig före badet",
+   "simhall",
+   "badhus",
+   "dusch",
+   "simma"
+  ]
+ },
+ {
+  "id": "lasa_skapet",
+  "namn": "Låsa skåpet",
+  "kategori": "vardag",
+  "sokord": [
+   "låsa skåpet",
+   "skåpnyckel",
+   "låsa skåp",
+   "nyckel med armband",
+   "omklädningsrum",
+   "badhus",
+   "låsa in kläderna"
+  ]
+ },
+ {
+  "id": "biobiljett",
+  "namn": "Biobiljett",
+  "kategori": "vardag",
+  "sokord": [
+   "biobiljett",
+   "biljett till bion",
+   "gå på bio",
+   "bio",
+   "filmbiljett",
+   "se på film"
+  ]
+ },
+ {
+  "id": "hitta_sin_plats",
+  "namn": "Hitta sin plats",
+  "kategori": "vardag",
+  "sokord": [
+   "hitta sin plats",
+   "hitta rätt plats",
+   "min stol",
+   "platsbiljett",
+   "var ska jag sitta",
+   "bio",
+   "teater",
+   "numrerad plats"
+  ]
+ },
+ {
+  "id": "meny",
+  "namn": "Meny",
+  "kategori": "vardag",
+  "sokord": [
+   "meny",
+   "matsedel",
+   "välja mat",
+   "matlista",
+   "restaurang",
+   "vad finns det att äta"
+  ]
+ },
+ {
+  "id": "bestalla_mat",
+  "namn": "Beställa mat",
+  "kategori": "vardag",
+  "sokord": [
+   "beställa mat",
+   "beställa",
+   "välja från menyn",
+   "säga vad man vill ha",
+   "servitör",
+   "kypare",
+   "restaurang"
+  ]
+ },
+ {
+  "id": "vanta_pa_maten",
+  "namn": "Vänta på maten",
+  "kategori": "vardag",
+  "sokord": [
+   "vänta på maten",
+   "vänta",
+   "maten kommer snart",
+   "tom tallrik",
+   "sitta och vänta",
+   "restaurang",
+   "snart mat"
+  ]
+ },
+ {
+  "id": "notan",
+  "namn": "Notan",
+  "kategori": "vardag",
+  "sokord": [
+   "notan",
+   "räkningen",
+   "betala på restaurang",
+   "kvitto",
+   "betala maten",
+   "få notan"
+  ]
+ },
+ {
+  "id": "grasparv",
+  "namn": "Gråsparv",
+  "kategori": "djur",
+  "sokord": [
+   "gråsparv",
+   "sparv",
+   "småfågel",
+   "pilfink",
+   "fågel",
+   "fåglar"
+  ]
+ },
+ {
+  "id": "blames",
+  "namn": "Blåmes",
+  "kategori": "djur",
+  "sokord": [
+   "blåmes",
+   "mes",
+   "småfågel",
+   "blå och gul fågel",
+   "fågel",
+   "fåglar"
+  ]
+ },
+ {
+  "id": "gok",
+  "namn": "Gök",
+  "kategori": "djur",
+  "sokord": [
+   "gök",
+   "göken",
+   "koko",
+   "vårfågel",
+   "gökotta",
+   "fågel"
+  ]
+ },
+ {
+  "id": "hager",
+  "namn": "Häger",
+  "kategori": "djur",
+  "sokord": [
+   "häger",
+   "gråhäger",
+   "fiskar",
+   "vadarfågel",
+   "stor fågel",
+   "sjöfågel"
+  ]
+ },
+ {
+  "id": "fiskgjuse",
+  "namn": "Fiskgjuse",
+  "kategori": "djur",
+  "sokord": [
+   "fiskgjuse",
+   "rovfågel",
+   "fångar fisk",
+   "fågel med fisk",
+   "fågel"
+  ]
+ },
+ {
+  "id": "gam",
+  "namn": "Gam",
+  "kategori": "djur",
+  "sokord": [
+   "gam",
+   "gamar",
+   "asätare",
+   "rovfågel",
+   "öken",
+   "fågel"
+  ]
+ },
+ {
+  "id": "kakadua",
+  "namn": "Kakadua",
+  "kategori": "djur",
+  "sokord": [
+   "kakadua",
+   "kakaduor",
+   "vit papegoja",
+   "tofs",
+   "tropisk fågel",
+   "fågel"
+  ]
+ },
+ {
+  "id": "ara",
+  "namn": "Ara",
+  "kategori": "djur",
+  "sokord": [
+   "ara",
+   "arapapegoja",
+   "röd papegoja",
+   "papegoja",
+   "regnskog",
+   "tropisk fågel"
+  ]
+ },
+ {
+  "id": "emu",
+  "namn": "Emu",
+  "kategori": "djur",
+  "sokord": [
+   "emu",
+   "australien",
+   "stor fågel",
+   "kan inte flyga",
+   "springfågel",
+   "fågel"
+  ]
+ },
+ {
+  "id": "fasan",
+  "namn": "Fasan",
+  "kategori": "djur",
+  "sokord": [
+   "fasan",
+   "fasaner",
+   "fälthöns",
+   "lång stjärt",
+   "fågel",
+   "åker"
+  ]
+ },
+ {
+  "id": "tjader",
+  "namn": "Tjäder",
+  "kategori": "djur",
+  "sokord": [
+   "tjäder",
+   "tjädertupp",
+   "skogsfågel",
+   "skogshöns",
+   "tjäderspel",
+   "fågel"
+  ]
+ },
+ {
+  "id": "kaja",
+  "namn": "Kaja",
+  "kategori": "djur",
+  "sokord": [
+   "kaja",
+   "kajor",
+   "kråkfågel",
+   "svart fågel",
+   "skorsten",
+   "fågel"
+  ]
+ },
+ {
+  "id": "makrill",
+  "namn": "Makrill",
+  "kategori": "djur",
+  "sokord": [
+   "makrill",
+   "havsfisk",
+   "randig fisk",
+   "fiska makrill",
+   "fisk"
+  ]
+ },
+ {
+  "id": "al",
+  "namn": "Ål",
+  "kategori": "djur",
+  "sokord": [
+   "ål",
+   "ålar",
+   "lång fisk",
+   "slingrande fisk",
+   "fisk"
+  ]
+ },
+ {
+  "id": "hammarhaj",
+  "namn": "Hammarhaj",
+  "kategori": "djur",
+  "sokord": [
+   "hammarhaj",
+   "haj",
+   "hajar",
+   "hammarhuvud",
+   "havet",
+   "farlig fisk"
+  ]
+ },
+ {
+  "id": "valhaj",
+  "namn": "Valhaj",
+  "kategori": "djur",
+  "sokord": [
+   "valhaj",
+   "världens största fisk",
+   "prickig haj",
+   "haj",
+   "havet"
+  ]
+ },
+ {
+  "id": "blaval",
+  "namn": "Blåval",
+  "kategori": "djur",
+  "sokord": [
+   "blåval",
+   "världens största djur",
+   "val",
+   "valar",
+   "havet"
+  ]
+ },
+ {
+  "id": "narval",
+  "namn": "Narval",
+  "kategori": "djur",
+  "sokord": [
+   "narval",
+   "val med horn",
+   "havets enhörning",
+   "bete",
+   "arktis",
+   "val"
+  ]
+ },
+ {
+  "id": "eremitkrafta",
+  "namn": "Eremitkräfta",
+  "kategori": "djur",
+  "sokord": [
+   "eremitkräfta",
+   "eremitkräftor",
+   "kräfta i snäcka",
+   "snäckskal",
+   "strandfynd",
+   "kräftdjur"
+  ]
+ },
+ {
+  "id": "ekoxe",
+  "namn": "Ekoxe",
+  "kategori": "djur",
+  "sokord": [
+   "ekoxe",
+   "skalbagge",
+   "stor skalbagge",
+   "insekt",
+   "käkar",
+   "kryp"
+  ]
+ },
+ {
+  "id": "kackerlacka",
+  "namn": "Kackerlacka",
+  "kategori": "djur",
+  "sokord": [
+   "kackerlacka",
+   "kackerlackor",
+   "ohyra",
+   "skadedjur",
+   "insekt",
+   "kryp"
+  ]
+ },
+ {
+  "id": "bonsyrsa",
+  "namn": "Bönsyrsa",
+  "kategori": "djur",
+  "sokord": [
+   "bönsyrsa",
+   "bönsyrsor",
+   "grön insekt",
+   "insekt",
+   "kryp"
+  ]
+ },
+ {
+  "id": "mal_insekt",
+  "namn": "Mal (insekt)",
+  "kategori": "djur",
+  "sokord": [
+   "mal",
+   "malar",
+   "klädesmal",
+   "hål i tröjan",
+   "nattfjäril",
+   "insekt"
+  ]
+ },
+ {
+  "id": "bikupa",
+  "namn": "Bikupa",
+  "kategori": "djur",
+  "sokord": [
+   "bikupa",
+   "bikupor",
+   "bin",
+   "bisamhälle",
+   "honung",
+   "biodlare",
+   "bibo"
+  ]
+ },
+ {
+  "id": "fagelunge",
+  "namn": "Fågelunge",
+  "kategori": "djur",
+  "sokord": [
+   "fågelunge",
+   "fågelungar",
+   "unge i bo",
+   "liten fågel",
+   "hungrig fågel",
+   "vår"
+  ]
+ },
+ {
+  "id": "isbitar",
+  "namn": "Isbitar",
+  "kategori": "mat",
+  "sokord": [
+   "isbitar",
+   "isbit",
+   "is i glaset",
+   "isbitsform",
+   "frysa is",
+   "kall dryck"
+  ]
+ },
+ {
+  "id": "milkshake",
+  "namn": "Milkshake",
+  "kategori": "mat",
+  "sokord": [
+   "milkshake",
+   "milk shake",
+   "glassdrink",
+   "jordgubbsmilkshake",
+   "mjölkdrink med glass"
+  ]
+ },
+ {
+  "id": "lemonad",
+  "namn": "Lemonad",
+  "kategori": "mat",
+  "sokord": [
+   "lemonad",
+   "citrondricka",
+   "citronsaft",
+   "läskande dryck",
+   "kall dryck"
+  ]
+ },
+ {
+  "id": "bubbelvatten",
+  "namn": "Bubbelvatten",
+  "kategori": "mat",
+  "sokord": [
+   "bubbelvatten",
+   "kolsyrat vatten",
+   "mineralvatten",
+   "kolsyra",
+   "vatten med bubblor",
+   "sodavatten"
+  ]
+ },
+ {
+  "id": "havremjolk",
+  "namn": "Havremjölk",
+  "kategori": "mat",
+  "sokord": [
+   "havremjölk",
+   "havredryck",
+   "växtmjölk",
+   "mjölk av havre",
+   "mjölkfritt"
+  ]
+ },
+ {
+  "id": "glutenfritt",
+  "namn": "Glutenfritt",
+  "kategori": "mat",
+  "sokord": [
+   "glutenfritt",
+   "glutenfri",
+   "utan gluten",
+   "celiaki",
+   "tål inte gluten",
+   "glutenintolerant",
+   "glutenfritt bröd"
+  ]
+ },
+ {
+  "id": "laktosfritt",
+  "namn": "Laktosfritt",
+  "kategori": "mat",
+  "sokord": [
+   "laktosfritt",
+   "laktosfri",
+   "utan laktos",
+   "laktosintolerant",
+   "tål inte mjölk",
+   "laktosfri mjölk"
+  ]
+ },
+ {
+  "id": "vegetarisk_mat",
+  "namn": "Vegetarisk mat",
+  "kategori": "mat",
+  "sokord": [
+   "vegetarisk mat",
+   "vegetariskt",
+   "vegetarian",
+   "vego",
+   "grönsaker",
+   "utan kött",
+   "vegomat"
+  ]
+ },
+ {
+  "id": "barnmat",
+  "namn": "Barnmat",
+  "kategori": "mat",
+  "sokord": [
+   "barnmat",
+   "barnmatsburk",
+   "bebismat",
+   "puré",
+   "mat till bebisen",
+   "smakportion"
+  ]
+ },
+ {
+  "id": "jordnotssmor",
+  "namn": "Jordnötssmör",
+  "kategori": "mat",
+  "sokord": [
+   "jordnötssmör",
+   "jordnötskräm",
+   "smörgås med jordnötssmör",
+   "pålägg",
+   "jordnötter"
+  ]
+ },
+ {
+  "id": "vaniljsas",
+  "namn": "Vaniljsås",
+  "kategori": "mat",
+  "sokord": [
+   "vaniljsås",
+   "sås till pajen",
+   "vaniljkräm",
+   "gul sås",
+   "paj med vaniljsås"
+  ]
+ },
+ {
+  "id": "strossel",
+  "namn": "Strössel",
+  "kategori": "mat",
+  "sokord": [
+   "strössel",
+   "glasströssel",
+   "färgglatt strössel",
+   "glass med strössel",
+   "tårtströssel"
+  ]
+ },
+ {
+  "id": "marshmallow",
+  "namn": "Marshmallow",
+  "kategori": "mat",
+  "sokord": [
+   "marshmallow",
+   "marshmallows",
+   "grilla marshmallows",
+   "skumgodis",
+   "mjukt godis",
+   "på pinne"
+  ]
+ },
+ {
+  "id": "polkagris",
+  "namn": "Polkagris",
+  "kategori": "mat",
+  "sokord": [
+   "polkagris",
+   "polkagrisar",
+   "polkagrisstång",
+   "godiskäpp",
+   "randigt godis",
+   "pepparmint"
+  ]
+ },
+ {
+  "id": "chokladkaka",
+  "namn": "Chokladkaka",
+  "kategori": "mat",
+  "sokord": [
+   "chokladkaka",
+   "chokladbit",
+   "mjölkchoklad",
+   "choklad i rutor",
+   "chokladruta"
+  ]
+ },
+ {
+  "id": "tekanna",
+  "namn": "Tekanna",
+  "kategori": "mat",
+  "sokord": [
+   "tekanna",
+   "kanna",
+   "kanna med te",
+   "hälla upp te",
+   "tekittel"
+  ]
+ },
+ {
+  "id": "kaffekopp",
+  "namn": "Kaffekopp",
+  "kategori": "mat",
+  "sokord": [
+   "kaffekopp",
+   "kopp",
+   "kopp och fat",
+   "en kopp kaffe",
+   "fika"
+  ]
+ },
+ {
+  "id": "tartspade",
+  "namn": "Tårtspade",
+  "kategori": "mat",
+  "sokord": [
+   "tårtspade",
+   "ta tårta",
+   "servera tårta",
+   "kakspade",
+   "tårtbit"
+  ]
+ },
+ {
+  "id": "pizzaskarare",
+  "namn": "Pizzaskärare",
+  "kategori": "mat",
+  "sokord": [
+   "pizzaskärare",
+   "pizzahjul",
+   "pizzakniv",
+   "skära pizza",
+   "dela pizzan"
+  ]
+ },
+ {
+  "id": "aggkopp",
+  "namn": "Äggkopp",
+  "kategori": "mat",
+  "sokord": [
+   "äggkopp",
+   "kopp till ägget",
+   "frukostägg",
+   "kokt ägg",
+   "hållare för ägg"
+  ]
+ },
+ {
+  "id": "smorkniv",
+  "namn": "Smörkniv",
+  "kategori": "mat",
+  "sokord": [
+   "smörkniv",
+   "bre smör",
+   "smörgåskniv",
+   "träkniv",
+   "breda smörgås"
+  ]
+ },
+ {
+  "id": "hushallspapper",
+  "namn": "Hushållspapper",
+  "kategori": "mat",
+  "sokord": [
+   "hushållspapper",
+   "papper",
+   "pappersrulle",
+   "torka upp",
+   "torkpapper",
+   "köksrulle"
+  ]
+ },
+ {
+  "id": "muffinsform",
+  "namn": "Muffinsform",
+  "kategori": "mat",
+  "sokord": [
+   "muffinsform",
+   "muffinsformar",
+   "muffinsplåt",
+   "baka muffins",
+   "pappersformar",
+   "bakform"
+  ]
+ },
+ {
+  "id": "koksvag",
+  "namn": "Köksvåg",
+  "kategori": "mat",
+  "sokord": [
+   "köksvåg",
+   "våg",
+   "väga mjöl",
+   "väga när man bakar",
+   "hushållsvåg",
+   "mäta mat"
+  ]
+ },
+ {
+  "id": "aggklocka",
+  "namn": "Äggklocka",
+  "kategori": "mat",
+  "sokord": [
+   "äggklocka",
+   "timer",
+   "köksklocka",
+   "ta tid",
+   "när ägget är klart",
+   "det ringer",
+   "tidtagning"
+  ]
+ },
+ {
+  "id": "advokat",
+  "namn": "Advokat",
+  "kategori": "manniskor",
+  "sokord": [
+   "advokat",
+   "jurist",
+   "försvarare",
+   "domstol",
+   "rättegång",
+   "lag",
+   "rättvisa",
+   "jobb"
+  ]
+ },
+ {
+  "id": "biljettkontrollant",
+  "namn": "Biljettkontrollant",
+  "kategori": "manniskor",
+  "sokord": [
+   "biljettkontrollant",
+   "kontrollant",
+   "konduktör",
+   "visa biljetten",
+   "biljettkontroll",
+   "skanna biljett",
+   "tåg",
+   "jobb"
+  ]
+ },
+ {
+  "id": "idrottslarare",
+  "namn": "Idrottslärare",
+  "kategori": "manniskor",
+  "sokord": [
+   "idrottslärare",
+   "gympalärare",
+   "gymnastiklärare",
+   "idrott",
+   "gympa",
+   "visselpipa",
+   "gymnastik",
+   "lärare"
+  ]
+ },
+ {
+  "id": "skolkock",
+  "namn": "Skolkock",
+  "kategori": "manniskor",
+  "sokord": [
+   "skolkock",
+   "matbespisning",
+   "mattant",
+   "skolmat",
+   "matsal",
+   "kökspersonal",
+   "kock",
+   "lunch"
+  ]
+ },
+ {
+  "id": "nyhetsupplasare",
+  "namn": "Nyhetsuppläsare",
+  "kategori": "manniskor",
+  "sokord": [
+   "nyhetsuppläsare",
+   "nyhetsankare",
+   "nyheter",
+   "programledare",
+   "tv",
+   "läsa nyheter",
+   "studio",
+   "jobb"
+  ]
+ },
+ {
+  "id": "massor",
+  "namn": "Massör",
+  "kategori": "manniskor",
+  "sokord": [
+   "massör",
+   "massage",
+   "massera",
+   "få massage",
+   "knåda ryggen",
+   "skön rygg",
+   "jobb"
+  ]
+ },
+ {
+  "id": "hundfrisor",
+  "namn": "Hundfrisör",
+  "kategori": "manniskor",
+  "sokord": [
+   "hundfrisör",
+   "hundtrim",
+   "trimma hunden",
+   "klippa hunden",
+   "hundsalong",
+   "pudel",
+   "pälsvård"
+  ]
+ },
+ {
+  "id": "djurskotare",
+  "namn": "Djurskötare",
+  "kategori": "manniskor",
+  "sokord": [
+   "djurskötare",
+   "djurpark",
+   "mata djuren",
+   "zoo",
+   "djurvårdare",
+   "elefant",
+   "ta hand om djur",
+   "jobb"
+  ]
+ },
+ {
+  "id": "jagare",
+  "namn": "Jägare",
+  "kategori": "manniskor",
+  "sokord": [
+   "jägare",
+   "jaga",
+   "jakt",
+   "gevär",
+   "älgjakt",
+   "jakthund",
+   "skog"
+  ]
+ },
+ {
+  "id": "renskotare",
+  "namn": "Renskötare",
+  "kategori": "manniskor",
+  "sokord": [
+   "renskötare",
+   "ren",
+   "renar",
+   "samer",
+   "renskötsel",
+   "lasso",
+   "sápmi",
+   "same"
+  ]
+ },
+ {
+  "id": "biodlare",
+  "namn": "Biodlare",
+  "kategori": "manniskor",
+  "sokord": [
+   "biodlare",
+   "bin",
+   "honung",
+   "bikupa",
+   "biodling",
+   "skötare av bin",
+   "jobb"
+  ]
+ },
+ {
+  "id": "murare",
+  "namn": "Murare",
+  "kategori": "manniskor",
+  "sokord": [
+   "murare",
+   "mura",
+   "tegel",
+   "bygga mur",
+   "murbruk",
+   "tegelsten",
+   "byggare",
+   "murslev"
+  ]
+ },
+ {
+  "id": "taklaggare",
+  "namn": "Takläggare",
+  "kategori": "manniskor",
+  "sokord": [
+   "takläggare",
+   "lägga tak",
+   "takpannor",
+   "takarbetare",
+   "laga taket",
+   "tegelpannor",
+   "byggare"
+  ]
+ },
+ {
+  "id": "svetsare",
+  "namn": "Svetsare",
+  "kategori": "manniskor",
+  "sokord": [
+   "svetsare",
+   "svetsa",
+   "svets",
+   "svetsmask",
+   "gnistor",
+   "metall",
+   "svetshjälm",
+   "jobb"
+  ]
+ },
+ {
+  "id": "trafikpolis",
+  "namn": "Trafikpolis",
+  "kategori": "manniskor",
+  "sokord": [
+   "trafikpolis",
+   "polis",
+   "dirigera trafiken",
+   "stoppa bilar",
+   "trafik",
+   "polisen",
+   "trafikkontroll"
+  ]
+ },
+ {
+  "id": "meteorolog",
+  "namn": "Meteorolog",
+  "kategori": "manniskor",
+  "sokord": [
+   "meteorolog",
+   "väder",
+   "väderprognos",
+   "väderkarta",
+   "vädret på tv",
+   "väderpresentatör",
+   "prognos"
+  ]
+ },
+ {
+  "id": "politiker",
+  "namn": "Politiker",
+  "kategori": "manniskor",
+  "sokord": [
+   "politiker",
+   "politik",
+   "riksdag",
+   "tala",
+   "rösta",
+   "val",
+   "minister",
+   "bestämma"
+  ]
+ },
+ {
+  "id": "chef",
+  "namn": "Chef",
+  "kategori": "manniskor",
+  "sokord": [
+   "chef",
+   "ledare",
+   "bestämma på jobbet",
+   "boss",
+   "möte",
+   "arbetsledare",
+   "jobb",
+   "chefen"
+  ]
+ },
+ {
+  "id": "butiksbitrade",
+  "namn": "Butiksbiträde",
+  "kategori": "manniskor",
+  "sokord": [
+   "butiksbiträde",
+   "affärsbiträde",
+   "expedit",
+   "jobba i affär",
+   "plocka upp varor",
+   "butik",
+   "affär",
+   "säljare"
+  ]
+ },
+ {
+  "id": "lagerarbetare",
+  "namn": "Lagerarbetare",
+  "kategori": "manniskor",
+  "sokord": [
+   "lagerarbetare",
+   "lager",
+   "kartonger",
+   "packa",
+   "palldragare",
+   "truck",
+   "pallyftare",
+   "lådor"
+  ]
+ },
+ {
+  "id": "konditor",
+  "namn": "Konditor",
+  "kategori": "manniskor",
+  "sokord": [
+   "konditor",
+   "tårta",
+   "konditori",
+   "baka",
+   "garnera tårta",
+   "bakelser",
+   "bagare",
+   "sockerbagare"
+  ]
+ },
+ {
+  "id": "guide",
+  "namn": "Guide",
+  "kategori": "manniskor",
+  "sokord": [
+   "guide",
+   "visa runt",
+   "rundtur",
+   "turist",
+   "visning",
+   "turistguide",
+   "reseledare",
+   "guidad tur"
+  ]
+ },
+ {
+  "id": "uppfinnare",
+  "namn": "Uppfinnare",
+  "kategori": "manniskor",
+  "sokord": [
+   "uppfinnare",
+   "uppfinna",
+   "uppfinning",
+   "uppfinningar",
+   "maskin",
+   "idé",
+   "hitta på nya saker",
+   "bygga"
+  ]
+ },
+ {
+  "id": "arkeolog",
+  "namn": "Arkeolog",
+  "kategori": "manniskor",
+  "sokord": [
+   "arkeolog",
+   "gräva",
+   "fynd",
+   "utgrävning",
+   "kruka",
+   "forntid",
+   "gräva efter gamla saker",
+   "historia"
+  ]
+ },
+ {
+  "id": "urmakare",
+  "namn": "Urmakare",
+  "kategori": "manniskor",
+  "sokord": [
+   "urmakare",
+   "klocka",
+   "laga klockan",
+   "kugghjul",
+   "armbandsur",
+   "klockreparatör",
+   "ur"
+  ]
+ },
+ {
+  "id": "lakartid",
+  "namn": "Läkartid",
+  "kategori": "kroppen",
+  "sokord": [
+   "läkartid",
+   "tid hos läkaren",
+   "doktorstid",
+   "boka läkare",
+   "läkarbesök",
+   "tid på vårdcentralen"
+  ]
+ },
+ {
+  "id": "ta_av_trojan_hos_lakaren",
+  "namn": "Ta av tröjan hos läkaren",
+  "kategori": "kroppen",
+  "sokord": [
+   "ta av tröjan hos läkaren",
+   "ta av tröjan",
+   "klä av sig hos doktorn",
+   "undersökning",
+   "bara linne på sig",
+   "läkarundersökning"
+  ]
+ },
+ {
+  "id": "andas_i_mask",
+  "namn": "Andas i mask",
+  "kategori": "kroppen",
+  "sokord": [
+   "andas i mask",
+   "mask",
+   "andningsmask",
+   "sövas med mask",
+   "mask över näsa och mun",
+   "lustgas"
+  ]
+ },
+ {
+  "id": "klistra_pa_elektroder",
+  "namn": "Klistra på elektroder",
+  "kategori": "kroppen",
+  "sokord": [
+   "klistra på elektroder",
+   "elektroder",
+   "klisterlappar",
+   "sladdar på kroppen",
+   "ekg",
+   "mäta hjärtat"
+  ]
+ },
+ {
+  "id": "ligga_still",
+  "namn": "Ligga still",
+  "kategori": "kroppen",
+  "sokord": [
+   "ligga still",
+   "ligga stilla",
+   "inte röra sig",
+   "vara stilla",
+   "ligga på britsen",
+   "undersökning"
+  ]
+ },
+ {
+  "id": "aka_till_operationen",
+  "namn": "Åka till operationen",
+  "kategori": "kroppen",
+  "sokord": [
+   "åka till operationen",
+   "rulla till operation",
+   "köra till operationssalen",
+   "åka säng",
+   "ska opereras",
+   "operation"
+  ]
+ },
+ {
+  "id": "vakna_efter_operationen",
+  "namn": "Vakna efter operationen",
+  "kategori": "kroppen",
+  "sokord": [
+   "vakna efter operationen",
+   "uppvaket",
+   "vakna ur narkosen",
+   "operationen är klar",
+   "efter operationen",
+   "vakna på sjukhuset"
+  ]
+ },
+ {
+  "id": "sjukhusskjorta",
+  "namn": "Sjukhusskjorta",
+  "kategori": "kroppen",
+  "sokord": [
+   "sjukhusskjorta",
+   "sjukhuskläder",
+   "patientskjorta",
+   "operationsskjorta",
+   "patientkläder",
+   "sjukhusrock"
+  ]
+ },
+ {
+  "id": "sjukhusrum",
+  "namn": "Sjukhusrum",
+  "kategori": "kroppen",
+  "sokord": [
+   "sjukhusrum",
+   "rum på sjukhuset",
+   "patientrum",
+   "vårdrum",
+   "sal på sjukhuset",
+   "avdelning"
+  ]
+ },
+ {
+  "id": "kanna_pa_magen",
+  "namn": "Känna på magen",
+  "kategori": "kroppen",
+  "sokord": [
+   "känna på magen",
+   "trycka på magen",
+   "läkaren känner på magen",
+   "undersöka magen",
+   "klämma på magen"
+  ]
+ },
+ {
+  "id": "kanna_pa_halsen",
+  "namn": "Känna på halsen",
+  "kategori": "kroppen",
+  "sokord": [
+   "känna på halsen",
+   "läkaren känner på halsen",
+   "undersöka halsen",
+   "känna på körtlarna",
+   "lymfkörtlar"
+  ]
+ },
+ {
+  "id": "lampa_i_ogat",
+  "namn": "Lampa i ögat",
+  "kategori": "kroppen",
+  "sokord": [
+   "lampa i ögat",
+   "lysa i ögat",
+   "lysa i ögonen",
+   "undersöka ögat",
+   "ögonundersökning",
+   "ficklampa"
+  ]
+ },
+ {
+  "id": "reflexhammare",
+  "namn": "Reflexhammare",
+  "kategori": "kroppen",
+  "sokord": [
+   "reflexhammare",
+   "slå på knät",
+   "knäreflex",
+   "reflexer",
+   "testa reflexer",
+   "hammare hos läkaren"
+  ]
+ },
+ {
+  "id": "nal_i_handen",
+  "namn": "Nål i handen",
+  "kategori": "kroppen",
+  "sokord": [
+   "nål i handen",
+   "kanyl",
+   "infart",
+   "pvk",
+   "venkateter",
+   "sätta nål",
+   "dropp i handen"
+  ]
+ },
+ {
+  "id": "kylklamp",
+  "namn": "Kylklamp",
+  "kategori": "kroppen",
+  "sokord": [
+   "kylklamp",
+   "ispåse",
+   "kyla",
+   "kallt på knät",
+   "isklamp",
+   "kylpåse"
+  ]
+ },
+ {
+  "id": "kissprov",
+  "namn": "Kissprov",
+  "kategori": "kroppen",
+  "sokord": [
+   "kissprov",
+   "urinprov",
+   "kissa i burk",
+   "lämna kissprov",
+   "kiss i mugg",
+   "prov"
+  ]
+ },
+ {
+  "id": "bajsprov",
+  "namn": "Bajsprov",
+  "kategori": "kroppen",
+  "sokord": [
+   "bajsprov",
+   "avföringsprov",
+   "bajs i burk",
+   "lämna bajsprov",
+   "prov"
+  ]
+ },
+ {
+  "id": "topsa_halsen",
+  "namn": "Topsa halsen",
+  "kategori": "kroppen",
+  "sokord": [
+   "topsa halsen",
+   "halsprov",
+   "svalgprov",
+   "ta prov i halsen",
+   "pinne i halsen",
+   "streptokocker",
+   "tops"
+  ]
+ },
+ {
+  "id": "mata_syre",
+  "namn": "Mäta syre",
+  "kategori": "kroppen",
+  "sokord": [
+   "mäta syre",
+   "syremätare",
+   "saturation",
+   "klämma på fingret",
+   "pulsoximeter",
+   "syresättning",
+   "mäta puls"
+  ]
+ },
+ {
+  "id": "sjukhusclown",
+  "namn": "Sjukhusclown",
+  "kategori": "kroppen",
+  "sokord": [
+   "sjukhusclown",
+   "clown på sjukhuset",
+   "clown",
+   "rolig doktor",
+   "clownen hälsar på"
+  ]
+ },
+ {
+  "id": "medicinkopp",
+  "namn": "Medicinkopp",
+  "kategori": "kroppen",
+  "sokord": [
+   "medicinkopp",
+   "medicinmugg",
+   "ta medicin",
+   "mäta medicin",
+   "medicin i mugg",
+   "måttmugg"
+  ]
+ },
+ {
+  "id": "dosett",
+  "namn": "Dosett",
+  "kategori": "kroppen",
+  "sokord": [
+   "dosett",
+   "medicinask",
+   "pillerask",
+   "tablettask",
+   "medicin för veckan",
+   "dagens tabletter"
+  ]
+ },
+ {
+  "id": "eeg_mossa",
+  "namn": "EEG-mössa",
+  "kategori": "kroppen",
+  "sokord": [
+   "eeg-mössa",
+   "eeg",
+   "mössa med sladdar",
+   "mäta hjärnan",
+   "hjärnundersökning",
+   "elektroder på huvudet"
+  ]
+ },
+ {
+  "id": "taltraning",
+  "namn": "Talträning",
+  "kategori": "kroppen",
+  "sokord": [
+   "talträning",
+   "träna på att prata",
+   "öva ljud",
+   "öva uttal",
+   "logoped",
+   "munmotorik",
+   "träna framför spegeln"
+  ]
+ },
+ {
+  "id": "trana_med_fysioterapeut",
+  "namn": "Träna med fysioterapeut",
+  "kategori": "kroppen",
+  "sokord": [
+   "träna med fysioterapeut",
+   "fysioterapeut",
+   "sjukgymnastik",
+   "träna balans",
+   "sitta på boll",
+   "rehabilitering",
+   "träna kroppen"
+  ]
+ },
+ {
+  "id": "stanna_vid_trottoarkanten",
+  "namn": "Stanna vid trottoarkanten",
+  "kategori": "trafik",
+  "sokord": [
+   "stanna vid trottoarkanten",
+   "stanna vid vägen",
+   "trottoarkant",
+   "stopp vid gatan",
+   "vänta vid gatan",
+   "se sig för",
+   "trafikregler",
+   "titta efter bilar"
+  ]
+ },
+ {
+  "id": "halla_sig_nara",
+  "namn": "Hålla sig nära",
+  "kategori": "trafik",
+  "sokord": [
+   "hålla sig nära",
+   "gå nära",
+   "stanna nära mig",
+   "hålla i väskan",
+   "inte gå iväg",
+   "hålla ihop",
+   "folkmassa",
+   "trängsel"
+  ]
+ },
+ {
+  "id": "fraga_personalen",
+  "namn": "Fråga personalen",
+  "kategori": "trafik",
+  "sokord": [
+   "fråga personalen",
+   "be personalen om hjälp",
+   "fråga i affären",
+   "fråga någon som jobbar här",
+   "tappat bort mamma",
+   "vilse i affären",
+   "expedit"
+  ]
+ },
+ {
+  "id": "vanta_dar_du_ar",
+  "namn": "Vänta där du är",
+  "kategori": "trafik",
+  "sokord": [
+   "vänta där du är",
+   "stanna där du är",
+   "stå kvar",
+   "vänta här",
+   "om du går vilse",
+   "stanna kvar",
+   "gå inte iväg"
+  ]
+ },
+ {
+  "id": "krypa_under_rok",
+  "namn": "Krypa under rök",
+  "kategori": "trafik",
+  "sokord": [
+   "krypa under rök",
+   "krypa vid brand",
+   "rök",
+   "brand",
+   "hålla sig lågt",
+   "kryp ut",
+   "utrymma",
+   "brandsäkerhet"
+  ]
+ },
+ {
+  "id": "samlas_ute",
+  "namn": "Samlas ute",
+  "kategori": "trafik",
+  "sokord": [
+   "samlas ute",
+   "återsamling",
+   "samlingsplats",
+   "utrymning",
+   "gå ut vid brand",
+   "samlas utomhus",
+   "brandövning",
+   "räkna in alla"
+  ]
+ },
+ {
+  "id": "sta_still_vid_hund",
+  "namn": "Stå still vid hund",
+  "kategori": "trafik",
+  "sokord": [
+   "stå still vid hund",
+   "stå still",
+   "stå som ett träd",
+   "lös hund",
+   "möta en hund",
+   "rädd för hund",
+   "inte springa från hund",
+   "hund nosar"
+  ]
+ },
+ {
+  "id": "fraga_innan_du_klappar",
+  "namn": "Fråga innan du klappar",
+  "kategori": "trafik",
+  "sokord": [
+   "fråga innan du klappar",
+   "får jag klappa hunden",
+   "klappa hund",
+   "fråga ägaren",
+   "fråga om lov",
+   "hund i koppel",
+   "fråga först"
+  ]
+ },
+ {
+  "id": "inte_ata_svampen",
+  "namn": "Inte äta svampen",
+  "kategori": "trafik",
+  "sokord": [
+   "inte äta svampen",
+   "giftig svamp",
+   "flugsvamp",
+   "ät inte svamp",
+   "farlig svamp",
+   "inte stoppa i munnen",
+   "giftigt"
+  ]
+ },
+ {
+  "id": "svag_is",
+  "namn": "Svag is",
+  "kategori": "trafik",
+  "sokord": [
+   "svag is",
+   "tunn is",
+   "farlig is",
+   "isen håller inte",
+   "sprickor i isen",
+   "vak",
+   "issäkerhet",
+   "gå inte på isen"
+  ]
+ },
+ {
+  "id": "bada_med_en_vuxen",
+  "namn": "Bada med en vuxen",
+  "kategori": "trafik",
+  "sokord": [
+   "bada med en vuxen",
+   "bada tillsammans",
+   "bada säkert",
+   "vuxen med i vattnet",
+   "badvett",
+   "simma med vuxen",
+   "aldrig bada ensam"
+  ]
+ },
+ {
+  "id": "skugga_i_solen",
+  "namn": "Skugga i solen",
+  "kategori": "trafik",
+  "sokord": [
+   "skugga i solen",
+   "sitta i skuggan",
+   "skugga",
+   "solskydd",
+   "parasoll",
+   "solhatt",
+   "skydda sig mot solen"
+  ]
+ },
+ {
+  "id": "dricka_nar_det_ar_varmt",
+  "namn": "Dricka när det är varmt",
+  "kategori": "trafik",
+  "sokord": [
+   "dricka när det är varmt",
+   "dricka vatten",
+   "varmt ute",
+   "törstig",
+   "värme",
+   "svettig",
+   "vattenflaska",
+   "vätska"
+  ]
+ },
+ {
+  "id": "medicin_ar_inte_godis",
+  "namn": "Medicin är inte godis",
+  "kategori": "trafik",
+  "sokord": [
+   "medicin är inte godis",
+   "medicin",
+   "tabletter",
+   "piller",
+   "inte äta medicin",
+   "farligt att äta",
+   "giftigt",
+   "godis"
+  ]
+ },
+ {
+  "id": "stanga_grinden",
+  "namn": "Stänga grinden",
+  "kategori": "trafik",
+  "sokord": [
+   "stänga grinden",
+   "stäng grinden",
+   "grind",
+   "stänga efter sig",
+   "stäng dörren till gården",
+   "förskolans grind",
+   "gårdsgrind"
+  ]
+ },
+ {
+  "id": "barnlas",
+  "namn": "Barnlås",
+  "kategori": "trafik",
+  "sokord": [
+   "barnlås",
+   "barnsäkert",
+   "barnspärr",
+   "skåplås",
+   "barnsäkert skåp",
+   "spärr på skåpet",
+   "barnsäkra hemma"
+  ]
+ },
+ {
+  "id": "hjalm_pa",
+  "namn": "Hjälm på",
+  "kategori": "trafik",
+  "sokord": [
+   "hjälm på",
+   "ta på hjälmen",
+   "cykelhjälm",
+   "knäppa hjälmen",
+   "sätta på hjälm",
+   "spänna hakbandet",
+   "hjälm"
+  ]
+ },
+ {
+  "id": "reflex",
+  "namn": "Reflex",
+  "kategori": "trafik",
+  "sokord": [
+   "reflex",
+   "reflexer",
+   "synas i mörkret",
+   "lysa i mörkret",
+   "sätta på reflex",
+   "mörkt ute",
+   "reflexbricka"
+  ]
+ },
+ {
+  "id": "inte_oppna_for_framling",
+  "namn": "Inte öppna för främling",
+  "kategori": "trafik",
+  "sokord": [
+   "inte öppna för främling",
+   "öppna inte dörren",
+   "främling vid dörren",
+   "okänd vid dörren",
+   "ensam hemma",
+   "det ringer på dörren",
+   "säkerhetskedja"
+  ]
+ },
+ {
+  "id": "dela_inte_losenord",
+  "namn": "Dela inte lösenord",
+  "kategori": "trafik",
+  "sokord": [
+   "dela inte lösenord",
+   "hemligt lösenord",
+   "inte berätta lösenord",
+   "lösenord",
+   "säker på nätet",
+   "nätvett",
+   "skärmlås",
+   "kod"
+  ]
+ },
+ {
+  "id": "bra_beroring",
+  "namn": "Bra beröring",
+  "kategori": "trafik",
+  "sokord": [
+   "bra beröring",
+   "snäll beröring",
+   "trygg beröring",
+   "känns bra",
+   "klapp på axeln",
+   "okej att röra",
+   "kroppslig integritet"
+  ]
+ },
+ {
+  "id": "dalig_beroring",
+  "namn": "Dålig beröring",
+  "kategori": "trafik",
+  "sokord": [
+   "dålig beröring",
+   "otrygg beröring",
+   "känns inte bra",
+   "håller fast",
+   "ta i hårt",
+   "sluta röra mig",
+   "säga stopp",
+   "kroppslig integritet"
+  ]
+ },
+ {
+  "id": "dorren_ar_privat",
+  "namn": "Dörren är privat",
+  "kategori": "trafik",
+  "sokord": [
+   "dörren är privat",
+   "knacka på toaletten",
+   "toadörren är stängd",
+   "upptaget",
+   "vara i fred",
+   "privat",
+   "privatliv",
+   "knacka först"
+  ]
+ },
+ {
+  "id": "vass_sax",
+  "namn": "Vass sax",
+  "kategori": "trafik",
+  "sokord": [
+   "vass sax",
+   "bära sax rätt",
+   "hålla i saxen",
+   "gå med sax",
+   "spetsig sax",
+   "akta saxen",
+   "farlig sax",
+   "sax"
+  ]
+ },
+ {
+  "id": "aka_baklanges_i_bilen",
+  "namn": "Åka baklänges i bilen",
+  "kategori": "trafik",
+  "sokord": [
+   "åka baklänges i bilen",
+   "bakåtvänd bilstol",
+   "bakåtvänd bilbarnstol",
+   "bilbarnstol",
+   "åka bakvänt",
+   "sitta bakåtvänt",
+   "bilstol"
+  ]
+ },
+ {
+  "id": "statydans",
+  "namn": "Statydans",
+  "kategori": "fritid",
+  "sokord": [
+   "statydans",
+   "frysdans",
+   "stå still när musiken stannar",
+   "stoppdans",
+   "dansstopp",
+   "stanna när musiken tystnar",
+   "dans"
+  ]
+ },
+ {
+  "id": "hela_havet_stormar",
+  "namn": "Hela havet stormar",
+  "kategori": "fritid",
+  "sokord": [
+   "hela havet stormar",
+   "stoldans",
+   "stolleken",
+   "springa runt stolar",
+   "en stol för lite",
+   "musiklek",
+   "kalaslek"
+  ]
+ },
+ {
+  "id": "blindbock",
+  "namn": "Blindbock",
+  "kategori": "fritid",
+  "sokord": [
+   "blindbock",
+   "ögonbindel",
+   "leka med förbundna ögon",
+   "treva",
+   "fånga någon",
+   "kalaslek"
+  ]
+ },
+ {
+  "id": "sacklopning",
+  "namn": "Säcklöpning",
+  "kategori": "fritid",
+  "sokord": [
+   "säcklöpning",
+   "hoppa säck",
+   "hoppa i säck",
+   "säckhoppning",
+   "tävling",
+   "kalaslek",
+   "femkamp"
+  ]
+ },
+ {
+  "id": "aggkapplopning",
+  "namn": "Äggkapplöpning",
+  "kategori": "fritid",
+  "sokord": [
+   "äggkapplöpning",
+   "ägg på sked",
+   "springa med ägg",
+   "balansera ägg",
+   "potatislöpning",
+   "tävling",
+   "påsklek"
+  ]
+ },
+ {
+  "id": "skattjakt",
+  "namn": "Skattjakt",
+  "kategori": "fritid",
+  "sokord": [
+   "skattjakt",
+   "leta skatt",
+   "skattkarta",
+   "hitta skatten",
+   "gömd skatt",
+   "följa kartan",
+   "pirater",
+   "kalaslek"
+  ]
+ },
+ {
+  "id": "charader",
+  "namn": "Charader",
+  "kategori": "fritid",
+  "sokord": [
+   "charader",
+   "gissa vad jag är",
+   "mima",
+   "låtsas vara ett djur",
+   "gissningslek",
+   "visa utan att prata",
+   "sällskapslek"
+  ]
+ },
+ {
+  "id": "folja_john",
+  "namn": "Följa John",
+  "kategori": "fritid",
+  "sokord": [
+   "följa john",
+   "göra likadant",
+   "härma",
+   "göra som ledaren",
+   "gå på led",
+   "härmlek",
+   "följa efter"
+  ]
+ },
+ {
+  "id": "viskleken",
+  "namn": "Viskleken",
+  "kategori": "fritid",
+  "sokord": [
+   "viskleken",
+   "viska vidare",
+   "viska i örat",
+   "skicka ett ord",
+   "telefonleken",
+   "sitta på rad",
+   "samlingslek"
+  ]
+ },
+ {
+  "id": "kasta_boll_i_korg",
+  "namn": "Kasta boll i korg",
+  "kategori": "fritid",
+  "sokord": [
+   "kasta boll i korg",
+   "kasta i korgen",
+   "pricka korgen",
+   "kasta bollar",
+   "träffa korgen",
+   "bollek",
+   "bollkorg"
+  ]
+ },
+ {
+  "id": "hoppa_i_vattenpol",
+  "namn": "Hoppa i vattenpöl",
+  "kategori": "fritid",
+  "sokord": [
+   "hoppa i vattenpöl",
+   "vattenpöl",
+   "plaska",
+   "hoppa i pölar",
+   "gummistövlar",
+   "regnväder",
+   "stänka vatten",
+   "pöl"
+  ]
+ },
+ {
+  "id": "rulla_nerfor_backen",
+  "namn": "Rulla nerför backen",
+  "kategori": "fritid",
+  "sokord": [
+   "rulla nerför backen",
+   "rulla i gräset",
+   "rulla ner",
+   "rulla nedför kullen",
+   "gräsbacke",
+   "rulla runt",
+   "leka ute"
+  ]
+ },
+ {
+  "id": "snoangel",
+  "namn": "Snöängel",
+  "kategori": "fritid",
+  "sokord": [
+   "snöängel",
+   "göra en ängel i snön",
+   "ligga i snön",
+   "änglar i snön",
+   "snölek",
+   "vinterlek"
+  ]
+ },
+ {
+  "id": "aka_pulka",
+  "namn": "Åka pulka",
+  "kategori": "fritid",
+  "sokord": [
+   "åka pulka",
+   "åka i backen",
+   "pulkabacke",
+   "åka kälke",
+   "pulkaåkning",
+   "vinterlek",
+   "kana ner"
+  ]
+ },
+ {
+  "id": "bygga_torn",
+  "namn": "Bygga torn",
+  "kategori": "fritid",
+  "sokord": [
+   "bygga torn",
+   "bygga högt",
+   "stapla klossar",
+   "högt torn",
+   "bygga med klossar",
+   "lägga på varandra"
+  ]
+ },
+ {
+  "id": "valta_tornet",
+  "namn": "Välta tornet",
+  "kategori": "fritid",
+  "sokord": [
+   "välta tornet",
+   "rasa",
+   "riva tornet",
+   "knuffa omkull",
+   "tornet ramlar",
+   "klossarna rasar",
+   "välta klossar"
+  ]
+ },
+ {
+  "id": "leka_affar",
+  "namn": "Leka affär",
+  "kategori": "fritid",
+  "sokord": [
+   "leka affär",
+   "låtsas handla",
+   "leksakskassa",
+   "affärslek",
+   "sälja och köpa",
+   "låtsaspengar",
+   "rollek"
+  ]
+ },
+ {
+  "id": "leka_doktor",
+  "namn": "Leka doktor",
+  "kategori": "fritid",
+  "sokord": [
+   "leka doktor",
+   "doktorslek",
+   "undersöka nallen",
+   "leksaksstetoskop",
+   "låtsas vara läkare",
+   "sjukhuslek",
+   "rollek"
+  ]
+ },
+ {
+  "id": "leka_skola",
+  "namn": "Leka skola",
+  "kategori": "fritid",
+  "sokord": [
+   "leka skola",
+   "låtsas vara lärare",
+   "skollek",
+   "lära dockorna",
+   "leka fröken",
+   "leka lärare",
+   "rollek"
+  ]
+ },
+ {
+  "id": "leka_familj",
+  "namn": "Leka familj",
+  "kategori": "fritid",
+  "sokord": [
+   "leka familj",
+   "mamma pappa barn",
+   "leka hem",
+   "låtsasfamilj",
+   "leka med dockor",
+   "rollek",
+   "leka vuxen"
+  ]
+ },
+ {
+  "id": "leka_hund",
+  "namn": "Leka hund",
+  "kategori": "fritid",
+  "sokord": [
+   "leka hund",
+   "låtsas vara hund",
+   "krypa på alla fyra",
+   "leka djur",
+   "vara hund",
+   "djurlek",
+   "rollek"
+  ]
+ },
+ {
+  "id": "leka_tag",
+  "namn": "Leka tåg",
+  "kategori": "fritid",
+  "sokord": [
+   "leka tåg",
+   "hålla i varandras axlar",
+   "gå på led",
+   "tåglek",
+   "låtsaståg",
+   "lok av kartong",
+   "rollek"
+  ]
+ },
+ {
+  "id": "klattra_i_trad",
+  "namn": "Klättra i träd",
+  "kategori": "fritid",
+  "sokord": [
+   "klättra i träd",
+   "klättra",
+   "klättra upp i trädet",
+   "klätterträd",
+   "sitta i trädet",
+   "grenar",
+   "leka ute"
+  ]
+ },
+ {
+  "id": "fjarilshav",
+  "namn": "Fjärilshåv",
+  "kategori": "fritid",
+  "sokord": [
+   "fjärilshåv",
+   "håv",
+   "fånga fjärilar",
+   "insektshåv",
+   "fånga insekter",
+   "fjärilsnät",
+   "nät på pinne"
+  ]
+ },
+ {
+  "id": "limbo",
+  "namn": "Limbo",
+  "kategori": "fritid",
+  "sokord": [
+   "limbo",
+   "gå under pinnen",
+   "luta sig bakåt",
+   "limbodans",
+   "böja sig bakåt",
+   "kalaslek",
+   "dans"
+  ]
+ },
+ {
+  "id": "plocka_svamp",
+  "namn": "Plocka svamp",
+  "kategori": "fritid",
+  "sokord": [
+   "plocka svamp",
+   "svampplockning",
+   "svamputflykt",
+   "leta kantareller",
+   "skogen",
+   "höst"
+  ]
+ },
+ {
+  "id": "plocka_blommor",
+  "namn": "Plocka blommor",
+  "kategori": "fritid",
+  "sokord": [
+   "plocka blommor",
+   "blomplockning",
+   "bukett",
+   "sommaräng",
+   "plocka bukett",
+   "vår"
+  ]
+ },
+ {
+  "id": "blomkrans",
+  "namn": "Blomkrans",
+  "kategori": "fritid",
+  "sokord": [
+   "blomkrans",
+   "blomsterkrans",
+   "krans i håret",
+   "midsommarkrans",
+   "binda krans",
+   "blommor i håret"
+  ]
+ },
+ {
+  "id": "titta_pa_stjarnor",
+  "namn": "Titta på stjärnor",
+  "kategori": "fritid",
+  "sokord": [
+   "titta på stjärnor",
+   "stjärnskådning",
+   "kolla på stjärnhimlen",
+   "peka på stjärnan",
+   "natt ute",
+   "rymden"
+  ]
+ },
+ {
+  "id": "grilla_marshmallow",
+  "namn": "Grilla marshmallow",
+  "kategori": "fritid",
+  "sokord": [
+   "grilla marshmallow",
+   "marshmallows",
+   "lägereld",
+   "mjuka godisar över elden",
+   "brasa",
+   "utflykt"
+  ]
+ },
+ {
+  "id": "sova_i_talt",
+  "namn": "Sova i tält",
+  "kategori": "fritid",
+  "sokord": [
+   "sova i tält",
+   "tälta",
+   "övernatta ute",
+   "sovsäck",
+   "camping",
+   "natt i tältet"
+  ]
+ },
+ {
+  "id": "bada_i_sjon",
+  "namn": "Bada i sjön",
+  "kategori": "fritid",
+  "sokord": [
+   "bada i sjön",
+   "sjöbad",
+   "bada ute",
+   "doppa sig",
+   "sommarbad",
+   "armpuffar",
+   "brygga"
+  ]
+ },
+ {
+  "id": "plocka_snackor",
+  "namn": "Plocka snäckor",
+  "kategori": "fritid",
+  "sokord": [
+   "plocka snäckor",
+   "samla snäckor",
+   "leta snäckor",
+   "snäckskal",
+   "musslor",
+   "stranden"
+  ]
+ },
+ {
+  "id": "grava_i_sanden",
+  "namn": "Gräva i sanden",
+  "kategori": "fritid",
+  "sokord": [
+   "gräva i sanden",
+   "gräva en grop",
+   "leka i sanden",
+   "sandlek",
+   "spade",
+   "stranden"
+  ]
+ },
+ {
+  "id": "sa_fron",
+  "namn": "Så frön",
+  "kategori": "fritid",
+  "sokord": [
+   "så frön",
+   "sådd",
+   "plantera frön",
+   "odla",
+   "så morötter",
+   "trädgårdsland",
+   "vår"
+  ]
+ },
+ {
+  "id": "skorda",
+  "namn": "Skörda",
+  "kategori": "fritid",
+  "sokord": [
+   "skörda",
+   "skörd",
+   "dra upp morötter",
+   "ta upp grönsaker",
+   "trädgårdsland",
+   "odla",
+   "höst"
+  ]
+ },
+ {
+  "id": "plocka_applen",
+  "namn": "Plocka äpplen",
+  "kategori": "fritid",
+  "sokord": [
+   "plocka äpplen",
+   "äppelplockning",
+   "äppelträd",
+   "skörda äpplen",
+   "frukt",
+   "höst"
+  ]
+ },
+ {
+  "id": "mata_faglarna",
+  "namn": "Mata fåglarna",
+  "kategori": "fritid",
+  "sokord": [
+   "mata fåglarna",
+   "mata småfåglar",
+   "fågelmat",
+   "ge fåglarna frön",
+   "fågelfrön",
+   "vinter"
+  ]
+ },
+ {
+  "id": "spar_i_snon",
+  "namn": "Spår i snön",
+  "kategori": "fritid",
+  "sokord": [
+   "spår i snön",
+   "fotspår",
+   "fotavtryck",
+   "skospår",
+   "spåra",
+   "följa spår",
+   "vinter"
+  ]
+ },
+ {
+  "id": "talja",
+  "namn": "Tälja",
+  "kategori": "fritid",
+  "sokord": [
+   "tälja",
+   "tälja med kniv",
+   "tälja pinne",
+   "slöjda ute",
+   "tälj",
+   "skära i trä",
+   "morakniv"
+  ]
+ },
+ {
+  "id": "gora_upp_eld",
+  "namn": "Göra upp eld",
+  "kategori": "fritid",
+  "sokord": [
+   "göra upp eld",
+   "tända eld",
+   "tända brasa",
+   "elda",
+   "göra eld",
+   "tändsticka",
+   "lägereld"
+  ]
+ },
+ {
+  "id": "hugga_ved",
+  "namn": "Hugga ved",
+  "kategori": "fritid",
+  "sokord": [
+   "hugga ved",
+   "klyva ved",
+   "vedhuggning",
+   "yxa",
+   "vedklyvning",
+   "ved till brasan"
+  ]
+ },
+ {
+  "id": "myggmedel",
+  "namn": "Myggmedel",
+  "kategori": "fritid",
+  "sokord": [
+   "myggmedel",
+   "myggspray",
+   "myggstift",
+   "skydd mot mygg",
+   "spraya mot mygg",
+   "mygg"
+  ]
+ },
+ {
+  "id": "metmask",
+  "namn": "Metmask",
+  "kategori": "fritid",
+  "sokord": [
+   "metmask",
+   "mask på krok",
+   "mask",
+   "bete",
+   "meta",
+   "fiska med mask",
+   "metkrok"
+  ]
+ },
+ {
+  "id": "klappa_far",
+  "namn": "Klappa får",
+  "kategori": "fritid",
+  "sokord": [
+   "klappa får",
+   "klappa fåret",
+   "mata får",
+   "bondgård",
+   "4h-gård",
+   "klappa djur",
+   "ull"
+  ]
+ },
+ {
+  "id": "fanga_krabbor",
+  "namn": "Fånga krabbor",
+  "kategori": "fritid",
+  "sokord": [
+   "fånga krabbor",
+   "krabbfiske",
+   "fiska krabbor",
+   "krabbmete",
+   "brygga",
+   "havet",
+   "sommar"
+  ]
+ },
+ {
+  "id": "hoppa_i_lov",
+  "namn": "Hoppa i löv",
+  "kategori": "fritid",
+  "sokord": [
+   "hoppa i löv",
+   "hoppa i lövhögen",
+   "leka i löven",
+   "lövhög",
+   "kasta löv",
+   "höst"
+  ]
+ },
+ {
+  "id": "snofort",
+  "namn": "Snöfort",
+  "kategori": "fritid",
+  "sokord": [
+   "snöfort",
+   "snöborg",
+   "bygga snöfort",
+   "snömur",
+   "snöbollskrig",
+   "leka i snön",
+   "vinter"
+  ]
+ },
+ {
+  "id": "kasta_macka",
+  "namn": "Kasta macka",
+  "kategori": "fritid",
+  "sokord": [
+   "kasta macka",
+   "kasta smörgås",
+   "studsa sten på vattnet",
+   "kasta sten i vattnet",
+   "platt sten",
+   "stranden"
+  ]
+ },
+ {
+  "id": "lyssna_pa_faglar",
+  "namn": "Lyssna på fåglar",
+  "kategori": "fritid",
+  "sokord": [
+   "lyssna på fåglar",
+   "fågelsång",
+   "höra fåglar kvittra",
+   "fågelkvitter",
+   "fågelskådning",
+   "naturljud"
+  ]
  }
 ]
