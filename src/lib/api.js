@@ -6,7 +6,7 @@ import { katalog } from './katalog.js';
 export const till = (stig = '') => import.meta.env.BASE_URL + stig;
 const base = till('api/');
 // f: the form the pictures are drawn in. Raised when many are redrawn at once, so that nobody sees old and new mixed.
-export const bankUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg?f=15';
+export const bankUrl = (id) => import.meta.env.BASE_URL + 'bilder/' + id + '.svg?f=16';
 // The picture to show: with the child's own figure in it when there is one (src/lib/figur.js).
 export const symbolUrl = (id) => egenBild(id) || bankUrl(id);
 
