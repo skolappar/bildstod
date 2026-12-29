@@ -73,8 +73,11 @@ export const B = {
   satta_ihop_mobel: (p) => { const skruv = (x, y, r) => at(x, y, 1, st('M0 0 V26', INK, 15) + st('M0 2 V24', F.stal, 6) + el(0, -2, 13, 7, F.stal, 6), r);
     return golv + rr(164, 128, 20, 148, 4, F.tra) + rr(272, 128, 20, 148, 4, F.tra) + rr(180, 176, 96, 18, 3, F.ljus) + rr(180, 226, 96, 18, 3, F.ljus) + at(216, 104, 1, rr(-78, -9, 156, 18, 4, F.ljus), 10) + skruv(198, 264, -78) + skruv(258, 268, 80)
       + barn(p, 84, .88, () => ({ blick: 8, v: null, h: null })) + at(28, 222, 1, rr(-9, -34, 18, 40, 7, F.rod, 6) + st('M0 -38 V-62', INK, 13) + st('M0 -38 V-62', F.stal, 4), -12) + A(p, 84, .88, -1, [38, 232], [26, 206]) + A(p, 84, .88, 1, [122, 190], [150, 98]); },
-  dra_ur_sladden: (p) => rr(10, 56, 112, 150, 20, VIT) + ci(66, 131, 44, VIT) + ci(66, 131, 32, F.stal, 6) + ci(54, 131, 7, INK, 0) + ci(78, 131, 7, INK, 0) + st('M146 116 H172 M146 146 H172', INK, 16) + st('M146 116 H172 M146 146 H172', F.stal, 6) + ror('M240 131 C284 131 284 214 236 228 C190 240 120 226 96 256 Q88 272 92 312', F.rav, 11) + sh('M168 92 H200 Q232 98 244 118 V144 Q232 164 200 170 H168Z', VIT)
-    + arma(p, 'M320 22 L268 88') + grepp(p, 238, 122, -50, 1.2) + K.fart('M132 88 H152 M132 174 H152'),
+  // the arrow is asked for here: without it the plug was read as going in; the lamp at the other end has gone out
+  dra_ur_sladden: (p) => rr(8, 22, 94, 128, 18, VIT) + ci(55, 86, 37, VIT) + ci(55, 86, 26, F.stal, 6) + ci(45, 86, 6, INK, 0) + ci(65, 86, 6, INK, 0) + ror('M232 86 C292 100 298 272 236 272 H176', F.rav, 10)
+    + st('M178 74 H202 M178 98 H202', INK, 15) + st('M178 74 H202 M178 98 H202', F.stal, 5) + sh('M198 52 H222 Q246 58 254 74 V98 Q246 114 222 120 H198Z', VIT) + arma(p, 'M326 34 L280 66') + grepp(p, 252, 82, -30, 1.1)
+    + sh('M112 76 H136 V58 L168 86 L136 114 V96 H112Z', F.rod, 7)
+    + ror('M138 222 V264', F.tra, 10) + ci(138, 228, 14, F.stal, 7) + rr(96, 260, 84, 24, 11, F.tra) + sh('M114 166 H162 L188 224 H88Z', F.gra),
   tanda_lampan: (p) => lampscen(p, true),
   ga_och_lagga_sig: (p) => { const q = natt(p); return rum(K.fonster(176, 28, 82, 76, F.natt) + at(202, 58, .5, K.mane(0, 0, 1)), F.lila, F.ljus, 246)
     + rr(268, 132, 20, 142, 8, F.tra) + rr(204, 176, 66, 40, 17, VIT) + rr(164, 206, 108, 24, 6, VIT, 7) + sh('M152 226 V206 Q152 190 168 190 H200 Q214 196 210 226Z', F.rod) + rr(140, 222, 134, 26, 8, F.tra) + rr(138, 184, 18, 90, 8, F.tra)

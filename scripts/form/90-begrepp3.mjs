@@ -2,8 +2,7 @@
 import * as K from './kit.mjs';
 import { barn, armen, van, tofs, blek, inte, nh, hand, pek, nacke, MUN } from './delar.mjs';
 import { stor } from './42-verb1.mjs';
-import { B as DJUR } from './7-djur.mjs';
-const { figur, F, INK, BARN, ci, el, st, sh, fl, rr, ror, at } = K, VIT = '#fff';
+const { figur, arm, F, INK, BARN, ci, el, st, sh, fl, rr, ror, at } = K, VIT = '#fff';
 
 const golv = K.golv(278, 10, 290);
 const klipp = (n, form, i) => `<clipPath id="${n}">${form}</clipPath><g clip-path="url(#${n})">${i}</g>`;
@@ -26,7 +25,11 @@ const djupt = (p) => bad(p, 218, 258) + vatten(150, 140, 258) + sh('M150 258 H29
 const pensel = (x, w) => { const v = x - w / 2, k = Math.min(22, w / 3); return fl(`M${v + 3} 146 H${v + w - 3} V268 ${w > 60 ? `q-14 -16 -24 4 q-10 20 -24 2 q-12 -14 -26 4 q-14 18 -28 0 q-12 -14 -24 2 q-14 16 -26 -2 q-10 -10 -18 0` : 'q-8 -10 -15 2 q-7 10 -15 -4'}Z`, F.rod) + sh(`M${x - k} 84 L${x - k * .7} 22 Q${x} 0 ${x + k * .7} 22 L${x + k} 84Z`, F.tra) + rr(v, 76, w, 34, 5, F.stal) + sh(`M${v + 2} 110 H${v + w - 2} L${v + w} 158 H${v}Z`, F.rod) + st(w > 60 ? [1, 2, 3, 4, 5].map((i) => `M${v + i * w / 6} 122 V146`).join(' ') : `M${x} 122 V146`, INK, 5); };
 
 // ---- things for the skin
-const trad = sh('M112 8 L104 40 L116 66 L102 98 L114 130 L102 164 L114 196 L100 228 L108 262 L96 292 H292 V8Z', F.bark) + st('M148 22 L140 58 L152 92 L142 122 M178 10 L188 46 L176 84 L190 118 L180 150 M222 18 L212 62 L226 100 L214 140 M262 12 L254 54 L268 96 L258 134 L270 170 M150 152 L140 190 L154 226 L144 280 M186 182 L196 218 L184 250 L192 286 M226 172 L216 214 L230 250 L222 288 M264 204 L256 240 L268 284', INK, 7);
+// two halves, a hand on each: silk and a rough wall
+const smek = (p, x) => ror(`M${x} -40 V62`, p.shirt, 36) + at(x, 84, .98, K.oppenhand(p, 1, false), 180);
+const siden = (p) => sh('M8 116 Q42 98 76 114 Q110 130 144 112 V262 Q128 286 110 268 Q94 288 76 270 Q58 290 42 270 Q24 286 8 264Z', F.lila) + st('M28 134 C40 176 14 212 28 256 M124 134 C112 176 138 212 124 256', F.rosa, 9) + st('M52 214 C60 232 50 244 56 260 M98 214 C90 232 100 244 94 260', VIT, 7) + smek(p, 76) + glimt(32, 42, 1) + glimt(128, 62, .75);
+const knolar = [[172, 122, 17], [206, 118, 15], [240, 122, 18], [272, 124, 16], [166, 156, 15], [276, 158, 17], [168, 190, 18], [272, 192, 14], [164, 224, 14], [196, 218, 17], [232, 216, 15], [266, 226, 18], [180, 256, 18], [216, 252, 19], [250, 258, 16], [280, 256, 11], [200, 156, 12], [238, 156, 12]];
+const mur = (p) => sh('M158 112 L172 100 L186 110 L202 96 L218 108 L236 98 L250 110 L268 100 L288 116 L282 138 L292 158 L282 178 L292 202 L282 222 L292 246 L284 274 L264 268 L246 282 L228 270 L208 284 L190 270 L170 280 L156 262 L162 240 L152 218 L162 198 L152 174 L162 152 L152 132Z', F.gra) + knolar.map(([x, y, r], i) => sh([0, 1, 2, 3, 4, 5].map((k) => { const v = k * Math.PI / 3 + i, q = r * [1, .72, 1.05, .8, 1, .7][k]; return `${k ? 'L' : 'M'}${(x + Math.cos(v) * q).toFixed(1)} ${(y + Math.sin(v) * q).toFixed(1)}`; }).join(' ') + 'Z', i % 2 ? F.stal : F.bark, 5)).join('') + smek(p, 222);
 const honungen = sh('M20 262 C14 238 60 234 84 238 C120 230 190 230 214 242 C246 246 240 278 206 282 C150 292 70 292 44 284 C26 282 18 274 20 262Z', F.sol) + st('M58 262 H92', VIT, 7);
 const segt = (l) => l.map((d) => st(d, INK, 20) + st(d, F.sol, 8)).join('');                                  // threads of honey
 
@@ -35,7 +38,6 @@ const skiva = (p, cx, glas) => barn(p, cx, .78, () => ({ face: 'skrattar', v: nu
   + [-1, 1].map((d) => armen(p, cx, .78, [cx + d * 21, 202], [cx + d * 62, 234], [cx + d * 60, 190])).join('');
 
 // ---- clothes: the buttons and the bow belong in front, the seams belong inside
-const knappt = (p, x, s) => { const y = (v) => 272 - (272 - v) * s, c = inte(p, F.rod, F.sol); return st(`M${x} ${y(176)} V${y(238)}`, INK, 5) + [196, 212, 228].map((v) => ci(x + 9, y(v), 4, VIT, 4)).join('') + rr(x - 27 * s, y(196), 19 * s, 19 * s, 3, VIT, 5) + sh(`M${x} ${y(174)} L${x - 26} ${y(161)} V${y(187)}Z M${x} ${y(174)} L${x + 26} ${y(161)} V${y(187)}Z`, c, 7) + ci(x, y(174), 7, c, 6); };
 const bakifran = (p, cx, s, o = {}) => barn(p, cx, s, () => ({ face: 'ingen', ...o })) + nacke(cx, 272 - 168 * s, p, s * (tofs(p) ? .85 : 1));
 const KROPP = 'M110 50 Q80 56 74 82 L78 258 Q78 270 90 270 H210 Q222 270 222 258 L226 82 Q220 56 190 50 Q150 92 110 50Z';
 const ratvand = ror('M92 86 L50 208', F.rod, 44) + ror('M208 86 L250 208', F.rod, 44) + st('M36 194 L70 206 M264 194 L230 206', INK, 7) + el(150, 48, 38, 14, MUN, 6) + sh(KROPP, F.rod) + sh('M75 138 H225 V184 H76Z', F.sol, 7) + st('M80 246 H220', INK, 7);    // the jumper of 1-morgon
@@ -66,20 +68,23 @@ const kon = (vem) => (p) => { const a = van(p), b = Object.values(BARN).find((c)
     + blek(kvar.map((i, n) => k([a, b][n], x[i])).join('')) + k(p, x[vem]); };
 
 const alla = {
-  vass_kniv: rr(12, 252, 276, 32, 12, F.tra) + [-1, 1].map((d) => at(150 + d * 82, 192, 1, sh('M0 -50 C-30 -70 -62 -44 -56 0 C-52 42 -24 62 0 54 C24 62 52 42 56 0 C62 -44 30 -70 0 -50Z', F.rod) + fl('M0 -38 C-24 -54 -48 -34 -44 0 C-40 32 -18 48 0 42 C18 48 40 32 44 0 C48 -34 24 -54 0 -38Z', F.gradde) + el(-9, 4, 6, 11, F.brun, 0, 14) + el(9, 4, 6, 11, F.brun, 0, -14) + st('M0 -52 Q0 -66 8 -72', INK, 7), d * 16)).join('')
-    + rr(132, 8, 36, 92, 14, F.natt) + ci(150, 34, 4, F.stal, 0) + ci(150, 66, 4, F.stal, 0) + sh('M126 98 H174 V206 Q172 236 150 254 Q128 226 126 98Z', F.stal) + st('M162 114 V200', VIT, 8),
+  vass_kniv: (p) => at(92, 150, 1, sh('M-22 30 V-104 Q-20 -140 -8 -140 Q34 -104 36 30Z', F.stal) + st('M22 -78 Q28 -40 28 14', VIT, 9) + rr(-22, 28, 40, 108, 16, F.rod) + ci(-2, 58, 4.500, INK, 0) + ci(-2, 104, 4.500, INK, 0), -6) + st('M124 62 L142 50 M138 98 L158 90 M144 134 L164 132 M146 168 L166 172', INK, 7) + glimt(122, 26, .85)
+    + ror('M226 330 V276', p.shirt, 44) + ror('M226 236 V128', p.skin, 34) + sh('M184 222 Q184 200 206 204 H256 Q272 206 270 226 V250 Q268 276 244 276 H210 Q186 274 184 250Z', p.skin) + st('M184 236 Q204 226 222 238 Q232 250 218 256 M250 222 V240 M234 220 V232', INK, 6) + rr(196, 128, 60, 34, 7, F.ljus, 7) + rr(213, 128, 26, 34, 2, F.gradde, 5) + ci(226, 145, 6, F.rod, 0),
   spetsig: (p) => blek(penna(232, true)) + penna(110) + ror('M110 -30 V18', p.shirt, 38) + at(110, 36, 1.5, pek(p, 0, 0, 90, 38)) + K.fart('M74 84 L58 72 M146 84 L162 72 M68 110 H50 M152 110 H170'),
   rak, bojd,
   djup: (p) => blek(grunt(p)) + djupt(p), grund: (p) => blek(djupt(p)) + grunt(p),
   bred_matt: blek(pensel(48, 36)) + pensel(190, 176),
   klibbig: (p) => honungen + segt(['M52 128 C46 176 60 206 48 246', 'M98 144 C92 190 104 210 96 246', 'M134 144 C140 186 128 214 138 246', 'M168 130 C178 176 164 208 178 246']) + ror('M116 -40 V0', p.shirt, 40) + at(116, 14, 1.12, K.oppenhand(p, 1, false) + st('M-28 -78 L-32 -98 M-9 -90 L-10 -112 M11 -90 L12 -110 M30 -76 L34 -92', INK, 33) + st('M-28 -78 L-32 -98 M-9 -90 L-10 -112 M11 -90 L12 -110 M30 -76 L34 -92', F.sol, 19), 180)
     + at(250, 214, .82, rr(-36, -46, 72, 86, 14, F.orange) + rr(-40, -66, 80, 24, 9, F.sol) + [[-11, -8], [11, -8], [0, 11]].map(([x, y]) => sh([0, 1, 2, 3, 4, 5].map((i) => [+(x + 12 * Math.sin(i * Math.PI / 3)).toFixed(1), +(y + 12 * Math.cos(i * Math.PI / 3)).toFixed(1)]).map((q, i) => (i ? 'L' : 'M') + q.join(' ')).join(' ') + 'Z', F.sol, 6)).join('')),
-  len: (p) => at(40, 26, .9, DJUR.kanin) + ror('M-20 112 L26 132', p.shirt, 34) + hand(p, 30, 132, .84, 122, -1),
-  skrovlig: (p) => trad + ror('M-20 176 L30 166', p.shirt, 36) + at(44, 164, 1.1, K.oppenhand(p, -1, false), 84),
+  len: (p) => at(8, 0, .96, blek(mur(p)) + siden(p)),
+  skrovlig: (p) => at(8, 0, .96, blek(siden(p)) + mur(p)),
   blank: blek(kula(222, 212, 66) + [[190, 190], [214, 168], [244, 180], [260, 212], [232, 214], [204, 222], [188, 238], [222, 250], [252, 244]].map(([x, y]) => ci(x, y, 4, INK, 0)).join('')) + kula(114, 154, 100) + fl('M44 128 Q56 88 92 76 L98 104 Q78 114 70 138Z M106 72 Q118 70 130 72 L128 101 Q118 99 110 101Z', VIT) + st('M186 190 Q172 216 146 228', F.rosa, 11) + glimt(212, 48, 1.35) + glimt(36, 42, .95),
   genomskinlig: (p) => golv + blek(skiva(p, 76, false)) + skiva(p, 224, true),
   upp_och_ner: (() => { const h = rr(26, -214, 22, 50, 4, F.tra) + rr(-50, -146, 100, 146, 5, F.gradde) + sh('M-68 -140 L0 -226 L68 -140Z', F.rod) + rr(-19, -66, 38, 64, 4, F.sjo) + ci(9, -32, 4, F.sol, 4) + K.fonster(-18, -122, 36, 34); return golv + blek(at(222, 276, 1, h)) + at(78, 50, 1, h, 180); })(),
-  bak_och_fram: (p) => { const q = { ...p, shirt: F.is }; return golv + blek(barn(q, tofs(p) ? 230 : 226, .84, () => ({ face: 'glad' })) + knappt(p, tofs(p) ? 230 : 226, .84)) + bakifran(q, tofs(p) ? 92 : 82, .96) + knappt(p, tofs(p) ? 92 : 82, .96); },
+  bak_och_fram: (p) => { const T = tofs(p), x = T ? 100 : 94, s = 1.06, c = inte(p, F.sjo, F.rod), q = { ...p, shirt: c }, star = (a, b, r) => sh([0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => { const v = i * Math.PI / 5 - Math.PI / 2, k = i % 2 ? r * .5 : r; return `${i ? 'L' : 'M'}${(a + Math.cos(v) * k).toFixed(1)} ${(b + Math.sin(v) * k).toFixed(1)}`; }).join(' ') + 'Z', F.sol, 5);
+    return blek(barn(q, 244, .7, () => ({ hs: T ? .7 : .84, face: 'glad', blick: -6 })) + star(244, 222, 15)) + st('M206 48 Q240 12 270 50 M250 46 L271 53 L280 32', INK, 21) + st('M206 48 Q240 12 270 50 M250 46 L271 53 L280 32', F.sol, 9)
+      + golv + at(x - 150 * s, 272 - 272 * s, s, figur(q, { hs: T ? .82 : .96, face: 'ingen', v: null, h: null, pa: arm(q, [123, 182], [94, 208], [96, 238]) + arm(q, [177, 182], [206, 208], [204, 238]) + st('M150 222 V240', INK, 5) + st('M142 228 H158 M142 236 H158', INK, 4) + sh('M108 170 Q150 156 192 170 Q200 200 176 216 Q150 232 124 216 Q100 200 108 170Z', c, 7) + sh('M119 172 Q150 162 181 172 Q182 194 150 206 Q118 194 119 172Z', c === F.sjo ? F.natt : MUN, 6) + rr(136, 164, 28, 30, 3, VIT, 5) + st('M143 178 H157 M143 186 H153', F.rod, 4),
+        framfor: at(150, 104, T ? .82 : .96, [-25, 25].map((k) => el(k, 9, 9.5, 11, INK, 0) + ci(k - 1, 13, 3.4, VIT, 0)).join('') + st('M-38 -10 L-15 -18 M14 -22 Q26 -30 38 -20 M-10 36 Q2 28 14 34', INK, 6.5)) })); },
   ut_och_in: stor(214, 100, .52, at(-150, -150, 1, blek(ratvand))) + stor(100, 180, .74, at(-150, -150, 1, avigvand)),
   hoger: sida(1), vanster: sida(-1),
   i_mitten: (p) => { const a = van(p), b = Object.values(BARN).find((c) => c !== p && c !== a && !tofs(c) && c.har !== a.har) || BARN.omar; return golv + blek(barn(a, 52, .72, () => ({ hs: .88 })) + barn(b, 248, .72, () => ({ hs: .88 }))) + barn(p, 150, .72, () => ({ hs: .88, face: 'skrattar' })); },

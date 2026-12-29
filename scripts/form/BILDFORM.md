@@ -11,7 +11,7 @@ Bilden ska förklara ett ord för ett barn på fem år som inte ser ordet. Tydli
 6. **En sak per bild.** Högst en hjälpsak. Ingen text, inga siffror, inga märken. Klockor utan siffror.
 7. **En handling är en hel person som gör den,** med saken i handen, i ögonblicket som syns bäst. Närbild (`nara`) när det
    händer i ansiktet. Handen ska röra vid saken, foten ska stå på golvet, och en arm får inte skymma munnen.
-8. **Pilar, kryss och frågetecken bär aldrig betydelsen.** Högst tre korta rörelsestreck. Undantag är de få ord som inte har något att visa utan ett tecken: förbuden (*inte springa*), *rätt* och *fel*, räkneorden (*allt* och *några* har en ring, *en till* och *bonusmamma* ett plus) och riktningen i *lämna tillbaka* och *titta på mig*.
+8. **Pilar, kryss och frågetecken bär aldrig betydelsen.** Högst tre korta rörelsestreck. Undantag är de få ord som inte har något att visa utan ett tecken: förbuden (*inte springa*), *rätt* och *fel*, räkneorden (*allt* och *några* har en ring, *en till* och *bonusmamma* ett plus) och riktningen i *lämna tillbaka*, *titta på mig*, *tillbaka*, *gå baklänges*, *dra ur sladden*, *bak och fram* och *rycka på axlarna*.
 9. **Ansikten bara på människor och djur.** Djuren har samma ögon som barnen: mörk oval 8–10 bred med vit glimt uppe till
    vänster. Djur ritas så att arten syns: sidan för fyrbenta med fyra ben, framifrån när ansiktet är djuret (lejon).
 10. **Lika ord ska se olika ut** redan i formen: öppna/stänga, varm/kall, jacka/tröja, fågel/anka/tupp.
