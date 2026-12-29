@@ -5,7 +5,7 @@ import { van, tofs, inte } from './delar.mjs';
 import { fig, falt, fotboll, stjarna, stor } from './81-sport2.mjs';
 import { A, L } from './183-lekar2.mjs';
 import { B as DJUR } from './7-djur.mjs';
-const { figur, F, INK, ci, el, st, sh, fl, rr, ror, at, fart } = K, VIT = '#fff', golv = K.golv(282, 10, 290);
+const { figur, F, INK, ci, el, st, sh, fl, rr, ror, at } = K, VIT = '#fff', golv = K.golv(282, 10, 290);
 
 // ---- parts
 const RAM = 'M36 10 H264 Q290 10 290 36 V264 Q290 290 264 290 H36 Q10 290 10 264 V36 Q10 10 36 10Z';
@@ -40,7 +40,7 @@ const dyna = (x, y, w) => rr(x, y, w, 26, 9, F.sjo) + st(`M${x + w / 3} ${y + 4}
 const ART = F.lila;
 const artpase = (x, y, r = 0, s = 1, c = ART) => at(x, y, s, sh('M-27 -20 Q-32 -30 -20 -27 Q0 -20 20 -27 Q32 -30 27 -20 Q20 0 27 20 Q32 30 20 27 Q0 20 -20 27 Q-32 30 -27 20 Q-20 0 -27 -20Z', c) + st('M-15 -13 h6 M9 -13 h6 M-15 13 h6 M9 13 h6 M-3 0 h6', VIT, 5), r);         // a small cushion, stitched
 
-export const B = {
+const bilder = {
   // the ball high up, the racket behind the back
   serva_i_tennis: (p) => { const s = .88, n = [128, 162]; return golv + racket(78, 142, -30, .86) + fig(p, s, { fri: true, hals: n, hoft: [122, 214], huvud: [hx(p, 134, 80), 112], lut: 10, blick: 7, face: 'oppen', vb: [[102, 240], [90, 268]], hb: [[142, 240], [156, 268]], tar: [1, 1] }) + A(p, s, [105, 175], [58, 186], [78, 142])
     + A(p, s, [152, 174], [204, 146], [216, 96]) + tennisboll(230, 36, 23) + st('M226 78 V68 M242 76 V66', INK, 6) + nat(206, 292, 206, 274, 20) + ror('M206 196 V276', F.gra, 8); },
@@ -90,7 +90,7 @@ export const B = {
     + L(p, s, [66, 194], [62, 226], [54, 256], 26, 1, F.natt) + fig(p, s, { ...G, hals: n, hoft: [74, 194], huvud: [hx(p, 80, 78), 96], lut: 6, blick: 8, face: 'glad', hatt: ridhjalm }) + st('M146 222 V208 Q158 194 170 208 V222Z', INK, 13) + st('M146 222 V208 Q158 194 170 208 V222Z', F.stal, 5) + L(p, s, [82, 196], [126, 182], [152, 210], 0, 1, F.natt) + A(p, s, [60, 158], [86, 178], [116, 140]) + A(p, s, [100, 157], [134, 158], [160, 128]) + st('M24 250 V232 M18 206 V190', INK, 7); },
   // on the bench, both laces pulled tight
   knyta_skridskorna: (p) => { const s = .9, n = [96, 134], sk = sh('M-46 40 V-54 Q-46 -62 -38 -62 H8 Q16 -62 16 -54 V-26 Q22 -8 50 -4 Q72 2 72 40Z', F.sjo) + rr(-52, -72, 74, 22, 11, VIT, 7) + st('M-22 48 V62 M38 48 V62', INK, 13) + st('M-40 68 H66 Q84 68 84 50', INK, 19) + st('M-40 68 H66 Q84 68 84 50', F.stal, 7) + rr(-50, 34, 126, 15, 6, F.natt, 7) + st('M-6 -36 L16 -30 M-4 -20 L18 -14 M6 -4 L28 -6', VIT, 6); return is(256) + ror('M40 216 V262 M136 216 V262', F.tra, 9) + rr(16, 198, 146, 20, 8, F.tra)
-    + S(p, 1, [84, 190], [96, 226], [82, 246], 0, 1).replace(/^.*$/, '') + fig(p, s, { ...G, hals: n, hoft: [74, 184], huvud: [hx(p, 112, 86), 84], lut: 12, blick: 6, face: 'glad' }) + ror('M84 186 L150 172 L186 206', p.pants, 19) + at(206, 222, .82, sk, -10) + st('M212 200 Q186 178 168 176 M218 202 Q240 170 252 156', INK, 11) + st('M212 200 Q186 178 168 176 M218 202 Q240 170 252 156', VIT, 4) + A(p, s, [76, 148], [118, 182], [166, 174]) + A(p, s, [118, 146], [194, 142], [250, 152]); },
+    + fig(p, s, { ...G, hals: n, hoft: [74, 184], huvud: [hx(p, 112, 86), 84], lut: 12, blick: 6, face: 'glad' }) + ror('M84 186 L150 172 L186 206', p.pants, 19) + at(206, 222, .82, sk, -10) + st('M212 200 Q186 178 168 176 M218 202 Q240 170 252 156', INK, 11) + st('M212 200 Q186 178 168 176 M218 202 Q240 170 252 156', VIT, 4) + A(p, s, [76, 148], [118, 182], [166, 174]) + A(p, s, [118, 146], [194, 142], [250, 152]); },
   // the puck on its way between two in the same shirts
   passa_pucken: (p) => { const q = { ...van(p), shirt: p.shirt }, c = inte(p, F.rod, F.sjo), s = .7, X = 56, Y = 244, klubba = (x, d) => at(x, 0, 1, `<g transform="scale(${d} 1)">` + ror('M8 160 L28 244', F.ljus, 8) + sh('M20 240 L34 232 Q40 246 58 246 Q66 254 56 262 H36 Q24 260 20 240Z', F.ljus, 7) + '</g>'), en = (g, x, d) => S(g, s, [x - d * 8, 206], [x - d * 20, 226], [x - d * 22, 246], d * 10, d) + S(g, s, [x + d * 8, 206], [x + d * 14, 226], [x + d * 6, 252], 0, d) + fig(g, s, { ...G, hals: [x, 160], hoft: [x - d * 4, 204], huvud: [hx(g, x, 70), 118], blick: d * 8, face: 'skrattar', hatt: hockeyhjalm(c) }) + rand(VIT, [x, 160], [x - d * 4, 204], s) + klubba(x + d * 10, d) + A(g, s, [x + d * 19, 170], [x + d * 40, 182], [x + d * 28, 204]) + A(g, s, [x - d * 19, 170], [x - d * 8, 194], [x + d * 20, 176]); return is(226)
     + en(q, Y, -1) + en(p, X, 1) + sh('M142 250 V260 Q142 272 160 272 Q178 272 178 260 V250Z', INK, 6) + el(160, 250, 18, 8, F.natt, 6) + st('M132 262 H120 M130 276 H112', INK, 6); },
@@ -100,7 +100,7 @@ export const B = {
   // the way winds between the cones
   springa_runt_konerna: (p) => { const s = .84, n = [146, 128]; return tavla('k', F.blad, st('M-10 226 C40 160 74 176 92 222 C110 276 160 276 180 226 C198 178 240 172 310 226', VIT, 13) + kon(48, 262, .98) + kon(236, 268, 1.04) + fig(p, s, { fri: true, hals: n, hoft: [134, 178], huvud: [hx(p, 154, 80), 78], lut: 8, blick: 8, face: 'skrattar', vb: [[100, 194], [68, 178], 70], hb: [[166, 196], [156, 236], 0], tar: [1, 1] }) + A(p, s, [124, 142], [92, 142], [84, 110]) + A(p, s, [168, 140], [186, 168], [216, 154]) + st('M34 84 H66 M26 112 H54 M40 140 H62', INK, 7)); },
   // a small cushion flies towards the bucket
-  kasta_artpase: (p) => { const s = .86, n = [82, 164]; return golv + fig(p, s, { fri: true, hals: n, hoft: [76, 216], huvud: [hx(p, 82, 82), 112], blick: 9, face: 'oppen', vb: [[56, 240], [44, 268]], hb: [[94, 240], [104, 268]], tar: [1, 1] }) + A(p, s, [60, 178], [30, 200], [40, 228]) + A(p, s, [106, 176], [148, 172], [162, 130]) + artpase(236, 70, 24, 1.1) + st('M166 98 Q174 78 190 64 M184 106 Q190 94 200 86', INK, 7)
+  kasta_artpase: (p) => { const s = .86, n = [82, 164]; return golv + fig(p, s, { fri: true, hals: n, hoft: [76, 216], huvud: [hx(p, 82, 82), 112], blick: 9, face: 'oppen', vb: [[56, 240], [44, 265]], hb: [[94, 240], [104, 265]], tar: [1, 1] }) + A(p, s, [60, 178], [30, 200], [40, 228]) + A(p, s, [106, 176], [148, 172], [162, 130]) + artpase(236, 70, 24, 1.1) + st('M166 98 Q174 78 190 64 M184 106 Q190 94 200 86', INK, 7)
     + artpase(228, 180, -20, 1, F.rav) + sh('M182 194 H284 L272 270 Q270 280 260 280 H206 Q196 280 194 270Z', F.sjo) + rr(174, 186, 118, 18, 8, F.sjo); },
   // both feet on top, the arms out
   balansera_pa_en_boll: (p) => { const s = .7, n = [150, 104]; return golv + ci(150, 229, 49, F.sol) + fl('M104 220 Q150 246 196 220 Q198 236 192 248 Q150 268 108 248 Q102 236 104 220Z', F.rod) + stjarna(150, 243, 13, F.sol, 5) + ci(150, 229, 49, 'none') + fig(p, s, { ...G, hals: n, hoft: [150, 140], huvud: [150, 64], lut: -7, face: 'glad' }) + L(p, s, [140, 140], [132, 156], [134, 174], -6, -1) + L(p, s, [160, 140], [168, 156], [166, 174], 6, 1) + A(p, s, [131, 114], [92, 100], [52, 112]) + A(p, s, [169, 114], [208, 100], [248, 88])
@@ -119,5 +119,7 @@ export const B = {
     + L(p, s, [138, 198], [122, 224], [108, 246], 30, -1, p.skin) + L(p, s, [162, 198], [178, 224], [192, 246], -30, 1, p.skin) + A(b, s, [128, 150], [84, 132], [46, 122]) + A(b, s, [172, 150], [216, 132], [254, 122]) + fig(p, s, { ...G, hals: [150, 144], hoft: [150, 196], huvud: [150, 90], hs: tofs(p0) ? .84 : .94, face: 'lugn' })); },
   // into the net with the last one
   samla_ihop_bollarna: (p) => { const s = .86, n = [82, 160], S0 = 'M168 122 C140 164 126 216 158 256 Q206 278 254 256 C286 216 272 164 244 122Z', m = st(Array.from({ length: 7 }, (_, i) => `M${-6 + i * 50} 122 l160 160 M${106 + i * 50} 122 l-160 160`).join(' '), F.gra, 4); return golv + `<clipPath id="i2b"><path d="${S0}"/></clipPath>` + fl(S0, VIT) + `<g clip-path="url(#i2b)">` + volleyboll(238, 176, 34) + basketboll(180, 220, 40) + fotboll(246, 234, 34) + m + '</g>' + st(S0) + st('M162 120 H250', INK, 20) + st('M162 120 H250', F.rod, 8)
-    + fig(p, s, { fri: true, hals: n, hoft: [76, 212], huvud: [hx(p, 78, 82), 108], blick: 8, face: 'glad', vb: [[58, 238], [50, 268]], hb: [[92, 238], [96, 268]], tar: [1, 1] }) + tennisboll(200, 58, 26) + A(p, s, [105, 172], [152, 142], [180, 74]) + A(p, s, [60, 174], [96, 214], [164, 122]); },
+    + fig(p, s, { fri: true, hals: n, hoft: [76, 212], huvud: [hx(p, 78, 82), 108], blick: 8, face: 'glad', vb: [[58, 238], [50, 265]], hb: [[92, 238], [96, 265]], tar: [1, 1] }) + tennisboll(200, 58, 26) + A(p, s, [105, 172], [152, 142], [180, 74]) + A(p, s, [60, 174], [96, 214], [164, 122]); },
 };
+const plats = { serva_i_tennis: [.965, 3.5, 6], smasha: [.97, 2, 4], aka_nerfor_backen: [.98, 3, 6], leda_hasten: [.96, 6, -14] };                                     // [scale, x, y]: a little smaller where something would reach the edge
+export const B = Object.fromEntries(Object.entries(bilder).map(([k, i]) => { const [s, x, y] = plats[k] || [1]; return [k, plats[k] ? (p) => at(x, y, s, i(p)) : i]; }));
