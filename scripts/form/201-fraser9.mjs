@@ -3,15 +3,17 @@
 import * as K from './kit.mjs';
 import { MUN, ogon, oro, kinder, nar, narm, nh, hand, kupa, pek, van, tofs, frag, FROKEN } from './delar.mjs';
 import { fg, ar, stor, be, skrattogon } from './42-verb1.mjs';
-import { golv, a, mini, undrar, ledsen, snall, pratar, flin, halvt, vuxhalv, nalle, tumme, vuxenvan as vv, smalt, tygsko } from './173-fraser4.mjs';
+import { golv, a, mini, undrar, ledsen, snall, pratar, flin, halvt as hv, vuxhalv, nalle, tumme, vuxenvan as vv, smalt, tygsko } from './173-fraser4.mjs';
 import { B as DJUR } from './7-djur.mjs';
 import { B as SAKER } from './18-kropp.mjs';
 import { B as KLADER } from './46-klader.mjs';
 import { B as VARD } from './48-sjuk.mjs';
+const UTAN_SVANS = DJUR.hund.replace(/(<g [^>]*>)(<path[^>]*>){3}/, '$1'); // the raised tail looks like the child's second arm
 const { arm, huvud, F, INK, ci, el, st, sh, fl, rr, ror, at } = K, VIT = '#fff';
 
 // ---- helpers
 const vuxenvan = (p) => { const v = vv(p); return v.shirt === p.shirt ? { ...v, shirt: F.tall } : v; };   // never the same colour as the child
+const halvt = (p, x, y, s, inre, o) => ror(`M${x} ${y + 24} V${y + 72}`, p.skin, 24) + hv(p, x, y, s, inre, o);   // with a neck, so that no gap shows under a small head
 const mix = (h, k, t) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(h.slice(i, i + 2), 16) * (1 - t) + parseInt(k.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
 const plaster = (x, y, r = 0, s = 1) => at(x, y, s, rr(-32, -13, 64, 26, 13, F.ros, 6) + rr(-11, -13, 22, 26, 3, VIT, 5), r);
 const varkprat = (b = 0, c = 0) => ogon(b, c) + oro(b) + kinder(b / 2) + sh(`M${-15 + b} 38 q3 -16 15 -16 q12 0 15 16 q-7 -5 -15 0 q-8 5 -15 0Z`, MUN, 6);   // it hurts, and the child says so
@@ -34,7 +36,7 @@ const bilder = {
   var_gor_det_ont: (p) => { const v = skot(p), x = tofs(p) ? 222 : 230, s = .76; return golv + K.pratbubbla(130, 4, 136, 72) + K.blixt(170, 40, 1) + frag(224, 40, .68) + fg(v, { cx: 74, s: .94, inre: pratar(8, 5), pa: lyssn }) + a(v, 74, .94, -1, [32, 206], [42, 234])
     + fg(p, { cx: x, s, inre: ledsen(-8, 1) }) + a(p, x, s, -1, [x - 40, 216], [x - 62, 238]) + sken(x - 42, 219, 13) + st(`M${x - 64} 206 L${x - 74} 196 M${x - 48} 198 L${x - 50} 186`, F.rod, 6) + a(p, x, s, 1, [x + 44, 226], [x + 2, 234], { handen: false }) + at(x - 6, 230, .74, nh(p, 0, 0, -78, 1)) + a(v, 74, .94, 1, [118, 206], [138, 222], { handen: false }) + at(136, 222, .9, pek(v, 0, 0, 2, 30)); },
   det_gor_inte_ont: (p) => { const x = tofs(p) ? 112 : 100; return K.pratbubbla(186, 4, 104, 92) + K.blixt(238, 50, 1.3) + st('M202 22 L274 78', INK, 17) + st('M202 22 L274 78', F.rod, 8) + halvt(p, x, 122, 1, ogon(3) + kinder(2) + sh('M-17 21 H23 Q21 44 3 44 Q-15 44 -17 21Z', MUN, 6), { hoft: [x, 330] })
-    + arm(p, [x + 27, 198], [x + 62, 262], [x + 104, 224], { handen: false }) + tumme(p, x + 108, 192, .84, 4) + arm(p, [x - 27, 198], [x - 56, 246], [x + 38, 242], { kort: true }) + plaster(x - 8, 245, -3, 1.3); },
+    + arm(p, [x + 27, 198], [x + 76, 262], [x + 106, 224], { handen: false }) + tumme(p, x + 108, 192, .84, 4) + ror([[x - 27, 198], [x - 58, 250], [x + 42, 244]], p.skin, 15) + ror([[x - 27, 198], [x - 58, 250], [x - 38, 249]], p.shirt, 17) + ci(x + 48, 243, 13, p.skin, 7) + plaster(x + 2, 246, -3, 1.05); },
   jag_har_ont_i_magen: (p) => { const v = vuxenvan(p), x = tofs(p) ? 92 : 84, s = .84; return golv + ontbubbla(126, 4) + fg(v, { cx: 240, s: .84, inre: snall(-9, 6) }) + a(v, 240, .84, 1, [276, 206], [266, 230]) + a(v, 240, .84, -1, [204, 206], [212, 230]) + fg(p, { cx: x, s, inre: varkprat(8), hals: [x, 186], hoft: [x - 4, 230], lut: 5 })
     + sken(x + 8, 222, 21) + K.blixt(x + 60, 166, .9) + K.blixt(x + 74, 204, .72) + ar(p, s, [x, 186], 1, [x + 54, 212], [x + 40, 238]) + ar(p, s, [x, 186], -1, [x - 58, 210], [x - 50, 226], { handen: false }) + at(x - 50, 226, .9, pek(p, 0, 0, -4, 40)); },
   jag_har_ont_i_huvudet: (p) => narsagt(p, varkprat(8), (q) => sken(84, 88, 24) + K.blixt(34, 30, 1.2) + K.blixt(82, -8, 1.1) + narm(q, 'M88 288 L50 272 L52 160') + pek(q, 52, 140, -58, 46), { lut: -5 }),
@@ -68,7 +70,7 @@ const bilder = {
   jag_ar_nervos: (p) => { const x = tofs(p) ? 104 : 98, v = vuxenvan(p), fj = (m, n, s, c, r) => stor(m, n, s, sh('M0 -4 C-12 -40 -50 -42 -46 -14 C-44 6 -20 8 0 2 C20 8 44 6 46 -14 C50 -42 12 -40 0 -4Z', c, 6) + sh('M0 2 C-22 2 -36 14 -28 30 C-18 42 -4 26 0 8 C4 26 18 42 28 30 C36 14 22 2 0 2Z', c, 6) + st('M0 -14 V20', INK, 8) + st('M0 -14 L-10 -32 M0 -14 L10 -32', INK, 4), r); return vuxsagt(v, 246, 120, .8, ogon(-9, 5) + oro(-8) + st('M-20 32 Q-9 37 2 32', INK, 6.5))   // the butterflies of 80-kanslor3
     + halvt(p, x, 98, .96, ogon(-7, 4) + oro(-3) + kinder(-3) + sh('M-22 25 Q0 21 20 25 Q18 41 -1 41 Q-20 41 -22 25Z', VIT, 6) + st('M-16 33 H14 M-8 25 V40 M5 24 V40', INK, 3.5), { hoft: [x, 330] }) + sh(`M${x - 34} 170 C${x - 62} 190 ${x - 66} 270 ${x - 58} 340 H${x + 58} C${x + 66} 270 ${x + 62} 190 ${x + 34} 170Z`, p.shirt) + ci(x, 250, 42, VIT, 7) + fj(x - 16, 240, .46, F.rav, -18) + fj(x + 17, 248, .42, F.sjo, 16) + fj(x - 8, 272, .36, F.sol, -8)
     + K.droppe(x + 84, 52, 1.1) + K.droppe(x - 78, 44, 1) + arm(p, [x - 44, 192], [x - 72, 238], [x - 16, 196], { handen: false }) + arm(p, [x + 44, 192], [x + 72, 238], [x + 16, 196], { handen: false }) + nh(p, x - 13, 196, 62, -1) + nh(p, x + 14, 192, -62, 1); },
-  jag_ar_inte_radd: (p) => { const x = tofs(p) ? 84 : 70, s = .84; return golv + mini(DJUR.hund, 210, 194, .68, .85) + K.pratbubbla(116, 2, 132, 104) + huvud(182, 60, smalt(p), 'radd', { s: .6 }) + st('M130 92 L234 16', INK, 13) + st('M130 92 L234 16', F.rod, 7)
+  jag_ar_inte_radd: (p) => { const x = tofs(p) ? 84 : 70, s = .84; return golv + mini(UTAN_SVANS, 210, 194, .68, .85) + K.pratbubbla(116, 2, 132, 104) + huvud(182, 60, smalt(p), 'ingen', { s: .6 }) + at(182, 60, .6, ci(-25, 3, 18, VIT, 7) + ci(25, 3, 18, VIT, 7) + ci(-25, 4, 6, INK, 0) + ci(25, 4, 6, INK, 0) + st('M-42 -22 L-18 -32 M42 -22 L18 -32', INK, 7) + el(0, 38, 13, 13, MUN, 7)) + st('M160 99 L204 17', INK, 13) + st('M160 99 L204 17', F.rod, 7)
     + fg(p, { cx: x, s, inre: ogon(6, 2) + kinder(3) + st('M-13 24 Q6 42 24 24', INK, 6.5) }) + a(p, x, s, -1, [x - 40, 222], [x - 32, 246]) + a(p, x, s, 1, [x + 44, 212], [x + 74, 186], { handen: false }) + at(x + 74, 184, .95, stryk(p)); },
   jag_ar_inte_trott: (p) => { const v = vuxenvan(p), x = tofs(p) ? 110 : 98, s = .72, h = [x, 146]; return nattrum + K.mane(182, 50, .72) + rr(16, 176, 20, 102, 9, F.tra) + rr(30, 206, 62, 34, 15, VIT) + sh('M92 240 Q96 212 124 214 H176 V240Z', F.lila) + rr(24, 234, 158, 22, 9, F.tra) + rr(172, 196, 18, 82, 8, F.tra)
     + fg(p, { cx: x, s, hals: h, hoft: [x, 178], huvud: [x, 98], inre: ogon(0, -2) + st('M-40 -20 Q-26 -30 -12 -20 M12 -20 Q26 -30 40 -20', INK, 6) + kinder() + sh('M-21 20 H21 Q19 46 0 46 Q-19 46 -21 20Z', MUN, 6), vb: [[x - 34, 186], [x - 24, 206]], hb: [[x + 34, 186], [x + 24, 206]] }) + ar(p, s, h, -1, [x - 42, 140], [x - 56, 108]) + ar(p, s, h, 1, [x + 42, 140], [x + 56, 108]) + K.fart(`M${x - 18} 222 V230 M${x + 18} 222 V230`)
