@@ -1,6 +1,6 @@
 // Things at home and tools, a fifth time: the thing large and in colour, the room, the car or the bed around it pale.
 import * as K from './kit.mjs';
-const { F, INK, VUXEN, ci, el, st, sh, fl, rr, ror, at, spegla, golv, fart } = K;
+const { F, INK, BARN, VUXEN, ci, el, st, sh, fl, rr, ror, at, spegla, golv, fart } = K;
 import { vrid, blek, pek, tofs, barn, armen } from './delar.mjs';
 import { stor, poly } from './81-sport2.mjs';
 import { B as FORDON } from './9-fordon-fest.mjs';
@@ -56,9 +56,9 @@ export const B = {
   // a rail along the edge of the hob: the child does not reach the hot pan
   spisskydd: (p) => { const c = tofs(p) ? 78 : 68, s = .78; return golv(284, 8, 292) + blek(rr(136, 142, 150, 138, 8, F.stal) + rr(158, 194, 106, 66, 8, F.natt, 7) + [164, 192, 230, 258].map((x) => ci(x, 169, 8, VIT, 5)).join('') + sh('M160 52 H258 V130 H172 Q160 130 160 118Z', F.rod) + rr(150, 42, 118, 18, 8, F.rod, 7) + ci(209, 33, 9, F.natt, 6) + st('M182 26 q-8 -8 0 -16 M236 26 q-8 -8 0 -16', INK, 6))
       + ror('M138 150 V82 H284 V150', F.sol, 10) + ror('M138 142 H284', F.sol, 10) + rad(4, (i) => ror(`M${167 + i * 29.3} 86 V138`, F.sol, 5)) + at(0, 6, 1, barn(p, c, s, () => ({ blick: 8, lut: 4, face: 'oppen', h: null })) + armen(p, c, s, [c + 21, 202], [c + 50, 186], [136, 124])); },
-  // round lids that close the holes: one is in, one is on its way
-  petskydd: (() => { const p = VUXEN.pappa, lock = (x, y) => ci(x, y, 45, F.sol) + rr(x - 30, y - 9, 60, 18, 9, F.orange, 6); return rr(24, 10, 150, 280, 24, VIT) + ci(99, 82, 56, VIT) + lock(99, 82) + ci(99, 212, 56, VIT) + ci(99, 212, 42, F.stal, 6) + ci(80, 212, 8, INK, 0) + ci(118, 212, 8, INK, 0)
-    + arma(p, 'M330 266 L280 222') + st('M206 194 h-26 M206 220 h-26', INK, 18) + st('M206 194 h-24 M206 220 h-24', VIT, 6) + sh('M206 160 Q220 160 220 174 V240 Q220 254 206 254Z', F.sol) + rr(216, 190, 22, 34, 6, F.orange, 6) + at(262, 206, 1.05, sh('M20 -18 C6 -32 -16 -38 -34 -32 Q-46 -26 -36 -16 L-12 -10 L-14 6 L-36 12 Q-46 22 -34 30 C-16 36 8 34 22 22Z', p.skin, 7)); })(),
+  // a round lid sits in the socket: the small hand gets no further; the socket below shows what is under it
+  petskydd: (() => { const p = { ...BARN.alva, shirt: F.sjo }; return blek(rr(24, 8, 176, 284, 26, VIT) + ci(112, 216, 58, VIT) + ci(112, 216, 44, F.stal, 6) + ci(93, 216, 8, INK, 0) + ci(131, 216, 8, INK, 0)) + ci(112, 88, 68, F.blad) + ci(112, 88, 49, F.blad, 6) + st('M98 66 Q84 88 98 110 M126 66 Q140 88 126 110', INK, 6) + st('M58 72 Q64 50 84 38', VIT, 7)
+    + blek(arma(p, 'M330 226 L238 154', 40) + at(216, 134, 1.25, pek(p, 0, 0, -152, 40))); })(),
   // it stands by itself: steps in front, legs behind
   trappstege: golv(284, 14, 286) + ror('M118 66 L98 250 M182 66 L202 250', F.gra, 10) + ror('M106 190 H194', F.gra, 7) + ror('M100 62 V34 Q100 18 116 18 H184 Q200 18 200 34 V62', F.stal, 9) + ror('M92 62 L46 266 M208 62 L254 266', F.stal, 15) + [[110, 78], [158, 88], [206, 98]].map(([y, b]) => rr(150 - b, y, b * 2, 22, 5, F.sol)).join('') + rr(78, 54, 144, 24, 7, F.rod) + rr(28, 260, 34, 22, 7, F.natt, 7) + rr(238, 260, 34, 22, 7, F.natt, 7),
   // a pale strip along the edge, paint on one side of it only

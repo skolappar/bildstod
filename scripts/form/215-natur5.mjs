@@ -1,7 +1,7 @@
 // The parts of a flower, water, shores and mountains seen as landscapes, and what one finds on the ground: the eighth file of
 // nature. A landscape has one thing that parts it from its nearest relative (the dark pool, the footprints, the layers) too large.
 import * as K from './kit.mjs';
-import { barn, blek, kupa, nh, inte } from './delar.mjs';
+import { barn, blek, nh, inte } from './delar.mjs';
 import { B as DJUR } from './30-djur2.mjs';
 const { F, INK, st, sh, fl, el, ci, rr, ror, at } = K, VIT = '#fff';
 
@@ -87,8 +87,9 @@ const stenblock = (p) => golv(284) + sh('M112 284 C92 246 104 176 122 146 C120 9
 
 // ---- found on the ground
 const kisel = (x, y, a, b, c, r = 0, band = null) => at(x, y, 1, el(0, 0, a, b, c, 6.5) + (band ? st(`M${-a * .15} ${-b * .86} Q${a * .16} 0 ${-a * .1} ${b * .86}`, band, 6) : '') + st(`M${-a * .62} ${-b * .1} Q${-a * .5} ${-b * .55} ${-a * .3} ${-b * .62}`, c === VIT ? F.stal : VIT, 5), r);
-const kiselsten = (p) => kisel(108, 264, 31, 19, VIT) + kisel(174, 264, 31, 20, F.tra, 0, F.gradde) + kisel(246, 262, 36, 21, F.stal) + kisel(140, 240, 28, 17, F.gra, -4, VIT) + kisel(208, 239, 29, 17, F.ros, 4)
-  + ror('M38 318 Q30 170 72 156', p.shirt, 34) + linje(kupa(p, 78, 148, 1.96, 92, -1), .52) + [[138, 98, 34, 23, F.gra, -8, VIT], [204, 100, 34, 23, F.stal, 8], [170, 62, 32, 22, F.ros, -4], [114, 66, 26, 18, VIT, 10], [226, 68, 25, 17, F.tra, -6, F.gradde]].map((a) => kisel(...a)).join('') + '';
+const handflata = (p, x, y, s, r) => { const f = 'M-24 -58 L-32 -98 M-8 -62 L-10 -112 M9 -62 L12 -110 M25 -58 L34 -92 M-22 -30 L-48 -46 L-60 -68', h = 'M-19 -54 H19 V-22 H-19Z M0 -30 V12', k = 15 / s; return at(x, y, s, st('M0 22 V100', INK, 34 + k) + st('M0 22 V100', p.shirt, 34) + st(f, INK, 19 + k) + st(h, INK, 33 + k) + st(f, p.skin, 19) + st(h, p.skin, 33), r); }; // the kit's open hand, larger with the line kept
+const kiselsten = (p) => [[40, 236, 27, 17, F.ros], [98, 232, 28, 17, F.gra, VIT], [156, 236, 28, 17, F.ljus], [262, 234, 27, 17, F.tra], [38, 266, 28, 18, F.stal], [98, 264, 31, 19, VIT], [160, 266, 30, 18, F.tra, F.gradde], [262, 266, 28, 18, F.gra]].map(([x, y, a, b, c, d]) => kisel(x, y, a, b, c, 0, d)).join('')
+  + handflata(p, 178, 194, 1.46, -26) + [[118, 118, 28, 21, F.ros, -8], [164, 104, 25, 18, VIT, 10], [178, 146, 29, 20, F.stal, 8], [128, 156, 31, 23, F.gra, -8, VIT]].map((a) => kisel(...a)).join('');
 const barnsten = sh('M30 190 C22 150 44 122 60 96 C78 58 120 50 158 40 C206 30 250 56 262 100 C276 130 284 164 262 198 C240 236 206 236 172 256 C130 276 88 262 62 240 C44 226 34 212 30 190Z', F.orange) + fl('M56 184 C50 154 68 132 84 110 C98 84 130 76 162 66 C198 58 230 78 238 108 C250 134 256 160 238 184 C220 212 190 212 162 230 C130 246 100 236 80 218 C66 208 58 198 56 184Z', F.sol) + st('M74 138 Q88 98 126 84', VIT, 12) + prick([[212, 196, 6], [96, 194, 6], [226, 160, 4]], F.gradde)
   + at(158, 154, 1, st('M-16 -4 L-44 -26 L-54 -14 M-14 6 L-46 12 L-54 28 M-12 14 L-34 38 L-32 52 M16 -4 L44 -26 L54 -14 M14 6 L46 12 L54 28 M12 14 L34 38 L32 52 M-6 -44 L-18 -62 M6 -44 L18 -62', INK, 6) + sh('M-4 -12 C-36 -20 -52 4 -40 36 C-24 34 -8 14 -4 -12Z M4 -12 C36 -20 52 4 40 36 C24 34 8 14 4 -12Z', F.gradde, 5) + el(0, 26, 13, 25, INK, 0) + st('M-9 20 H9 M-9 32 H9', F.bark, 5) + el(0, -8, 13, 13, INK, 0) + ci(0, -32, 14, INK, 0), 16) + glimt(262, 52, 24) + glimt(40, 80, 18);
 const tacka = (x, y) => sh(`M${x - 62} ${y} L${x - 44} ${y - 58} H${x + 44} L${x + 62} ${y}Z`, F.stal) + sh(`M${x - 44} ${y - 58} L${x - 26} ${y - 80} H${x + 62} L${x + 44} ${y - 58}Z`, VIT, 7) + sh(`M${x + 44} ${y - 58} L${x + 62} ${y - 80} L${x + 80} ${y - 24} L${x + 62} ${y}Z`, F.gra, 7) + st(`M${x - 32} ${y - 38} H${x + 6}`, VIT, 9);

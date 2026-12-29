@@ -2,7 +2,7 @@
 import * as K from './kit.mjs';
 const { F, INK, st, sh, fl, el, ci, rr, ror, at } = K;
 // ---- parts (lov, anga, stortfat, storskal, prick, citron, dill, lingon, klubba, makaron, potatis, jordgubbe: as in the other food files)
-const VIT = '#fff', MORK = '#4a2a18', MUN = '#8c2f2a', BETA = '#97203f', BETLJUS = '#dc3a63';
+const VIT = '#fff', MORK = '#4a2a18', MUN = '#8c2f2a', BETA = '#97203f', BETLJUS = '#dc3a63', HALLONDJUP = BETA;
 const lov = (x, y, r = 0, s = 1, c = F.blad) => at(x, y, s, sh('M0 0 C8 -34 44 -42 74 -26 C62 6 28 18 0 0Z', c) + st('M16 -7 Q34 -18 50 -20', INK, 7), r);
 const anga = (x, y) => st(`M${x} ${y} q-12 -12 0 -24 q12 -12 0 -24`, INK, 7);
 const stortfat = (y = 160) => el(150, y, 139, 102, VIT) + el(150, y - 2, 115, 80, F.gradde, 5);
@@ -78,12 +78,11 @@ const alla = {
     + at(130, 148, .9, rr(-17, -16, 34, 30, 6, F.stal, 7) + st('M-6 -10 V6 M6 -10 V6', INK, 5) + sh('M-20 -16 H20 L48 -44 L56 -150 H-56 L-48 -44Z', F.sjo) + sh('M-51 -76 L-54 -120 H54 L51 -76Z', F.rosa, 7) + prick([[-32, -106], [-14, -90], [4, -106], [22, -90], [38, -106], [-36, -88]], F.rav, 14) + st('M-32 -50 L-33 -62', VIT, 9) + rr(-64, -170, 128, 24, 6, F.stal, 7), 47)
     + at(236, 236, 1, rr(-28, -24, 56, 48, 8, F.rod) + st('M-10 -12 V12 M10 -12 V12', INK, 5), 14),
 
-  skagenrora: (() => { const r = (x, y, s, v) => at(x, y, s, sh('M-44 16 C-46 -26 -14 -46 14 -40 C46 -34 54 -2 42 18 C36 32 28 36 18 36 L14 20 C24 10 18 -8 4 -8 C-10 -8 -14 6 -20 18 C-28 28 -42 28 -44 16Z', F.ros, 6 / s) + st('M-18 -34 Q-6 -20 -8 -8 M14 -38 Q14 -20 8 -8 M44 -8 Q28 -8 18 2', VIT, 6), v);
-    return el(150, 258, 142, 26, VIT) + sh('M26 214 Q22 202 38 202 H262 Q278 202 274 214 L266 246 Q264 256 252 256 H48 Q36 256 34 246Z', F.sol) + st('M36 212 H264', F.tra, 9) + prick([[60, 238], [96, 244], [140, 238], [184, 244], [226, 238], [248, 244]], F.tra, 9)
-      + sh('M22 192 C10 170 28 148 50 150 C52 122 78 108 100 112 C116 86 174 82 192 104 C220 100 246 120 246 146 C272 144 290 170 276 192 C268 212 246 204 240 196 C232 218 204 214 198 200 C186 216 160 216 152 200 C140 218 112 214 106 200 C94 214 70 214 62 198 C50 208 30 206 22 192Z', VIT)
-      + r(82, 158, .58, -20) + r(140, 134, .6, 10) + r(208, 146, .58, 30) + r(158, 182, .5, 170) + r(246, 178, .46, 10) + r(108, 190, .42, 40) + r(48, 180, .38, 40)
-      + fl('M60 176 q24 -22 48 -4 q-6 14 -24 14 q-20 2 -24 -10Z M118 152 q22 -18 46 -2 q-6 14 -22 13 q-20 1 -24 -11Z M186 168 q22 -18 44 -2 q-8 14 -22 12 q-18 0 -22 -10Z', VIT) + st('M64 172 q20 -16 40 -2 M122 148 q20 -14 38 0 M190 164 q18 -12 36 0', F.stal, 6)
-      + prick([[108, 132], [168, 140], [74, 190], [222, 128], [158, 196], [214, 196]], F.tall, 9) + [[126, 100], [146, 104], [166, 102], [136, 86], [156, 87]].map(([x, y]) => ci(x, y, 11, F.rav, 5) + ci(x - 3, y - 3, 2.5, VIT, 0)).join('') + dill(84, 76, .84, -26) + citron(246, 84, 34); })(),
+  // the mix itself, in a bowl: whole prawns in pink cream, dill, a spoon; the toast beside
+  skagenrora: (() => { const r = (x, y, s, v) => at(x, y, s, sh('M26 26 C10 20 2 26 -4 36 C6 48 26 48 38 36Z', F.rav, 6 / s) + sh('M-44 16 C-46 -26 -14 -46 14 -40 C46 -34 54 -2 42 18 C36 32 28 36 18 36 L14 20 C24 10 18 -8 4 -8 C-10 -8 -14 6 -20 18 C-28 28 -42 28 -44 16Z', F.ros, 7 / s) + st('M-18 -34 Q-6 -20 -8 -8 M14 -38 Q14 -20 8 -8 M44 -8 Q28 -8 18 2', INK, 4.500 / s), v), mix = 'M18 200 C2 166 24 142 46 146 C44 112 74 98 92 104 C108 74 158 78 168 104 C196 98 214 122 206 146 C232 146 240 176 222 200Z';
+    return at(232, 128, 1, sh('M-44 72 V-26 C-58 -34 -54 -68 -26 -70 H26 C54 -68 58 -34 44 -26 V72 Q44 82 34 82 H-34 Q-44 82 -44 72Z', F.bark) + sh('M-30 60 V-34 C-41 -40 -37 -56 -20 -56 H20 C37 -56 41 -40 30 -34 V60 Q30 68 22 68 H-22 Q-30 68 -30 60Z', F.sol, 5) + prick([[-12, -36], [12, -30], [-10, -6], [14, 6], [16, 32], [-10, 30]], F.tra, 9), 14)
+      + ror('M162 116 L198 26', F.stal, 11) + sh(mix, VIT) + fl(mix, F.rosa, .6) + st(mix) + st('M40 164 q12 -12 26 -4 M96 178 q12 -10 26 -2 M172 116 q10 -4 16 4 M150 176 q10 -8 22 0', VIT, 8) + r(122, 114, .58, 6) + r(74, 144, .54, -24) + r(172, 146, .56, 30) + r(122, 162, .5, 170) + prick([[98, 128], [150, 134], [44, 180], [200, 172], [94, 168], [152, 96], [150, 184], [70, 184]], F.tall, 9) + dill(76, 78, .86, -18)
+      + sh('M10 194 H236 C232 248 196 282 160 282 H86 C50 282 14 248 10 194Z', F.sjo) + rr(4, 184, 238, 22, 11, F.sjo) + st('M42 224 Q56 248 80 260', VIT, 9); })(),
 
   potatissoppa: at(-14, -10, 1, anga(86, 72) + anga(134, 62) + storskal(F.sjo, el(150, 134, 108, 29, F.gradde, 6) + [[80, 132], [122, 144], [184, 142], [150, 124], [214, 128]].map(([x, y], i) => tarn(x, y - 2, F.sol, i * 9 - 16, .84, 7)).join('') + [[104, 122], [152, 148], [184, 120], [220, 144]].map(([x, y]) => el(x, y, 16, 9, F.blad, 5) + el(x, y, 8, 4, VIT, 0)).join('') + ror('M214 126 L252 30', F.stal, 9), 132))
     + potatis(172, 242, 1.1, -8) + [[248, 222, 36], [226, 262, 27]].map(([x, y, r]) => ci(x, y, r, F.gradde) + [.72, .44, .16].map((q) => ci(x, y, r * q, 'none', 5).replace(INK, F.blad)).join('')).join(''),
@@ -124,10 +123,12 @@ const alla = {
         + [[10, 6, 20], [30, -3, -30], [-14, 7, 60]].map(([a, b, r]) => el(x + a * s, y + b * s, 9, 5, F.gradde, 4, r)).join(''); };
     return f(76, 136, VIT, 1) + f(224, 136, VIT, 1) + f(150, 196, F.rod, 1.24) + st('M150 78 C146 110 154 140 150 192', INK, 22) + st('M150 78 C146 110 154 140 150 194', F.bark, 9) + ror('M172 50 L270 22', F.stal, 9) + el(142, 60, 46, 24, F.stal, 8, -12) + el(142, 58, 33, 13, F.bark, 6, -12) + sh('M118 68 Q136 84 164 72 Q164 92 152 96 Q142 92 118 68Z', F.bark, 6); })(),
 
-  // jelly sweets shaped like a raspberry: few big beads, sugar, no leaf – and the paper bag they come in
-  gelehallon: (() => { const P = [[-26, -46], [26, -46], [0, -52], [-46, -12], [-16, -18], [16, -18], [46, -12], [-32, 20], [0, 16], [32, 20], [-14, 48], [14, 48]];
-    const g = (x, y, s, r = 0) => at(x, y, s, P.map(([a, b]) => ci(a, b, 22, INK, 15 / s)).join('') + P.map(([a, b]) => ci(a, b, 21, F.rod, 0)).join('') + P.map(([a, b]) => st(`M${a - 15} ${b + 11} Q${a} ${b + 25} ${a + 15} ${b + 11}`, MUN, 4 / s) + st(`M${a - 11} ${b - 2} Q${a - 9} ${b - 11} ${a} ${b - 12}`, F.ros, 5 / s)).join('') + prick([[-36, -52], [-4, -36], [32, -30], [-30, -2], [8, 0], [48, 4], [-46, 14], [-18, 36], [22, 38], [0, 62], [12, -62], [-58, -18], [36, 6]], VIT, 8 / s), r);
-    return g(190, 50, .56, -16) + g(240, 62, .56, 18) + sh('M146 82 L158 94 L170 82 L182 94 L194 82 L206 94 L218 82 L230 94 L242 82 L254 94 L266 82 L278 94 L272 214 H152Z', VIT) + st('M176 100 V208 M206 100 V208 M236 100 V208 M264 100 L262 208', F.ros, 11) + g(84, 122, .94, -10) + g(196, 212, .94, 12) + g(78, 240, .62, 24); })(),
+  // one big jelly sweet: a raspberry in rows of round beads, no leaf, shining and sugared; more of them in the tied bag
+  gelehallon: (() => { const P = [[4, 27], [5, 27], [6, 25], [5, 26], [4, 26], [3, 23]].flatMap(([n, b], r) => Array.from({ length: n }, (_, i) => [(i - (n - 1) / 2) * b, -62 + r * 23]));
+    const ber = (s, w) => P.map(([a, b]) => ci(a, b, 16, INK, w * 2 / s)).join(''), g = (x, y, s, r = 0) => at(x, y, s, ber(s, 7) + P.map(([a, b]) => ci(a, b, 15.500, F.rod, 4).replace(INK, HALLONDJUP) + st(`M${a - 7} ${b - 1} Q${a - 6} ${b - 8} ${a + 1} ${b - 9}`, VIT, 4)).join('')
+      + [[-27, -50, 20], [14, -50, 50], [-52, -28, 10], [-14, -28, 30], [26, -27, 0], [52, -30, 60], [-38, -4, 20], [0, -4, 40], [38, -4, 10], [-26, 19, 30], [14, 19, 50], [-12, 42, 20], [26, 41, 0], [0, 62, 40]].map(([a, b, v]) => at(a, b, 1, rr(-4.500, -4.500, 9, 9, 1.500, VIT, 0), v)).join(''), r);
+    const l = (x, y, r) => at(x, y, .38, ber(.38, 5) + P.map(([a, b]) => ci(a, b, 16, F.rod, 0) + ci(a - 3, b - 4, 5, F.rosa, 0)).join(''), r);
+    return sh('M182 24 L196 38 L212 16 L226 36 L244 18 L252 40 L270 30 L246 76 H206Z', F.is) + sh('M208 74 C166 92 150 130 152 176 Q154 222 186 224 H258 Q284 222 284 176 C284 130 272 92 246 74Z', F.is) + l(226, 112, 10) + l(250, 158, -14) + l(222, 184, 30) + ror('M204 76 H248', F.sol, 9) + g(108, 182, 1.16, -8); })(),
 
 
   saltkringlor: (() => { const k = (x, y, s, r) => { const d = 'M-34 70 C-8 32 40 8 62 -16 C86 -46 68 -80 38 -78 C14 -76 2 -56 0 -34 C-2 -56 -14 -76 -38 -78 C-68 -80 -86 -46 -62 -16 C-40 8 8 32 34 70', b = 'M-62 -16 C-92 20 -76 66 -34 70 Q0 78 34 70 C76 66 92 20 62 -16';
@@ -151,5 +152,5 @@ const alla = {
 
 };
 // moved a little so that everything lies in the middle and well inside
-const plats = { kottbullar_med_potatismos: [3, 15, 0.982], grot_med_mjolk: [14, 7, 0.966], spagetti_och_kottfarssas: [6, -4, 0.962], ris_och_kyckling: [3, -7, 0.979], makaronilada: [8, 2, 0.949], klyftpotatis: [3, 1, 0.982], kalpudding: [10, 5, 0.976], kaviar_pa_tub: [8, 10, 0.982], skagenrora: [6, 5, 0.962], potatissoppa: [10, 10, 0.962], gulaschsoppa: [10, 12, 0.962], chokladpudding: [-15, -2, 1.069], ostkaka: [6, 1, 0.962], morotskaka: [8, -6, 0.943], rulltarta: [6, -25, 0.962], jordgubbstarta: [6, -2, 0.962], havreflarn: [11, 6, 0.982], knack: [4, 9, 0.972], gelehallon: [7, 9, 0.966], saltkringlor: [7, 12, 0.943], riskaka: [5, 5, 1], iste: [-3, 7, 0.993] };
+const plats = { kottbullar_med_potatismos: [3, 15, 0.982], grot_med_mjolk: [14, 7, 0.966], spagetti_och_kottfarssas: [6, -4, 0.962], ris_och_kyckling: [3, -7, 0.979], makaronilada: [8, 2, 0.949], klyftpotatis: [3, 1, 0.982], kalpudding: [10, 5, 0.976], kaviar_pa_tub: [8, 10, 0.982], potatissoppa: [10, 10, 0.962], gulaschsoppa: [10, 12, 0.962], chokladpudding: [-15, -2, 1.069], ostkaka: [6, 1, 0.962], morotskaka: [8, -6, 0.943], rulltarta: [6, -25, 0.962], jordgubbstarta: [6, -2, 0.962], havreflarn: [11, 6, 0.982], knack: [4, 9, 0.972], saltkringlor: [7, 12, 0.943], riskaka: [5, 5, 1], iste: [-3, 7, 0.993] };
 export const B = Object.fromEntries(Object.entries(alla).map(([id, i]) => [id, plats[id] ? at(...plats[id], i) : i]));

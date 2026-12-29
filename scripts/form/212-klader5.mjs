@@ -20,10 +20,10 @@ const tvaben = (p, s) => at(6, 6, 1, benet(p) + s) + at(142, 14, 1, benet(p) + s
 // A low shoe from the side, the toe to the right
 const SKO = 'M-80 40 V-22 Q-80 -42 -62 -38 Q-40 -24 -18 -36 Q-8 -42 2 -32 L28 -6 Q52 4 70 8 Q90 16 90 40Z';
 const sula = (c) => rr(-90, 32, 188, 24, 12, c);
-const KNOPPAR = [0, 1].flatMap((r) => [0, 1, 2].map((k) => [-34 + k * 11, -2 + r * 12]));
-const kardsko = (oppen) => sh('M-24 -34 L-14 -58 Q6 -62 20 -44 L24 -10Z', F.natt, 7) + sh(SKO, F.lila) + sh('M50 2 Q90 8 90 40 H52 Q40 20 50 2Z', F.lila, 7) + sh('M-80 40 V-22 Q-80 -42 -62 -38 L-54 -34 Q-48 4 -52 40Z', F.natt, 7) + sula(VIT)
-  + (oppen ? rr(-43, -13, 40, 31, 6, F.gradde, 6) + prick(KNOPPAR, F.gra, 3) + sh('M-18 -36 L8 -28 C22 -62 8 -96 -30 -112 Q-44 -114 -48 -102 Q-50 -92 -40 -86 C-20 -76 -12 -60 -18 -36Z', F.sol, 7) + fl('M-13.5 -37 L-7 -35 C2 -62 -8 -84 -36 -96 Q-43 -98 -44 -100 Q-46 -94 -39 -90 C-16 -78 -8 -60 -13.5 -37Z', F.gradde)
-    : sh('M-18 -37 L8 -28 L-2 18 Q-6 28 -16 26 L-32 22 Q-40 18 -38 8Z', F.sol, 7)) + sh('M20 -14 L42 0 L34 22 Q30 30 20 28 L10 26 Q2 22 5 14Z', F.sol, 7);
+const fuzz = (x, y, n, h) => { const b = n * 7; return sh(`M${x} ${y}` + ' l3.5 -6 l3.5 6'.repeat(n) + ' l6 3.5 l-6 3.5'.repeat(h) + ' l-3.5 6 l-3.5 -6'.repeat(n) + ' l-6 -3.5 l6 -3.5'.repeat(h) + 'Z', F.gradde, 5) + st([...Array(n - 1)].map((_, k) => `M${x + 7 + k * 7} ${y + 6} v${h * 7 - 12}`).join(' '), F.gra, 3); }; // the rough side of velcro
+const kardsko = (oppen) => sh('M-24 -34 L-14 -58 Q6 -62 20 -44 L24 -10Z', F.sjo, 7) + sh(SKO, F.sjo) + sh('M50 2 Q90 8 90 40 H52 Q40 20 50 2Z', F.is, 7) + sh('M-80 40 V-22 Q-80 -42 -62 -38 L-54 -34 Q-48 4 -52 40Z', F.natt, 7) + sula(VIT)
+  + (oppen ? fuzz(-41, -7, 5, 3) + at(-6, -30, 1, sh('M-16 4 L-15 -58 Q-15 -70 -3 -70 H5 Q17 -70 17 -58 L18 6Z', F.is, 7) + fuzz(-9, -55, 3, 4), -38) + sh('M-20 -36 L10 -27 L5 -8 L-27 -16Z', F.natt, 7) // turned up, the rough side towards us; it fastens on the patch below
+    : sh('M-18 -37 L8 -28 L-2 18 Q-6 28 -16 26 L-32 22 Q-40 18 -38 8Z', F.natt, 7)) + sh('M20 -14 L42 0 L34 22 Q30 30 20 28 L10 26 Q2 22 5 14Z', F.natt, 7);
 
 export const B = {
   regnbyxor: sh('M86 44 H214 L244 262 Q245 276 232 276 H178 Q167 276 165 266 L150 158 L135 266 Q133 276 122 276 H68 Q55 276 56 262Z', F.sol) + st('M150 58 V112 M104 74 L92 104 M196 74 L208 104 M61 244 H137 M163 244 H239', INK, 6) + rr(80, 22, 140, 34, 12, F.sol) + st('M100 32 V46 M120 32 V46 M180 32 V46 M200 32 V46', INK, 5) + st('M150 44 L138 78 M150 44 L164 76', INK, 13) + st('M150 44 L138 78 M150 44 L164 76', VIT, 5)
