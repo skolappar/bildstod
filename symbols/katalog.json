@@ -79340,7 +79340,12 @@
   "namn": "Blöta händerna",
   "kategori": "vardag",
   "sokord": [
-   "blöta händerna"
+   "blöta händerna",
+   "skölja",
+   "vatten på händerna",
+   "under kranen",
+   "händerna under vattnet",
+   "tvätta händerna"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79349,25 +79354,41 @@
   "namn": "Gnugga händerna",
   "kategori": "vardag",
   "sokord": [
-   "gnugga händerna"
+   "gnugga händerna",
+   "tvåla in",
+   "löddra",
+   "skum på händerna",
+   "tvätta händerna",
+   "gnida"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
  {
-  "id": "lyfta_pa_locket",
-  "namn": "Lyfta på locket",
+  "id": "byta_handduk",
+  "namn": "Byta handduk",
   "kategori": "vardag",
   "sokord": [
-   "lyfta på locket"
+   "byta handduk",
+   "ny handduk",
+   "ren handduk",
+   "smutsig handduk",
+   "tvättkorg",
+   "hänga upp en ren handduk"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
  {
-  "id": "ta_pa_tandkram",
-  "namn": "Ta på tandkräm",
+  "id": "skruva_pa_korken",
+  "namn": "Skruva på korken",
   "kategori": "vardag",
   "sokord": [
-   "ta på tandkräm"
+   "skruva på korken",
+   "sätta på korken",
+   "stänga tuben",
+   "tandkrämskork",
+   "sätta på locket",
+   "tandkräm",
+   "skruva igen"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79376,7 +79397,12 @@
   "namn": "Borsta uppe",
   "kategori": "vardag",
   "sokord": [
-   "borsta uppe"
+   "borsta uppe",
+   "övre tänderna",
+   "tänderna där uppe",
+   "överkäken",
+   "borsta tänderna",
+   "tandborstning"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79385,7 +79411,12 @@
   "namn": "Borsta nere",
   "kategori": "vardag",
   "sokord": [
-   "borsta nere"
+   "borsta nere",
+   "nedre tänderna",
+   "tänderna där nere",
+   "underkäken",
+   "borsta tänderna",
+   "tandborstning"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79394,7 +79425,11 @@
   "namn": "Borsta tungan",
   "kategori": "vardag",
   "sokord": [
-   "borsta tungan"
+   "borsta tungan",
+   "räcka ut tungan",
+   "rengöra tungan",
+   "tandborstning",
+   "borsta tänderna"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79403,7 +79438,12 @@
   "namn": "Blöta håret",
   "kategori": "vardag",
   "sokord": [
-   "blöta håret"
+   "blöta håret",
+   "vatten i håret",
+   "duscha håret",
+   "tvätta håret",
+   "skölja håret",
+   "blött hår"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79412,7 +79452,11 @@
   "namn": "Ta schampo",
   "kategori": "vardag",
   "sokord": [
-   "ta schampo"
+   "ta schampo",
+   "schampo i handen",
+   "schamponera",
+   "tvätta håret",
+   "hårtvätt"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79421,7 +79465,12 @@
   "namn": "Ta balsam",
   "kategori": "vardag",
   "sokord": [
-   "ta balsam"
+   "ta balsam",
+   "balsam i håret",
+   "hårbalsam",
+   "mjukt hår",
+   "tvätta håret",
+   "hårtvätt"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79430,7 +79479,12 @@
   "namn": "Kliva ner i badet",
   "kategori": "vardag",
   "sokord": [
-   "kliva ner i badet"
+   "kliva ner i badet",
+   "gå ner i badkaret",
+   "kliva i badet",
+   "bada",
+   "badkar",
+   "ta ett bad"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79439,7 +79493,12 @@
   "namn": "Kliva upp ur badet",
   "kategori": "vardag",
   "sokord": [
-   "kliva upp ur badet"
+   "kliva upp ur badet",
+   "gå upp ur badkaret",
+   "badat klart",
+   "sluta bada",
+   "upp ur vattnet",
+   "badkar"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79448,7 +79507,12 @@
   "namn": "Släppa ut vattnet",
   "kategori": "vardag",
   "sokord": [
-   "släppa ut vattnet"
+   "släppa ut vattnet",
+   "dra ur proppen",
+   "tömma badkaret",
+   "propp",
+   "avlopp",
+   "vattnet rinner ut"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79457,7 +79521,11 @@
   "namn": "Torka mellan tårna",
   "kategori": "vardag",
   "sokord": [
-   "torka mellan tårna"
+   "torka mellan tårna",
+   "torka fötterna",
+   "torka tårna",
+   "handduk",
+   "torra fötter"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79466,7 +79534,12 @@
   "namn": "Torka ryggen",
   "kategori": "vardag",
   "sokord": [
-   "torka ryggen"
+   "torka ryggen",
+   "torka sig",
+   "handduk",
+   "torka sig på ryggen",
+   "efter badet",
+   "efter duschen"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79475,7 +79548,12 @@
   "namn": "Smörja in händerna",
   "kategori": "vardag",
   "sokord": [
-   "smörja in händerna"
+   "smörja in händerna",
+   "handkräm",
+   "kräm på händerna",
+   "hudkräm",
+   "smörja",
+   "torra händer"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79484,7 +79562,11 @@
   "namn": "Använda tandtråd",
   "kategori": "vardag",
   "sokord": [
-   "använda tandtråd"
+   "använda tandtråd",
+   "tandtråd",
+   "göra rent mellan tänderna",
+   "tandhygien",
+   "tänder"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79493,7 +79575,11 @@
   "namn": "Byta tandborste",
   "kategori": "vardag",
   "sokord": [
-   "byta tandborste"
+   "byta tandborste",
+   "ny tandborste",
+   "slänga tandborsten",
+   "gammal tandborste",
+   "utsliten tandborste"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79502,7 +79588,12 @@
   "namn": "Låsa toadörren",
   "kategori": "vardag",
   "sokord": [
-   "låsa toadörren"
+   "låsa toadörren",
+   "låsa toaletten",
+   "låsa dörren",
+   "lås",
+   "vara ifred på toa",
+   "upptaget"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79511,7 +79602,12 @@
   "namn": "Klippa tånaglarna",
   "kategori": "vardag",
   "sokord": [
-   "klippa tånaglarna"
+   "klippa tånaglarna",
+   "klippa naglarna",
+   "tånaglar",
+   "nagelklippare",
+   "naglarna på fötterna",
+   "fotvård"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79520,7 +79616,12 @@
   "namn": "Hälla skum i badet",
   "kategori": "vardag",
   "sokord": [
-   "hälla skum i badet"
+   "hälla skum i badet",
+   "badskum",
+   "bubbelbad",
+   "skumbad",
+   "bubblor i badet",
+   "badkar"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79529,7 +79630,13 @@
   "namn": "Prova vattnet med handen",
   "kategori": "vardag",
   "sokord": [
-   "prova vattnet med handen"
+   "prova vattnet med handen",
+   "prova vattnet",
+   "känna på vattnet",
+   "lagom varmt",
+   "badtemperatur",
+   "hur varmt är vattnet",
+   "badvatten"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79538,7 +79645,12 @@
   "namn": "Vira in sig i handduken",
   "kategori": "vardag",
   "sokord": [
-   "vira in sig i handduken"
+   "vira in sig i handduken",
+   "svepa handduken om sig",
+   "badhandduk",
+   "torka sig",
+   "linda in sig",
+   "efter badet"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79547,7 +79659,11 @@
   "namn": "Ställa tillbaka tandborsten",
   "kategori": "vardag",
   "sokord": [
-   "ställa tillbaka tandborsten"
+   "ställa tillbaka tandborsten",
+   "sätta tandborsten i muggen",
+   "tandborstmugg",
+   "lägga undan tandborsten",
+   "färdigborstat"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79556,7 +79672,11 @@
   "namn": "Kliva upp på pallen",
   "kategori": "vardag",
   "sokord": [
-   "kliva upp på pallen"
+   "kliva upp på pallen",
+   "stå på pallen",
+   "pall",
+   "nå upp till handfatet",
+   "ställa sig på pallen"
   ],
   "subject": "drawn by hand in scripts/form (219-steg1)"
  },
@@ -79565,7 +79685,12 @@
   "namn": "Ta på tröja",
   "kategori": "vardag",
   "sokord": [
-   "ta på tröja"
+   "ta på tröja",
+   "tröjan på",
+   "dra tröjan över huvudet",
+   "klä på sig",
+   "ta på sig",
+   "trä på tröjan"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79574,7 +79699,11 @@
   "namn": "Ta på halsduk",
   "kategori": "vardag",
   "sokord": [
-   "ta på halsduk"
+   "ta på halsduk",
+   "vira halsduken",
+   "halsduken på",
+   "klä på sig",
+   "halsduk"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79583,16 +79712,27 @@
   "namn": "Ta på regnkläder",
   "kategori": "vardag",
   "sokord": [
-   "ta på regnkläder"
+   "ta på regnkläder",
+   "regnjacka",
+   "regnbyxor",
+   "galonkläder",
+   "klä sig för regn",
+   "regnställ"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
  {
-  "id": "ta_pa_forklade",
-  "namn": "Ta på förkläde",
+  "id": "ta_pa_malarskjorta",
+  "namn": "Ta på målarskjorta",
   "kategori": "vardag",
   "sokord": [
-   "ta på förkläde"
+   "ta på målarskjorta",
+   "målarrock",
+   "målarförkläde",
+   "skydda kläderna",
+   "gammal skjorta",
+   "måla",
+   "klä på sig"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79601,25 +79741,40 @@
   "namn": "Ta av vantarna",
   "kategori": "vardag",
   "sokord": [
-   "ta av vantarna"
+   "ta av vantarna",
+   "vantarna av",
+   "dra av vantarna",
+   "ta av handskarna",
+   "klä av sig",
+   "vantar"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
  {
-  "id": "ta_av_strumporna",
-  "namn": "Ta av strumporna",
+  "id": "dra_upp_strumporna",
+  "namn": "Dra upp strumporna",
   "kategori": "vardag",
   "sokord": [
-   "ta av strumporna"
+   "dra upp strumporna",
+   "strumpan har hasat ner",
+   "strumporna hasar",
+   "strumpa",
+   "klä på sig",
+   "rätta till strumpan"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
  {
-  "id": "knappa_knapparna",
-  "namn": "Knäppa knapparna",
+  "id": "fel_knapp_i_fel_hal",
+  "namn": "Fel knapp i fel hål",
   "kategori": "vardag",
   "sokord": [
-   "knäppa knapparna"
+   "fel knapp i fel hål",
+   "knäppt fel",
+   "snett knäppt",
+   "knapparna är fel",
+   "koftan är sned",
+   "knäppa om"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79628,7 +79783,11 @@
   "namn": "Vända tröjan rätt",
   "kategori": "vardag",
   "sokord": [
-   "vända tröjan rätt"
+   "vända tröjan rätt",
+   "tröjan är ut och in",
+   "avig tröja",
+   "vända ut och in",
+   "rätt sida ut"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79637,7 +79796,11 @@
   "namn": "Stoppa in tröjan",
   "kategori": "vardag",
   "sokord": [
-   "stoppa in tröjan"
+   "stoppa in tröjan",
+   "stoppa ner tröjan",
+   "tröjan i byxorna",
+   "stoppa ner skjortan",
+   "tröjan hänger ute"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79646,16 +79809,25 @@
   "namn": "Rätt sko på rätt fot",
   "kategori": "vardag",
   "sokord": [
-   "rätt sko på rätt fot"
+   "rätt sko på rätt fot",
+   "skorna sitter rätt",
+   "höger och vänster sko",
+   "skorna rätt",
+   "ta på skorna"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
  {
-  "id": "trojan_ar_bak_och_fram",
-  "namn": "Tröjan är bak och fram",
+  "id": "blixtlaset_har_fastnat",
+  "namn": "Blixtlåset har fastnat",
   "kategori": "vardag",
   "sokord": [
-   "tröjan är bak och fram"
+   "blixtlåset har fastnat",
+   "dragkedjan har fastnat",
+   "tyg i blixtlåset",
+   "blixtlåset kärvar",
+   "det går inte att dra upp",
+   "hjälp med jackan"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79664,7 +79836,12 @@
   "namn": "Hänga på galge",
   "kategori": "vardag",
   "sokord": [
-   "hänga på galge"
+   "hänga på galge",
+   "hänga upp",
+   "galge",
+   "hänga upp kläder",
+   "garderob",
+   "klädhängare"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79673,7 +79850,11 @@
   "namn": "Ta av halsduken",
   "kategori": "vardag",
   "sokord": [
-   "ta av halsduken"
+   "ta av halsduken",
+   "halsduken av",
+   "klä av sig",
+   "halsduk",
+   "ta av ytterkläder"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79682,7 +79863,12 @@
   "namn": "Ta på ryggsäcken",
   "kategori": "vardag",
   "sokord": [
-   "ta på ryggsäcken"
+   "ta på ryggsäcken",
+   "ryggsäcken på",
+   "sätta på sig ryggsäcken",
+   "ta på väskan",
+   "ryggsäck",
+   "skolväska"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79691,7 +79877,12 @@
   "namn": "Ta av ryggsäcken",
   "kategori": "vardag",
   "sokord": [
-   "ta av ryggsäcken"
+   "ta av ryggsäcken",
+   "ryggsäcken av",
+   "ställa ner ryggsäcken",
+   "ta av väskan",
+   "ryggsäck",
+   "skolväska"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79700,7 +79891,11 @@
   "namn": "Fel sko på fel fot",
   "kategori": "vardag",
   "sokord": [
-   "fel sko på fel fot"
+   "fel sko på fel fot",
+   "skorna sitter fel",
+   "fel fot",
+   "höger och vänster sko",
+   "skorna är fel"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79709,7 +79904,11 @@
   "namn": "Vända strumpan rätt",
   "kategori": "vardag",
   "sokord": [
-   "vända strumpan rätt"
+   "vända strumpan rätt",
+   "strumpan är ut och in",
+   "avig strumpa",
+   "vända ut och in",
+   "strumpa"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79718,7 +79917,12 @@
   "namn": "Tvätta leriga stövlar",
   "kategori": "vardag",
   "sokord": [
-   "tvätta leriga stövlar"
+   "tvätta leriga stövlar",
+   "leriga stövlar",
+   "spola av stövlarna",
+   "borsta stövlarna",
+   "lera",
+   "smutsiga stövlar"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79727,7 +79931,11 @@
   "namn": "Ta på armbandsklockan",
   "kategori": "vardag",
   "sokord": [
-   "ta på armbandsklockan"
+   "ta på armbandsklockan",
+   "klocka på armen",
+   "sätta på klockan",
+   "armbandsur",
+   "klockarmband"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79736,7 +79944,12 @@
   "namn": "Tappa vanten",
   "kategori": "vardag",
   "sokord": [
-   "tappa vanten"
+   "tappa vanten",
+   "tappad vante",
+   "borttappad vante",
+   "vanten ramlar",
+   "förlora vanten",
+   "vante"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79745,7 +79958,12 @@
   "namn": "Kläder på golvet",
   "kategori": "vardag",
   "sokord": [
-   "kläder på golvet"
+   "kläder på golvet",
+   "stökigt",
+   "kläderna ligger på golvet",
+   "plocka upp kläderna",
+   "smutstvätt",
+   "oordning"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79754,7 +79972,12 @@
   "namn": "Trä in handen i ärmen",
   "kategori": "vardag",
   "sokord": [
-   "trä in handen i ärmen"
+   "trä in handen i ärmen",
+   "handen genom ärmen",
+   "armen i ärmen",
+   "sticka ut handen",
+   "ärm",
+   "klä på sig"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79763,7 +79986,12 @@
   "namn": "Dra åt kardborren",
   "kategori": "vardag",
   "sokord": [
-   "dra åt kardborren"
+   "dra åt kardborren",
+   "kardborreband",
+   "spänna skon",
+   "stänga skon",
+   "kardborreskor",
+   "ta på skorna"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79772,7 +80000,12 @@
   "namn": "Ta på reflexväst",
   "kategori": "vardag",
   "sokord": [
-   "ta på reflexväst"
+   "ta på reflexväst",
+   "reflexvästen på",
+   "väst",
+   "gul väst",
+   "synas i trafiken",
+   "klä på sig"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79781,7 +80014,11 @@
   "namn": "Lägga kläder på stolen",
   "kategori": "vardag",
   "sokord": [
-   "lägga kläder på stolen"
+   "lägga kläder på stolen",
+   "lägga fram kläder",
+   "kläderna på stolen",
+   "lägga undan kläderna",
+   "klä av sig"
   ],
   "subject": "drawn by hand in scripts/form (220-steg2)"
  },
@@ -79790,7 +80027,13 @@
   "namn": "Mäta mjöl",
   "kategori": "mat",
   "sokord": [
-   "mäta mjöl"
+   "mäta mjöl",
+   "måtta",
+   "decilitermått",
+   "mjöl",
+   "baka",
+   "mått",
+   "mäta upp mjöl"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79799,7 +80042,12 @@
   "namn": "Hälla i mjölk",
   "kategori": "mat",
   "sokord": [
-   "hälla i mjölk"
+   "hälla i mjölk",
+   "mjölk i bunken",
+   "blanda i mjölk",
+   "baka",
+   "smet",
+   "tillsätta mjölk"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79808,7 +80056,12 @@
   "namn": "Hälla i formen",
   "kategori": "mat",
   "sokord": [
-   "hälla i formen"
+   "hälla i formen",
+   "hälla smeten i formen",
+   "kakform",
+   "smet",
+   "baka kaka",
+   "bakform"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79817,7 +80070,12 @@
   "namn": "Sätta in i ugnen",
   "kategori": "mat",
   "sokord": [
-   "sätta in i ugnen"
+   "sätta in i ugnen",
+   "ställa in i ugnen",
+   "grädda",
+   "in i ugnen",
+   "baka",
+   "ugnsvantar"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79826,16 +80084,26 @@
   "namn": "Slicka skeden",
   "kategori": "mat",
   "sokord": [
-   "slicka skeden"
+   "slicka skeden",
+   "slicka sleven",
+   "smaka på smeten",
+   "slicka smet",
+   "kaksmet",
+   "slev"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
  {
-  "id": "dekorera_tartan",
-  "namn": "Dekorera tårtan",
+  "id": "lagga_i_muffinsformar",
+  "namn": "Lägga i muffinsformar",
   "kategori": "mat",
   "sokord": [
-   "dekorera tårtan"
+   "lägga i muffinsformar",
+   "muffinsformar",
+   "pappersformar",
+   "muffinsplåt",
+   "baka muffins",
+   "cupcakes"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79844,7 +80112,12 @@
   "namn": "Strö på strössel",
   "kategori": "mat",
   "sokord": [
-   "strö på strössel"
+   "strö på strössel",
+   "strössel",
+   "strö över",
+   "pynta muffins",
+   "cupcake",
+   "dekorera bakelse"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79853,7 +80126,12 @@
   "namn": "Skala morot",
   "kategori": "mat",
   "sokord": [
-   "skala morot"
+   "skala morot",
+   "skala morötter",
+   "morotsskal",
+   "skalare",
+   "skala grönsaker",
+   "potatisskalare"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79862,7 +80140,11 @@
   "namn": "Skala banan",
   "kategori": "mat",
   "sokord": [
-   "skala banan"
+   "skala banan",
+   "ta av skalet",
+   "bananskal",
+   "öppna bananen",
+   "skala frukt"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79871,7 +80153,11 @@
   "namn": "Skala ägg",
   "kategori": "mat",
   "sokord": [
-   "skala ägg"
+   "skala ägg",
+   "ta av äggskalet",
+   "äggskal",
+   "kokt ägg",
+   "skala ägget"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79880,7 +80166,12 @@
   "namn": "Skölja frukt",
   "kategori": "mat",
   "sokord": [
-   "skölja frukt"
+   "skölja frukt",
+   "tvätta frukt",
+   "skölja vindruvor",
+   "skölja äpple",
+   "durkslag",
+   "rengöra frukt"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79889,7 +80180,12 @@
   "namn": "Skiva gurka",
   "kategori": "mat",
   "sokord": [
-   "skiva gurka"
+   "skiva gurka",
+   "skära gurka",
+   "gurkskivor",
+   "skära i skivor",
+   "hacka gurka",
+   "skärbräda"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79898,7 +80194,11 @@
   "namn": "Riva morot",
   "kategori": "mat",
   "sokord": [
-   "riva morot"
+   "riva morot",
+   "riva morötter",
+   "rivna morötter",
+   "rivjärn",
+   "morotssallad"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79907,7 +80207,12 @@
   "namn": "Lägga på ost",
   "kategori": "mat",
   "sokord": [
-   "lägga på ost"
+   "lägga på ost",
+   "ost på smörgåsen",
+   "ostskiva",
+   "ostmacka",
+   "ostsmörgås",
+   "göra macka"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79916,7 +80221,11 @@
   "namn": "Blanda sallad",
   "kategori": "mat",
   "sokord": [
-   "blanda sallad"
+   "blanda sallad",
+   "göra sallad",
+   "salladsbestick",
+   "vända sallad",
+   "röra om salladen"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79925,7 +80234,11 @@
   "namn": "Mosa banan",
   "kategori": "mat",
   "sokord": [
-   "mosa banan"
+   "mosa banan",
+   "bananmos",
+   "mosad banan",
+   "mosa med gaffel",
+   "krossa banan"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79934,16 +80247,26 @@
   "namn": "Mixa smoothie",
   "kategori": "mat",
   "sokord": [
-   "mixa smoothie"
+   "mixa smoothie",
+   "göra smoothie",
+   "mixer",
+   "mixa bär",
+   "blanda smoothie",
+   "starta mixern"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
  {
-  "id": "kavla_degen",
-  "namn": "Kavla degen",
+  "id": "rora_i_smeten",
+  "namn": "Röra i smeten",
   "kategori": "mat",
   "sokord": [
-   "kavla degen"
+   "röra i smeten",
+   "röra om",
+   "kaksmet",
+   "träslev",
+   "blanda smet",
+   "baka"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79952,7 +80275,12 @@
   "namn": "Ta ut kakor med mått",
   "kategori": "mat",
   "sokord": [
-   "ta ut kakor med mått"
+   "ta ut kakor med mått",
+   "kakmått",
+   "pepparkaksform",
+   "stansa ut kakor",
+   "baka pepparkakor",
+   "pepparkaksdeg"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79961,7 +80289,11 @@
   "namn": "Rulla köttbullar",
   "kategori": "mat",
   "sokord": [
-   "rulla köttbullar"
+   "rulla köttbullar",
+   "göra köttbullar",
+   "forma köttbullar",
+   "köttfärs",
+   "rulla bollar"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79970,16 +80302,26 @@
   "namn": "Låta degen jäsa",
   "kategori": "mat",
   "sokord": [
-   "låta degen jäsa"
+   "låta degen jäsa",
+   "degen jäser",
+   "jäsa",
+   "vänta på degen",
+   "degen växer",
+   "jäsa under handduk"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
  {
-  "id": "halla_upp_vatten",
-  "namn": "Hälla upp vatten",
+  "id": "hacka_lok",
+  "namn": "Hacka lök",
   "kategori": "mat",
   "sokord": [
-   "hälla upp vatten"
+   "hacka lök",
+   "skära lök",
+   "lök",
+   "tårar av lök",
+   "gråta av lök",
+   "hackad lök"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79988,7 +80330,11 @@
   "namn": "Hälla upp mjölk",
   "kategori": "mat",
   "sokord": [
-   "hälla upp mjölk"
+   "hälla upp mjölk",
+   "mjölk i glaset",
+   "ett glas mjölk",
+   "mjölkpaket",
+   "fylla glaset med mjölk"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -79997,7 +80343,12 @@
   "namn": "Servera mat",
   "kategori": "mat",
   "sokord": [
-   "servera mat"
+   "servera mat",
+   "lägga upp mat",
+   "ta mat",
+   "mat på tallriken",
+   "slev",
+   "lägga på tallriken"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -80006,7 +80357,12 @@
   "namn": "Skicka smöret",
   "kategori": "mat",
   "sokord": [
-   "skicka smöret"
+   "skicka smöret",
+   "räcka smöret",
+   "kan du skicka smöret",
+   "ge smöret",
+   "smör vid bordet",
+   "bordsskick"
   ],
   "subject": "drawn by hand in scripts/form (221-steg3)"
  },
@@ -80015,7 +80371,13 @@
   "namn": "Räcka upp handen och vänta",
   "kategori": "skola",
   "sokord": [
-   "räcka upp handen och vänta"
+   "räcka upp handen och vänta",
+   "räcka upp handen",
+   "vänta på sin tur",
+   "vänta på fröken",
+   "jag vill säga något",
+   "handuppräckning",
+   "tålamod"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80024,7 +80386,13 @@
   "namn": "Få hjälp av fröken",
   "kategori": "skola",
   "sokord": [
-   "få hjälp av fröken"
+   "få hjälp av fröken",
+   "få hjälp",
+   "läraren hjälper",
+   "fröken visar",
+   "hjälp med uppgiften",
+   "stöd i klassrummet",
+   "be om hjälp"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80033,7 +80401,13 @@
   "namn": "Sitta bredvid en kompis",
   "kategori": "skola",
   "sokord": [
-   "sitta bredvid en kompis"
+   "sitta bredvid en kompis",
+   "sitta bredvid",
+   "bänkkompis",
+   "sitta tillsammans",
+   "bredvid varandra",
+   "sitta på bänken",
+   "plats bredvid"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80042,7 +80416,13 @@
   "namn": "Jobba två och två",
   "kategori": "skola",
   "sokord": [
-   "jobba två och två"
+   "jobba två och två",
+   "jobba i par",
+   "pararbete",
+   "två och två",
+   "samarbeta",
+   "jobba tillsammans",
+   "arbeta ihop"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80051,7 +80431,13 @@
   "namn": "Lyssna i ring",
   "kategori": "skola",
   "sokord": [
-   "lyssna i ring"
+   "lyssna i ring",
+   "lyssna i ringen",
+   "samling",
+   "sitta i ring",
+   "en pratar i taget",
+   "lyssna på den som pratar",
+   "ringen"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80060,7 +80446,13 @@
   "namn": "Hämta papper",
   "kategori": "skola",
   "sokord": [
-   "hämta papper"
+   "hämta papper",
+   "hämta ett papper",
+   "ta ett papper",
+   "ritpapper",
+   "pappershylla",
+   "hämta material",
+   "nytt papper"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80069,7 +80461,13 @@
   "namn": "Lämna in uppgiften",
   "kategori": "skola",
   "sokord": [
-   "lämna in uppgiften"
+   "lämna in uppgiften",
+   "lämna in",
+   "ge till läraren",
+   "färdig med uppgiften",
+   "lämna in arbetet",
+   "lämna in läxan",
+   "visa fröken"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80078,7 +80476,13 @@
   "namn": "Dra streck mellan",
   "kategori": "skola",
   "sokord": [
-   "dra streck mellan"
+   "dra streck mellan",
+   "dra streck",
+   "para ihop med streck",
+   "dra linje mellan",
+   "vad hör ihop",
+   "förbinda",
+   "samma bild"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80087,7 +80491,12 @@
   "namn": "Följa linjen",
   "kategori": "skola",
   "sokord": [
-   "följa linjen"
+   "följa linjen",
+   "spåra",
+   "följa prickarna",
+   "rita på linjen",
+   "finmotorik",
+   "vågig linje"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80096,7 +80505,13 @@
   "namn": "Klippa efter linjen",
   "kategori": "skola",
   "sokord": [
-   "klippa efter linjen"
+   "klippa efter linjen",
+   "klippa på linjen",
+   "klippa rakt",
+   "klippa längs strecket",
+   "sax",
+   "klippa ut",
+   "streckad linje"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80105,7 +80520,13 @@
   "namn": "Klistra fast",
   "kategori": "skola",
   "sokord": [
-   "klistra fast"
+   "klistra fast",
+   "klistra",
+   "limma fast",
+   "limstift",
+   "trycka fast",
+   "sätta fast på papperet",
+   "pyssla"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80114,7 +80535,13 @@
   "namn": "Rita en cirkel",
   "kategori": "skola",
   "sokord": [
-   "rita en cirkel"
+   "rita en cirkel",
+   "rita en ring",
+   "cirkel",
+   "rund",
+   "rita runt",
+   "rita en rundel",
+   "rita former"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80123,7 +80550,13 @@
   "namn": "Kryssa i rutan",
   "kategori": "skola",
   "sokord": [
-   "kryssa i rutan"
+   "kryssa i rutan",
+   "kryssa",
+   "sätta kryss",
+   "kryssa för",
+   "fylla i rutan",
+   "välja svar",
+   "ruta"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80132,7 +80565,13 @@
   "namn": "Peka på rätt bild",
   "kategori": "skola",
   "sokord": [
-   "peka på rätt bild"
+   "peka på rätt bild",
+   "peka på bilden",
+   "peka",
+   "välja bild",
+   "visa rätt bild",
+   "rätt svar",
+   "vilken bild"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80141,7 +80580,13 @@
   "namn": "Räkna klossar",
   "kategori": "skola",
   "sokord": [
-   "räkna klossar"
+   "räkna klossar",
+   "räkna",
+   "hur många klossar",
+   "räkna föremål",
+   "pekräkna",
+   "matte",
+   "en två tre"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80150,7 +80595,13 @@
   "namn": "Para ihop bilder",
   "kategori": "skola",
   "sokord": [
-   "para ihop bilder"
+   "para ihop bilder",
+   "para ihop",
+   "hitta två lika",
+   "memory",
+   "samma bild",
+   "likadana kort",
+   "matcha bilder"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80159,7 +80610,13 @@
   "namn": "Lägga i rätt ordning",
   "kategori": "skola",
   "sokord": [
-   "lägga i rätt ordning"
+   "lägga i rätt ordning",
+   "rätt ordning",
+   "lägga i ordning",
+   "först sedan sist",
+   "sortera bilder",
+   "bildserie",
+   "vad händer sen"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80168,7 +80625,13 @@
   "namn": "Läsa för en kompis",
   "kategori": "skola",
   "sokord": [
-   "läsa för en kompis"
+   "läsa för en kompis",
+   "läsa högt",
+   "läsa för någon",
+   "läskompis",
+   "kompisläsning",
+   "lyssna när någon läser",
+   "parläsning"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80177,7 +80640,13 @@
   "namn": "Lyssna på ljudbok",
   "kategori": "skola",
   "sokord": [
-   "lyssna på ljudbok"
+   "lyssna på ljudbok",
+   "ljudbok",
+   "lyssna på bok",
+   "talbok",
+   "lyssna på saga",
+   "hörlurar",
+   "lyssna i hörlurar"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80186,7 +80655,13 @@
   "namn": "Titta på klockan",
   "kategori": "skola",
   "sokord": [
-   "titta på klockan"
+   "titta på klockan",
+   "kolla klockan",
+   "vad är klockan",
+   "se på klockan",
+   "hur mycket är klockan",
+   "väggklocka",
+   "tiden"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80195,7 +80670,13 @@
   "namn": "Hålla handen i ledet",
   "kategori": "skola",
   "sokord": [
-   "hålla handen i ledet"
+   "hålla handen i ledet",
+   "gå på led",
+   "gå två och två",
+   "hålla kompisens hand",
+   "hand i hand",
+   "gå på rad",
+   "utflykt med klassen"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80204,7 +80685,13 @@
   "namn": "Sitta på pilatesboll",
   "kategori": "skola",
   "sokord": [
-   "sitta på pilatesboll"
+   "sitta på pilatesboll",
+   "pilatesboll",
+   "sitta på boll",
+   "balansboll",
+   "sittboll",
+   "gunga på boll",
+   "röra sig när man jobbar"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80213,7 +80700,13 @@
   "namn": "Skärm mellan bänkarna",
   "kategori": "skola",
   "sokord": [
-   "skärm mellan bänkarna"
+   "skärm mellan bänkarna",
+   "skärm",
+   "skärmvägg",
+   "avskärmning",
+   "arbeta ostört",
+   "lugn plats",
+   "vägg mellan bänkarna"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80222,7 +80715,13 @@
   "namn": "Belöningstavla",
   "kategori": "skola",
   "sokord": [
-   "belöningstavla"
+   "belöningstavla",
+   "stjärntavla",
+   "belöning",
+   "samla stjärnor",
+   "motivationstavla",
+   "belöningssystem",
+   "bra jobbat"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80231,7 +80730,13 @@
   "namn": "Stjärna på tavlan",
   "kategori": "skola",
   "sokord": [
-   "stjärna på tavlan"
+   "stjärna på tavlan",
+   "få en stjärna",
+   "sätta upp en stjärna",
+   "belöning",
+   "stjärna",
+   "bra jobbat",
+   "klarat det"
   ],
   "subject": "drawn by hand in scripts/form (222-steg4)"
  },
@@ -80240,16 +80745,26 @@
   "namn": "Tömma papperskorgen",
   "kategori": "vardag",
   "sokord": [
-   "tömma papperskorgen"
+   "tömma papperskorgen",
+   "tömma skräpet",
+   "slänga papper",
+   "papperskorg",
+   "byta soppåse",
+   "tömma skräpkorgen"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
  {
-  "id": "bara_ut_soporna",
-  "namn": "Bära ut soporna",
+  "id": "sopa_under_bordet",
+  "namn": "Sopa under bordet",
   "kategori": "vardag",
   "sokord": [
-   "bära ut soporna"
+   "sopa under bordet",
+   "smulor på golvet",
+   "sopa upp smulor",
+   "sopborste",
+   "kvast",
+   "städa efter maten"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80258,7 +80773,12 @@
   "namn": "Platta till kartong",
   "kategori": "vardag",
   "sokord": [
-   "platta till kartong"
+   "platta till kartong",
+   "trampa på kartong",
+   "vika ihop kartong",
+   "återvinning",
+   "pappkartong",
+   "platta till lådan"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80267,7 +80787,12 @@
   "namn": "Lägga i tvättmaskinen",
   "kategori": "vardag",
   "sokord": [
-   "lägga i tvättmaskinen"
+   "lägga i tvättmaskinen",
+   "lägga in tvätt",
+   "fylla tvättmaskinen",
+   "smutsiga kläder",
+   "tvätta kläder",
+   "smutstvätt"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80276,7 +80801,11 @@
   "namn": "Hälla i tvättmedel",
   "kategori": "vardag",
   "sokord": [
-   "hälla i tvättmedel"
+   "hälla i tvättmedel",
+   "tvättmedel",
+   "tvättmedelsfack",
+   "dosera tvättmedel",
+   "tvätta kläder"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80285,7 +80814,11 @@
   "namn": "Starta tvättmaskinen",
   "kategori": "vardag",
   "sokord": [
-   "starta tvättmaskinen"
+   "starta tvättmaskinen",
+   "sätta på tvättmaskinen",
+   "trycka på knappen",
+   "köra en tvätt",
+   "sätta igång tvätten"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80294,7 +80827,12 @@
   "namn": "Ta ner tvätten",
   "kategori": "vardag",
   "sokord": [
-   "ta ner tvätten"
+   "ta ner tvätten",
+   "ta in tvätten",
+   "plocka ner tvätt",
+   "tvättlina",
+   "klädnypa",
+   "torr tvätt"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80303,7 +80841,12 @@
   "namn": "Lägga i torktumlaren",
   "kategori": "vardag",
   "sokord": [
-   "lägga i torktumlaren"
+   "lägga i torktumlaren",
+   "torktumla",
+   "torka tvätt",
+   "torktumlare",
+   "blöta kläder",
+   "tumla"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80312,16 +80855,25 @@
   "namn": "Vika handdukar",
   "kategori": "vardag",
   "sokord": [
-   "vika handdukar"
+   "vika handdukar",
+   "vika tvätt",
+   "lägga ihop handdukar",
+   "handduk",
+   "vika ihop"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
  {
-  "id": "skura_golvet",
-  "namn": "Skura golvet",
+  "id": "stada_skrivbordet",
+  "namn": "Städa skrivbordet",
   "kategori": "vardag",
   "sokord": [
-   "skura golvet"
+   "städa skrivbordet",
+   "plocka undan på skrivbordet",
+   "stökigt skrivbord",
+   "pennburk",
+   "ordning på skrivbordet",
+   "lägga undan pennor"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80330,7 +80882,12 @@
   "namn": "Diska glaset",
   "kategori": "vardag",
   "sokord": [
-   "diska glaset"
+   "diska glaset",
+   "diska glas",
+   "diskborste",
+   "tvätta glaset",
+   "diska ur glaset",
+   "flaskborste"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80339,7 +80896,12 @@
   "namn": "Ställa in tallrikar i skåpet",
   "kategori": "vardag",
   "sokord": [
-   "ställa in tallrikar i skåpet"
+   "ställa in tallrikar i skåpet",
+   "ställa undan disken",
+   "plocka in disk",
+   "köksskåp",
+   "ställa in porslin",
+   "duka undan"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80348,7 +80910,12 @@
   "namn": "Lägga besticken i lådan",
   "kategori": "vardag",
   "sokord": [
-   "lägga besticken i lådan"
+   "lägga besticken i lådan",
+   "besticklåda",
+   "sortera bestick",
+   "plocka in bestick",
+   "gaffel kniv sked",
+   "ställa undan disken"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80357,7 +80924,12 @@
   "namn": "Städa buren",
   "kategori": "vardag",
   "sokord": [
-   "städa buren"
+   "städa buren",
+   "göra rent buren",
+   "hamsterbur",
+   "byta spån",
+   "rengöra bur",
+   "ta hand om hamstern"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80366,52 +80938,80 @@
   "namn": "Fylla vattenskålen",
   "kategori": "vardag",
   "sokord": [
-   "fylla vattenskålen"
+   "fylla vattenskålen",
+   "vatten till hunden",
+   "ge hunden vatten",
+   "hundskål",
+   "hunden är törstig",
+   "fylla på vatten"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
  {
-  "id": "byta_kattlada",
-  "namn": "Byta kattlåda",
+  "id": "tvatta_kylskapet",
+  "namn": "Tvätta kylskåpet",
   "kategori": "vardag",
   "sokord": [
-   "byta kattlåda"
+   "tvätta kylskåpet",
+   "rengöra kylskåpet",
+   "torka ur kylskåpet",
+   "tomt kylskåp",
+   "göra rent kylen"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
  {
-  "id": "skruva_i_en_skruv",
-  "namn": "Skruva i en skruv",
+  "id": "tejpa_ladan",
+  "namn": "Tejpa lådan",
   "kategori": "vardag",
   "sokord": [
-   "skruva i en skruv"
+   "tejpa lådan",
+   "tejpa igen",
+   "packtejp",
+   "flyttlåda",
+   "stänga lådan",
+   "packa paket"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
  {
-  "id": "spika_i_en_spik",
-  "namn": "Spika i en spik",
+  "id": "limma_ihop_muggen",
+  "namn": "Limma ihop muggen",
   "kategori": "vardag",
   "sokord": [
-   "spika i en spik"
+   "limma ihop muggen",
+   "laga muggen",
+   "trasig mugg",
+   "lim",
+   "öra på mugg",
+   "limma"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
  {
-  "id": "raka_lov",
-  "namn": "Raka löv",
+  "id": "hanga_upp_lampan",
+  "namn": "Hänga upp lampan",
   "kategori": "vardag",
   "sokord": [
-   "raka löv"
+   "hänga upp lampan",
+   "sätta upp lampan",
+   "taklampa",
+   "lampkrok",
+   "ny lampa",
+   "montera lampa"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
  {
-  "id": "skotta_gangen",
-  "namn": "Skotta gången",
+  "id": "stapla_stolar",
+  "namn": "Stapla stolar",
   "kategori": "vardag",
   "sokord": [
-   "skotta gången"
+   "stapla stolar",
+   "ställa ihop stolar",
+   "stolar på hög",
+   "plocka undan stolar",
+   "stapelstolar"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80420,7 +81020,12 @@
   "namn": "Hämta tidningen",
   "kategori": "vardag",
   "sokord": [
-   "hämta tidningen"
+   "hämta tidningen",
+   "ta in tidningen",
+   "morgontidning",
+   "brevlåda",
+   "hämta posten",
+   "dagstidning"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80429,7 +81034,12 @@
   "namn": "Bära in ved",
   "kategori": "vardag",
   "sokord": [
-   "bära in ved"
+   "bära in ved",
+   "hämta ved",
+   "vedträn",
+   "ved till kaminen",
+   "elda",
+   "bära ved"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80438,7 +81048,12 @@
   "namn": "Putsa skorna",
   "kategori": "vardag",
   "sokord": [
-   "putsa skorna"
+   "putsa skorna",
+   "polera skor",
+   "skokräm",
+   "blanka skor",
+   "borsta skorna",
+   "skoputs"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80447,7 +81062,12 @@
   "namn": "Tvätta cykeln",
   "kategori": "vardag",
   "sokord": [
-   "tvätta cykeln"
+   "tvätta cykeln",
+   "rengöra cykeln",
+   "göra ren cykeln",
+   "smutsig cykel",
+   "svamp",
+   "cykeltvätt"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80456,7 +81076,13 @@
   "namn": "Laga punkteringen",
   "kategori": "vardag",
   "sokord": [
-   "laga punkteringen"
+   "laga punkteringen",
+   "laga punka",
+   "laga cykelslangen",
+   "lagningslapp",
+   "punktering",
+   "cykelslang",
+   "laga cykeln"
   ],
   "subject": "drawn by hand in scripts/form (223-steg5)"
  },
@@ -80465,7 +81091,13 @@
   "namn": "Komma till tandläkaren",
   "kategori": "kroppen",
   "sokord": [
-   "komma till tandläkaren"
+   "komma till tandläkaren",
+   "gå till tandläkaren",
+   "tandläkarbesök",
+   "besöka tandläkaren",
+   "tandvården",
+   "tandkliniken",
+   "tandläkartid"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80474,7 +81106,13 @@
   "namn": "Sitta i tandläkarstolen",
   "kategori": "kroppen",
   "sokord": [
-   "sitta i tandläkarstolen"
+   "sitta i tandläkarstolen",
+   "tandläkarstolen",
+   "sitta i stolen",
+   "luta sig bakåt",
+   "hos tandläkaren",
+   "tandläkarbesök",
+   "undersöka tänderna"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80483,16 +81121,28 @@
   "namn": "Räkna tänderna",
   "kategori": "kroppen",
   "sokord": [
-   "räkna tänderna"
+   "räkna tänderna",
+   "räkna tänder",
+   "titta på tänderna",
+   "gapa stort",
+   "tandläkaren räknar",
+   "undersöka tänderna",
+   "hur många tänder",
+   "tandspegel"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
  {
-  "id": "titta_i_oronen",
-  "namn": "Titta i öronen",
+  "id": "titta_i_nasan",
+  "namn": "Titta i näsan",
   "kategori": "kroppen",
   "sokord": [
-   "titta i öronen"
+   "titta i näsan",
+   "undersöka näsan",
+   "doktorn tittar i näsan",
+   "något i näsan",
+   "näsundersökning",
+   "luta huvudet bakåt"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80501,7 +81151,13 @@
   "namn": "Kissa i en mugg",
   "kategori": "kroppen",
   "sokord": [
-   "kissa i en mugg"
+   "kissa i en mugg",
+   "urinprov",
+   "kissprov",
+   "lämna kissprov",
+   "kissa i burk",
+   "kisstest",
+   "lämna urinprov"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80510,7 +81166,13 @@
   "namn": "Ta tempen i örat",
   "kategori": "kroppen",
   "sokord": [
-   "ta tempen i örat"
+   "ta tempen i örat",
+   "ta tempen",
+   "febertermometer",
+   "örontermometer",
+   "mäta feber",
+   "har du feber",
+   "temperatur"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80519,7 +81181,13 @@
   "namn": "Ta tempen i pannan",
   "kategori": "kroppen",
   "sokord": [
-   "ta tempen i pannan"
+   "ta tempen i pannan",
+   "ta tempen",
+   "panntermometer",
+   "mäta feber",
+   "febertermometer",
+   "feber",
+   "temperatur"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80528,7 +81196,13 @@
   "namn": "Ta medicin med sked",
   "kategori": "kroppen",
   "sokord": [
-   "ta medicin med sked"
+   "ta medicin med sked",
+   "ta medicin",
+   "medicin på sked",
+   "flytande medicin",
+   "hostmedicin",
+   "dags för medicin",
+   "äta medicin"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80537,7 +81211,12 @@
   "namn": "Svälja en tablett",
   "kategori": "kroppen",
   "sokord": [
-   "svälja en tablett"
+   "svälja en tablett",
+   "ta en tablett",
+   "svälja piller",
+   "ta medicin",
+   "tablett med vatten",
+   "värktablett"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80546,7 +81225,13 @@
   "namn": "Byta plåster",
   "kategori": "kroppen",
   "sokord": [
-   "byta plåster"
+   "byta plåster",
+   "nytt plåster",
+   "byta förband",
+   "ta på nytt plåster",
+   "gammalt plåster",
+   "lägga om såret",
+   "sårvård"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80555,7 +81240,13 @@
   "namn": "Dra av plåstret",
   "kategori": "kroppen",
   "sokord": [
-   "dra av plåstret"
+   "dra av plåstret",
+   "ta av plåstret",
+   "ta bort plåstret",
+   "dra bort plåster",
+   "riva av plåstret",
+   "plåstret ska av",
+   "plåster"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80564,7 +81255,13 @@
   "namn": "Blåsa på såret",
   "kategori": "kroppen",
   "sokord": [
-   "blåsa på såret"
+   "blåsa på såret",
+   "blåsa på det onda",
+   "blåsa på knät",
+   "trösta",
+   "skrubbsår",
+   "ont i knät",
+   "ramlat och slagit sig"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80573,7 +81270,14 @@
   "namn": "Lägga på kylpåse",
   "kategori": "kroppen",
   "sokord": [
-   "lägga på kylpåse"
+   "lägga på kylpåse",
+   "kylpåse",
+   "ispåse",
+   "kyla ner",
+   "bula i huvudet",
+   "kylklamp",
+   "slagit i huvudet",
+   "is på bulan"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80582,7 +81286,13 @@
   "namn": "Hålla upp armen",
   "kategori": "kroppen",
   "sokord": [
-   "hålla upp armen"
+   "hålla upp armen",
+   "hålla armen högt",
+   "armen uppåt",
+   "bandage på armen",
+   "vila armen högt",
+   "högläge",
+   "ont i armen"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80591,7 +81301,13 @@
   "namn": "Hålla mamma i handen",
   "kategori": "kroppen",
   "sokord": [
-   "hålla mamma i handen"
+   "hålla mamma i handen",
+   "hålla handen",
+   "mamma är med",
+   "hålla i mamma",
+   "trygg hos doktorn",
+   "hand i hand",
+   "följa med till doktorn"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80600,7 +81316,13 @@
   "namn": "Få en klisterlapp",
   "kategori": "kroppen",
   "sokord": [
-   "få en klisterlapp"
+   "få en klisterlapp",
+   "klistermärke",
+   "få ett klistermärke",
+   "belöning",
+   "duktig hos doktorn",
+   "få en present",
+   "stjärna"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80609,7 +81331,13 @@
   "namn": "Salva på knät",
   "kategori": "kroppen",
   "sokord": [
-   "salva på knät"
+   "salva på knät",
+   "smörja in knät",
+   "kräm på knät",
+   "salva",
+   "sårsalva",
+   "smörja",
+   "kräm"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80618,7 +81346,13 @@
   "namn": "Åka rullstol",
   "kategori": "kroppen",
   "sokord": [
-   "åka rullstol"
+   "åka rullstol",
+   "rullstol",
+   "köra rullstol",
+   "sitta i rullstol",
+   "rulla fram",
+   "rullstolsburen",
+   "ta sig fram"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80627,7 +81361,13 @@
   "namn": "Gå med kryckor",
   "kategori": "kroppen",
   "sokord": [
-   "gå med kryckor"
+   "gå med kryckor",
+   "kryckor",
+   "gå på kryckor",
+   "gipsat ben",
+   "brutit benet",
+   "ont i foten",
+   "hoppa på kryckor"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80636,7 +81376,13 @@
   "namn": "Ta på hörapparat",
   "kategori": "kroppen",
   "sokord": [
-   "ta på hörapparat"
+   "ta på hörapparat",
+   "hörapparat",
+   "sätta på hörapparaten",
+   "sätta in hörapparat",
+   "höra bättre",
+   "hörselskadad",
+   "nedsatt hörsel"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80645,7 +81391,13 @@
   "namn": "Putsa glasögonen",
   "kategori": "kroppen",
   "sokord": [
-   "putsa glasögonen"
+   "putsa glasögonen",
+   "torka av glasögonen",
+   "rengöra glasögon",
+   "smutsiga glasögon",
+   "glasögonduk",
+   "putsa",
+   "tvätta glasögonen"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80654,7 +81406,13 @@
   "namn": "Ta på glasögon",
   "kategori": "kroppen",
   "sokord": [
-   "ta på glasögon"
+   "ta på glasögon",
+   "sätta på glasögon",
+   "ha glasögon",
+   "på med glasögonen",
+   "se bättre",
+   "glasögon",
+   "brillor"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80663,7 +81421,13 @@
   "namn": "Ta av glasögonen",
   "kategori": "kroppen",
   "sokord": [
-   "ta av glasögonen"
+   "ta av glasögonen",
+   "av med glasögonen",
+   "lägga undan glasögonen",
+   "glasögonfodral",
+   "glasögon",
+   "brillor",
+   "ta bort glasögonen"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80672,7 +81436,13 @@
   "namn": "Få spruta i armen",
   "kategori": "kroppen",
   "sokord": [
-   "få spruta i armen"
+   "få spruta i armen",
+   "spruta",
+   "vaccin",
+   "vaccinera",
+   "få en spruta",
+   "stick i armen",
+   "sjuksköterska ger spruta"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80681,7 +81451,13 @@
   "namn": "Vila efteråt",
   "kategori": "kroppen",
   "sokord": [
-   "vila efteråt"
+   "vila efteråt",
+   "vila",
+   "vila en stund",
+   "sitta och vila",
+   "ta det lugnt",
+   "dricka saft efteråt",
+   "nu är det klart"
   ],
   "subject": "drawn by hand in scripts/form (224-steg6)"
  },
@@ -80690,7 +81466,13 @@
   "namn": "Klättra upp för stegen",
   "kategori": "fritid",
   "sokord": [
-   "klättra upp för stegen"
+   "klättra upp för stegen",
+   "klättra upp",
+   "stege",
+   "klättra på stegen",
+   "rutschkanans stege",
+   "upp på rutschkanan",
+   "lekplats"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80699,7 +81481,13 @@
   "namn": "Gunga bebisgunga",
   "kategori": "fritid",
   "sokord": [
-   "gunga bebisgunga"
+   "gunga bebisgunga",
+   "bebisgunga",
+   "småbarnsgunga",
+   "gunga för små barn",
+   "gunga med benhål",
+   "lekplats",
+   "bli gungad"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80708,16 +81496,29 @@
   "namn": "Snurra karusell",
   "kategori": "fritid",
   "sokord": [
-   "snurra karusell"
+   "snurra karusell",
+   "snurra",
+   "karusell",
+   "åka karusell",
+   "snurrkarusell",
+   "lekplats",
+   "snurra runt"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
  {
-  "id": "grava_i_sandladan",
-  "namn": "Gräva i sandlådan",
+  "id": "sikta_sanden",
+  "namn": "Sikta sanden",
   "kategori": "fritid",
   "sokord": [
-   "gräva i sandlådan"
+   "sikta sanden",
+   "sikta sand",
+   "sikta",
+   "sålla sand",
+   "såll",
+   "sil i sanden",
+   "leka i sandlådan",
+   "sandsil"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80726,7 +81527,13 @@
   "namn": "Göra sandkaka",
   "kategori": "fritid",
   "sokord": [
-   "göra sandkaka"
+   "göra sandkaka",
+   "sandkaka",
+   "baka sandkakor",
+   "sandkakor",
+   "hink i sanden",
+   "sandlåda",
+   "vända hinken"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80735,7 +81542,12 @@
   "namn": "Fylla hinken",
   "kategori": "fritid",
   "sokord": [
-   "fylla hinken"
+   "fylla hinken",
+   "ösa sand",
+   "sand i hinken",
+   "hink och spade",
+   "sandlåda",
+   "fylla på"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80744,7 +81556,14 @@
   "namn": "Köra lastbil i sanden",
   "kategori": "fritid",
   "sokord": [
-   "köra lastbil i sanden"
+   "köra lastbil i sanden",
+   "lastbil",
+   "leksakslastbil",
+   "köra lastbil",
+   "leka med bilar",
+   "sandlåda",
+   "tippbil",
+   "köra sand"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80753,7 +81572,12 @@
   "namn": "Leka frisör",
   "kategori": "fritid",
   "sokord": [
-   "leka frisör"
+   "leka frisör",
+   "frisörlek",
+   "kamma håret",
+   "klippa på låtsas",
+   "rollek",
+   "låtsaslek"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80762,7 +81586,13 @@
   "namn": "Leka brandman",
   "kategori": "fritid",
   "sokord": [
-   "leka brandman"
+   "leka brandman",
+   "brandmanslek",
+   "släcka eld på låtsas",
+   "brandhjälm",
+   "vattenslang",
+   "rollek",
+   "låtsaslek"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80771,7 +81601,13 @@
   "namn": "Leka katt",
   "kategori": "fritid",
   "sokord": [
-   "leka katt"
+   "leka katt",
+   "låtsas vara katt",
+   "vara en katt",
+   "kattöron",
+   "krypa som en katt",
+   "jama",
+   "låtsaslek"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80780,7 +81616,13 @@
   "namn": "Leka restaurang",
   "kategori": "fritid",
   "sokord": [
-   "leka restaurang"
+   "leka restaurang",
+   "leka servitör",
+   "servera på låtsas",
+   "leka kafé",
+   "låtsasmat",
+   "rollek",
+   "nalle"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80789,7 +81631,12 @@
   "namn": "Leka pirat",
   "kategori": "fritid",
   "sokord": [
-   "leka pirat"
+   "leka pirat",
+   "sjörövare",
+   "leka sjörövare",
+   "båt av kartong",
+   "pirathatt",
+   "låtsaslek"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80798,7 +81645,13 @@
   "namn": "Leka prinsessa",
   "kategori": "fritid",
   "sokord": [
-   "leka prinsessa"
+   "leka prinsessa",
+   "klä ut sig",
+   "krona",
+   "trollspö",
+   "mantel",
+   "utklädd",
+   "låtsaslek"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80807,7 +81660,12 @@
   "namn": "Leka med dinosaurier",
   "kategori": "fritid",
   "sokord": [
-   "leka med dinosaurier"
+   "leka med dinosaurier",
+   "dinosaurier",
+   "dinos",
+   "leksaksdinosaurier",
+   "dinosaurielek",
+   "t-rex"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80816,7 +81674,13 @@
   "namn": "Leka med magneter",
   "kategori": "fritid",
   "sokord": [
-   "leka med magneter"
+   "leka med magneter",
+   "magnet",
+   "magneter",
+   "dra till sig",
+   "gem och spik",
+   "experimentera",
+   "magnetlek"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80825,7 +81689,12 @@
   "namn": "Riva torn",
   "kategori": "fritid",
   "sokord": [
-   "riva torn"
+   "riva torn",
+   "riva tornet",
+   "välta torn",
+   "rasa",
+   "slå ner klossar",
+   "klossar"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80834,7 +81703,13 @@
   "namn": "Bygga tågbana",
   "kategori": "fritid",
   "sokord": [
-   "bygga tågbana"
+   "bygga tågbana",
+   "tågräls",
+   "tågbana",
+   "träräls",
+   "sätta ihop räls",
+   "leka med tåg",
+   "järnväg"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80843,7 +81718,12 @@
   "namn": "Bygga bilbana",
   "kategori": "fritid",
   "sokord": [
-   "bygga bilbana"
+   "bygga bilbana",
+   "bilbana",
+   "loop",
+   "bilbana med loop",
+   "leka med bilar",
+   "sätta ihop banan"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80852,7 +81732,12 @@
   "namn": "Mata dockan",
   "kategori": "fritid",
   "sokord": [
-   "mata dockan"
+   "mata dockan",
+   "ge dockan mat",
+   "leka med docka",
+   "dockmat",
+   "mata med sked",
+   "dockans mat"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80861,7 +81746,12 @@
   "namn": "Bada dockan",
   "kategori": "fritid",
   "sokord": [
-   "bada dockan"
+   "bada dockan",
+   "tvätta dockan",
+   "docka i badet",
+   "dockbad",
+   "leka med docka",
+   "skum"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80870,7 +81760,12 @@
   "namn": "Lägga dockan",
   "kategori": "fritid",
   "sokord": [
-   "lägga dockan"
+   "lägga dockan",
+   "dockan ska sova",
+   "natta dockan",
+   "docksäng",
+   "stoppa om dockan",
+   "leka med docka"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80879,7 +81774,12 @@
   "namn": "Klä på dockan",
   "kategori": "fritid",
   "sokord": [
-   "klä på dockan"
+   "klä på dockan",
+   "dockkläder",
+   "klä dockan",
+   "sätta på dockan tröja",
+   "leka med docka",
+   "byta kläder på dockan"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80888,7 +81788,12 @@
   "namn": "Dra vagnen",
   "kategori": "fritid",
   "sokord": [
-   "dra vagnen"
+   "dra vagnen",
+   "dra vagn",
+   "skrinda",
+   "dra kärran",
+   "åka vagn",
+   "nalle i vagnen"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80897,7 +81802,12 @@
   "namn": "Blåsa ballong",
   "kategori": "fritid",
   "sokord": [
-   "blåsa ballong"
+   "blåsa ballong",
+   "blåsa upp ballong",
+   "blåsa upp en ballong",
+   "ballong",
+   "kalas",
+   "fylla ballongen med luft"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80906,7 +81816,13 @@
   "namn": "Ballongen spricker",
   "kategori": "fritid",
   "sokord": [
-   "ballongen spricker"
+   "ballongen spricker",
+   "ballongen sprack",
+   "ballongen gick sönder",
+   "smälla ballong",
+   "ballong som smäller",
+   "pang",
+   "ballong sprack"
   ],
   "subject": "drawn by hand in scripts/form (225-lek3)"
  },
@@ -80915,7 +81831,13 @@
   "namn": "Stänga resväskan",
   "kategori": "trafik",
   "sokord": [
-   "stänga resväskan"
+   "stänga resväskan",
+   "stänga väskan",
+   "dra igen dragkedjan",
+   "packa klart",
+   "resväska",
+   "full väska",
+   "resa bort"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80924,7 +81846,13 @@
   "namn": "Bussen kommer",
   "kategori": "trafik",
   "sokord": [
-   "bussen kommer"
+   "bussen kommer",
+   "nu kommer bussen",
+   "buss",
+   "busshållplats",
+   "vänta på bussen",
+   "åka buss",
+   "hållplats"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80933,7 +81861,13 @@
   "namn": "Trycka på hissknappen",
   "kategori": "trafik",
   "sokord": [
-   "trycka på hissknappen"
+   "trycka på hissknappen",
+   "hissknapp",
+   "hiss",
+   "trycka på knappen",
+   "kalla på hissen",
+   "åka hiss",
+   "knapp"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80942,7 +81876,13 @@
   "namn": "Vänta på grön gubbe",
   "kategori": "trafik",
   "sokord": [
-   "vänta på grön gubbe"
+   "vänta på grön gubbe",
+   "röd gubbe",
+   "stanna vid övergångsstället",
+   "trafikljus",
+   "vänta på grönt",
+   "gå över gatan",
+   "stå still"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80951,7 +81891,13 @@
   "namn": "Sätta sig i bilen",
   "kategori": "trafik",
   "sokord": [
-   "sätta sig i bilen"
+   "sätta sig i bilen",
+   "kliva in i bilen",
+   "hoppa in i bilen",
+   "gå in i bilen",
+   "åka bil",
+   "sätta sig",
+   "bildörr"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80960,7 +81906,14 @@
   "namn": "Spänna fast lillebror",
   "kategori": "trafik",
   "sokord": [
-   "spänna fast lillebror"
+   "spänna fast lillebror",
+   "spänna fast barnet",
+   "bilbarnstol",
+   "bälte",
+   "sätta på bältet",
+   "knäppa bältet",
+   "småsyskon",
+   "bilstol"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80969,7 +81922,13 @@
   "namn": "Bli åksjuk",
   "kategori": "trafik",
   "sokord": [
-   "bli åksjuk"
+   "bli åksjuk",
+   "åksjuk",
+   "må illa i bilen",
+   "illamående",
+   "spypåse",
+   "kräkas",
+   "bilsjuk"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80978,7 +81937,13 @@
   "namn": "Sova i bilen",
   "kategori": "trafik",
   "sokord": [
-   "sova i bilen"
+   "sova i bilen",
+   "somna i bilen",
+   "sover i bilen",
+   "trött på resan",
+   "vila i bilen",
+   "åka bil på natten",
+   "bilresa"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80987,7 +81952,14 @@
   "namn": "Paus på vägen",
   "kategori": "trafik",
   "sokord": [
-   "paus på vägen"
+   "paus på vägen",
+   "rast på vägen",
+   "rastplats",
+   "stanna och äta",
+   "fika på resan",
+   "matsäck",
+   "bilresa",
+   "picknick"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -80996,7 +81968,13 @@
   "namn": "Checka in på hotell",
   "kategori": "trafik",
   "sokord": [
-   "checka in på hotell"
+   "checka in på hotell",
+   "hotell",
+   "få nyckeln",
+   "reception",
+   "bo på hotell",
+   "incheckning",
+   "hotellrum"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81005,7 +81983,13 @@
   "namn": "Krama hejdå",
   "kategori": "trafik",
   "sokord": [
-   "krama hejdå"
+   "krama hejdå",
+   "kram hejdå",
+   "säga hejdå",
+   "avsked",
+   "ta farväl",
+   "krama",
+   "skiljas åt"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81014,7 +81998,13 @@
   "namn": "Lämnas på förskolan",
   "kategori": "trafik",
   "sokord": [
-   "lämnas på förskolan"
+   "lämnas på förskolan",
+   "lämna på förskolan",
+   "lämning",
+   "dagis",
+   "säga hejdå på förskolan",
+   "vinka hejdå",
+   "bli lämnad"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81023,7 +82013,14 @@
   "namn": "Hämtas på förskolan",
   "kategori": "trafik",
   "sokord": [
-   "hämtas på förskolan"
+   "hämtas på förskolan",
+   "hämta på förskolan",
+   "hämtning",
+   "dagis",
+   "gå hem från förskolan",
+   "bli hämtad",
+   "nu kommer pappa",
+   "nu kommer mamma"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81032,16 +82029,29 @@
   "namn": "Cykla till skolan",
   "kategori": "trafik",
   "sokord": [
-   "cykla till skolan"
+   "cykla till skolan",
+   "cykla",
+   "cykel",
+   "skolväg",
+   "ta cykeln till skolan",
+   "cykelhjälm",
+   "åka till skolan"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
  {
-  "id": "ga_med_hunden",
-  "namn": "Gå med hunden",
+  "id": "hunden_drar_i_kopplet",
+  "namn": "Hunden drar i kopplet",
   "kategori": "trafik",
   "sokord": [
-   "gå med hunden"
+   "hunden drar i kopplet",
+   "hunden drar",
+   "dra i kopplet",
+   "koppel",
+   "stark hund",
+   "hålla i hunden",
+   "hunden vill springa",
+   "gå ut med hunden"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81050,7 +82060,13 @@
   "namn": "Ta en kundvagn",
   "kategori": "trafik",
   "sokord": [
-   "ta en kundvagn"
+   "ta en kundvagn",
+   "hämta kundvagn",
+   "kundvagn",
+   "varuvagn",
+   "handla mat",
+   "affären",
+   "dra ut en vagn"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81059,16 +82075,29 @@
   "namn": "Lägga i kundvagnen",
   "kategori": "trafik",
   "sokord": [
-   "lägga i kundvagnen"
+   "lägga i kundvagnen",
+   "lägga varor i vagnen",
+   "handla",
+   "kundvagn",
+   "köpa mat",
+   "plocka varor",
+   "lägga i vagnen"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
  {
-  "id": "vaga_frukten",
-  "namn": "Väga frukten",
+  "id": "plocka_frukt_i_pase",
+  "namn": "Plocka frukt i påse",
   "kategori": "trafik",
   "sokord": [
-   "väga frukten"
+   "plocka frukt i påse",
+   "lägga äpplen i påsen",
+   "fruktpåse",
+   "plocka äpplen i affären",
+   "handla frukt",
+   "ta frukt",
+   "plastpåse",
+   "köpa äpplen"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81077,7 +82106,13 @@
   "namn": "Lägga på bandet",
   "kategori": "trafik",
   "sokord": [
-   "lägga på bandet"
+   "lägga på bandet",
+   "lägga upp varorna",
+   "varuband",
+   "rullband",
+   "kassan",
+   "lägga varor på bandet",
+   "betala i affären"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81086,7 +82121,13 @@
   "namn": "Packa i kassen",
   "kategori": "trafik",
   "sokord": [
-   "packa i kassen"
+   "packa i kassen",
+   "packa varorna",
+   "packa i påsen",
+   "papperskasse",
+   "matkasse",
+   "lägga i kassen",
+   "packa maten"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81095,7 +82136,13 @@
   "namn": "Titta på menyn",
   "kategori": "trafik",
   "sokord": [
-   "titta på menyn"
+   "titta på menyn",
+   "läsa menyn",
+   "meny",
+   "välja mat",
+   "restaurang",
+   "vad vill du äta",
+   "beställa mat"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81104,7 +82151,13 @@
   "namn": "Köpa popcorn",
   "kategori": "trafik",
   "sokord": [
-   "köpa popcorn"
+   "köpa popcorn",
+   "popcorn",
+   "biokiosk",
+   "köpa på bio",
+   "handla popcorn",
+   "kiosk",
+   "snacks"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81113,7 +82166,13 @@
   "namn": "Lämna tillbaka böcker",
   "kategori": "trafik",
   "sokord": [
-   "lämna tillbaka böcker"
+   "lämna tillbaka böcker",
+   "lämna igen böcker",
+   "återlämning",
+   "bibliotek",
+   "bokinkast",
+   "lämna tillbaka lånade böcker",
+   "lånebok"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81122,7 +82181,13 @@
   "namn": "Sitta i frisörstolen",
   "kategori": "trafik",
   "sokord": [
-   "sitta i frisörstolen"
+   "sitta i frisörstolen",
+   "frisörstol",
+   "frisör",
+   "klippa sig",
+   "klippa håret",
+   "sitta hos frisören",
+   "frisörkappa"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81131,7 +82196,13 @@
   "namn": "Titta sig i spegeln",
   "kategori": "trafik",
   "sokord": [
-   "titta sig i spegeln"
+   "titta sig i spegeln",
+   "spegla sig",
+   "spegel",
+   "se sig själv",
+   "spegelbild",
+   "kolla sig i spegeln",
+   "se hur man ser ut"
   ],
   "subject": "drawn by hand in scripts/form (226-resa3)"
  },
@@ -81140,7 +82211,13 @@
   "namn": "Packa badväskan",
   "kategori": "fritid",
   "sokord": [
-   "packa badväskan"
+   "packa badväskan",
+   "badväska",
+   "packa badkläder",
+   "badkläder",
+   "handduk",
+   "simväska",
+   "ta med badsaker"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81149,7 +82226,12 @@
   "namn": "Gå till badhuset",
   "kategori": "fritid",
   "sokord": [
-   "gå till badhuset"
+   "gå till badhuset",
+   "badhus",
+   "simhall",
+   "gå och bada",
+   "åka till badhuset",
+   "gå till simhallen"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81158,16 +82240,30 @@
   "namn": "Byta om i badhuset",
   "kategori": "fritid",
   "sokord": [
-   "byta om i badhuset"
+   "byta om i badhuset",
+   "byta om",
+   "omklädningsrum",
+   "ta på badkläder",
+   "skåp",
+   "byta om till badkläder",
+   "klä om",
+   "simhall"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
  {
-  "id": "duscha_innan_badet",
-  "namn": "Duscha innan badet",
+  "id": "torka_haret_med_handduk",
+  "namn": "Torka håret med handduk",
   "kategori": "fritid",
   "sokord": [
-   "duscha innan badet"
+   "torka håret med handduk",
+   "torka håret",
+   "handduk på huvudet",
+   "blött hår",
+   "frottera håret",
+   "torka sig",
+   "torr i håret",
+   "efter badet"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81176,7 +82272,12 @@
   "namn": "Ta på puffar",
   "kategori": "fritid",
   "sokord": [
-   "ta på puffar"
+   "ta på puffar",
+   "armpuffar",
+   "simpuffar",
+   "puffar",
+   "sätta på armpuffar",
+   "simdynor"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81185,7 +82286,13 @@
   "namn": "Hoppa i bassängen",
   "kategori": "fritid",
   "sokord": [
-   "hoppa i bassängen"
+   "hoppa i bassängen",
+   "hoppa i",
+   "hoppa i vattnet",
+   "hoppa i poolen",
+   "hoppa från kanten",
+   "bassäng",
+   "simhall"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81194,7 +82301,12 @@
   "namn": "Doppa tårna",
   "kategori": "fritid",
   "sokord": [
-   "doppa tårna"
+   "doppa tårna",
+   "känna på vattnet",
+   "tår i vattnet",
+   "doppa foten",
+   "är vattnet kallt",
+   "känna med foten"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81203,7 +82315,12 @@
   "namn": "Doppa huvudet",
   "kategori": "fritid",
   "sokord": [
-   "doppa huvudet"
+   "doppa huvudet",
+   "huvudet under vattnet",
+   "doppa sig",
+   "ansiktet i vattnet",
+   "hålla andan",
+   "simskola"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81212,7 +82329,13 @@
   "namn": "Blåsa bubblor i vattnet",
   "kategori": "fritid",
   "sokord": [
-   "blåsa bubblor i vattnet"
+   "blåsa bubblor i vattnet",
+   "blåsa bubblor",
+   "bubbla i vattnet",
+   "bubblor",
+   "blåsa i vattnet",
+   "simskola",
+   "vattenvana"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81221,7 +82344,13 @@
   "namn": "Sparka med benen i vattnet",
   "kategori": "fritid",
   "sokord": [
-   "sparka med benen i vattnet"
+   "sparka med benen i vattnet",
+   "sparka i vattnet",
+   "bensparkar",
+   "plaska med benen",
+   "simplatta",
+   "crawlben",
+   "simskola"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81230,7 +82359,13 @@
   "namn": "Hålla i bassängkanten",
   "kategori": "fritid",
   "sokord": [
-   "hålla i bassängkanten"
+   "hålla i bassängkanten",
+   "hålla i kanten",
+   "bassängkanten",
+   "hålla sig i kanten",
+   "poolkanten",
+   "håll i dig",
+   "simskola"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81239,7 +82374,13 @@
   "namn": "Gå ner för badstegen",
   "kategori": "fritid",
   "sokord": [
-   "gå ner för badstegen"
+   "gå ner för badstegen",
+   "badstege",
+   "gå ner i vattnet",
+   "kliva i bassängen",
+   "gå ner för stegen",
+   "poolstege",
+   "gå i vattnet"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81248,7 +82389,13 @@
   "namn": "Åka vattenrutschbana",
   "kategori": "fritid",
   "sokord": [
-   "åka vattenrutschbana"
+   "åka vattenrutschbana",
+   "vattenrutschbana",
+   "vattenrutschkana",
+   "åka vattenrutschkana",
+   "rutschbana i badhuset",
+   "äventyrsbad",
+   "badrutschkana"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81257,7 +82404,12 @@
   "namn": "Bada med flytväst",
   "kategori": "fritid",
   "sokord": [
-   "bada med flytväst"
+   "bada med flytväst",
+   "flytväst",
+   "simväst",
+   "flyta",
+   "säker i vattnet",
+   "ha flytväst på sig"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81266,7 +82418,12 @@
   "namn": "Bada med badring",
   "kategori": "fritid",
   "sokord": [
-   "bada med badring"
+   "bada med badring",
+   "badring",
+   "simring",
+   "flyta i ring",
+   "uppblåsbar ring",
+   "bada"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81275,7 +82432,12 @@
   "namn": "Ta på simglasögon",
   "kategori": "fritid",
   "sokord": [
-   "ta på simglasögon"
+   "ta på simglasögon",
+   "simglasögon",
+   "sätta på simglasögon",
+   "dykglasögon",
+   "badglasögon",
+   "simglajjor"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81284,7 +82446,12 @@
   "namn": "Dyka efter ringar",
   "kategori": "fritid",
   "sokord": [
-   "dyka efter ringar"
+   "dyka efter ringar",
+   "dykringar",
+   "dyka",
+   "hämta ringar på botten",
+   "simma under vattnet",
+   "simskola"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81293,7 +82460,13 @@
   "namn": "Barnbassäng",
   "kategori": "fritid",
   "sokord": [
-   "barnbassäng"
+   "barnbassäng",
+   "lilla bassängen",
+   "plaskdamm",
+   "småbarnsbassäng",
+   "barnpool",
+   "grunt vatten",
+   "plaska"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81302,7 +82475,12 @@
   "namn": "Bubbelpool",
   "kategori": "fritid",
   "sokord": [
-   "bubbelpool"
+   "bubbelpool",
+   "jacuzzi",
+   "bubbelbad",
+   "varmt bad",
+   "varma poolen",
+   "spa"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81311,7 +82489,14 @@
   "namn": "Smörja in sig med solkräm",
   "kategori": "fritid",
   "sokord": [
-   "smörja in sig med solkräm"
+   "smörja in sig med solkräm",
+   "smörja in sig",
+   "solkräm",
+   "solskydd",
+   "smörja solkräm",
+   "ta på solkräm",
+   "sololja",
+   "smörja armen"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81320,7 +82505,12 @@
   "namn": "Ligga på handduken",
   "kategori": "fritid",
   "sokord": [
-   "ligga på handduken"
+   "ligga på handduken",
+   "vila på stranden",
+   "sola",
+   "badhandduk",
+   "ligga och vila",
+   "stranden"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81329,7 +82519,13 @@
   "namn": "Bygga kanal",
   "kategori": "fritid",
   "sokord": [
-   "bygga kanal"
+   "bygga kanal",
+   "gräva kanal",
+   "vattengrav",
+   "gräva i sanden",
+   "sandslott",
+   "leda vatten",
+   "stranden"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81338,7 +82534,13 @@
   "namn": "Äta glass på stranden",
   "kategori": "fritid",
   "sokord": [
-   "äta glass på stranden"
+   "äta glass på stranden",
+   "glass på stranden",
+   "äta glass",
+   "glass",
+   "strandglass",
+   "sommar",
+   "köpa glass"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81347,7 +82549,13 @@
   "namn": "Skaka sanden av handduken",
   "kategori": "fritid",
   "sokord": [
-   "skaka sanden av handduken"
+   "skaka sanden av handduken",
+   "skaka handduken",
+   "sand på handduken",
+   "skaka av sanden",
+   "skaka ur sanden",
+   "badhandduk",
+   "gå hem från stranden"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81356,7 +82564,13 @@
   "namn": "Fika på stranden",
   "kategori": "fritid",
   "sokord": [
-   "fika på stranden"
+   "fika på stranden",
+   "strandfika",
+   "picknick på stranden",
+   "bullar och kaffe",
+   "matsäck",
+   "fikapaus",
+   "filt"
   ],
   "subject": "drawn by hand in scripts/form (227-bad3)"
  },
@@ -81365,7 +82579,13 @@
   "namn": "Skriva inbjudan",
   "kategori": "hogtider",
   "sokord": [
-   "skriva inbjudan"
+   "skriva inbjudan",
+   "göra inbjudningskort",
+   "bjuda in",
+   "inbjudan",
+   "kalasinbjudan",
+   "bjuda på kalas",
+   "skriva kort"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81374,7 +82594,13 @@
   "namn": "Slå in paket",
   "kategori": "hogtider",
   "sokord": [
-   "slå in paket"
+   "slå in paket",
+   "slå in present",
+   "packa in present",
+   "presentpapper",
+   "inslagning",
+   "tejpa paketet",
+   "göra i ordning presenten"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81383,7 +82609,13 @@
   "namn": "Öppna en present",
   "kategori": "hogtider",
   "sokord": [
-   "öppna en present"
+   "öppna en present",
+   "öppna paket",
+   "få present",
+   "packa upp",
+   "paketöppning",
+   "vad är det i paketet",
+   "födelsedagspresent"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81392,7 +82624,13 @@
   "namn": "Sjunga ja må hon leva",
   "kategori": "hogtider",
   "sokord": [
-   "sjunga ja må hon leva"
+   "sjunga ja må hon leva",
+   "ja må han leva",
+   "ja må hon leva",
+   "födelsedagssång",
+   "sjunga för födelsedagsbarnet",
+   "grattis",
+   "fira födelsedag"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81401,16 +82639,29 @@
   "namn": "Äta tårta",
   "kategori": "hogtider",
   "sokord": [
-   "äta tårta"
+   "äta tårta",
+   "äta kaka",
+   "tårta",
+   "smaka på tårtan",
+   "tårtbit",
+   "fika",
+   "kalas"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
  {
-  "id": "fiska_i_fiskdammen",
-  "namn": "Fiska i fiskdammen",
+  "id": "dansa_pa_kalaset",
+  "namn": "Dansa på kalaset",
   "kategori": "hogtider",
   "sokord": [
-   "fiska i fiskdammen"
+   "dansa på kalaset",
+   "dansa",
+   "kalasdans",
+   "disco på kalaset",
+   "barnkalas",
+   "dansa till musik",
+   "dansa med kompisar",
+   "fest"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81419,7 +82670,13 @@
   "namn": "Slå på pinjatan",
   "kategori": "hogtider",
   "sokord": [
-   "slå på pinjatan"
+   "slå på pinjatan",
+   "pinjata",
+   "slå sönder pinjatan",
+   "piñata",
+   "godisregn",
+   "kalaslek",
+   "slå med pinne"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81428,7 +82685,13 @@
   "namn": "Dela ut godispåsar",
   "kategori": "hogtider",
   "sokord": [
-   "dela ut godispåsar"
+   "dela ut godispåsar",
+   "godispåse",
+   "ge godispåsar",
+   "kalaspåse",
+   "tacka för kalaset",
+   "dela med sig",
+   "ge godis"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81437,7 +82700,13 @@
   "namn": "Dekorera med ballonger",
   "kategori": "hogtider",
   "sokord": [
-   "dekorera med ballonger"
+   "dekorera med ballonger",
+   "hänga upp ballonger",
+   "pynta",
+   "ballonger",
+   "pynta till kalas",
+   "göra fint",
+   "dekorera"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81446,7 +82715,13 @@
   "namn": "Tända adventsljus",
   "kategori": "hogtider",
   "sokord": [
-   "tända adventsljus"
+   "tända adventsljus",
+   "första advent",
+   "adventsljusstake",
+   "tända första ljuset",
+   "adventsstake",
+   "advent",
+   "tända ljus"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81455,7 +82730,13 @@
   "namn": "Öppna julkalendern",
   "kategori": "hogtider",
   "sokord": [
-   "öppna julkalendern"
+   "öppna julkalendern",
+   "öppna lucka",
+   "julkalender",
+   "adventskalender",
+   "dagens lucka",
+   "öppna luckan",
+   "räkna ner till jul"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81464,7 +82745,13 @@
   "namn": "Klä granen",
   "kategori": "hogtider",
   "sokord": [
-   "klä granen"
+   "klä granen",
+   "pynta granen",
+   "julgran",
+   "hänga julkulor",
+   "julpynt",
+   "dekorera granen",
+   "klä julgranen"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81473,7 +82760,13 @@
   "namn": "Hänga julstrumpan",
   "kategori": "hogtider",
   "sokord": [
-   "hänga julstrumpan"
+   "hänga julstrumpan",
+   "julstrumpa",
+   "hänga upp strumpan",
+   "öppen spis",
+   "julafton",
+   "vänta på tomten",
+   "julpynt"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81482,7 +82775,13 @@
   "namn": "Skriva önskelista",
   "kategori": "hogtider",
   "sokord": [
-   "skriva önskelista"
+   "skriva önskelista",
+   "önskelista",
+   "önska sig",
+   "brev till tomten",
+   "vad jag önskar mig",
+   "julklappar",
+   "önska leksaker"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81491,7 +82790,13 @@
   "namn": "Ge tomten gröt",
   "kategori": "hogtider",
   "sokord": [
-   "ge tomten gröt"
+   "ge tomten gröt",
+   "gröt till tomten",
+   "ställa ut gröt",
+   "tomtegröt",
+   "gårdstomte",
+   "tomtenisse",
+   "julgröt"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81500,7 +82805,13 @@
   "namn": "Baka pepparkakor",
   "kategori": "hogtider",
   "sokord": [
-   "baka pepparkakor"
+   "baka pepparkakor",
+   "pepparkaka",
+   "göra pepparkakor",
+   "pepparkaksdeg",
+   "ta ut kakor med form",
+   "kakform",
+   "julbak"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81509,7 +82820,13 @@
   "namn": "Karva pumpa",
   "kategori": "hogtider",
   "sokord": [
-   "karva pumpa"
+   "karva pumpa",
+   "skära ut pumpa",
+   "göra pumpalykta",
+   "halloweenpumpa",
+   "skära ansikte i pumpan",
+   "halloween",
+   "gröpa ur pumpa"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81518,7 +82835,13 @@
   "namn": "Bus eller godis",
   "kategori": "hogtider",
   "sokord": [
-   "bus eller godis"
+   "bus eller godis",
+   "halloween",
+   "knacka dörr",
+   "gå bus eller godis",
+   "samla godis",
+   "utklädd",
+   "be om godis"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81527,7 +82850,13 @@
   "namn": "Leta påskägg",
   "kategori": "hogtider",
   "sokord": [
-   "leta påskägg"
+   "leta påskägg",
+   "äggjakt",
+   "hitta ägget",
+   "påskägg",
+   "gömda ägg",
+   "påsk",
+   "söka påskägg"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81536,7 +82865,13 @@
   "namn": "Klä midsommarstången",
   "kategori": "hogtider",
   "sokord": [
-   "klä midsommarstången"
+   "klä midsommarstången",
+   "klä stången",
+   "midsommar",
+   "blommor och löv",
+   "majstång",
+   "binda kransar",
+   "resa midsommarstången"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81545,7 +82880,13 @@
   "namn": "Dansa små grodorna",
   "kategori": "hogtider",
   "sokord": [
-   "dansa små grodorna"
+   "dansa små grodorna",
+   "små grodorna",
+   "dansa runt stången",
+   "midsommardans",
+   "hoppa som grodor",
+   "dansa på midsommar",
+   "ringdans"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81554,7 +82895,13 @@
   "namn": "Plocka sju blommor",
   "kategori": "hogtider",
   "sokord": [
-   "plocka sju blommor"
+   "plocka sju blommor",
+   "sju sorters blommor",
+   "midsommarnatt",
+   "plocka blommor",
+   "blommor under kudden",
+   "midsommarafton",
+   "bukett"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81563,7 +82910,12 @@
   "namn": "Titta på fyrverkeri",
   "kategori": "hogtider",
   "sokord": [
-   "titta på fyrverkeri"
+   "titta på fyrverkeri",
+   "se på fyrverkeri",
+   "nyår",
+   "raketer",
+   "nyårsafton",
+   "titta på raketer"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81572,7 +82924,12 @@
   "namn": "Tända lykta",
   "kategori": "hogtider",
   "sokord": [
-   "tända lykta"
+   "tända lykta",
+   "lykta",
+   "tända ljuset i lyktan",
+   "ljuslykta",
+   "tända ljus ute",
+   "mysljus"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81581,7 +82938,14 @@
   "namn": "Gå på bröllop",
   "kategori": "hogtider",
   "sokord": [
-   "gå på bröllop"
+   "gå på bröllop",
+   "bröllop",
+   "gifta sig",
+   "vigsel",
+   "vara bröllopsgäst",
+   "brudpar",
+   "brud och brudgum",
+   "fira bröllop"
   ],
   "subject": "drawn by hand in scripts/form (228-kalas3)"
  },
@@ -81590,7 +82954,13 @@
   "namn": "Dra pulkan",
   "kategori": "fritid",
   "sokord": [
-   "dra pulkan"
+   "dra pulkan",
+   "dra pulka",
+   "dra pulkan uppför backen",
+   "gå uppför backen",
+   "pulkasnöre",
+   "pulka",
+   "åka pulka"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81599,7 +82969,12 @@
   "namn": "Göra snöängel",
   "kategori": "fritid",
   "sokord": [
-   "göra snöängel"
+   "göra snöängel",
+   "snöängel",
+   "göra en ängel i snön",
+   "ligga i snön",
+   "vifta i snön",
+   "leka i snön"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81608,7 +82983,13 @@
   "namn": "Gräva snögrotta",
   "kategori": "fritid",
   "sokord": [
-   "gräva snögrotta"
+   "gräva snögrotta",
+   "snögrotta",
+   "gräva grotta",
+   "bygga koja i snön",
+   "snökoja",
+   "gräva i snön",
+   "skotta"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81617,7 +82998,13 @@
   "namn": "Rulla en snöboll",
   "kategori": "fritid",
   "sokord": [
-   "rulla en snöboll"
+   "rulla en snöboll",
+   "rulla snöboll",
+   "stor snöboll",
+   "göra snögubbe",
+   "bygga snögubbe",
+   "rulla snö",
+   "kramsnö"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81626,7 +83013,12 @@
   "namn": "Ramla på isen",
   "kategori": "fritid",
   "sokord": [
-   "ramla på isen"
+   "ramla på isen",
+   "halka",
+   "trilla på isen",
+   "falla på isen",
+   "åka skridskor",
+   "sätta sig på rumpan"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81635,7 +83027,13 @@
   "namn": "Dra på sig skidorna",
   "kategori": "fritid",
   "sokord": [
-   "dra på sig skidorna"
+   "dra på sig skidorna",
+   "ta på skidorna",
+   "sätta på skidorna",
+   "spänna fast skidorna",
+   "bindning",
+   "pjäxor",
+   "åka skidor"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81644,7 +83042,12 @@
   "namn": "Ta av skidorna",
   "kategori": "fritid",
   "sokord": [
-   "ta av skidorna"
+   "ta av skidorna",
+   "ta av sig skidorna",
+   "lossa skidorna",
+   "knäppa loss skidorna",
+   "bindning",
+   "färdig med skidorna"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81653,7 +83056,13 @@
   "namn": "Ha is på vantarna",
   "kategori": "fritid",
   "sokord": [
-   "ha is på vantarna"
+   "ha is på vantarna",
+   "isiga vantar",
+   "is på vantarna",
+   "snö på vantarna",
+   "snöklumpar",
+   "frusna vantar",
+   "blöta vantar"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81662,7 +83071,12 @@
   "namn": "Smaka på snön",
   "kategori": "fritid",
   "sokord": [
-   "smaka på snön"
+   "smaka på snön",
+   "äta snö",
+   "slicka på snön",
+   "smaka snö",
+   "sticka ut tungan",
+   "snö på tungan"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81671,7 +83085,13 @@
   "namn": "Måla på snön",
   "kategori": "fritid",
   "sokord": [
-   "måla på snön"
+   "måla på snön",
+   "måla snö",
+   "färg på snön",
+   "spruta färg",
+   "sprayflaska",
+   "karamellfärg",
+   "snömålning"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81680,7 +83100,13 @@
   "namn": "Bygga snöborg",
   "kategori": "fritid",
   "sokord": [
-   "bygga snöborg"
+   "bygga snöborg",
+   "snöborg",
+   "bygga borg av snö",
+   "snöfort",
+   "snömur",
+   "snöblock",
+   "bygga i snön"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81689,7 +83115,12 @@
   "namn": "Dra kompis på tefat",
   "kategori": "fritid",
   "sokord": [
-   "dra kompis på tefat"
+   "dra kompis på tefat",
+   "dra en kompis",
+   "åka tefat",
+   "tefat",
+   "dra varandra",
+   "leka i snön"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81698,7 +83129,13 @@
   "namn": "Tända marschall",
   "kategori": "fritid",
   "sokord": [
-   "tända marschall"
+   "tända marschall",
+   "marschall",
+   "tända ljus ute",
+   "tända utomhusljus",
+   "tändare",
+   "eld",
+   "lykta ute"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81707,7 +83144,13 @@
   "namn": "Värma sig vid elden",
   "kategori": "fritid",
   "sokord": [
-   "värma sig vid elden"
+   "värma sig vid elden",
+   "värma händerna",
+   "lägereld",
+   "värma sig",
+   "sitta vid elden",
+   "brasa ute",
+   "frysa"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81716,7 +83159,13 @@
   "namn": "Hänga våta vantar",
   "kategori": "fritid",
   "sokord": [
-   "hänga våta vantar"
+   "hänga våta vantar",
+   "hänga upp vantarna",
+   "torka vantar",
+   "blöta vantar",
+   "våta vantar",
+   "klädnypa",
+   "torklina"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81725,7 +83174,12 @@
   "namn": "Borsta av snön",
   "kategori": "fritid",
   "sokord": [
-   "borsta av snön"
+   "borsta av snön",
+   "borsta bort snö",
+   "borsta av sig",
+   "borsta overallen",
+   "snö på kläderna",
+   "komma in från snön"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81734,7 +83188,13 @@
   "namn": "Korvgrillning i snön",
   "kategori": "fritid",
   "sokord": [
-   "korvgrillning i snön"
+   "korvgrillning i snön",
+   "grilla korv",
+   "grilla korv på vintern",
+   "korv på pinne",
+   "vinterutflykt",
+   "lägereld",
+   "utflykt i snön"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81743,7 +83203,12 @@
   "namn": "Sopa bort snön från bilen",
   "kategori": "fritid",
   "sokord": [
-   "sopa bort snön från bilen"
+   "sopa bort snön från bilen",
+   "borsta av bilen",
+   "snö på bilen",
+   "sopa av bilen",
+   "snöborste",
+   "göra fri bilen från snö"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81752,7 +83217,13 @@
   "namn": "Sparka på sparken",
   "kategori": "fritid",
   "sokord": [
-   "sparka på sparken"
+   "sparka på sparken",
+   "åka spark",
+   "sparkstötting",
+   "spark",
+   "köra spark",
+   "sparka fram",
+   "vinter"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81761,7 +83232,12 @@
   "namn": "Samla istappar",
   "kategori": "fritid",
   "sokord": [
-   "samla istappar"
+   "samla istappar",
+   "istappar",
+   "plocka istappar",
+   "bryta av en istapp",
+   "ta ner istappar",
+   "istapp"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81770,7 +83246,13 @@
   "namn": "Snön smälter i handen",
   "kategori": "fritid",
   "sokord": [
-   "snön smälter i handen"
+   "snön smälter i handen",
+   "snön smälter",
+   "snö blir vatten",
+   "smälta",
+   "smält snö",
+   "snö i handen",
+   "tina"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81779,7 +83261,12 @@
   "namn": "Snörik mössa",
   "kategori": "fritid",
   "sokord": [
-   "snörik mössa"
+   "snörik mössa",
+   "snö på mössan",
+   "snöig mössa",
+   "mössan full av snö",
+   "det snöar på mig",
+   "mössa"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81788,7 +83275,12 @@
   "namn": "Blåsa varmt på händerna",
   "kategori": "fritid",
   "sokord": [
-   "blåsa varmt på händerna"
+   "blåsa varmt på händerna",
+   "blåsa på händerna",
+   "värma händerna",
+   "kalla händer",
+   "frysa om händerna",
+   "andas på händerna"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81797,7 +83289,13 @@
   "namn": "Tappa vanten i snön",
   "kategori": "fritid",
   "sokord": [
-   "tappa vanten i snön"
+   "tappa vanten i snön",
+   "tappa vanten",
+   "tappad vante",
+   "borttappad vante",
+   "förlora vanten",
+   "en vante",
+   "vante i snön"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81806,7 +83304,13 @@
   "namn": "Puttas ner för backen",
   "kategori": "fritid",
   "sokord": [
-   "puttas ner för backen"
+   "puttas ner för backen",
+   "bli puttad",
+   "putta på",
+   "få fart i pulkan",
+   "knuffa pulkan",
+   "åka pulka",
+   "ner för backen"
   ],
   "subject": "drawn by hand in scripts/form (229-vinter5)"
  },
@@ -81815,7 +83319,14 @@
   "namn": "Vakna av sig själv",
   "kategori": "vardag",
   "sokord": [
-   "vakna av sig själv"
+   "vakna av sig själv",
+   "vakna själv",
+   "vakna utan väckarklocka",
+   "vakna",
+   "god morgon",
+   "utsövd",
+   "sträcka på sig",
+   "sovmorgon"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81824,7 +83335,13 @@
   "namn": "Väckarklockan ringer",
   "kategori": "vardag",
   "sokord": [
-   "väckarklockan ringer"
+   "väckarklockan ringer",
+   "klockan ringer",
+   "väckarklocka",
+   "bli väckt",
+   "dags att gå upp",
+   "alarm",
+   "vakna"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81833,7 +83350,13 @@
   "namn": "Bära matkassen",
   "kategori": "vardag",
   "sokord": [
-   "bära matkassen"
+   "bära matkassen",
+   "bära kassen",
+   "matkasse",
+   "bära hem maten",
+   "hjälpa till att bära",
+   "bära varor",
+   "papperskasse"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81842,7 +83365,14 @@
   "namn": "Sanda gången",
   "kategori": "vardag",
   "sokord": [
-   "sanda gången"
+   "sanda gången",
+   "sanda",
+   "strö sand",
+   "grusa",
+   "sand på isen",
+   "halt ute",
+   "sprida grus",
+   "halka"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81851,7 +83381,13 @@
   "namn": "Gräva i landet",
   "kategori": "vardag",
   "sokord": [
-   "gräva i landet"
+   "gräva i landet",
+   "gräva i trädgårdslandet",
+   "grönsaksland",
+   "odla",
+   "spade",
+   "gräva",
+   "trädgård"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81860,7 +83396,13 @@
   "namn": "Skruva ihop en möbel",
   "kategori": "vardag",
   "sokord": [
-   "skruva ihop en möbel"
+   "skruva ihop en möbel",
+   "montera möbel",
+   "skruva ihop",
+   "bygga ihop en hylla",
+   "skruvmejsel",
+   "sätta ihop en möbel",
+   "montera"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81869,7 +83411,12 @@
   "namn": "Stänga dörren",
   "kategori": "vardag",
   "sokord": [
-   "stänga dörren"
+   "stänga dörren",
+   "stäng dörren",
+   "dra igen dörren",
+   "stänga",
+   "stänga efter sig",
+   "dörr"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81878,7 +83425,13 @@
   "namn": "Titta i brevlådan",
   "kategori": "vardag",
   "sokord": [
-   "titta i brevlådan"
+   "titta i brevlådan",
+   "kolla posten",
+   "hämta posten",
+   "brevlåda",
+   "post",
+   "brev",
+   "titta efter brev"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81887,7 +83440,13 @@
   "namn": "Titta i kylen",
   "kategori": "vardag",
   "sokord": [
-   "titta i kylen"
+   "titta i kylen",
+   "titta i kylskåpet",
+   "öppna kylen",
+   "kylskåp",
+   "vad finns att äta",
+   "hungrig",
+   "leta mat"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81896,7 +83455,13 @@
   "namn": "Dricka varm choklad",
   "kategori": "vardag",
   "sokord": [
-   "dricka varm choklad"
+   "dricka varm choklad",
+   "varm choklad",
+   "dricka choklad",
+   "chokladdryck",
+   "marshmallows",
+   "mugg",
+   "fika"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81905,7 +83470,13 @@
   "namn": "Hoppa i vattenspridaren",
   "kategori": "vardag",
   "sokord": [
-   "hoppa i vattenspridaren"
+   "hoppa i vattenspridaren",
+   "vattenspridare",
+   "leka med vatten",
+   "springa i vattenspridaren",
+   "bada i trädgården",
+   "sommarlek",
+   "sprinkler"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81914,7 +83485,13 @@
   "namn": "Plocka jordgubbar",
   "kategori": "vardag",
   "sokord": [
-   "plocka jordgubbar"
+   "plocka jordgubbar",
+   "jordgubbar",
+   "plocka bär",
+   "jordgubbsplockning",
+   "självplock",
+   "skörda",
+   "jordgubbsland"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81923,7 +83500,13 @@
   "namn": "Mata ankorna",
   "kategori": "vardag",
   "sokord": [
-   "mata ankorna"
+   "mata ankorna",
+   "mata änder",
+   "ge ankorna mat",
+   "ankor",
+   "anddammen",
+   "änder",
+   "mata fåglar"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81932,7 +83515,13 @@
   "namn": "Mata kaninen",
   "kategori": "vardag",
   "sokord": [
-   "mata kaninen"
+   "mata kaninen",
+   "ge kaninen mat",
+   "kaninen äter",
+   "kanin",
+   "morot till kaninen",
+   "ta hand om kaninen",
+   "husdjur"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81941,7 +83530,14 @@
   "namn": "Bygga fågelholk",
   "kategori": "vardag",
   "sokord": [
-   "bygga fågelholk"
+   "bygga fågelholk",
+   "fågelholk",
+   "snickra fågelholk",
+   "snickra",
+   "bygga holk",
+   "hamra",
+   "spika",
+   "slöjd"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81950,7 +83546,14 @@
   "namn": "Göra eld i kaminen",
   "kategori": "vardag",
   "sokord": [
-   "göra eld i kaminen"
+   "göra eld i kaminen",
+   "elda i kaminen",
+   "tända brasa",
+   "lägga in ved",
+   "kamin",
+   "brasa",
+   "ved",
+   "elda"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81959,7 +83562,12 @@
   "namn": "Trycka på fjärrkontrollen",
   "kategori": "vardag",
   "sokord": [
-   "trycka på fjärrkontrollen"
+   "trycka på fjärrkontrollen",
+   "fjärrkontroll",
+   "sätta på tv:n",
+   "byta kanal",
+   "trycka på knappen",
+   "slå på tv:n"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81968,7 +83576,13 @@
   "namn": "Ladda surfplattan",
   "kategori": "vardag",
   "sokord": [
-   "ladda surfplattan"
+   "ladda surfplattan",
+   "ladda plattan",
+   "laddare",
+   "sätta i laddaren",
+   "batteriet är slut",
+   "surfplatta",
+   "ladda"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81977,7 +83591,14 @@
   "namn": "Spela tv-spel",
   "kategori": "vardag",
   "sokord": [
-   "spela tv-spel"
+   "spela tv-spel",
+   "tv-spel",
+   "spela spel",
+   "spela tillsammans",
+   "handkontroll",
+   "spelkonsol",
+   "videospel",
+   "gejma"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81986,7 +83607,13 @@
   "namn": "Ta ett foto",
   "kategori": "vardag",
   "sokord": [
-   "ta ett foto"
+   "ta ett foto",
+   "ta en bild",
+   "fotografera",
+   "fota",
+   "ta kort",
+   "kamera",
+   "fotografi"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -81995,7 +83622,13 @@
   "namn": "Titta i fotoalbum",
   "kategori": "vardag",
   "sokord": [
-   "titta i fotoalbum"
+   "titta i fotoalbum",
+   "fotoalbum",
+   "titta på foton",
+   "titta på gamla bilder",
+   "bilder på familjen",
+   "minnen",
+   "bläddra i album"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -82004,7 +83637,13 @@
   "namn": "Dela ut kort",
   "kategori": "vardag",
   "sokord": [
-   "dela ut kort"
+   "dela ut kort",
+   "dela ut korten",
+   "ge kort",
+   "kortspel",
+   "spela kort",
+   "dela kort",
+   "kortlek"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -82013,7 +83652,13 @@
   "namn": "Vinna spelet",
   "kategori": "vardag",
   "sokord": [
-   "vinna spelet"
+   "vinna spelet",
+   "vinna",
+   "jag vann",
+   "komma först i mål",
+   "vinnare",
+   "brädspel",
+   "sällskapsspel"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -82022,7 +83667,13 @@
   "namn": "Förlora spelet",
   "kategori": "vardag",
   "sokord": [
-   "förlora spelet"
+   "förlora spelet",
+   "förlora",
+   "jag förlorade",
+   "den andra vann",
+   "ledsen för spelet",
+   "brädspel",
+   "sällskapsspel"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -82031,7 +83682,12 @@
   "namn": "Rida på axlarna",
   "kategori": "vardag",
   "sokord": [
-   "rida på axlarna"
+   "rida på axlarna",
+   "sitta på axlarna",
+   "åka på axlarna",
+   "bära på axlarna",
+   "sitta på pappas axlar",
+   "högt upp"
   ],
   "subject": "drawn by hand in scripts/form (230-vardag7)"
  },
@@ -82040,7 +83696,13 @@
   "namn": "Jag har en syster",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har en syster"
+   "jag har en syster",
+   "syster",
+   "mitt syskon",
+   "min syster",
+   "lillasyster",
+   "familj",
+   "berätta om mig"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82049,7 +83711,13 @@
   "namn": "Jag har en bror",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har en bror"
+   "jag har en bror",
+   "bror",
+   "min bror",
+   "brorsa",
+   "lillebror",
+   "syskon",
+   "familj"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82058,7 +83726,13 @@
   "namn": "Jag har en katt",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har en katt"
+   "jag har en katt",
+   "katt",
+   "min katt",
+   "husdjur",
+   "kisse",
+   "vi har katt hemma",
+   "krama katten"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82067,7 +83741,14 @@
   "namn": "Jag fick en present",
   "kategori": "kommunikation",
   "sokord": [
-   "jag fick en present"
+   "jag fick en present",
+   "present",
+   "paket",
+   "jag fick ett paket",
+   "gåva",
+   "öppna present",
+   "nalle i present",
+   "av mormor"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82076,7 +83757,13 @@
   "namn": "Jag är tre år",
   "kategori": "kommunikation",
   "sokord": [
-   "jag är tre år"
+   "jag är tre år",
+   "tre år",
+   "3 år",
+   "ålder",
+   "hur gammal är du",
+   "treåring",
+   "tre fingrar"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82085,7 +83772,13 @@
   "namn": "Jag är fyra år",
   "kategori": "kommunikation",
   "sokord": [
-   "jag är fyra år"
+   "jag är fyra år",
+   "fyra år",
+   "4 år",
+   "ålder",
+   "hur gammal är du",
+   "fyraåring",
+   "fyra fingrar"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82094,7 +83787,13 @@
   "namn": "Jag är fem år",
   "kategori": "kommunikation",
   "sokord": [
-   "jag är fem år"
+   "jag är fem år",
+   "fem år",
+   "5 år",
+   "ålder",
+   "hur gammal är du",
+   "femåring",
+   "fem fingrar"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82103,7 +83802,13 @@
   "namn": "Jag är sex år",
   "kategori": "kommunikation",
   "sokord": [
-   "jag är sex år"
+   "jag är sex år",
+   "sex år",
+   "6 år",
+   "ålder",
+   "hur gammal är du",
+   "sexåring",
+   "sex fingrar"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82112,7 +83817,14 @@
   "namn": "Jag pratar ett annat språk",
   "kategori": "kommunikation",
   "sokord": [
-   "jag pratar ett annat språk"
+   "jag pratar ett annat språk",
+   "annat språk",
+   "modersmål",
+   "hemspråk",
+   "flerspråkig",
+   "tvåspråkig",
+   "prata hemma",
+   "jag talar ett annat språk"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82121,7 +83833,12 @@
   "namn": "Jag har en hemlighet",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har en hemlighet"
+   "jag har en hemlighet",
+   "hemlighet",
+   "viska",
+   "hemligt",
+   "berätta en hemlighet",
+   "säg det inte till någon"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82130,7 +83847,13 @@
   "namn": "Jag kommer ihåg",
   "kategori": "kommunikation",
   "sokord": [
-   "jag kommer ihåg"
+   "jag kommer ihåg",
+   "komma ihåg",
+   "minnas",
+   "jag minns",
+   "nu vet jag",
+   "kom på",
+   "inte glömt"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82139,7 +83862,13 @@
   "namn": "Jag ändrar mig",
   "kategori": "kommunikation",
   "sokord": [
-   "jag ändrar mig"
+   "jag ändrar mig",
+   "ändra sig",
+   "ångra sig",
+   "jag vill byta",
+   "hellre den andra",
+   "nytt val",
+   "inte den, den andra"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82148,16 +83877,29 @@
   "namn": "Jag väljer den här",
   "kategori": "kommunikation",
   "sokord": [
-   "jag väljer den här"
+   "jag väljer den här",
+   "välja",
+   "den här",
+   "jag tar den",
+   "mitt val",
+   "bestämma",
+   "jag vill ha den här"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
  {
-  "id": "jag_har_vunnit",
-  "namn": "Jag har vunnit",
+  "id": "jag_vill_vara_forst",
+  "namn": "Jag vill vara först",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har vunnit"
+   "jag vill vara först",
+   "först",
+   "vara först",
+   "främst i kön",
+   "först i ledet",
+   "gå först",
+   "stå längst fram",
+   "jag först"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82166,7 +83908,13 @@
   "namn": "Jag vill ha den blåa",
   "kategori": "kommunikation",
   "sokord": [
-   "jag vill ha den blåa"
+   "jag vill ha den blåa",
+   "blå",
+   "den blå",
+   "blåa muggen",
+   "välja färg",
+   "inte den röda",
+   "jag vill ha blå"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82175,7 +83923,14 @@
   "namn": "Jag vill ha mat",
   "kategori": "kommunikation",
   "sokord": [
-   "jag vill ha mat"
+   "jag vill ha mat",
+   "mat",
+   "hungrig",
+   "äta",
+   "jag vill äta",
+   "lunch",
+   "middag",
+   "få mat"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82184,7 +83939,13 @@
   "namn": "Jag vill ha efterrätt",
   "kategori": "kommunikation",
   "sokord": [
-   "jag vill ha efterrätt"
+   "jag vill ha efterrätt",
+   "efterrätt",
+   "dessert",
+   "glass",
+   "något gott efter maten",
+   "efter maten",
+   "sötsak"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82193,7 +83954,14 @@
   "namn": "Jag vill ha sällskap",
   "kategori": "kommunikation",
   "sokord": [
-   "jag vill ha sällskap"
+   "jag vill ha sällskap",
+   "sällskap",
+   "inte vara ensam",
+   "någon att leka med",
+   "var med mig",
+   "kompis",
+   "leka tillsammans",
+   "ensam"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82202,7 +83970,14 @@
   "namn": "Jag skojar bara",
   "kategori": "kommunikation",
   "sokord": [
-   "jag skojar bara"
+   "jag skojar bara",
+   "skoja",
+   "skämta",
+   "bara på skoj",
+   "på låtsas",
+   "skämt",
+   "busa",
+   "inte på riktigt"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82211,7 +83986,14 @@
   "namn": "Den är vår",
   "kategori": "kommunikation",
   "sokord": [
-   "den är vår"
+   "den är vår",
+   "vår",
+   "våran",
+   "vi äger den tillsammans",
+   "dela",
+   "gemensam",
+   "bådas",
+   "vår boll"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82220,7 +84002,14 @@
   "namn": "Vad ska vi göra idag?",
   "kategori": "kommunikation",
   "sokord": [
-   "vad ska vi göra idag"
+   "vad ska vi göra idag?",
+   "vad händer idag",
+   "vad ska vi hitta på",
+   "dagens plan",
+   "planera dagen",
+   "aktivitet",
+   "schema",
+   "göra idag"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82229,16 +84018,28 @@
   "namn": "Ska vi äta snart?",
   "kategori": "kommunikation",
   "sokord": [
-   "ska vi äta snart"
+   "ska vi äta snart?",
+   "när äter vi",
+   "är maten klar snart",
+   "äta snart",
+   "matdags",
+   "hungrig",
+   "när är det mat"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
  {
-  "id": "det_ar_min_tur",
-  "namn": "Det är min tur",
+  "id": "jag_har_en_kanin",
+  "namn": "Jag har en kanin",
   "kategori": "kommunikation",
   "sokord": [
-   "det är min tur"
+   "jag har en kanin",
+   "kanin",
+   "min kanin",
+   "husdjur",
+   "kaninen",
+   "vi har kanin hemma",
+   "krama kaninen"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82247,7 +84048,13 @@
   "namn": "Får jag vara i mitten?",
   "kategori": "kommunikation",
   "sokord": [
-   "får jag vara i mitten"
+   "får jag vara i mitten?",
+   "i mitten",
+   "mellan er",
+   "sitta i mitten",
+   "sitta emellan",
+   "får jag plats",
+   "mittemellan"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82256,7 +84063,14 @@
   "namn": "Kom och titta",
   "kategori": "kommunikation",
   "sokord": [
-   "kom och titta"
+   "kom och titta",
+   "kom och se",
+   "titta här",
+   "titta vad jag hittat",
+   "kolla",
+   "se på det här",
+   "visa",
+   "kom hit"
   ],
   "subject": "drawn by hand in scripts/form (231-fraser13)"
  },
@@ -82265,7 +84079,14 @@
   "namn": "Jag har spillt",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har spillt"
+   "jag har spillt",
+   "spilla",
+   "spillde",
+   "utspillt",
+   "glaset välte",
+   "juice på bordet",
+   "välta",
+   "behöver torka"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82274,7 +84095,14 @@
   "namn": "Jag har ramlat",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har ramlat"
+   "jag har ramlat",
+   "ramla",
+   "trilla",
+   "trillade",
+   "föll",
+   "ramlade med cykeln",
+   "skrubbsår",
+   "slog mig på knät"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82283,16 +84111,30 @@
   "namn": "Jag har slagit mig",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har slagit mig"
+   "jag har slagit mig",
+   "slå sig",
+   "slog huvudet",
+   "bula",
+   "ont i pannan",
+   "slog i skåpet",
+   "aj",
+   "stötte i"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
  {
-  "id": "jag_har_tappat_den",
-  "namn": "Jag har tappat den",
+  "id": "jag_hittar_inte_skon",
+  "namn": "Jag hittar inte skon",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har tappat den"
+   "jag hittar inte skon",
+   "sko",
+   "hittar inte skon",
+   "leta efter skon",
+   "min sko är borta",
+   "borttappad sko",
+   "en sko saknas",
+   "var är min sko"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82301,7 +84143,13 @@
   "namn": "Jag har tappat bort min mamma",
   "kategori": "kommunikation",
   "sokord": [
-   "jag har tappat bort min mamma"
+   "jag har tappat bort min mamma",
+   "tappat bort mamma",
+   "hittar inte mamma",
+   "var är mamma",
+   "vilse",
+   "borttappad",
+   "ensam bland folk"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82310,7 +84158,14 @@
   "namn": "Jag gjorde den själv",
   "kategori": "kommunikation",
   "sokord": [
-   "jag gjorde den själv"
+   "jag gjorde den själv",
+   "gjort själv",
+   "jag har gjort den",
+   "gjorde själv",
+   "egen",
+   "skapa",
+   "pyssla",
+   "stolt"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82319,7 +84174,14 @@
   "namn": "Jag är klar med maten",
   "kategori": "kommunikation",
   "sokord": [
-   "jag är klar med maten"
+   "jag är klar med maten",
+   "klar med maten",
+   "färdigäten",
+   "mätt",
+   "ätit upp",
+   "inte mer mat",
+   "tack för maten",
+   "tom tallrik"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82328,7 +84190,14 @@
   "namn": "Jag är smutsig",
   "kategori": "kommunikation",
   "sokord": [
-   "jag är smutsig"
+   "jag är smutsig",
+   "smutsig",
+   "lerig",
+   "kladdig",
+   "skitig",
+   "smutsiga kläder",
+   "behöver tvätta mig",
+   "lera"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82337,7 +84206,13 @@
   "namn": "Skorna är för små",
   "kategori": "kommunikation",
   "sokord": [
-   "skorna är för små"
+   "skorna är för små",
+   "för små skor",
+   "skorna klämmer",
+   "trånga skor",
+   "växt ur skorna",
+   "får inte på skon",
+   "fel storlek"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82346,7 +84221,13 @@
   "namn": "Tröjan är för stor",
   "kategori": "kommunikation",
   "sokord": [
-   "tröjan är för stor"
+   "tröjan är för stor",
+   "för stor tröja",
+   "stora kläder",
+   "långa ärmar",
+   "fel storlek",
+   "tröjan passar inte",
+   "pösig"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82355,7 +84236,14 @@
   "namn": "Det bränns",
   "kategori": "kommunikation",
   "sokord": [
-   "det bränns"
+   "det bränns",
+   "bränna",
+   "het",
+   "varmt",
+   "för varmt",
+   "bränna sig",
+   "aj hett",
+   "varm spis"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82364,7 +84252,13 @@
   "namn": "Det kittlar",
   "kategori": "kommunikation",
   "sokord": [
-   "det kittlar"
+   "det kittlar",
+   "kittla",
+   "kittlas",
+   "killar",
+   "kittlig",
+   "fjäder",
+   "det killar på halsen"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82373,16 +84267,28 @@
   "namn": "Det pirrar",
   "kategori": "kommunikation",
   "sokord": [
-   "det pirrar"
+   "det pirrar",
+   "pirra",
+   "domnat",
+   "foten sover",
+   "sockerdricka i benet",
+   "myror i foten",
+   "sticker i foten"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
  {
-  "id": "det_ar_for_hogt_ljud",
-  "namn": "Det är för högt ljud",
+  "id": "skorna_ar_for_stora",
+  "namn": "Skorna är för stora",
   "kategori": "kommunikation",
   "sokord": [
-   "det är för högt ljud"
+   "skorna är för stora",
+   "för stora skor",
+   "skorna glappar",
+   "skorna är stora",
+   "fel storlek",
+   "kliver ur skorna",
+   "pappas skor"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82391,7 +84297,13 @@
   "namn": "Det är tomt",
   "kategori": "kommunikation",
   "sokord": [
-   "det är tomt"
+   "det är tomt",
+   "tom",
+   "slut",
+   "inget kvar",
+   "tom burk",
+   "det är slut",
+   "finns inget mer"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82400,7 +84312,13 @@
   "namn": "Det är fullt",
   "kategori": "kommunikation",
   "sokord": [
-   "det är fullt"
+   "det är fullt",
+   "full",
+   "fullt",
+   "får inte plats",
+   "ingen plats kvar",
+   "överfull",
+   "full burk"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82409,7 +84327,13 @@
   "namn": "Den är tung",
   "kategori": "kommunikation",
   "sokord": [
-   "den är tung"
+   "den är tung",
+   "tung",
+   "orkar inte lyfta",
+   "väger mycket",
+   "för tung",
+   "tung väska",
+   "hjälp mig bära"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82418,7 +84342,13 @@
   "namn": "Den är för hög",
   "kategori": "kommunikation",
   "sokord": [
-   "den är för hög"
+   "den är för hög",
+   "för högt upp",
+   "når inte",
+   "räcker inte upp",
+   "hylla",
+   "för hög",
+   "hjälp mig ta ner den"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82427,7 +84357,13 @@
   "namn": "Jag kommer inte åt",
   "kategori": "kommunikation",
   "sokord": [
-   "jag kommer inte åt"
+   "jag kommer inte åt",
+   "komma åt",
+   "når inte",
+   "bollen under soffan",
+   "för långt in",
+   "under fåtöljen",
+   "får inte tag i den"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82436,7 +84372,13 @@
   "namn": "Jag sitter fast",
   "kategori": "kommunikation",
   "sokord": [
-   "jag sitter fast"
+   "jag sitter fast",
+   "sitta fast",
+   "fastnat",
+   "jag har fastnat",
+   "kommer inte loss",
+   "tröjan fastnade",
+   "hjälp mig loss"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82445,7 +84387,13 @@
   "namn": "Jag är instängd",
   "kategori": "kommunikation",
   "sokord": [
-   "jag är instängd"
+   "jag är instängd",
+   "instängd",
+   "inlåst",
+   "kommer inte ut",
+   "släpp ut mig",
+   "låst inne",
+   "dörren går inte upp"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82454,7 +84402,13 @@
   "namn": "Dörren är låst",
   "kategori": "kommunikation",
   "sokord": [
-   "dörren är låst"
+   "dörren är låst",
+   "låst dörr",
+   "låst",
+   "kommer inte in",
+   "går inte att öppna",
+   "stängd dörr",
+   "låsa upp"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82463,16 +84417,29 @@
   "namn": "Var är nyckeln?",
   "kategori": "kommunikation",
   "sokord": [
-   "var är nyckeln"
+   "var är nyckeln?",
+   "nyckel",
+   "hitta nyckeln",
+   "leta efter nyckeln",
+   "borttappad nyckel",
+   "nycklar",
+   "låsa upp dörren"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
  {
-  "id": "var_ar_nallen",
-  "namn": "Var är nallen?",
+  "id": "var_ar_min_napp",
+  "namn": "Var är min napp?",
   "kategori": "kommunikation",
   "sokord": [
-   "var är nallen"
+   "var är min napp?",
+   "napp",
+   "nappen",
+   "tutte",
+   "leta efter nappen",
+   "borttappad napp",
+   "hitta nappen",
+   "vill ha napp"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82481,7 +84448,13 @@
   "namn": "Var är min bok?",
   "kategori": "kommunikation",
   "sokord": [
-   "var är min bok"
+   "var är min bok?",
+   "bok",
+   "hitta boken",
+   "leta efter boken",
+   "min bok är borta",
+   "bokhylla",
+   "borttappad bok"
   ],
   "subject": "drawn by hand in scripts/form (232-fraser14)"
  },
@@ -82490,7 +84463,13 @@
   "namn": "Mamma läser saga",
   "kategori": "kommunikation",
   "sokord": [
-   "mamma läser saga"
+   "mamma läser saga",
+   "läsa saga",
+   "högläsning",
+   "godnattsaga",
+   "sagobok",
+   "mamma läser",
+   "läsa för barn"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82499,7 +84478,13 @@
   "namn": "Pappa lagar mat",
   "kategori": "kommunikation",
   "sokord": [
-   "pappa lagar mat"
+   "pappa lagar mat",
+   "laga mat",
+   "pappa",
+   "kök",
+   "gryta",
+   "middag",
+   "spis"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82508,7 +84493,13 @@
   "namn": "Mormor stickar",
   "kategori": "kommunikation",
   "sokord": [
-   "mormor stickar"
+   "mormor stickar",
+   "sticka",
+   "stickning",
+   "garn",
+   "garnnystan",
+   "handarbete",
+   "mormor"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82517,7 +84508,13 @@
   "namn": "Farfar sover",
   "kategori": "kommunikation",
   "sokord": [
-   "farfar sover"
+   "farfar sover",
+   "sova",
+   "tupplur",
+   "vila",
+   "fåtölj",
+   "farfar",
+   "middagslur"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82526,7 +84523,13 @@
   "namn": "Bebisen skrattar",
   "kategori": "kommunikation",
   "sokord": [
-   "bebisen skrattar"
+   "bebisen skrattar",
+   "bebis",
+   "skratta",
+   "glad",
+   "spädbarn",
+   "lillasyskon",
+   "le"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82535,7 +84538,14 @@
   "namn": "Barnen leker",
   "kategori": "kommunikation",
   "sokord": [
-   "barnen leker"
+   "barnen leker",
+   "leka",
+   "lek",
+   "barn",
+   "leka tillsammans",
+   "klossar",
+   "boll",
+   "kompisar"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82544,7 +84554,13 @@
   "namn": "Barnen dansar",
   "kategori": "kommunikation",
   "sokord": [
-   "barnen dansar"
+   "barnen dansar",
+   "dansa",
+   "dans",
+   "musik",
+   "disko",
+   "barn",
+   "rörelse"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82553,7 +84569,13 @@
   "namn": "Mamma kör bil",
   "kategori": "kommunikation",
   "sokord": [
-   "mamma kör bil"
+   "mamma kör bil",
+   "köra bil",
+   "bil",
+   "mamma",
+   "åka bil",
+   "skjutsa",
+   "hämta"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82562,7 +84584,12 @@
   "namn": "Pappa dammsuger",
   "kategori": "kommunikation",
   "sokord": [
-   "pappa dammsuger"
+   "pappa dammsuger",
+   "dammsuga",
+   "dammsugare",
+   "städa",
+   "pappa",
+   "hushåll"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82571,7 +84598,13 @@
   "namn": "Mamma pratar i telefon",
   "kategori": "kommunikation",
   "sokord": [
-   "mamma pratar i telefon"
+   "mamma pratar i telefon",
+   "ringa",
+   "telefon",
+   "mobil",
+   "prata",
+   "samtal",
+   "mamma"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82580,7 +84613,12 @@
   "namn": "Pappa bär barnet",
   "kategori": "kommunikation",
   "sokord": [
-   "pappa bär barnet"
+   "pappa bär barnet",
+   "bära",
+   "lyfta",
+   "pappa",
+   "i famnen",
+   "bli buren"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82589,7 +84627,13 @@
   "namn": "Mamma kramar barnet",
   "kategori": "kommunikation",
   "sokord": [
-   "mamma kramar barnet"
+   "mamma kramar barnet",
+   "krama",
+   "kram",
+   "mamma",
+   "trösta",
+   "närhet",
+   "kärlek"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82598,7 +84642,13 @@
   "namn": "Mormor bakar",
   "kategori": "kommunikation",
   "sokord": [
-   "mormor bakar"
+   "mormor bakar",
+   "baka",
+   "bullar",
+   "kavel",
+   "deg",
+   "kanelbullar",
+   "mormor"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82607,7 +84657,13 @@
   "namn": "Morfar fiskar",
   "kategori": "kommunikation",
   "sokord": [
-   "morfar fiskar"
+   "morfar fiskar",
+   "fiska",
+   "metspö",
+   "brygga",
+   "fisketur",
+   "morfar",
+   "meta"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82616,7 +84672,13 @@
   "namn": "Farmor vattnar blommor",
   "kategori": "kommunikation",
   "sokord": [
-   "farmor vattnar blommor"
+   "farmor vattnar blommor",
+   "vattna",
+   "blommor",
+   "vattenkanna",
+   "växter",
+   "farmor",
+   "krukväxt"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82625,7 +84687,12 @@
   "namn": "Morfar läser tidningen",
   "kategori": "kommunikation",
   "sokord": [
-   "morfar läser tidningen"
+   "morfar läser tidningen",
+   "läsa",
+   "tidning",
+   "nyheter",
+   "morfar",
+   "dagstidning"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82634,7 +84701,13 @@
   "namn": "Pappa rakar sig",
   "kategori": "kommunikation",
   "sokord": [
-   "pappa rakar sig"
+   "pappa rakar sig",
+   "raka sig",
+   "rakning",
+   "rakhyvel",
+   "raklödder",
+   "skägg",
+   "pappa"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82643,7 +84716,12 @@
   "namn": "Mamma målar naglarna",
   "kategori": "kommunikation",
   "sokord": [
-   "mamma målar naglarna"
+   "mamma målar naglarna",
+   "nagellack",
+   "måla naglar",
+   "naglar",
+   "manikyr",
+   "mamma"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82652,7 +84730,13 @@
   "namn": "Syskonen bråkar",
   "kategori": "kommunikation",
   "sokord": [
-   "syskonen bråkar"
+   "syskonen bråkar",
+   "bråka",
+   "syskon",
+   "osams",
+   "arg",
+   "konflikt",
+   "dra i leksaken"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82661,7 +84745,13 @@
   "namn": "Syskonen delar",
   "kategori": "kommunikation",
   "sokord": [
-   "syskonen delar"
+   "syskonen delar",
+   "dela",
+   "dela med sig",
+   "syskon",
+   "turas om",
+   "kaka",
+   "snäll"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82670,7 +84760,13 @@
   "namn": "Hunden biter i skon",
   "kategori": "kommunikation",
   "sokord": [
-   "hunden biter i skon"
+   "hunden biter i skon",
+   "hund",
+   "bita",
+   "sko",
+   "tugga",
+   "bus",
+   "valp"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82679,7 +84775,13 @@
   "namn": "Katten dricker mjölk",
   "kategori": "kommunikation",
   "sokord": [
-   "katten dricker mjölk"
+   "katten dricker mjölk",
+   "katt",
+   "dricka",
+   "mjölk",
+   "slicka",
+   "skål",
+   "katten"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82688,7 +84790,13 @@
   "namn": "Barnet ramlar",
   "kategori": "kommunikation",
   "sokord": [
-   "barnet ramlar"
+   "barnet ramlar",
+   "ramla",
+   "falla",
+   "snubbla",
+   "trilla",
+   "göra sig illa",
+   "olycka"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82697,7 +84805,13 @@
   "namn": "Två barn gungar",
   "kategori": "kommunikation",
   "sokord": [
-   "två barn gungar"
+   "två barn gungar",
+   "gunga",
+   "gungor",
+   "lekplats",
+   "gungställning",
+   "två barn",
+   "ute"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82706,7 +84820,14 @@
   "namn": "Familjen tittar på film",
   "kategori": "kommunikation",
   "sokord": [
-   "familjen tittar på film"
+   "familjen tittar på film",
+   "titta på film",
+   "tv",
+   "popcorn",
+   "filmkväll",
+   "soffa",
+   "fredagsmys",
+   "familj"
   ],
   "subject": "drawn by hand in scripts/form (233-meningar1)"
  },
@@ -82715,7 +84836,13 @@
   "namn": "Brandmannen släcker elden",
   "kategori": "manniskor",
   "sokord": [
-   "brandmannen släcker elden"
+   "brandmannen släcker elden",
+   "brandman släcker",
+   "släcka eld",
+   "spruta vatten",
+   "brandslang",
+   "det brinner",
+   "brandkåren"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82724,7 +84851,12 @@
   "namn": "Polisen stoppar bilen",
   "kategori": "manniskor",
   "sokord": [
-   "polisen stoppar bilen"
+   "polisen stoppar bilen",
+   "polis stoppar",
+   "stoppa bilen",
+   "trafikkontroll",
+   "stanna bilen",
+   "poliskontroll"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82733,7 +84865,13 @@
   "namn": "Läkaren lyssnar på hjärtat",
   "kategori": "manniskor",
   "sokord": [
-   "läkaren lyssnar på hjärtat"
+   "läkaren lyssnar på hjärtat",
+   "doktorn lyssnar",
+   "stetoskop",
+   "lyssna på hjärtat",
+   "hjärtslag",
+   "läkarundersökning",
+   "hos doktorn"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82742,7 +84880,13 @@
   "namn": "Tandläkaren undersöker",
   "kategori": "manniskor",
   "sokord": [
-   "tandläkaren undersöker"
+   "tandläkaren undersöker",
+   "tandläkaren tittar",
+   "titta på tänderna",
+   "gapa stort",
+   "undersöka tänderna",
+   "hos tandläkaren",
+   "tandkontroll"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82751,7 +84895,13 @@
   "namn": "Bagaren bakar bröd",
   "kategori": "manniskor",
   "sokord": [
-   "bagaren bakar bröd"
+   "bagaren bakar bröd",
+   "baka bröd",
+   "bagare",
+   "ta ut bröd ur ugnen",
+   "bageri",
+   "nybakat bröd",
+   "limpor"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82760,7 +84910,13 @@
   "namn": "Kocken lagar mat",
   "kategori": "manniskor",
   "sokord": [
-   "kocken lagar mat"
+   "kocken lagar mat",
+   "laga mat",
+   "kock",
+   "steka grönsaker",
+   "stekpanna",
+   "matlagning",
+   "i köket"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82769,7 +84925,13 @@
   "namn": "Frisören klipper",
   "kategori": "manniskor",
   "sokord": [
-   "frisören klipper"
+   "frisören klipper",
+   "klippa håret",
+   "frisör",
+   "hårklippning",
+   "klippning",
+   "hos frisören",
+   "sax"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82778,7 +84940,13 @@
   "namn": "Målaren målar väggen",
   "kategori": "manniskor",
   "sokord": [
-   "målaren målar väggen"
+   "målaren målar väggen",
+   "måla väggen",
+   "målare",
+   "måla om",
+   "roller",
+   "väggfärg",
+   "renovera"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82787,7 +84955,13 @@
   "namn": "Snickaren sågar",
   "kategori": "manniskor",
   "sokord": [
-   "snickaren sågar"
+   "snickaren sågar",
+   "såga",
+   "snickare",
+   "såga en bräda",
+   "snickra",
+   "bygga i trä",
+   "sågspån"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82796,7 +84970,13 @@
   "namn": "Bonden kör traktor",
   "kategori": "manniskor",
   "sokord": [
-   "bonden kör traktor"
+   "bonden kör traktor",
+   "köra traktor",
+   "bonde",
+   "lantbrukare",
+   "traktorn på åkern",
+   "plöja",
+   "bondgård"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82805,7 +84985,13 @@
   "namn": "Bonden matar korna",
   "kategori": "manniskor",
   "sokord": [
-   "bonden matar korna"
+   "bonden matar korna",
+   "mata korna",
+   "bonde",
+   "kossorna äter hö",
+   "ge korna mat",
+   "ladugård",
+   "lantbrukare"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82814,7 +85000,13 @@
   "namn": "Fiskaren drar upp nätet",
   "kategori": "manniskor",
   "sokord": [
-   "fiskaren drar upp nätet"
+   "fiskaren drar upp nätet",
+   "fiska med nät",
+   "fiskare",
+   "dra upp nätet",
+   "fiskenät",
+   "fånga fisk",
+   "fiskebåt"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82823,7 +85015,13 @@
   "namn": "Brevbäraren delar ut post",
   "kategori": "manniskor",
   "sokord": [
-   "brevbäraren delar ut post"
+   "brevbäraren delar ut post",
+   "dela ut post",
+   "brevbärare",
+   "posten kommer",
+   "lägga brev i brevlådan",
+   "få brev",
+   "postbud"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82832,7 +85030,13 @@
   "namn": "Läraren skriver på tavlan",
   "kategori": "manniskor",
   "sokord": [
-   "läraren skriver på tavlan"
+   "läraren skriver på tavlan",
+   "skriva på tavlan",
+   "lärare",
+   "rita på tavlan",
+   "fröken skriver",
+   "lektion",
+   "former på tavlan"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82841,7 +85045,13 @@
   "namn": "Piloten flyger",
   "kategori": "manniskor",
   "sokord": [
-   "piloten flyger"
+   "piloten flyger",
+   "flyga flygplan",
+   "pilot",
+   "planet flyger",
+   "flygkapten",
+   "uppe i luften",
+   "cockpit"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82850,7 +85060,13 @@
   "namn": "Busschauffören kör",
   "kategori": "manniskor",
   "sokord": [
-   "busschauffören kör"
+   "busschauffören kör",
+   "köra buss",
+   "busschaufför",
+   "bussförare",
+   "åka buss",
+   "bussen kör",
+   "ratta"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82859,7 +85075,14 @@
   "namn": "Sopgubben tömmer tunnan",
   "kategori": "manniskor",
   "sokord": [
-   "sopgubben tömmer tunnan"
+   "sopgubben tömmer tunnan",
+   "tömma soptunnan",
+   "sopgubbe",
+   "sophämtning",
+   "sopbilen kommer",
+   "hämta sopor",
+   "slänga sopor",
+   "renhållning"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82868,7 +85091,13 @@
   "namn": "Städaren moppar",
   "kategori": "manniskor",
   "sokord": [
-   "städaren moppar"
+   "städaren moppar",
+   "moppa golvet",
+   "städare",
+   "lokalvårdare",
+   "våttorka golvet",
+   "tvätta golvet",
+   "städa"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82877,7 +85106,13 @@
   "namn": "Rörmokaren lagar röret",
   "kategori": "manniskor",
   "sokord": [
-   "rörmokaren lagar röret"
+   "rörmokaren lagar röret",
+   "laga röret",
+   "rörmokare",
+   "det läcker",
+   "vattenläcka",
+   "skiftnyckel",
+   "trasigt rör under vasken"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82886,7 +85121,13 @@
   "namn": "Elektrikern lagar lampan",
   "kategori": "manniskor",
   "sokord": [
-   "elektrikern lagar lampan"
+   "elektrikern lagar lampan",
+   "laga lampan",
+   "elektriker",
+   "trasig lampa",
+   "skruva upp lampan",
+   "laga elen",
+   "taklampa"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82895,7 +85136,13 @@
   "namn": "Mekanikern lagar bilen",
   "kategori": "manniskor",
   "sokord": [
-   "mekanikern lagar bilen"
+   "mekanikern lagar bilen",
+   "laga bilen",
+   "mekaniker",
+   "bilverkstad",
+   "trasig bil",
+   "motorhuv",
+   "skruva på bilen"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82904,7 +85151,13 @@
   "namn": "Veterinären undersöker hunden",
   "kategori": "manniskor",
   "sokord": [
-   "veterinären undersöker hunden"
+   "veterinären undersöker hunden",
+   "djurdoktor",
+   "veterinär",
+   "hunden är hos doktorn",
+   "lyssna på hunden",
+   "undersöka hunden",
+   "djursjukhus"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82913,7 +85166,13 @@
   "namn": "Trädgårdsmästaren planterar",
   "kategori": "manniskor",
   "sokord": [
-   "trädgårdsmästaren planterar"
+   "trädgårdsmästaren planterar",
+   "plantera",
+   "trädgårdsmästare",
+   "sätta en planta i jorden",
+   "gräva i rabatten",
+   "odla",
+   "plantera blommor"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82922,7 +85181,14 @@
   "namn": "Fotografen tar kort",
   "kategori": "manniskor",
   "sokord": [
-   "fotografen tar kort"
+   "fotografen tar kort",
+   "ta kort",
+   "fotograf",
+   "fotografera",
+   "ta foto",
+   "skolfoto",
+   "bli fotograferad",
+   "blixt"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82931,7 +85197,13 @@
   "namn": "Clownen jonglerar",
   "kategori": "manniskor",
   "sokord": [
-   "clownen jonglerar"
+   "clownen jonglerar",
+   "jonglera",
+   "clown",
+   "kasta bollar",
+   "cirkus",
+   "jonglera med bollar",
+   "clownen uppträder"
   ],
   "subject": "drawn by hand in scripts/form (234-yrkengor1)"
  },
@@ -82940,7 +85212,14 @@
   "namn": "Trollkarlen trollar",
   "kategori": "manniskor",
   "sokord": [
-   "trollkarlen trollar"
+   "trollkarlen trollar",
+   "trolla",
+   "trollkarl",
+   "kanin ur hatten",
+   "trolleri",
+   "magi",
+   "trollspö",
+   "trolleritrick"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -82949,7 +85228,13 @@
   "namn": "Dansaren snurrar",
   "kategori": "manniskor",
   "sokord": [
-   "dansaren snurrar"
+   "dansaren snurrar",
+   "snurra runt",
+   "dansare",
+   "piruett",
+   "balett",
+   "dansa",
+   "snurra på tå"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -82958,7 +85243,13 @@
   "namn": "Sångaren sjunger",
   "kategori": "manniskor",
   "sokord": [
-   "sångaren sjunger"
+   "sångaren sjunger",
+   "sjunga",
+   "sångare",
+   "sjunga i mikrofon",
+   "sång",
+   "artist",
+   "konsert"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -82967,7 +85258,13 @@
   "namn": "Trummisen trummar",
   "kategori": "manniskor",
   "sokord": [
-   "trummisen trummar"
+   "trummisen trummar",
+   "spela trummor",
+   "trummis",
+   "slå på trumman",
+   "trumma",
+   "trumpinnar",
+   "cymbal"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -82976,7 +85273,14 @@
   "namn": "Dykaren dyker",
   "kategori": "manniskor",
   "sokord": [
-   "dykaren dyker"
+   "dykaren dyker",
+   "dyka",
+   "dykare",
+   "simma under vattnet",
+   "dykning",
+   "titta på fiskar",
+   "syrgastub",
+   "simfötter"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -82985,7 +85289,13 @@
   "namn": "Astronauten svävar",
   "kategori": "manniskor",
   "sokord": [
-   "astronauten svävar"
+   "astronauten svävar",
+   "sväva i rymden",
+   "astronaut",
+   "rymdpromenad",
+   "tyngdlös",
+   "rymdstation",
+   "rymden"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -82994,7 +85304,13 @@
   "namn": "Kungen vinkar",
   "kategori": "manniskor",
   "sokord": [
-   "kungen vinkar"
+   "kungen vinkar",
+   "vinka",
+   "kung",
+   "kungen på balkongen",
+   "kungafamiljen",
+   "vinka från slottet",
+   "krona"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83003,7 +85319,13 @@
   "namn": "Domaren blåser",
   "kategori": "manniskor",
   "sokord": [
-   "domaren blåser"
+   "domaren blåser",
+   "blåsa i visselpipan",
+   "domare",
+   "visselpipa",
+   "blåsa av matchen",
+   "vissla",
+   "matchen börjar"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83012,7 +85334,13 @@
   "namn": "Målvakten räddar",
   "kategori": "manniskor",
   "sokord": [
-   "målvakten räddar"
+   "målvakten räddar",
+   "rädda bollen",
+   "målvakt",
+   "räddning",
+   "slänga sig efter bollen",
+   "stoppa bollen",
+   "fotbollsmål"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83021,7 +85349,13 @@
   "namn": "Vaktmästaren skottar",
   "kategori": "manniskor",
   "sokord": [
-   "vaktmästaren skottar"
+   "vaktmästaren skottar",
+   "skotta snö",
+   "vaktmästare",
+   "snöskottning",
+   "snöskyffel",
+   "skotta skolgården",
+   "mycket snö"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83030,7 +85364,13 @@
   "namn": "Servitören serverar",
   "kategori": "manniskor",
   "sokord": [
-   "servitören serverar"
+   "servitören serverar",
+   "servera mat",
+   "servitör",
+   "servitris",
+   "få maten på restaurang",
+   "kypare",
+   "äta ute"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83039,7 +85379,14 @@
   "namn": "Kassören tar betalt",
   "kategori": "manniskor",
   "sokord": [
-   "kassören tar betalt"
+   "kassören tar betalt",
+   "betala i kassan",
+   "kassör",
+   "kassörska",
+   "ta betalt",
+   "handla",
+   "betala med pengar",
+   "affären"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83048,7 +85395,13 @@
   "namn": "Bibliotekarien läser",
   "kategori": "manniskor",
   "sokord": [
-   "bibliotekarien läser"
+   "bibliotekarien läser",
+   "läsa högt",
+   "bibliotekarie",
+   "sagostund",
+   "biblioteket",
+   "läsa en saga",
+   "lyssna på en bok"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83057,7 +85410,13 @@
   "namn": "Skräddaren syr",
   "kategori": "manniskor",
   "sokord": [
-   "skräddaren syr"
+   "skräddaren syr",
+   "sy",
+   "skräddare",
+   "sy på symaskin",
+   "symaskin",
+   "sy kläder",
+   "sömmerska"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83066,7 +85425,13 @@
   "namn": "Skomakaren lagar skon",
   "kategori": "manniskor",
   "sokord": [
-   "skomakaren lagar skon"
+   "skomakaren lagar skon",
+   "laga skon",
+   "skomakare",
+   "trasig sko",
+   "spika i sulan",
+   "laga skor",
+   "ny sula"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83075,7 +85440,13 @@
   "namn": "Svetsaren svetsar",
   "kategori": "manniskor",
   "sokord": [
-   "svetsaren svetsar"
+   "svetsaren svetsar",
+   "svetsa",
+   "svetsare",
+   "det sprutar gnistor",
+   "gnistor",
+   "svetsmask",
+   "laga metall"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83084,7 +85455,13 @@
   "namn": "Muraren murar",
   "kategori": "manniskor",
   "sokord": [
-   "muraren murar"
+   "muraren murar",
+   "mura",
+   "murare",
+   "bygga en mur",
+   "tegelsten",
+   "lägga tegel",
+   "murslev"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83093,7 +85470,13 @@
   "namn": "Grävmaskinen gräver",
   "kategori": "manniskor",
   "sokord": [
-   "grävmaskinen gräver"
+   "grävmaskinen gräver",
+   "gräva en grop",
+   "grävmaskin",
+   "gräva",
+   "grävskopa",
+   "byggarbetsplats",
+   "stor grop"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83102,7 +85485,13 @@
   "namn": "Lyftkranen lyfter",
   "kategori": "manniskor",
   "sokord": [
-   "lyftkranen lyfter"
+   "lyftkranen lyfter",
+   "lyfta tungt",
+   "lyftkran",
+   "byggkran",
+   "kranen lyfter",
+   "bygga hus",
+   "byggarbetsplats"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83111,7 +85500,13 @@
   "namn": "Biodlaren tar honung",
   "kategori": "manniskor",
   "sokord": [
-   "biodlaren tar honung"
+   "biodlaren tar honung",
+   "ta honung",
+   "biodlare",
+   "honung från bikupan",
+   "bin",
+   "honungskaka",
+   "samla honung"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83120,7 +85515,14 @@
   "namn": "Skogsvakten spårar",
   "kategori": "manniskor",
   "sokord": [
-   "skogsvakten spårar"
+   "skogsvakten spårar",
+   "spåra djur",
+   "skogsvakt",
+   "följa spår",
+   "djurspår",
+   "tassavtryck",
+   "förstoringsglas",
+   "leta spår i skogen"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83129,7 +85531,14 @@
   "namn": "Räddningshunden letar",
   "kategori": "manniskor",
   "sokord": [
-   "räddningshunden letar"
+   "räddningshunden letar",
+   "räddningshund",
+   "hunden letar",
+   "hunden nosar",
+   "sökhund",
+   "lavinhund",
+   "leta i snön",
+   "hunden söker"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83138,7 +85547,13 @@
   "namn": "Badvakten vaktar",
   "kategori": "manniskor",
   "sokord": [
-   "badvakten vaktar"
+   "badvakten vaktar",
+   "badvakt",
+   "livräddare",
+   "vakta stranden",
+   "hålla koll på badet",
+   "titta på barnen som badar",
+   "livboj"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83147,7 +85562,14 @@
   "namn": "Ambulansen kör fort",
   "kategori": "manniskor",
   "sokord": [
-   "ambulansen kör fort"
+   "ambulansen kör fort",
+   "ambulans",
+   "köra fort",
+   "blåljus",
+   "utryckning",
+   "åka ambulans",
+   "hjälpen kommer",
+   "sirener"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83156,7 +85578,14 @@
   "namn": "Piraten hittar en skatt",
   "kategori": "manniskor",
   "sokord": [
-   "piraten hittar en skatt"
+   "piraten hittar en skatt",
+   "hitta en skatt",
+   "pirat",
+   "skattkista",
+   "gräva efter skatt",
+   "guldmynt",
+   "sjörövare",
+   "skattjakt"
   ],
   "subject": "drawn by hand in scripts/form (235-yrkengor2)"
  },
@@ -83165,7 +85594,11 @@
   "namn": "Björktrast",
   "kategori": "djur",
   "sokord": [
-   "björktrast"
+   "björktrast",
+   "trast",
+   "fågel",
+   "småfågel",
+   "vårfågel"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83174,7 +85607,11 @@
   "namn": "Turkduva",
   "kategori": "djur",
   "sokord": [
-   "turkduva"
+   "turkduva",
+   "duva",
+   "fågel",
+   "stadsfågel",
+   "beige duva"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83183,7 +85620,11 @@
   "namn": "Vaktel",
   "kategori": "djur",
   "sokord": [
-   "vaktel"
+   "vaktel",
+   "fågel",
+   "hönsfågel",
+   "vaktelägg",
+   "ägg"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83192,7 +85633,13 @@
   "namn": "Tropisk fisk",
   "kategori": "djur",
   "sokord": [
-   "tropisk fisk"
+   "tropisk fisk",
+   "fisk",
+   "korall",
+   "akvariefisk",
+   "randig fisk",
+   "korallrev",
+   "tropisk"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83201,7 +85648,12 @@
   "namn": "Muräna",
   "kategori": "djur",
   "sokord": [
-   "muräna"
+   "muräna",
+   "ål",
+   "havsdjur",
+   "rev",
+   "fisk",
+   "lång fisk"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83210,7 +85662,12 @@
   "namn": "Karp",
   "kategori": "djur",
   "sokord": [
-   "karp"
+   "karp",
+   "fisk",
+   "sötvattensfisk",
+   "damm",
+   "fjäll",
+   "skäggtömmar"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83219,7 +85676,13 @@
   "namn": "Kängurunge",
   "kategori": "djur",
   "sokord": [
-   "kängurunge"
+   "kängurunge",
+   "känguruunge",
+   "känguru",
+   "joey",
+   "pung",
+   "djurunge",
+   "australien"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83228,7 +85691,12 @@
   "namn": "Skallerorm",
   "kategori": "djur",
   "sokord": [
-   "skallerorm"
+   "skallerorm",
+   "orm",
+   "giftorm",
+   "skallra",
+   "reptil",
+   "öken"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83237,7 +85705,12 @@
   "namn": "Komodovaran",
   "kategori": "djur",
   "sokord": [
-   "komodovaran"
+   "komodovaran",
+   "varan",
+   "ödla",
+   "reptil",
+   "drake",
+   "komododrake"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83246,7 +85719,11 @@
   "namn": "Landsköldpadda",
   "kategori": "djur",
   "sokord": [
-   "landsköldpadda"
+   "landsköldpadda",
+   "sköldpadda",
+   "skal",
+   "reptil",
+   "långsam"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83255,7 +85732,12 @@
   "namn": "Havssköldpadda",
   "kategori": "djur",
   "sokord": [
-   "havssköldpadda"
+   "havssköldpadda",
+   "sköldpadda",
+   "simma",
+   "hav",
+   "havsdjur",
+   "reptil"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83264,7 +85746,11 @@
   "namn": "Lövgroda",
   "kategori": "djur",
   "sokord": [
-   "lövgroda"
+   "lövgroda",
+   "groda",
+   "grön groda",
+   "blad",
+   "groddjur"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83273,7 +85759,13 @@
   "namn": "Grodrom",
   "kategori": "djur",
   "sokord": [
-   "grodrom"
+   "grodrom",
+   "grodägg",
+   "rom",
+   "groda",
+   "damm",
+   "grodyngel",
+   "vår"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83282,7 +85774,12 @@
   "namn": "Pilgiftsgroda",
   "kategori": "djur",
   "sokord": [
-   "pilgiftsgroda"
+   "pilgiftsgroda",
+   "giftgroda",
+   "groda",
+   "blå groda",
+   "regnskog",
+   "giftig"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83291,7 +85788,11 @@
   "namn": "Fennek",
   "kategori": "djur",
   "sokord": [
-   "fennek"
+   "fennek",
+   "ökenräv",
+   "räv",
+   "öken",
+   "stora öron"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83300,7 +85801,12 @@
   "namn": "Isbjörnsunge",
   "kategori": "djur",
   "sokord": [
-   "isbjörnsunge"
+   "isbjörnsunge",
+   "isbjörn",
+   "björnunge",
+   "djurunge",
+   "nordpolen",
+   "arktis"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83309,7 +85815,11 @@
   "namn": "Tigerunge",
   "kategori": "djur",
   "sokord": [
-   "tigerunge"
+   "tigerunge",
+   "tiger",
+   "kattdjur",
+   "djurunge",
+   "djungel"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83318,7 +85828,12 @@
   "namn": "Pingvinunge",
   "kategori": "djur",
   "sokord": [
-   "pingvinunge"
+   "pingvinunge",
+   "pingvin",
+   "fågelunge",
+   "djurunge",
+   "sydpolen",
+   "dun"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83327,7 +85842,12 @@
   "namn": "Havsörn",
   "kategori": "djur",
   "sokord": [
-   "havsörn"
+   "havsörn",
+   "örn",
+   "rovfågel",
+   "fågel",
+   "hav",
+   "flyga"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83336,7 +85856,12 @@
   "namn": "Älgkalv",
   "kategori": "djur",
   "sokord": [
-   "älgkalv"
+   "älgkalv",
+   "älg",
+   "kalv",
+   "djurunge",
+   "skog",
+   "skogsdjur"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83345,7 +85870,11 @@
   "namn": "Rådjurskid",
   "kategori": "djur",
   "sokord": [
-   "rådjurskid"
+   "rådjurskid",
+   "kid",
+   "rådjur",
+   "djurunge",
+   "skog"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83354,7 +85883,12 @@
   "namn": "Kamelunge",
   "kategori": "djur",
   "sokord": [
-   "kamelunge"
+   "kamelunge",
+   "kamel",
+   "kamelföl",
+   "djurunge",
+   "puckel",
+   "öken"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83363,7 +85897,12 @@
   "namn": "Girafföl",
   "kategori": "djur",
   "sokord": [
-   "girafföl"
+   "girafföl",
+   "giraffunge",
+   "giraff",
+   "giraffföl",
+   "djurunge",
+   "savann"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83372,7 +85911,12 @@
   "namn": "Zebraföl",
   "kategori": "djur",
   "sokord": [
-   "zebraföl"
+   "zebraföl",
+   "zebra",
+   "zebraunge",
+   "föl",
+   "djurunge",
+   "randig"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83381,7 +85925,12 @@
   "namn": "Pandaunge",
   "kategori": "djur",
   "sokord": [
-   "pandaunge"
+   "pandaunge",
+   "panda",
+   "jättepanda",
+   "björnunge",
+   "djurunge",
+   "bambu"
   ],
   "subject": "drawn by hand in scripts/form (236-djur13)"
  },
@@ -83390,7 +85939,13 @@
   "namn": "Kycklingen kläcks",
   "kategori": "djur",
   "sokord": [
-   "kycklingen kläcks"
+   "kycklingen kläcks",
+   "ägget kläcks",
+   "kyckling i ägg",
+   "kläckas",
+   "kyckling kommer ut",
+   "knäcker skalet",
+   "nykläckt"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83399,7 +85954,13 @@
   "namn": "Hunden badar",
   "kategori": "djur",
   "sokord": [
-   "hunden badar"
+   "hunden badar",
+   "bada hunden",
+   "tvätta hunden",
+   "hund i badkar",
+   "hundbad",
+   "skum",
+   "ren hund"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83408,7 +85969,13 @@
   "namn": "Hunden hämtar bollen",
   "kategori": "djur",
   "sokord": [
-   "hunden hämtar bollen"
+   "hunden hämtar bollen",
+   "hund med boll",
+   "springer med bollen",
+   "apport",
+   "leka med hunden",
+   "hämta boll",
+   "hunden leker"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83417,7 +85984,13 @@
   "namn": "Hunden tigger",
   "kategori": "djur",
   "sokord": [
-   "hunden tigger"
+   "hunden tigger",
+   "tigga mat",
+   "hunden vill ha mat",
+   "sitta fint",
+   "hunden vill ha korv",
+   "be om godis",
+   "vacker tass"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83426,7 +85999,13 @@
   "namn": "Hunden är blöt",
   "kategori": "djur",
   "sokord": [
-   "hunden är blöt"
+   "hunden är blöt",
+   "blöt hund",
+   "hunden droppar",
+   "våt hund",
+   "torka hunden",
+   "regnblöt",
+   "genomblöt"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83435,7 +86014,13 @@
   "namn": "Katten sover",
   "kategori": "djur",
   "sokord": [
-   "katten sover"
+   "katten sover",
+   "sova",
+   "katten vilar",
+   "sovande katt",
+   "kissen sover",
+   "katten är trött",
+   "ligger ihoprullad"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83444,7 +86029,13 @@
   "namn": "Katten leker med garn",
   "kategori": "djur",
   "sokord": [
-   "katten leker med garn"
+   "katten leker med garn",
+   "garnnystan",
+   "kissen leker",
+   "leka med katten",
+   "katt med garn",
+   "lekfull katt",
+   "nystan"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83453,7 +86044,13 @@
   "namn": "Katten sträcker på sig",
   "kategori": "djur",
   "sokord": [
-   "katten sträcker på sig"
+   "katten sträcker på sig",
+   "sträcka på sig",
+   "sträcker sig",
+   "katten gäspar",
+   "katten vaknar",
+   "stretcha",
+   "kissen sträcker sig"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83462,7 +86059,13 @@
   "namn": "Kaninen äter morot",
   "kategori": "djur",
   "sokord": [
-   "kaninen äter morot"
+   "kaninen äter morot",
+   "kanin med morot",
+   "kaninen äter",
+   "mata kaninen",
+   "knaprar",
+   "gnager på en morot",
+   "kaninmat"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83471,7 +86074,13 @@
   "namn": "Kaninen gräver en håla",
   "kategori": "djur",
   "sokord": [
-   "kaninen gräver en håla"
+   "kaninen gräver en håla",
+   "kaninhål",
+   "gräva",
+   "kaninen gräver",
+   "gräver i jorden",
+   "kaninbo",
+   "gräver en gång"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83480,7 +86089,13 @@
   "namn": "Hamstern springer i hjulet",
   "kategori": "djur",
   "sokord": [
-   "hamstern springer i hjulet"
+   "hamstern springer i hjulet",
+   "hamsterhjul",
+   "hamstern springer",
+   "springa i hjul",
+   "husdjur",
+   "snurrar runt",
+   "hamster"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83489,7 +86104,13 @@
   "namn": "Hästen hoppar",
   "kategori": "djur",
   "sokord": [
-   "hästen hoppar"
+   "hästen hoppar",
+   "häst hoppar över hinder",
+   "hästhoppning",
+   "hoppa hinder",
+   "hinder",
+   "hästen hoppar högt",
+   "ridhus"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83498,7 +86119,13 @@
   "namn": "Hästen dricker",
   "kategori": "djur",
   "sokord": [
-   "hästen dricker"
+   "hästen dricker",
+   "vattna hästen",
+   "hästen är törstig",
+   "ge hästen vatten",
+   "hästen dricker vatten",
+   "vattenhink",
+   "vattentunna"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83507,7 +86134,13 @@
   "namn": "Geten klättrar",
   "kategori": "djur",
   "sokord": [
-   "geten klättrar"
+   "geten klättrar",
+   "klättra",
+   "bergsget",
+   "get på berg",
+   "geten klättrar på berget",
+   "klippa",
+   "geten går uppför"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83516,7 +86149,13 @@
   "namn": "Åsnan bär",
   "kategori": "djur",
   "sokord": [
-   "åsnan bär"
+   "åsnan bär",
+   "packåsna",
+   "åsna med packning",
+   "bära",
+   "åsnan bär väskor",
+   "tung last",
+   "lastdjur"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83525,7 +86164,13 @@
   "namn": "Kamelen vilar",
   "kategori": "djur",
   "sokord": [
-   "kamelen vilar"
+   "kamelen vilar",
+   "kamelen ligger ner",
+   "kamel i öknen",
+   "vila",
+   "kamelen sover",
+   "trött kamel",
+   "öken"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83534,7 +86179,13 @@
   "namn": "Älgen äter löv",
   "kategori": "djur",
   "sokord": [
-   "älgen äter löv"
+   "älgen äter löv",
+   "älgen äter",
+   "blad",
+   "älg i skogen",
+   "björk",
+   "älgen tuggar",
+   "äta löv"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83543,7 +86194,13 @@
   "namn": "Rådjuret betar",
   "kategori": "djur",
   "sokord": [
-   "rådjuret betar"
+   "rådjuret betar",
+   "rådjuret äter gräs",
+   "beta",
+   "rådjur på ängen",
+   "äta gräs",
+   "rådjuret äter",
+   "skogens djur"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83552,7 +86209,13 @@
   "namn": "Björnen fiskar",
   "kategori": "djur",
   "sokord": [
-   "björnen fiskar"
+   "björnen fiskar",
+   "björn med fisk",
+   "fiska",
+   "björnen fångar en fisk",
+   "björnen tar en lax",
+   "björn i bäcken",
+   "lax"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83561,7 +86224,13 @@
   "namn": "Björnen äter honung",
   "kategori": "djur",
   "sokord": [
-   "björnen äter honung"
+   "björnen äter honung",
+   "björn med honung",
+   "honungsburk",
+   "björnen äter",
+   "bin",
+   "slickar på tassen",
+   "björnen är hungrig"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83570,7 +86239,13 @@
   "namn": "Sälen vilar på isen",
   "kategori": "djur",
   "sokord": [
-   "sälen vilar på isen"
+   "sälen vilar på isen",
+   "säl på isflak",
+   "sälen sover",
+   "vila",
+   "sälen ligger på isen",
+   "isflak",
+   "sälen solar"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83579,7 +86254,13 @@
   "namn": "Isbjörnen går på isen",
   "kategori": "djur",
   "sokord": [
-   "isbjörnen går på isen"
+   "isbjörnen går på isen",
+   "isbjörn på isen",
+   "isbjörnen går",
+   "nordpolen",
+   "arktis",
+   "isbjörnen vandrar",
+   "gå på is"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83588,7 +86269,13 @@
   "namn": "Tigern smyger",
   "kategori": "djur",
   "sokord": [
-   "tigern smyger"
+   "tigern smyger",
+   "smyga",
+   "tigern jagar",
+   "tiger i gräset",
+   "tyst",
+   "tigern smyger fram",
+   "lura på"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83597,7 +86284,13 @@
   "namn": "Giraffen äter löv",
   "kategori": "djur",
   "sokord": [
-   "giraffen äter löv"
+   "giraffen äter löv",
+   "giraffen äter",
+   "blad",
+   "lång hals",
+   "äta från trädet",
+   "giraff vid träd",
+   "äta löv"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83606,7 +86299,13 @@
   "namn": "Musen kikar fram",
   "kategori": "djur",
   "sokord": [
-   "musen kikar fram"
+   "musen kikar fram",
+   "mushål",
+   "titta fram",
+   "musen tittar ut",
+   "kika",
+   "mus i väggen",
+   "musen gömmer sig"
   ],
   "subject": "drawn by hand in scripts/form (237-djurgor3)"
  },
@@ -83615,7 +86314,13 @@
   "namn": "Zebran springer",
   "kategori": "djur",
   "sokord": [
-   "zebran springer"
+   "zebran springer",
+   "zebra som springer",
+   "galoppera",
+   "springa fort",
+   "savannen",
+   "randigt djur",
+   "zebran galopperar"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83624,7 +86329,13 @@
   "namn": "Flodhästen gapar",
   "kategori": "djur",
   "sokord": [
-   "flodhästen gapar"
+   "flodhästen gapar",
+   "gapa stort",
+   "öppna munnen",
+   "flodhäst med öppen mun",
+   "stor mun",
+   "gäspa",
+   "flodhästens tänder"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83633,7 +86344,13 @@
   "namn": "Noshörningen springer",
   "kategori": "djur",
   "sokord": [
-   "noshörningen springer"
+   "noshörningen springer",
+   "noshörning som springer",
+   "rusar fram",
+   "springa fort",
+   "noshörningen rusar",
+   "arg noshörning",
+   "horn"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83642,7 +86359,13 @@
   "namn": "Krokodilen gapar",
   "kategori": "djur",
   "sokord": [
-   "krokodilen gapar"
+   "krokodilen gapar",
+   "öppet gap",
+   "krokodilens tänder",
+   "gapa stort",
+   "öppna munnen",
+   "vassa tänder",
+   "krokodil med öppen mun"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83651,7 +86374,13 @@
   "namn": "Gorillan slår sig på bröstet",
   "kategori": "djur",
   "sokord": [
-   "gorillan slår sig på bröstet"
+   "gorillan slår sig på bröstet",
+   "slå sig på bröstet",
+   "trumma på bröstet",
+   "gorillan är stark",
+   "gorillan vrålar",
+   "apa",
+   "visa sig stark"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83660,7 +86389,13 @@
   "namn": "Pandan äter bambu",
   "kategori": "djur",
   "sokord": [
-   "pandan äter bambu"
+   "pandan äter bambu",
+   "panda med bambu",
+   "pandan äter",
+   "tugga",
+   "bambublad",
+   "pandan är hungrig",
+   "äta bambu"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83669,7 +86404,13 @@
   "namn": "Koalan sover i trädet",
   "kategori": "djur",
   "sokord": [
-   "koalan sover i trädet"
+   "koalan sover i trädet",
+   "koala som sover",
+   "sova i träd",
+   "koalan vilar",
+   "trött koala",
+   "krama trädet",
+   "eukalyptus"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83678,7 +86419,13 @@
   "namn": "Påfågeln visar stjärten",
   "kategori": "djur",
   "sokord": [
-   "påfågeln visar stjärten"
+   "påfågeln visar stjärten",
+   "påfågel med stjärtfjädrar",
+   "breda ut stjärten",
+   "fjädrar",
+   "solfjäder",
+   "påfågelns fjädrar",
+   "visa upp sig"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83687,7 +86434,13 @@
   "namn": "Flamingon står på ett ben",
   "kategori": "djur",
   "sokord": [
-   "flamingon står på ett ben"
+   "flamingon står på ett ben",
+   "stå på ett ben",
+   "flamingo i vattnet",
+   "rosa fågel",
+   "balansera",
+   "hålla balansen",
+   "ett ben"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83696,7 +86449,13 @@
   "namn": "Svanen simmar",
   "kategori": "djur",
   "sokord": [
-   "svanen simmar"
+   "svanen simmar",
+   "svan på sjön",
+   "simma",
+   "svan i vattnet",
+   "vit fågel",
+   "svanen glider fram",
+   "sjöfågel"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83705,7 +86464,13 @@
   "namn": "Storken flyger",
   "kategori": "djur",
   "sokord": [
-   "storken flyger"
+   "storken flyger",
+   "stork i luften",
+   "flyga",
+   "flyttfågel",
+   "stora vingar",
+   "stor fågel",
+   "storken kommer"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83714,7 +86479,13 @@
   "namn": "Örnen fångar en fisk",
   "kategori": "djur",
   "sokord": [
-   "örnen fångar en fisk"
+   "örnen fångar en fisk",
+   "örn med fisk",
+   "fånga fisk",
+   "rovfågel",
+   "klor",
+   "örnen fiskar",
+   "örnen jagar"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83723,7 +86494,13 @@
   "namn": "Trasten drar upp en mask",
   "kategori": "djur",
   "sokord": [
-   "trasten drar upp en mask"
+   "trasten drar upp en mask",
+   "fågel med mask",
+   "dra upp en mask",
+   "trasten äter mask",
+   "daggmask",
+   "fågeln hittar mat",
+   "taltrast"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83732,7 +86509,13 @@
   "namn": "Bläckfisken gömmer sig",
   "kategori": "djur",
   "sokord": [
-   "bläckfisken gömmer sig"
+   "bläckfisken gömmer sig",
+   "gömma sig",
+   "bläckfisk bakom sten",
+   "kika fram",
+   "kurragömma",
+   "åttaarmad",
+   "under vattnet"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83741,7 +86524,13 @@
   "namn": "Hajen simmar",
   "kategori": "djur",
   "sokord": [
-   "hajen simmar"
+   "hajen simmar",
+   "haj i havet",
+   "simma",
+   "hajfena",
+   "farlig fisk",
+   "hajen kommer",
+   "under vattnet"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83750,7 +86539,13 @@
   "namn": "Maneten svävar",
   "kategori": "djur",
   "sokord": [
-   "maneten svävar"
+   "maneten svävar",
+   "manet i havet",
+   "sväva",
+   "flyta",
+   "maneten simmar",
+   "brännmanet",
+   "under vattnet"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83759,7 +86554,13 @@
   "namn": "Sjöhästen simmar",
   "kategori": "djur",
   "sokord": [
-   "sjöhästen simmar"
+   "sjöhästen simmar",
+   "sjöhäst i havet",
+   "simma",
+   "sjögräs",
+   "sjöhäst bland sjögräs",
+   "liten fisk",
+   "under vattnet"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83768,7 +86569,13 @@
   "namn": "Humlan flyger",
   "kategori": "djur",
   "sokord": [
-   "humlan flyger"
+   "humlan flyger",
+   "humla vid blomma",
+   "flyga",
+   "surra",
+   "humlan surrar",
+   "insekt",
+   "humlan hittar en blomma"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83777,7 +86584,13 @@
   "namn": "Nyckelpigan kryper",
   "kategori": "djur",
   "sokord": [
-   "nyckelpigan kryper"
+   "nyckelpigan kryper",
+   "krypa",
+   "nyckelpiga på grässtrå",
+   "klättra på strå",
+   "insekt",
+   "kryper uppåt",
+   "gullhöna"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83786,7 +86599,13 @@
   "namn": "Gräshoppan hoppar",
   "kategori": "djur",
   "sokord": [
-   "gräshoppan hoppar"
+   "gräshoppan hoppar",
+   "hoppa långt",
+   "gräshoppa i gräset",
+   "hoppa högt",
+   "insekt",
+   "hoppar iväg",
+   "skutt"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83795,7 +86614,13 @@
   "namn": "Myggan sticker",
   "kategori": "djur",
   "sokord": [
-   "myggan sticker"
+   "myggan sticker",
+   "myggbett",
+   "bli stucken",
+   "myggstick",
+   "mygga på armen",
+   "det kliar",
+   "suger blod"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83804,7 +86629,13 @@
   "namn": "Getingen flyger",
   "kategori": "djur",
   "sokord": [
-   "getingen flyger"
+   "getingen flyger",
+   "geting i luften",
+   "flyga",
+   "surra",
+   "getingen surrar",
+   "akta getingen",
+   "insekt"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83813,7 +86644,13 @@
   "namn": "Trollsländan svävar",
   "kategori": "djur",
   "sokord": [
-   "trollsländan svävar"
+   "trollsländan svävar",
+   "trollslända vid sjön",
+   "sväva",
+   "flyga",
+   "insekt med fyra vingar",
+   "trollsländan flyger",
+   "vass"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83822,7 +86659,13 @@
   "namn": "Skatan bygger bo",
   "kategori": "djur",
   "sokord": [
-   "skatan bygger bo"
+   "skatan bygger bo",
+   "fågelbo",
+   "bygga bo",
+   "skata med pinne",
+   "skatbo",
+   "samla kvistar",
+   "fågeln bygger"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  },
@@ -83831,7 +86674,13 @@
   "namn": "Ankan kvackar",
   "kategori": "djur",
   "sokord": [
-   "ankan kvackar"
+   "ankan kvackar",
+   "kvack kvack",
+   "anka som låter",
+   "kvacka",
+   "vad säger ankan",
+   "djurläte",
+   "gräsand"
   ],
   "subject": "drawn by hand in scripts/form (238-djurgor4)"
  }

@@ -27,14 +27,14 @@ const lader = (x, y, r) => {
 const orat = (p, ora) => at(96, 154, ora, stor(0, 0, 1, sh('M22 34 C16 58 -14 60 -16 36 C-18 18 -44 4 -44 -22 C-44 -52 -16 -66 8 -60 C36 -52 40 -20 30 0 C24 12 24 22 22 34Z', p.skin, 8 / ora) + st('M-26 -16 C-26 -46 12 -50 14 -24 C15 -8 -4 -8 -4 8 M4 26 Q10 20 8 8', INK, 6.5 / ora)));
 // ---- a child from the side, facing right, close to. ora = the size of the ear, nasa = how far the nose goes
 export const profil = (p, { ora = .6, nasa = 16, haka = false } = {}) => { // haka: a chin that is seen
-  const krull = p.har === 'krull', lang = ['page', 'lang'].includes(p.har);
+  const krull = p.har === 'krull', lang = ['page', 'lang'].includes(p.har), sjal = p.har === 'sjal'; // a headscarf covers the hair, the ear and the neck
   const bak = lang ? sh('M52 70 C2 120 6 210 26 238 H112 V120Z', p.hair) : p.har === 'tofsar' ? sh('M48 124 C4 96 6 190 36 214 C48 196 58 176 64 158Z', p.hair) : '';
-  const lugg = krull ? 'M34 172 C10 160 10 128 26 118 C12 94 30 66 54 66 C56 40 88 30 104 42 C116 20 150 24 156 44 C182 38 204 58 200 80 C214 96 200 112 186 108 C178 124 154 126 146 112 C134 126 116 130 104 122 C92 146 84 172 62 184 C50 188 40 184 34 172Z'
+  const lugg = sjal ? 'M122 36 C62 34 24 84 24 146 C24 200 34 238 50 262 Q108 288 166 260 Q180 246 170 232 C128 228 100 190 106 142 C112 104 140 80 190 74 C174 50 150 37 122 36Z' : krull ? 'M34 172 C10 160 10 128 26 118 C12 94 30 66 54 66 C56 40 88 30 104 42 C116 20 150 24 156 44 C182 38 204 58 200 80 C214 96 200 112 186 108 C178 124 154 126 146 112 C134 126 116 130 104 122 C92 146 84 172 62 184 C50 188 40 184 34 172Z'
     : 'M36 176 C12 96 52 56 128 14 C168 38 212 60 214 106 C186 104 166 96 152 82 C140 104 120 118 98 122 C92 150 82 172 62 186 C50 190 40 188 36 176Z';
   return bak + ror('M118 226 V262', p.skin, 40) + sh('M26 290 C28 262 60 250 96 246 Q120 262 146 246 C182 250 208 262 210 290Z', p.shirt)
     + sh(`M120 46 C178 46 208 78 210 122 C218 ${132 - nasa * .1} ${210 + nasa * .7} ${134 - nasa * .2} ${214 + nasa * .8} ${136 - nasa * .1} C${222 + nasa} 142 ${222 + nasa} 166 ${210 + nasa * .7} 170 C${206 + nasa * .5} 173 214 172 206 168 ${haka ? 'C208 176 203 182 203 190 C224 194 226 228 200 236 C184 241 160 237 128 236' : 'C214 204 184 236 128 236'} C70 236 34 200 34 146 C34 88 70 46 120 46Z`, p.skin)
-    + sh(lugg, p.hair) + el(174, 136, 13, 16.5, INK, 0) + ci(170, 130, 5, '#fff', 0) + el(172, 180, 12, 8, F.ros, 0).replace('/>', ' opacity=".55"/>') + st(haka ? 'M202 184 Q192 194 178 190' : 'M208 190 Q196 202 182 200', INK, 7) 
-    + orat(p, ora);
+    + (p.har === 'inget' ? '' : sh(lugg, p.hair)) + el(174, 136, 13, 16.5, INK, 0) + ci(170, 130, 5, '#fff', 0) + el(172, 180, 12, 8, F.ros, 0).replace('/>', ' opacity=".55"/>') + st(haka ? 'M202 184 Q192 194 178 190' : 'M208 190 Q196 202 182 200', INK, 7) 
+    + (sjal ? st('M64 96 Q44 130 50 170 M70 244 Q112 262 150 244', INK, 5) : orat(p, ora));
 };
 
 export const B = {
