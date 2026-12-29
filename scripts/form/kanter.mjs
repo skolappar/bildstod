@@ -9,6 +9,7 @@ const matt = (inre) => {
   return [a - 60, b - 60, c - 60, d - 60];
 };
 let fel = 0;
+for (const f of filer) if (!Object.keys(delning).some((del) => f.startsWith(del))) { fel++; console.log(f, 'is no module: write its whole name, such as 01-behov'); }
 for (const del of Object.keys(delning)) {
   if (filer.length && !filer.some((f) => f.startsWith(del))) continue;
   let B; try { ({ B } = await import(`./${del}.mjs`)); } catch { console.log(del, 'is not there yet'); continue; }
