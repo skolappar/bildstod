@@ -69144,5 +69144,4505 @@
    "flytta möbler"
   ],
   "subject": "drawn by hand in scripts/form (198-vardag7)"
+ },
+ {
+  "id": "ta_pa_dig_skorna",
+  "namn": "Ta på dig skorna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta på dig skorna"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_av_dig_skorna",
+  "namn": "Ta av dig skorna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta av dig skorna"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_pa_dig_jackan",
+  "namn": "Ta på dig jackan",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta på dig jackan"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_av_dig_jackan",
+  "namn": "Ta av dig jackan",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta av dig jackan"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_pa_dig_mossan",
+  "namn": "Ta på dig mössan",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta på dig mössan"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "hang_upp_jackan",
+  "namn": "Häng upp jackan",
+  "kategori": "kommunikation",
+  "sokord": [
+   "häng upp jackan"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "stall_dig_i_kon",
+  "namn": "Ställ dig i kön",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ställ dig i kön"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "satt_dig_pa_stolen",
+  "namn": "Sätt dig på stolen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "sätt dig på stolen"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "satt_dig_pa_golvet",
+  "namn": "Sätt dig på golvet",
+  "kategori": "kommunikation",
+  "sokord": [
+   "sätt dig på golvet"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "stall_dig_upp",
+  "namn": "Ställ dig upp",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ställ dig upp"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "stada_ditt_rum",
+  "namn": "Städa ditt rum",
+  "kategori": "kommunikation",
+  "sokord": [
+   "städa ditt rum"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "lagg_i_tvattkorgen",
+  "namn": "Lägg i tvättkorgen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "lägg i tvättkorgen"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "slang_i_soporna",
+  "namn": "Släng i soporna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "släng i soporna"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "lyssna_pa_froken",
+  "namn": "Lyssna på fröken",
+  "kategori": "kommunikation",
+  "sokord": [
+   "lyssna på fröken"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_fram_boken",
+  "namn": "Ta fram boken",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta fram boken"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_fram_pennan",
+  "namn": "Ta fram pennan",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta fram pennan"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "lagg_undan_boken",
+  "namn": "Lägg undan boken",
+  "kategori": "kommunikation",
+  "sokord": [
+   "lägg undan boken"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "hall_i_ledstangen",
+  "namn": "Håll i ledstången",
+  "kategori": "kommunikation",
+  "sokord": [
+   "håll i ledstången"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_bilbaltet",
+  "namn": "Ta bilbältet",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta bilbältet"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ta_hjalmen_pa",
+  "namn": "Ta hjälmen på",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta hjälmen på"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "vanta_vid_trottoaren",
+  "namn": "Vänta vid trottoaren",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vänta vid trottoaren"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ga_spring_inte",
+  "namn": "Gå, spring inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "gå, spring inte"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "anvand_innerosten",
+  "namn": "Använd innerösten",
+  "kategori": "kommunikation",
+  "sokord": [
+   "använd innerösten"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "anvand_uterosten",
+  "namn": "Använd uterösten",
+  "kategori": "kommunikation",
+  "sokord": [
+   "använd uterösten"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "lagg_ner_den",
+  "namn": "Lägg ner den",
+  "kategori": "kommunikation",
+  "sokord": [
+   "lägg ner den"
+  ],
+  "subject": "drawn by hand in scripts/form (199-instr1)"
+ },
+ {
+  "id": "ge_tillbaka_den",
+  "namn": "Ge tillbaka den",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ge tillbaka den"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "ta_en_i_taget",
+  "namn": "Ta en i taget",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta en i taget"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "at_fardigt",
+  "namn": "Ät färdigt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ät färdigt"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "drick_lite_vatten",
+  "namn": "Drick lite vatten",
+  "kategori": "kommunikation",
+  "sokord": [
+   "drick lite vatten"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "tugga_ordentligt",
+  "namn": "Tugga ordentligt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "tugga ordentligt"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "ta_sma_tuggor",
+  "namn": "Ta små tuggor",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ta små tuggor"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "snyt_dig",
+  "namn": "Snyt dig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "snyt dig"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "ga_och_vila",
+  "namn": "Gå och vila",
+  "kategori": "kommunikation",
+  "sokord": [
+   "gå och vila"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "lagg_dig_ner",
+  "namn": "Lägg dig ner",
+  "kategori": "kommunikation",
+  "sokord": [
+   "lägg dig ner"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "dags_att_ga",
+  "namn": "Dags att gå",
+  "kategori": "kommunikation",
+  "sokord": [
+   "dags att gå"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "dags_att_duscha",
+  "namn": "Dags att duscha",
+  "kategori": "kommunikation",
+  "sokord": [
+   "dags att duscha"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "dags_att_leka",
+  "namn": "Dags att leka",
+  "kategori": "kommunikation",
+  "sokord": [
+   "dags att leka"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "dags_att_stada",
+  "namn": "Dags att städa",
+  "kategori": "kommunikation",
+  "sokord": [
+   "dags att städa"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "sista_gangen",
+  "namn": "Sista gången",
+  "kategori": "kommunikation",
+  "sokord": [
+   "sista gången"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "forst_det_har_sedan_det_dar",
+  "namn": "Först det här, sedan det där",
+  "kategori": "kommunikation",
+  "sokord": [
+   "först det här, sedan det där"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "gor_som_jag",
+  "namn": "Gör som jag",
+  "kategori": "kommunikation",
+  "sokord": [
+   "gör som jag"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "hjalp_varandra",
+  "namn": "Hjälp varandra",
+  "kategori": "kommunikation",
+  "sokord": [
+   "hjälp varandra"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "sag_till_en_vuxen",
+  "namn": "Säg till en vuxen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "säg till en vuxen"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "stopp_det_ar_farligt",
+  "namn": "Stopp, det är farligt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "stopp, det är farligt"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "akta_fingrarna",
+  "namn": "Akta fingrarna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "akta fingrarna"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "akta_det_ar_varmt",
+  "namn": "Akta, det är varmt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "akta, det är varmt"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "akta_det_ar_halt",
+  "namn": "Akta, det är halt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "akta, det är halt"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "inte_nypas",
+  "namn": "Inte nypas",
+  "kategori": "kommunikation",
+  "sokord": [
+   "inte nypas"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "inte_kasta_sand",
+  "namn": "Inte kasta sand",
+  "kategori": "kommunikation",
+  "sokord": [
+   "inte kasta sand"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "inte_springa_inne",
+  "namn": "Inte springa inne",
+  "kategori": "kommunikation",
+  "sokord": [
+   "inte springa inne"
+  ],
+  "subject": "drawn by hand in scripts/form (200-instr2)"
+ },
+ {
+  "id": "var_gor_det_ont",
+  "namn": "Var gör det ont?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var gör det ont"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "det_gor_inte_ont",
+  "namn": "Det gör inte ont",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det gör inte ont"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_ont_i_magen",
+  "namn": "Jag har ont i magen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ont i magen"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_ont_i_huvudet",
+  "namn": "Jag har ont i huvudet",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ont i huvudet"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_ont_i_halsen",
+  "namn": "Jag har ont i halsen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ont i halsen"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_ont_i_orat",
+  "namn": "Jag har ont i örat",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ont i örat"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_ont_i_foten",
+  "namn": "Jag har ont i foten",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ont i foten"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_mar_illa",
+  "namn": "Jag mår illa",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag mår illa"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_ar_yr",
+  "namn": "Jag är yr",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är yr"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_behover_min_medicin",
+  "namn": "Jag behöver min medicin",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag behöver min medicin"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_behover_mina_glasogon",
+  "namn": "Jag behöver mina glasögon",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag behöver mina glasögon"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_behover_mina_horselkapor",
+  "namn": "Jag behöver mina hörselkåpor",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag behöver mina hörselkåpor"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "kommer_det_att_gora_ont",
+  "namn": "Kommer det att göra ont?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kommer det att göra ont"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "far_jag_ha_med_nallen",
+  "namn": "Får jag ha med nallen?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag ha med nallen"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "kan_du_stanna_hos_mig",
+  "namn": "Kan du stanna hos mig?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du stanna hos mig"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_ar_nervos",
+  "namn": "Jag är nervös",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är nervös"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_ar_inte_radd",
+  "namn": "Jag är inte rädd",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är inte rädd"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_ar_inte_trott",
+  "namn": "Jag är inte trött",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är inte trött"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_dromde_en_mardrom",
+  "namn": "Jag drömde en mardröm",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag drömde en mardröm"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "las_en_saga_till",
+  "namn": "Läs en saga till",
+  "kategori": "kommunikation",
+  "sokord": [
+   "läs en saga till"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "far_lampan_vara_tand",
+  "namn": "Får lampan vara tänd?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får lampan vara tänd"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_nagot_i_ogat",
+  "namn": "Jag har något i ögat",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har något i ögat"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_nagot_mellan_tanderna",
+  "namn": "Jag har något mellan tänderna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har något mellan tänderna"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_tappat_en_tand",
+  "namn": "Jag har tappat en tand",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har tappat en tand"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_har_sand_i_skon",
+  "namn": "Jag har sand i skon",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har sand i skon"
+  ],
+  "subject": "drawn by hand in scripts/form (201-fraser9)"
+ },
+ {
+  "id": "jag_vill_rita",
+  "namn": "Jag vill rita",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill rita"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_sjunga",
+  "namn": "Jag vill sjunga",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill sjunga"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_bygga",
+  "namn": "Jag vill bygga",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill bygga"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_bada",
+  "namn": "Jag vill bada",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill bada"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_gunga",
+  "namn": "Jag vill gunga",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill gunga"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_cykla",
+  "namn": "Jag vill cykla",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill cykla"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_baka",
+  "namn": "Jag vill baka",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill baka"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_titta_pa_film",
+  "namn": "Jag vill titta på film",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill titta på film"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_lyssna_pa_musik",
+  "namn": "Jag vill lyssna på musik",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill lyssna på musik"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_aka_bil",
+  "namn": "Jag vill åka bil",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill åka bil"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_ha_frukt",
+  "namn": "Jag vill ha frukt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill ha frukt"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_ha_en_glass",
+  "namn": "Jag vill ha en glass",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill ha en glass"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_halla_i_den_sjalv",
+  "namn": "Jag vill hålla i den själv",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill hålla i den själv"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_ringa_mormor",
+  "namn": "Jag vill ringa mormor",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill ringa mormor"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_inte_ga_in",
+  "namn": "Jag vill inte gå in",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill inte gå in"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_inte_sova",
+  "namn": "Jag vill inte sova",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill inte sova"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_vill_inte_duscha",
+  "namn": "Jag vill inte duscha",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill inte duscha"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "ska_vi_ga_ut",
+  "namn": "Ska vi gå ut?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "ska vi gå ut"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "kan_vi_vara_vanner",
+  "namn": "Kan vi vara vänner?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan vi vara vänner"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "kan_vi_byta",
+  "namn": "Kan vi byta?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan vi byta"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "kan_du_oppna_den",
+  "namn": "Kan du öppna den?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du öppna den"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "kan_du_knyta_skorna",
+  "namn": "Kan du knyta skorna?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du knyta skorna"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "kan_du_dra_upp_dragkedjan",
+  "namn": "Kan du dra upp dragkedjan?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du dra upp dragkedjan"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "kan_du_skjuta_fart",
+  "namn": "Kan du skjuta fart?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du skjuta fart"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "kan_du_klia_mig_pa_ryggen",
+  "namn": "Kan du klia mig på ryggen?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du klia mig på ryggen"
+  ],
+  "subject": "drawn by hand in scripts/form (202-fraser10)"
+ },
+ {
+  "id": "jag_kan_sjalv",
+  "namn": "Jag kan själv",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag kan själv"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_vagar_inte",
+  "namn": "Jag vågar inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vågar inte"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_vagade",
+  "namn": "Jag vågade!",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vågade!"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_orkar_inte_mer",
+  "namn": "Jag orkar inte mer",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag orkar inte mer"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_har_trakigt",
+  "namn": "Jag har tråkigt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har tråkigt"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_ar_inte_fardig",
+  "namn": "Jag är inte färdig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är inte färdig"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_hittar_den_inte",
+  "namn": "Jag hittar den inte",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag hittar den inte"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_hittade_den",
+  "namn": "Jag hittade den!",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag hittade den!"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "den_ar_trasig",
+  "namn": "Den är trasig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "den är trasig"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "det_ar_for_latt",
+  "namn": "Det är för lätt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det är för lätt"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "det_ar_roligt",
+  "namn": "Det är roligt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det är roligt"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "det_ar_orattvist",
+  "namn": "Det är orättvist",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det är orättvist"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "det_ar_for_mycket_folk",
+  "namn": "Det är för mycket folk",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det är för mycket folk"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "det_gar_for_fort",
+  "namn": "Det går för fort",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det går för fort"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "det_luktar_illa",
+  "namn": "Det luktar illa",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det luktar illa"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "det_luktar_gott",
+  "namn": "Det luktar gott",
+  "kategori": "kommunikation",
+  "sokord": [
+   "det luktar gott"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "mina_hander_ar_smutsiga",
+  "namn": "Mina händer är smutsiga",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mina händer är smutsiga"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "mina_klader_ar_blota",
+  "namn": "Mina kläder är blöta",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mina kläder är blöta"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_ar_kall_om_handerna",
+  "namn": "Jag är kall om händerna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är kall om händerna"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_fyller_ar",
+  "namn": "Jag fyller år",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag fyller år"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_langtar_efter_pappa",
+  "namn": "Jag längtar efter pappa",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag längtar efter pappa"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_pratar_med_bilder",
+  "namn": "Jag pratar med bilder",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag pratar med bilder"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_pratar_med_handerna",
+  "namn": "Jag pratar med händerna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag pratar med händerna"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "titta_en_regnbage",
+  "namn": "Titta, en regnbåge!",
+  "kategori": "kommunikation",
+  "sokord": [
+   "titta, en regnbåge!"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "jag_har_en_hund",
+  "namn": "Jag har en hund",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har en hund"
+  ],
+  "subject": "drawn by hand in scripts/form (203-fraser11)"
+ },
+ {
+  "id": "var_ar_utgangen",
+  "namn": "Var är utgången?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är utgången"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "hur_mycket_kostar_det",
+  "namn": "Hur mycket kostar det?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "hur mycket kostar det"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "jag_vill_betala",
+  "namn": "Jag vill betala",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill betala"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "jag_har_gatt_vilse",
+  "namn": "Jag har gått vilse",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har gått vilse"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "var_ar_min_mamma",
+  "namn": "Var är min mamma?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är min mamma"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "var_ar_min_pappa",
+  "namn": "Var är min pappa?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är min pappa"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "kan_du_ringa_min_mamma",
+  "namn": "Kan du ringa min mamma?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du ringa min mamma"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "jag_ska_ga_av_har",
+  "namn": "Jag ska gå av här",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag ska gå av här"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "ar_platsen_ledig",
+  "namn": "Är platsen ledig?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "är platsen ledig"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "vilken_buss_ska_vi_ta",
+  "namn": "Vilken buss ska vi ta?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vilken buss ska vi ta"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "vi_missade_bussen",
+  "namn": "Vi missade bussen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vi missade bussen"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "far_jag_ga_pa_toaletten",
+  "namn": "Får jag gå på toaletten?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag gå på toaletten"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "far_jag_dricka",
+  "namn": "Får jag dricka?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag dricka"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "far_jag_titta_pa_tv",
+  "namn": "Får jag titta på tv?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag titta på tv"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "far_jag_en_till",
+  "namn": "Får jag en till?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag en till"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "far_jag_hoppa_over",
+  "namn": "Får jag hoppa över?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag hoppa över"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "var_ar_min_nalle",
+  "namn": "Var är min nalle?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är min nalle"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "var_ar_min_jacka",
+  "namn": "Var är min jacka?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är min jacka"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "nar_ar_det_min_tur",
+  "namn": "När är det min tur?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "när är det min tur"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "kan_du_leta_med_mig",
+  "namn": "Kan du leta med mig?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du leta med mig"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "kan_du_saga_det_igen",
+  "namn": "Kan du säga det igen?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du säga det igen"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "kan_du_rita_det",
+  "namn": "Kan du rita det?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du rita det"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "jag_bor_har",
+  "namn": "Jag bor här",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag bor här"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "vi_har_flyttat",
+  "namn": "Vi har flyttat",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vi har flyttat"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "jag_kommer_fran_ett_annat_land",
+  "namn": "Jag kommer från ett annat land",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag kommer från ett annat land"
+  ],
+  "subject": "drawn by hand in scripts/form (204-fraser12)"
+ },
+ {
+  "id": "vartsvin",
+  "namn": "Vårtsvin",
+  "kategori": "djur",
+  "sokord": [
+   "vårtsvin"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "gnu",
+  "namn": "Gnu",
+  "kategori": "djur",
+  "sokord": [
+   "gnu"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "jak",
+  "namn": "Jak",
+  "kategori": "djur",
+  "sokord": [
+   "jak"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "mungo",
+  "namn": "Mungo",
+  "kategori": "djur",
+  "sokord": [
+   "mungo"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "jaguar",
+  "namn": "Jaguar",
+  "kategori": "djur",
+  "sokord": [
+   "jaguar"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "puma",
+  "namn": "Puma",
+  "kategori": "djur",
+  "sokord": [
+   "puma"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "mard",
+  "namn": "Mård",
+  "kategori": "djur",
+  "sokord": [
+   "mård"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "mufflon",
+  "namn": "Mufflon",
+  "kategori": "djur",
+  "sokord": [
+   "mufflon"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "nabbmus",
+  "namn": "Näbbmus",
+  "kategori": "djur",
+  "sokord": [
+   "näbbmus"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "sork",
+  "namn": "Sork",
+  "kategori": "djur",
+  "sokord": [
+   "sork"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "gerbil",
+  "namn": "Gerbil",
+  "kategori": "djur",
+  "sokord": [
+   "gerbil"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "kaninunge",
+  "namn": "Kaninunge",
+  "kategori": "djur",
+  "sokord": [
+   "kaninunge"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "griskulting",
+  "namn": "Griskulting",
+  "kategori": "djur",
+  "sokord": [
+   "griskulting"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "gassling",
+  "namn": "Gässling",
+  "kategori": "djur",
+  "sokord": [
+   "gässling"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "ravunge",
+  "namn": "Rävunge",
+  "kategori": "djur",
+  "sokord": [
+   "rävunge"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "vargunge",
+  "namn": "Vargunge",
+  "kategori": "djur",
+  "sokord": [
+   "vargunge"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "elefantunge",
+  "namn": "Elefantunge",
+  "kategori": "djur",
+  "sokord": [
+   "elefantunge"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "border_collie",
+  "namn": "Border collie",
+  "kategori": "djur",
+  "sokord": [
+   "border collie"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "shih_tzu",
+  "namn": "Shih tzu",
+  "kategori": "djur",
+  "sokord": [
+   "shih tzu"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "boxer_hund",
+  "namn": "Boxer (hund)",
+  "kategori": "djur",
+  "sokord": [
+   "boxer"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "rottweiler",
+  "namn": "Rottweiler",
+  "kategori": "djur",
+  "sokord": [
+   "rottweiler"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "greyhound",
+  "namn": "Greyhound",
+  "kategori": "djur",
+  "sokord": [
+   "greyhound"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "mainecoon",
+  "namn": "Mainecoon",
+  "kategori": "djur",
+  "sokord": [
+   "mainecoon"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "nakenkatt",
+  "namn": "Nakenkatt",
+  "kategori": "djur",
+  "sokord": [
+   "nakenkatt"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "alligator",
+  "namn": "Alligator",
+  "kategori": "djur",
+  "sokord": [
+   "alligator"
+  ],
+  "subject": "drawn by hand in scripts/form (205-djur11)"
+ },
+ {
+  "id": "kanariefagel",
+  "namn": "Kanariefågel",
+  "kategori": "djur",
+  "sokord": [
+   "kanariefågel"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "nymfparakit",
+  "namn": "Nymfparakit",
+  "kategori": "djur",
+  "sokord": [
+   "nymfparakit"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "kasuar",
+  "namn": "Kasuar",
+  "kategori": "djur",
+  "sokord": [
+   "kasuar"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "ibis",
+  "namn": "Ibis",
+  "kategori": "djur",
+  "sokord": [
+   "ibis"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "knolsvan",
+  "namn": "Knölsvan",
+  "kategori": "djur",
+  "sokord": [
+   "knölsvan"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "vigg",
+  "namn": "Vigg",
+  "kategori": "djur",
+  "sokord": [
+   "vigg"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "sothona",
+  "namn": "Sothöna",
+  "kategori": "djur",
+  "sokord": [
+   "sothöna"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "strandskata",
+  "namn": "Strandskata",
+  "kategori": "djur",
+  "sokord": [
+   "strandskata"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "tofsvipa",
+  "namn": "Tofsvipa",
+  "kategori": "djur",
+  "sokord": [
+   "tofsvipa"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "ormvrak",
+  "namn": "Ormvråk",
+  "kategori": "djur",
+  "sokord": [
+   "ormvråk"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "glada_fagel",
+  "namn": "Glada (fågel)",
+  "kategori": "djur",
+  "sokord": [
+   "glada"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "kattuggla",
+  "namn": "Kattuggla",
+  "kategori": "djur",
+  "sokord": [
+   "kattuggla"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "tornuggla",
+  "namn": "Tornuggla",
+  "kategori": "djur",
+  "sokord": [
+   "tornuggla"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "fjalluggla",
+  "namn": "Fjälluggla",
+  "kategori": "djur",
+  "sokord": [
+   "fjälluggla"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "talltita",
+  "namn": "Talltita",
+  "kategori": "djur",
+  "sokord": [
+   "talltita"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "gronsiska",
+  "namn": "Grönsiska",
+  "kategori": "djur",
+  "sokord": [
+   "grönsiska"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "bofink",
+  "namn": "Bofink",
+  "kategori": "djur",
+  "sokord": [
+   "bofink"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "larka",
+  "namn": "Lärka",
+  "kategori": "djur",
+  "sokord": [
+   "lärka"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "taltrast",
+  "namn": "Taltrast",
+  "kategori": "djur",
+  "sokord": [
+   "taltrast"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "tornsvala",
+  "namn": "Tornsvala",
+  "kategori": "djur",
+  "sokord": [
+   "tornsvala"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "notskrika",
+  "namn": "Nötskrika",
+  "kategori": "djur",
+  "sokord": [
+   "nötskrika"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "gardsmyg",
+  "namn": "Gärdsmyg",
+  "kategori": "djur",
+  "sokord": [
+   "gärdsmyg"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "rodstjart",
+  "namn": "Rödstjärt",
+  "kategori": "djur",
+  "sokord": [
+   "rödstjärt"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "ringduva",
+  "namn": "Ringduva",
+  "kategori": "djur",
+  "sokord": [
+   "ringduva"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "parlhona",
+  "namn": "Pärlhöna",
+  "kategori": "djur",
+  "sokord": [
+   "pärlhöna"
+  ],
+  "subject": "drawn by hand in scripts/form (206-djur12)"
+ },
+ {
+  "id": "hunden_viftar_pa_svansen",
+  "namn": "Hunden viftar på svansen",
+  "kategori": "djur",
+  "sokord": [
+   "hunden viftar på svansen"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hunden_sover",
+  "namn": "Hunden sover",
+  "kategori": "djur",
+  "sokord": [
+   "hunden sover"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hunden_ater",
+  "namn": "Hunden äter",
+  "kategori": "djur",
+  "sokord": [
+   "hunden äter"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hunden_apporterar",
+  "namn": "Hunden apporterar",
+  "kategori": "djur",
+  "sokord": [
+   "hunden apporterar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hunden_graver",
+  "namn": "Hunden gräver",
+  "kategori": "djur",
+  "sokord": [
+   "hunden gräver"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hunden_slickar",
+  "namn": "Hunden slickar",
+  "kategori": "djur",
+  "sokord": [
+   "hunden slickar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "katten_klattrar",
+  "namn": "Katten klättrar",
+  "kategori": "djur",
+  "sokord": [
+   "katten klättrar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "katten_tvattar_sig",
+  "namn": "Katten tvättar sig",
+  "kategori": "djur",
+  "sokord": [
+   "katten tvättar sig"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "katten_jagar_en_mus",
+  "namn": "Katten jagar en mus",
+  "kategori": "djur",
+  "sokord": [
+   "katten jagar en mus"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "katten_fraser",
+  "namn": "Katten fräser",
+  "kategori": "djur",
+  "sokord": [
+   "katten fräser"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hasten_betar",
+  "namn": "Hästen betar",
+  "kategori": "djur",
+  "sokord": [
+   "hästen betar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hasten_galopperar",
+  "namn": "Hästen galopperar",
+  "kategori": "djur",
+  "sokord": [
+   "hästen galopperar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "kon_mjolkas",
+  "namn": "Kon mjölkas",
+  "kategori": "djur",
+  "sokord": [
+   "kon mjölkas"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "grisen_rullar_sig_i_lera",
+  "namn": "Grisen rullar sig i lera",
+  "kategori": "djur",
+  "sokord": [
+   "grisen rullar sig i lera"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "faret_klipps",
+  "namn": "Fåret klipps",
+  "kategori": "djur",
+  "sokord": [
+   "fåret klipps"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "honan_varper",
+  "namn": "Hönan värper",
+  "kategori": "djur",
+  "sokord": [
+   "hönan värper"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "ankorna_simmar",
+  "namn": "Ankorna simmar",
+  "kategori": "djur",
+  "sokord": [
+   "ankorna simmar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "fageln_matar_sina_ungar",
+  "namn": "Fågeln matar sina ungar",
+  "kategori": "djur",
+  "sokord": [
+   "fågeln matar sina ungar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "fageln_flyger_ivag",
+  "namn": "Fågeln flyger iväg",
+  "kategori": "djur",
+  "sokord": [
+   "fågeln flyger iväg"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "ugglan_hoar",
+  "namn": "Ugglan hoar",
+  "kategori": "djur",
+  "sokord": [
+   "ugglan hoar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "hackspetten_hackar",
+  "namn": "Hackspetten hackar",
+  "kategori": "djur",
+  "sokord": [
+   "hackspetten hackar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "papegojan_pratar",
+  "namn": "Papegojan pratar",
+  "kategori": "djur",
+  "sokord": [
+   "papegojan pratar"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "struten_springer",
+  "namn": "Struten springer",
+  "kategori": "djur",
+  "sokord": [
+   "struten springer"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "pingvinen_dyker",
+  "namn": "Pingvinen dyker",
+  "kategori": "djur",
+  "sokord": [
+   "pingvinen dyker"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "raven_smyger",
+  "namn": "Räven smyger",
+  "kategori": "djur",
+  "sokord": [
+   "räven smyger"
+  ],
+  "subject": "drawn by hand in scripts/form (207-djurgor1)"
+ },
+ {
+  "id": "spindeln_spinner_nat",
+  "namn": "Spindeln spinner nät",
+  "kategori": "djur",
+  "sokord": [
+   "spindeln spinner nät"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "biet_samlar_nektar",
+  "namn": "Biet samlar nektar",
+  "kategori": "djur",
+  "sokord": [
+   "biet samlar nektar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "myrorna_bar",
+  "namn": "Myrorna bär",
+  "kategori": "djur",
+  "sokord": [
+   "myrorna bär"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "fjarilen_landar",
+  "namn": "Fjärilen landar",
+  "kategori": "djur",
+  "sokord": [
+   "fjärilen landar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "larven_ater",
+  "namn": "Larven äter",
+  "kategori": "djur",
+  "sokord": [
+   "larven äter"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "masken_kryper",
+  "namn": "Masken kryper",
+  "kategori": "djur",
+  "sokord": [
+   "masken kryper"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "grodan_hoppar",
+  "namn": "Grodan hoppar",
+  "kategori": "djur",
+  "sokord": [
+   "grodan hoppar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "ormen_slingrar_sig",
+  "namn": "Ormen slingrar sig",
+  "kategori": "djur",
+  "sokord": [
+   "ormen slingrar sig"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "lejonet_ryter",
+  "namn": "Lejonet ryter",
+  "kategori": "djur",
+  "sokord": [
+   "lejonet ryter"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "bjornen_sover_i_ide",
+  "namn": "Björnen sover i ide",
+  "kategori": "djur",
+  "sokord": [
+   "björnen sover i ide"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "ekorren_samlar_notter",
+  "namn": "Ekorren samlar nötter",
+  "kategori": "djur",
+  "sokord": [
+   "ekorren samlar nötter"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "igelkotten_rullar_ihop_sig",
+  "namn": "Igelkotten rullar ihop sig",
+  "kategori": "djur",
+  "sokord": [
+   "igelkotten rullar ihop sig"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "bavern_bygger",
+  "namn": "Bävern bygger",
+  "kategori": "djur",
+  "sokord": [
+   "bävern bygger"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "haren_springer",
+  "namn": "Haren springer",
+  "kategori": "djur",
+  "sokord": [
+   "haren springer"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "apan_klattrar",
+  "namn": "Apan klättrar",
+  "kategori": "djur",
+  "sokord": [
+   "apan klättrar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "elefanten_sprutar_vatten",
+  "namn": "Elefanten sprutar vatten",
+  "kategori": "djur",
+  "sokord": [
+   "elefanten sprutar vatten"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "kangurun_hoppar",
+  "namn": "Kängurun hoppar",
+  "kategori": "djur",
+  "sokord": [
+   "kängurun hoppar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "fisken_simmar",
+  "namn": "Fisken simmar",
+  "kategori": "djur",
+  "sokord": [
+   "fisken simmar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "valen_hoppar",
+  "namn": "Valen hoppar",
+  "kategori": "djur",
+  "sokord": [
+   "valen hoppar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "krabban_nyper",
+  "namn": "Krabban nyper",
+  "kategori": "djur",
+  "sokord": [
+   "krabban nyper"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "skoldpaddan_gar",
+  "namn": "Sköldpaddan går",
+  "kategori": "djur",
+  "sokord": [
+   "sköldpaddan går"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "kameleonten_byter_farg",
+  "namn": "Kameleonten byter färg",
+  "kategori": "djur",
+  "sokord": [
+   "kameleonten byter färg"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "fladdermusen_hanger",
+  "namn": "Fladdermusen hänger",
+  "kategori": "djur",
+  "sokord": [
+   "fladdermusen hänger"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "snigeln_kryper",
+  "namn": "Snigeln kryper",
+  "kategori": "djur",
+  "sokord": [
+   "snigeln kryper"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "delfinen_hoppar",
+  "namn": "Delfinen hoppar",
+  "kategori": "djur",
+  "sokord": [
+   "delfinen hoppar"
+  ],
+  "subject": "drawn by hand in scripts/form (208-djurgor2)"
+ },
+ {
+  "id": "kottbullar_med_potatismos",
+  "namn": "Köttbullar med potatismos",
+  "kategori": "mat",
+  "sokord": [
+   "köttbullar med potatismos"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "grot_med_mjolk",
+  "namn": "Gröt med mjölk",
+  "kategori": "mat",
+  "sokord": [
+   "gröt med mjölk"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "yoghurt_med_m_sli",
+  "namn": "Yoghurt med müsli",
+  "kategori": "mat",
+  "sokord": [
+   "yoghurt med müsli"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "spagetti_och_kottfarssas",
+  "namn": "Spagetti och köttfärssås",
+  "kategori": "mat",
+  "sokord": [
+   "spagetti och köttfärssås"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "ris_och_kyckling",
+  "namn": "Ris och kyckling",
+  "kategori": "mat",
+  "sokord": [
+   "ris och kyckling"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "makaronilada",
+  "namn": "Makaronilåda",
+  "kategori": "mat",
+  "sokord": [
+   "makaronilåda"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "klyftpotatis",
+  "namn": "Klyftpotatis",
+  "kategori": "mat",
+  "sokord": [
+   "klyftpotatis"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "kalpudding",
+  "namn": "Kålpudding",
+  "kategori": "mat",
+  "sokord": [
+   "kålpudding"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "pytt_i_panna",
+  "namn": "Pytt i panna",
+  "kategori": "mat",
+  "sokord": [
+   "pytt i panna"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "kaviar_pa_tub",
+  "namn": "Kaviar på tub",
+  "kategori": "mat",
+  "sokord": [
+   "kaviar på tub"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "skagenrora",
+  "namn": "Skagenröra",
+  "kategori": "mat",
+  "sokord": [
+   "skagenröra"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "potatissoppa",
+  "namn": "Potatissoppa",
+  "kategori": "mat",
+  "sokord": [
+   "potatissoppa"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "gulaschsoppa",
+  "namn": "Gulaschsoppa",
+  "kategori": "mat",
+  "sokord": [
+   "gulaschsoppa"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "chokladpudding",
+  "namn": "Chokladpudding",
+  "kategori": "mat",
+  "sokord": [
+   "chokladpudding"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "ostkaka",
+  "namn": "Ostkaka",
+  "kategori": "mat",
+  "sokord": [
+   "ostkaka"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "morotskaka",
+  "namn": "Morotskaka",
+  "kategori": "mat",
+  "sokord": [
+   "morotskaka"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "rulltarta",
+  "namn": "Rulltårta",
+  "kategori": "mat",
+  "sokord": [
+   "rulltårta"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "jordgubbstarta",
+  "namn": "Jordgubbstårta",
+  "kategori": "mat",
+  "sokord": [
+   "jordgubbstårta"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "havreflarn",
+  "namn": "Havreflarn",
+  "kategori": "mat",
+  "sokord": [
+   "havreflarn"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "knack",
+  "namn": "Knäck",
+  "kategori": "mat",
+  "sokord": [
+   "knäck"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "gelehallon",
+  "namn": "Geléhallon",
+  "kategori": "mat",
+  "sokord": [
+   "geléhallon"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "saltkringlor",
+  "namn": "Saltkringlor",
+  "kategori": "mat",
+  "sokord": [
+   "saltkringlor"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "riskaka",
+  "namn": "Riskaka",
+  "kategori": "mat",
+  "sokord": [
+   "riskaka"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "fralla",
+  "namn": "Fralla",
+  "kategori": "mat",
+  "sokord": [
+   "fralla"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "iste",
+  "namn": "Iste",
+  "kategori": "mat",
+  "sokord": [
+   "iste"
+  ],
+  "subject": "drawn by hand in scripts/form (209-mat10)"
+ },
+ {
+  "id": "glass_i_bagare",
+  "namn": "Glass i bägare",
+  "kategori": "mat",
+  "sokord": [
+   "glass i bägare"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "kolasas",
+  "namn": "Kolasås",
+  "kategori": "mat",
+  "sokord": [
+   "kolasås"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "tomatsas",
+  "namn": "Tomatsås",
+  "kategori": "mat",
+  "sokord": [
+   "tomatsås"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "dressing",
+  "namn": "Dressing",
+  "kategori": "mat",
+  "sokord": [
+   "dressing"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "remouladsas",
+  "namn": "Remouladsås",
+  "kategori": "mat",
+  "sokord": [
+   "remouladsås"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "bearnaisesas",
+  "namn": "Bearnaisesås",
+  "kategori": "mat",
+  "sokord": [
+   "bearnaisesås"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "soltorkade_tomater",
+  "namn": "Soltorkade tomater",
+  "kategori": "mat",
+  "sokord": [
+   "soltorkade tomater"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "kapris",
+  "namn": "Kapris",
+  "kategori": "mat",
+  "sokord": [
+   "kapris"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "salami",
+  "namn": "Salami",
+  "kategori": "mat",
+  "sokord": [
+   "salami"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "hushallsost",
+  "namn": "Hushållsost",
+  "kategori": "mat",
+  "sokord": [
+   "hushållsost"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "brieost",
+  "namn": "Brieost",
+  "kategori": "mat",
+  "sokord": [
+   "brieost"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "cottage_cheese",
+  "namn": "Cottage cheese",
+  "kategori": "mat",
+  "sokord": [
+   "cottage cheese"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "quinoa",
+  "namn": "Quinoa",
+  "kategori": "mat",
+  "sokord": [
+   "quinoa"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "ramslok",
+  "namn": "Ramslök",
+  "kategori": "mat",
+  "sokord": [
+   "ramslök"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "kalrabbi",
+  "namn": "Kålrabbi",
+  "kategori": "mat",
+  "sokord": [
+   "kålrabbi"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "jordartskocka",
+  "namn": "Jordärtskocka",
+  "kategori": "mat",
+  "sokord": [
+   "jordärtskocka"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "fankal",
+  "namn": "Fänkål",
+  "kategori": "mat",
+  "sokord": [
+   "fänkål"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "gronkal",
+  "namn": "Grönkål",
+  "kategori": "mat",
+  "sokord": [
+   "grönkål"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "romanesco",
+  "namn": "Romanesco",
+  "kategori": "mat",
+  "sokord": [
+   "romanesco"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "drakfrukt",
+  "namn": "Drakfrukt",
+  "kategori": "mat",
+  "sokord": [
+   "drakfrukt"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "litchi",
+  "namn": "Litchi",
+  "kategori": "mat",
+  "sokord": [
+   "litchi"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "svarta_vinbar",
+  "namn": "Svarta vinbär",
+  "kategori": "mat",
+  "sokord": [
+   "svarta vinbär"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "pistagenot",
+  "namn": "Pistagenöt",
+  "kategori": "mat",
+  "sokord": [
+   "pistagenöt"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "paranot",
+  "namn": "Paranöt",
+  "kategori": "mat",
+  "sokord": [
+   "paranöt"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "ciabatta",
+  "namn": "Ciabatta",
+  "kategori": "mat",
+  "sokord": [
+   "ciabatta"
+  ],
+  "subject": "drawn by hand in scripts/form (210-mat11)"
+ },
+ {
+  "id": "fula_ankungen",
+  "namn": "Fula ankungen",
+  "kategori": "fritid",
+  "sokord": [
+   "fula ankungen"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "tummelisa",
+  "namn": "Tummelisa",
+  "kategori": "fritid",
+  "sokord": [
+   "tummelisa"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "pumpavagn",
+  "namn": "Pumpavagn",
+  "kategori": "fritid",
+  "sokord": [
+   "pumpavagn"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "fortrollad_groda",
+  "namn": "Förtrollad groda",
+  "kategori": "fritid",
+  "sokord": [
+   "förtrollad groda"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "haxkittel",
+  "namn": "Häxkittel",
+  "kategori": "fritid",
+  "sokord": [
+   "häxkittel"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "dvarg",
+  "namn": "Dvärg",
+  "kategori": "fritid",
+  "sokord": [
+   "dvärg"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "vatte",
+  "namn": "Vätte",
+  "kategori": "fritid",
+  "sokord": [
+   "vätte"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "monster_under_sangen",
+  "namn": "Monster under sängen",
+  "kategori": "fritid",
+  "sokord": [
+   "monster under sängen"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "pegasus",
+  "namn": "Pegasus",
+  "kategori": "fritid",
+  "sokord": [
+   "pegasus"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "sjoodjur",
+  "namn": "Sjöodjur",
+  "kategori": "fritid",
+  "sokord": [
+   "sjöodjur"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "vindbrygga",
+  "namn": "Vindbrygga",
+  "kategori": "fritid",
+  "sokord": [
+   "vindbrygga"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "slottstorn",
+  "namn": "Slottstorn",
+  "kategori": "fritid",
+  "sokord": [
+   "slottstorn"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "tron",
+  "namn": "Tron",
+  "kategori": "fritid",
+  "sokord": [
+   "tron"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "spira",
+  "namn": "Spira",
+  "kategori": "fritid",
+  "sokord": [
+   "spira"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "piratflagga",
+  "namn": "Piratflagga",
+  "kategori": "fritid",
+  "sokord": [
+   "piratflagga"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "krokhand",
+  "namn": "Krokhand",
+  "kategori": "fritid",
+  "sokord": [
+   "krokhand"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "papegoja_pa_axeln",
+  "namn": "Papegoja på axeln",
+  "kategori": "fritid",
+  "sokord": [
+   "papegoja på axeln"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "ande_i_flaskan",
+  "namn": "Ande i flaskan",
+  "kategori": "fritid",
+  "sokord": [
+   "ande i flaskan"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "magisk_spegel",
+  "namn": "Magisk spegel",
+  "kategori": "fritid",
+  "sokord": [
+   "magisk spegel"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "osynlighetsmantel",
+  "namn": "Osynlighetsmantel",
+  "kategori": "fritid",
+  "sokord": [
+   "osynlighetsmantel"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "supermantel",
+  "namn": "Supermantel",
+  "kategori": "fritid",
+  "sokord": [
+   "supermantel"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "tidsmaskin",
+  "namn": "Tidsmaskin",
+  "kategori": "fritid",
+  "sokord": [
+   "tidsmaskin"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "dinosaurieagg",
+  "namn": "Dinosaurieägg",
+  "kategori": "fritid",
+  "sokord": [
+   "dinosaurieägg"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "sabeltandad_tiger",
+  "namn": "Sabeltandad tiger",
+  "kategori": "fritid",
+  "sokord": [
+   "sabeltandad tiger"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "lyckligt_slut",
+  "namn": "Lyckligt slut",
+  "kategori": "fritid",
+  "sokord": [
+   "lyckligt slut"
+  ],
+  "subject": "drawn by hand in scripts/form (211-sagor4)"
+ },
+ {
+  "id": "regnbyxor",
+  "namn": "Regnbyxor",
+  "kategori": "vardag",
+  "sokord": [
+   "regnbyxor"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "galonbyxor",
+  "namn": "Galonbyxor",
+  "kategori": "vardag",
+  "sokord": [
+   "galonbyxor"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "fleecetroja",
+  "namn": "Fleecetröja",
+  "kategori": "vardag",
+  "sokord": [
+   "fleecetröja"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "rutig_skjorta",
+  "namn": "Rutig skjorta",
+  "kategori": "vardag",
+  "sokord": [
+   "rutig skjorta"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "prickig_klanning",
+  "namn": "Prickig klänning",
+  "kategori": "vardag",
+  "sokord": [
+   "prickig klänning"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "blus",
+  "namn": "Blus",
+  "kategori": "vardag",
+  "sokord": [
+   "blus"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "dunvast",
+  "namn": "Dunväst",
+  "kategori": "vardag",
+  "sokord": [
+   "dunväst"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "overall_for_bebis",
+  "namn": "Overall för bebis",
+  "kategori": "vardag",
+  "sokord": [
+   "overall för bebis"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "sparkdrakt",
+  "namn": "Sparkdräkt",
+  "kategori": "vardag",
+  "sokord": [
+   "sparkdräkt"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "knastrumpor",
+  "namn": "Knästrumpor",
+  "kategori": "vardag",
+  "sokord": [
+   "knästrumpor"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "ankelstrumpor",
+  "namn": "Ankelstrumpor",
+  "kategori": "vardag",
+  "sokord": [
+   "ankelstrumpor"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "langkalsonger",
+  "namn": "Långkalsonger",
+  "kategori": "vardag",
+  "sokord": [
+   "långkalsonger"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "bikini",
+  "namn": "Bikini",
+  "kategori": "vardag",
+  "sokord": [
+   "bikini"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "uv_drakt",
+  "namn": "UV-dräkt",
+  "kategori": "vardag",
+  "sokord": [
+   "uv-dräkt"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "badkappa",
+  "namn": "Badkappa",
+  "kategori": "vardag",
+  "sokord": [
+   "badkappa"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "jeansjacka",
+  "namn": "Jeansjacka",
+  "kategori": "vardag",
+  "sokord": [
+   "jeansjacka"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "skinnjacka",
+  "namn": "Skinnjacka",
+  "kategori": "vardag",
+  "sokord": [
+   "skinnjacka"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "basker",
+  "namn": "Basker",
+  "kategori": "vardag",
+  "sokord": [
+   "basker"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "buff",
+  "namn": "Buff",
+  "kategori": "vardag",
+  "sokord": [
+   "buff"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "tumvantar",
+  "namn": "Tumvantar",
+  "kategori": "vardag",
+  "sokord": [
+   "tumvantar"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "ballerinaskor",
+  "namn": "Ballerinaskor",
+  "kategori": "vardag",
+  "sokord": [
+   "ballerinaskor"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "foppatofflor",
+  "namn": "Foppatofflor",
+  "kategori": "vardag",
+  "sokord": [
+   "foppatofflor"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "kardborreskor",
+  "namn": "Kardborreskor",
+  "kategori": "vardag",
+  "sokord": [
+   "kardborreskor"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "skohorn",
+  "namn": "Skohorn",
+  "kategori": "vardag",
+  "sokord": [
+   "skohorn"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "lapp_pa_knat",
+  "namn": "Lapp på knät",
+  "kategori": "vardag",
+  "sokord": [
+   "lapp på knät"
+  ],
+  "subject": "drawn by hand in scripts/form (212-klader5)"
+ },
+ {
+  "id": "barstol",
+  "namn": "Barstol",
+  "kategori": "foremal",
+  "sokord": [
+   "barstol"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "utemobler",
+  "namn": "Utemöbler",
+  "kategori": "foremal",
+  "sokord": [
+   "utemöbler"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "dubbelsang",
+  "namn": "Dubbelsäng",
+  "kategori": "foremal",
+  "sokord": [
+   "dubbelsäng"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "overkast",
+  "namn": "Överkast",
+  "kategori": "foremal",
+  "sokord": [
+   "överkast"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "kokso",
+  "namn": "Köksö",
+  "kategori": "foremal",
+  "sokord": [
+   "köksö"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "fonsterbrada",
+  "namn": "Fönsterbräda",
+  "kategori": "foremal",
+  "sokord": [
+   "fönsterbräda"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "postlada",
+  "namn": "Postlåda",
+  "kategori": "foremal",
+  "sokord": [
+   "postlåda"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "husnummer",
+  "namn": "Husnummer",
+  "kategori": "foremal",
+  "sokord": [
+   "husnummer"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "tradkoja",
+  "namn": "Trädkoja",
+  "kategori": "foremal",
+  "sokord": [
+   "trädkoja"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "fagelbad",
+  "namn": "Fågelbad",
+  "kategori": "foremal",
+  "sokord": [
+   "fågelbad"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "vattentunna",
+  "namn": "Vattentunna",
+  "kategori": "foremal",
+  "sokord": [
+   "vattentunna"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "brandfilt",
+  "namn": "Brandfilt",
+  "kategori": "foremal",
+  "sokord": [
+   "brandfilt"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "spisskydd",
+  "namn": "Spisskydd",
+  "kategori": "foremal",
+  "sokord": [
+   "spisskydd"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "petskydd",
+  "namn": "Petskydd",
+  "kategori": "foremal",
+  "sokord": [
+   "petskydd"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "trappstege",
+  "namn": "Trappstege",
+  "kategori": "foremal",
+  "sokord": [
+   "trappstege"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "maskeringstejp",
+  "namn": "Maskeringstejp",
+  "kategori": "foremal",
+  "sokord": [
+   "maskeringstejp"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "silvertejp",
+  "namn": "Silvertejp",
+  "kategori": "foremal",
+  "sokord": [
+   "silvertejp"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "haftstift",
+  "namn": "Häftstift",
+  "kategori": "foremal",
+  "sokord": [
+   "häftstift"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "dunk",
+  "namn": "Dunk",
+  "kategori": "foremal",
+  "sokord": [
+   "dunk"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "tratt",
+  "namn": "Tratt",
+  "kategori": "foremal",
+  "sokord": [
+   "tratt"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "gummihandskar",
+  "namn": "Gummihandskar",
+  "kategori": "foremal",
+  "sokord": [
+   "gummihandskar"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "bubbelplast",
+  "namn": "Bubbelplast",
+  "kategori": "foremal",
+  "sokord": [
+   "bubbelplast"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "snore",
+  "namn": "Snöre",
+  "kategori": "foremal",
+  "sokord": [
+   "snöre"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "sticksag",
+  "namn": "Sticksåg",
+  "kategori": "foremal",
+  "sokord": [
+   "sticksåg"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "domkraft",
+  "namn": "Domkraft",
+  "kategori": "foremal",
+  "sokord": [
+   "domkraft"
+  ],
+  "subject": "drawn by hand in scripts/form (213-hemma5)"
+ },
+ {
+  "id": "blaklocka",
+  "namn": "Blåklocka",
+  "kategori": "natur",
+  "sokord": [
+   "blåklocka"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "gullviva",
+  "namn": "Gullviva",
+  "kategori": "natur",
+  "sokord": [
+   "gullviva"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "brannassla",
+  "namn": "Brännässla",
+  "kategori": "natur",
+  "sokord": [
+   "brännässla"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "hundkex",
+  "namn": "Hundkex",
+  "kategori": "natur",
+  "sokord": [
+   "hundkex"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "hogt_gras",
+  "namn": "Högt gräs",
+  "kategori": "natur",
+  "sokord": [
+   "högt gräs"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "korsbarstrad",
+  "namn": "Körsbärsträd",
+  "kategori": "natur",
+  "sokord": [
+   "körsbärsträd"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "parontrad",
+  "namn": "Päronträd",
+  "kategori": "natur",
+  "sokord": [
+   "päronträd"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "plommontrad",
+  "namn": "Plommonträd",
+  "kategori": "natur",
+  "sokord": [
+   "plommonträd"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "olivtrad",
+  "namn": "Olivträd",
+  "kategori": "natur",
+  "sokord": [
+   "olivträd"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "bonsai",
+  "namn": "Bonsai",
+  "kategori": "natur",
+  "sokord": [
+   "bonsai"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "rosknopp",
+  "namn": "Rosknopp",
+  "kategori": "natur",
+  "sokord": [
+   "rosknopp"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "hortensia",
+  "namn": "Hortensia",
+  "kategori": "natur",
+  "sokord": [
+   "hortensia"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "tulpanlok",
+  "namn": "Tulpanlök",
+  "kategori": "natur",
+  "sokord": [
+   "tulpanlök"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "parlhyacint",
+  "namn": "Pärlhyacint",
+  "kategori": "natur",
+  "sokord": [
+   "pärlhyacint"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "vintergack",
+  "namn": "Vintergäck",
+  "kategori": "natur",
+  "sokord": [
+   "vintergäck"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "julros",
+  "namn": "Julros",
+  "kategori": "natur",
+  "sokord": [
+   "julros"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "amaryllis",
+  "namn": "Amaryllis",
+  "kategori": "natur",
+  "sokord": [
+   "amaryllis"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "ringblomma",
+  "namn": "Ringblomma",
+  "kategori": "natur",
+  "sokord": [
+   "ringblomma"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "dahlia",
+  "namn": "Dahlia",
+  "kategori": "natur",
+  "sokord": [
+   "dahlia"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "lilja",
+  "namn": "Lilja",
+  "kategori": "natur",
+  "sokord": [
+   "lilja"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "monstera",
+  "namn": "Monstera",
+  "kategori": "natur",
+  "sokord": [
+   "monstera"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "aloe_vera",
+  "namn": "Aloe vera",
+  "kategori": "natur",
+  "sokord": [
+   "aloe vera"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "vit_flugsvamp",
+  "namn": "Vit flugsvamp",
+  "kategori": "natur",
+  "sokord": [
+   "vit flugsvamp"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "grankotte",
+  "namn": "Grankotte",
+  "kategori": "natur",
+  "sokord": [
+   "grankotte"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "naver",
+  "namn": "Näver",
+  "kategori": "natur",
+  "sokord": [
+   "näver"
+  ],
+  "subject": "drawn by hand in scripts/form (214-vaxter5)"
+ },
+ {
+  "id": "eklov",
+  "namn": "Eklöv",
+  "kategori": "natur",
+  "sokord": [
+   "eklöv"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "nektar",
+  "namn": "Nektar",
+  "kategori": "natur",
+  "sokord": [
+   "nektar"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "kronblad",
+  "namn": "Kronblad",
+  "kategori": "natur",
+  "sokord": [
+   "kronblad"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "stjalk",
+  "namn": "Stjälk",
+  "kategori": "natur",
+  "sokord": [
+   "stjälk"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "vissna",
+  "namn": "Vissna",
+  "kategori": "natur",
+  "sokord": [
+   "vissna"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "froet_gror",
+  "namn": "Fröet gror",
+  "kategori": "natur",
+  "sokord": [
+   "fröet gror"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "tjarn",
+  "namn": "Tjärn",
+  "kategori": "natur",
+  "sokord": [
+   "tjärn"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "kalla",
+  "namn": "Källa",
+  "kategori": "natur",
+  "sokord": [
+   "källa"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "sandstrand",
+  "namn": "Sandstrand",
+  "kategori": "natur",
+  "sokord": [
+   "sandstrand"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "klippstrand",
+  "namn": "Klippstrand",
+  "kategori": "natur",
+  "sokord": [
+   "klippstrand"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "fjord",
+  "namn": "Fjord",
+  "kategori": "natur",
+  "sokord": [
+   "fjord"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "kulle",
+  "namn": "Kulle",
+  "kategori": "natur",
+  "sokord": [
+   "kulle"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "slatt",
+  "namn": "Slätt",
+  "kategori": "natur",
+  "sokord": [
+   "slätt"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "droppsten",
+  "namn": "Droppsten",
+  "kategori": "natur",
+  "sokord": [
+   "droppsten"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "tsunami",
+  "namn": "Tsunami",
+  "kategori": "natur",
+  "sokord": [
+   "tsunami"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "jordskred",
+  "namn": "Jordskred",
+  "kategori": "natur",
+  "sokord": [
+   "jordskred"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "kanjon",
+  "namn": "Kanjon",
+  "kategori": "natur",
+  "sokord": [
+   "kanjon"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "stenblock",
+  "namn": "Stenblock",
+  "kategori": "natur",
+  "sokord": [
+   "stenblock"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "kiselsten",
+  "namn": "Kiselsten",
+  "kategori": "natur",
+  "sokord": [
+   "kiselsten"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "barnsten",
+  "namn": "Bärnsten",
+  "kategori": "natur",
+  "sokord": [
+   "bärnsten"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "silver",
+  "namn": "Silver",
+  "kategori": "natur",
+  "sokord": [
+   "silver"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "musselskal",
+  "namn": "Musselskal",
+  "kategori": "natur",
+  "sokord": [
+   "musselskal"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "horisont",
+  "namn": "Horisont",
+  "kategori": "natur",
+  "sokord": [
+   "horisont"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "eko",
+  "namn": "Eko",
+  "kategori": "natur",
+  "sokord": [
+   "eko"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "daggdroppe",
+  "namn": "Daggdroppe",
+  "kategori": "natur",
+  "sokord": [
+   "daggdroppe"
+  ],
+  "subject": "drawn by hand in scripts/form (215-natur5)"
+ },
+ {
+  "id": "marimba",
+  "namn": "Marimba",
+  "kategori": "fritid",
+  "sokord": [
+   "marimba"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "koskalla",
+  "namn": "Koskälla",
+  "kategori": "fritid",
+  "sokord": [
+   "koskälla"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "bjallra",
+  "namn": "Bjällra",
+  "kategori": "fritid",
+  "sokord": [
+   "bjällra"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "tvarflojt",
+  "namn": "Tvärflöjt",
+  "kategori": "fritid",
+  "sokord": [
+   "tvärflöjt"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "elbas",
+  "namn": "Elbas",
+  "kategori": "fritid",
+  "sokord": [
+   "elbas"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "balalajka",
+  "namn": "Balalajka",
+  "kategori": "fritid",
+  "sokord": [
+   "balalajka"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "sitar",
+  "namn": "Sitar",
+  "kategori": "fritid",
+  "sokord": [
+   "sitar"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "nyckelharpa",
+  "namn": "Nyckelharpa",
+  "kategori": "fritid",
+  "sokord": [
+   "nyckelharpa"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "luta",
+  "namn": "Luta",
+  "kategori": "fritid",
+  "sokord": [
+   "luta"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "mikrofonstativ",
+  "namn": "Mikrofonstativ",
+  "kategori": "fritid",
+  "sokord": [
+   "mikrofonstativ"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "forstarkare",
+  "namn": "Förstärkare",
+  "kategori": "fritid",
+  "sokord": [
+   "förstärkare"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "cd_skiva",
+  "namn": "CD-skiva",
+  "kategori": "fritid",
+  "sokord": [
+   "cd-skiva"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "dirigentpinne",
+  "namn": "Dirigentpinne",
+  "kategori": "fritid",
+  "sokord": [
+   "dirigentpinne"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "nynna",
+  "namn": "Nynna",
+  "kategori": "fritid",
+  "sokord": [
+   "nynna"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "klappa_takten",
+  "namn": "Klappa takten",
+  "kategori": "fritid",
+  "sokord": [
+   "klappa takten"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "spela_hogt",
+  "namn": "Spela högt",
+  "kategori": "fritid",
+  "sokord": [
+   "spela högt"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "spela_svagt",
+  "namn": "Spela svagt",
+  "kategori": "fritid",
+  "sokord": [
+   "spela svagt"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "hog_ton",
+  "namn": "Hög ton",
+  "kategori": "fritid",
+  "sokord": [
+   "hög ton"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "lag_ton",
+  "namn": "Låg ton",
+  "kategori": "fritid",
+  "sokord": [
+   "låg ton"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "snabb_musik",
+  "namn": "Snabb musik",
+  "kategori": "fritid",
+  "sokord": [
+   "snabb musik"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "langsam_musik",
+  "namn": "Långsam musik",
+  "kategori": "fritid",
+  "sokord": [
+   "långsam musik"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "glad_musik",
+  "namn": "Glad musik",
+  "kategori": "fritid",
+  "sokord": [
+   "glad musik"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "sorglig_musik",
+  "namn": "Sorglig musik",
+  "kategori": "fritid",
+  "sokord": [
+   "sorglig musik"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "folkdans",
+  "namn": "Folkdans",
+  "kategori": "fritid",
+  "sokord": [
+   "folkdans"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "vaggvisa",
+  "namn": "Vaggvisa",
+  "kategori": "fritid",
+  "sokord": [
+   "vaggvisa"
+  ],
+  "subject": "drawn by hand in scripts/form (216-musik5)"
+ },
+ {
+  "id": "rott_ljus",
+  "namn": "Rött ljus",
+  "kategori": "trafik",
+  "sokord": [
+   "rött ljus"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "gult_ljus",
+  "namn": "Gult ljus",
+  "kategori": "trafik",
+  "sokord": [
+   "gult ljus"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "rod_gubbe",
+  "namn": "Röd gubbe",
+  "kategori": "trafik",
+  "sokord": [
+   "röd gubbe"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "landsvag",
+  "namn": "Landsväg",
+  "kategori": "trafik",
+  "sokord": [
+   "landsväg"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "grusvag",
+  "namn": "Grusväg",
+  "kategori": "trafik",
+  "sokord": [
+   "grusväg"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "gangtunnel",
+  "namn": "Gångtunnel",
+  "kategori": "trafik",
+  "sokord": [
+   "gångtunnel"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "forbjuden_infart",
+  "namn": "Förbjuden infart",
+  "kategori": "trafik",
+  "sokord": [
+   "förbjuden infart"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "parkeringsskylt",
+  "namn": "Parkeringsskylt",
+  "kategori": "trafik",
+  "sokord": [
+   "parkeringsskylt"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "algvarning",
+  "namn": "Älgvarning",
+  "kategori": "trafik",
+  "sokord": [
+   "älgvarning"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "barn_leker_skylt",
+  "namn": "Barn leker (skylt)",
+  "kategori": "trafik",
+  "sokord": [
+   "barn leker"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "tidtabell",
+  "namn": "Tidtabell",
+  "kategori": "trafik",
+  "sokord": [
+   "tidtabell"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "avgangstavla",
+  "namn": "Avgångstavla",
+  "kategori": "trafik",
+  "sokord": [
+   "avgångstavla"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "reservhjul",
+  "namn": "Reservhjul",
+  "kategori": "trafik",
+  "sokord": [
+   "reservhjul"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "trafikstockning",
+  "namn": "Trafikstockning",
+  "kategori": "trafik",
+  "sokord": [
+   "trafikstockning"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "biltvatt",
+  "namn": "Biltvätt",
+  "kategori": "trafik",
+  "sokord": [
+   "biltvätt"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "kora_om",
+  "namn": "Köra om",
+  "kategori": "trafik",
+  "sokord": [
+   "köra om"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "vanstersvang",
+  "namn": "Vänstersväng",
+  "kategori": "trafik",
+  "sokord": [
+   "vänstersväng"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "hogersvang",
+  "namn": "Högersväng",
+  "kategori": "trafik",
+  "sokord": [
+   "högersväng"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "cykelbelysning",
+  "namn": "Cykelbelysning",
+  "kategori": "trafik",
+  "sokord": [
+   "cykelbelysning"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "cykelkedja",
+  "namn": "Cykelkedja",
+  "kategori": "trafik",
+  "sokord": [
+   "cykelkedja"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "gabuss",
+  "namn": "Gåbuss",
+  "kategori": "trafik",
+  "sokord": [
+   "gåbuss"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "sta_pa_bussen",
+  "namn": "Stå på bussen",
+  "kategori": "trafik",
+  "sokord": [
+   "stå på bussen"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "hall_i_dig_pa_bussen",
+  "namn": "Håll i dig på bussen",
+  "kategori": "trafik",
+  "sokord": [
+   "håll i dig på bussen"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "lamna_plats_at_nagon",
+  "namn": "Lämna plats åt någon",
+  "kategori": "trafik",
+  "sokord": [
+   "lämna plats åt någon"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "byta_tag",
+  "namn": "Byta tåg",
+  "kategori": "trafik",
+  "sokord": [
+   "byta tåg"
+  ],
+  "subject": "drawn by hand in scripts/form (217-trafik5)"
+ },
+ {
+  "id": "alskad",
+  "namn": "Älskad",
+  "kategori": "kanslor",
+  "sokord": [
+   "älskad"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "intresserad",
+  "namn": "Intresserad",
+  "kategori": "kanslor",
+  "sokord": [
+   "intresserad"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "retad",
+  "namn": "Retad",
+  "kategori": "kanslor",
+  "sokord": [
+   "retad"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "forlatande",
+  "namn": "Förlåtande",
+  "kategori": "kanslor",
+  "sokord": [
+   "förlåtande"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "upprymd",
+  "namn": "Upprymd",
+  "kategori": "kanslor",
+  "sokord": [
+   "upprymd"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "pirrig",
+  "namn": "Pirrig",
+  "kategori": "kanslor",
+  "sokord": [
+   "pirrig"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "butter",
+  "namn": "Butter",
+  "kategori": "kanslor",
+  "sokord": [
+   "butter"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "tom_inuti",
+  "namn": "Tom inuti",
+  "kategori": "kanslor",
+  "sokord": [
+   "tom inuti"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "distraherad",
+  "namn": "Distraherad",
+  "kategori": "kanslor",
+  "sokord": [
+   "distraherad"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "talmodig",
+  "namn": "Tålmodig",
+  "kategori": "kanslor",
+  "sokord": [
+   "tålmodig"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "drommande",
+  "namn": "Drömmande",
+  "kategori": "kanslor",
+  "sokord": [
+   "drömmande"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "inspirerad",
+  "namn": "Inspirerad",
+  "kategori": "kanslor",
+  "sokord": [
+   "inspirerad"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "kreativ",
+  "namn": "Kreativ",
+  "kategori": "kanslor",
+  "sokord": [
+   "kreativ"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "arg_i_hela_kroppen",
+  "namn": "Arg i hela kroppen",
+  "kategori": "kanslor",
+  "sokord": [
+   "arg i hela kroppen"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "tarar_av_gladje",
+  "namn": "Tårar av glädje",
+  "kategori": "kanslor",
+  "sokord": [
+   "tårar av glädje"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "grata_ut",
+  "namn": "Gråta ut",
+  "kategori": "kanslor",
+  "sokord": [
+   "gråta ut"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "skrika_av_ilska",
+  "namn": "Skrika av ilska",
+  "kategori": "kanslor",
+  "sokord": [
+   "skrika av ilska"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "stampa_av_ilska",
+  "namn": "Stampa av ilska",
+  "kategori": "kanslor",
+  "sokord": [
+   "stampa av ilska"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "sla_i_kudden",
+  "namn": "Slå i kudden",
+  "kategori": "kanslor",
+  "sokord": [
+   "slå i kudden"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "skratta_tills_magen_gor_ont",
+  "namn": "Skratta tills magen gör ont",
+  "kategori": "kanslor",
+  "sokord": [
+   "skratta tills magen gör ont"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "kanslan_gar_over",
+  "namn": "Känslan går över",
+  "kategori": "kanslor",
+  "sokord": [
+   "känslan går över"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "mycket_arg",
+  "namn": "Mycket arg",
+  "kategori": "kanslor",
+  "sokord": [
+   "mycket arg"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "mycket_ledsen",
+  "namn": "Mycket ledsen",
+  "kategori": "kanslor",
+  "sokord": [
+   "mycket ledsen"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "mycket_radd",
+  "namn": "Mycket rädd",
+  "kategori": "kanslor",
+  "sokord": [
+   "mycket rädd"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
+ },
+ {
+  "id": "mycket_trott",
+  "namn": "Mycket trött",
+  "kategori": "kanslor",
+  "sokord": [
+   "mycket trött"
+  ],
+  "subject": "drawn by hand in scripts/form (218-kanslor5)"
  }
 ]
