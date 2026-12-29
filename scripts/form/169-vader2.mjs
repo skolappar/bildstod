@@ -1,8 +1,9 @@
 // Weather a child sees out of the window or stands in, and what one reads the weather from. The same hills and house come back, so only the weather differs.
 import * as K from './kit.mjs';
-import { barn, ogon, kinder, oro, vind, MUN } from './delar.mjs';
+import { barn as barnet, ogon, kinder, oro, vind, MUN } from './delar.mjs';
 const { F, INK, st, sh, fl, el, ci, rr, ror, at } = K;
 const VIT = '#fff';
+const barn = (p, cx, s, g) => barnet(p, cx, s, (q) => { const o = g(q), [x, y] = o.hals || [150, 168]; return p.kotte ? { ...o, huvud: [x, y - 18] } : o; });   // Kotten is all head: it sits on the legs
 // ---- parts (RAM, klipp: as in 156-fest2; tapp: 56-natur2; flinga: 21-natur; luva: 9-fordon-fest; keps: 81-sport2)
 const RAM = 'M36 12 H264 Q288 12 288 36 V264 Q288 288 264 288 H36 Q12 288 12 264 V36 Q12 12 36 12Z';
 const klipp = (n, d, i) => `<clipPath id="v2${n}"><path d="${d}"/></clipPath><g clip-path="url(#v2${n})">${i}</g>`;
@@ -55,8 +56,12 @@ const alla = {
     + puff([[34, 246, 22], [150, 246, 24], [264, 240, 24]]) + puff([[24, 266, 15], [54, 262, 18], [88, 266, 20], [122, 262, 18], [158, 266, 20], [194, 262, 20], [230, 266, 20], [264, 264, 20]], F.stal) + fl('M0 268 H300 V300 H0Z', F.stal) + sh('M58 274 q26 -14 54 0 q-26 12 -54 0Z M168 276 q32 -14 64 0 q-32 12 -64 0Z', F.sjo, 5) + fl('M118 268 q14 -12 28 0 q-14 8 -28 0Z M240 266 q12 -10 24 0 q-12 8 -24 0Z M28 264 q10 -10 22 0 q-10 8 -22 0Z', VIT)
     + puff([[270, 206, 9], [262, 178, 8], [54, 214, 9], [34, 186, 9], [36, 226, 7], [146, 224, 9], [276, 146, 6]], F.stal) + at(40, 146, .8, K.droppe(0, 0), -30) + at(264, 112, .8, K.droppe(0, 0), 30)),
 
-  halt_ute: (p) => fl('M6 246 H294 V280 Q294 290 284 290 H16 Q6 290 6 280Z', F.is) + st('M8 248 H292', F.sjo, 8) + st('M30 270 H74 M230 266 H270 M130 280 H176', VIT, 8) + K.fart('M58 236 H112 M36 222 H82')
-    + at(0, -24, 1, barn(p, 128, .82, (q) => ({ hals: [116, 160], hoft: [140, 212], huvud: [102, 100], lut: -12, sko: F.brun, v: [q(66, 196), q(34, 208)], h: [q(152, 170), q(192, 134)], tar: [1, 1], vb: [q(158, 238), q(196, 262)], hb: [q(182, 212), q(236, 218)], inre: K.min('forvanad') + LUVA(p.shirt === F.rav ? F.sjo : F.rod) }))),
+  // the shining pavement is as large as the child, whose feet slide apart on it
+  halt_ute: (p) => tavla('hu', F.stal, hus(60, 186) + sh('M-2 128 L60 78 L122 128 Q108 138 92 130 Q76 138 60 130 Q44 138 28 130 Q12 138 -2 128Z', VIT, 7) + ror('M252 60 V190', F.natt, 7) + sh('M234 34 H270 L264 64 H240Z', F.sol, 7) + sh('M228 34 Q252 6 276 34Z', VIT, 7)
+      + sh('M-10 178 Q30 162 70 172 T150 170 T230 172 T310 166 V310 H-10Z', VIT) + sh('M-10 200 H310 V310 H-10Z', F.sjo) + fl('M20 214 L62 206 L34 286 H-6Z M112 206 H140 L118 300 H78Z M238 206 H282 L300 262 V292 H268Z', F.is) + st('M30 226 H58 M236 218 H262 M22 276 H52 M250 278 H278 M136 280 H166', VIT, 8)
+      + [[52, 246], [272, 238], [150, 224]].map(([x, y]) => st(`M${x - 11} ${y} H${x + 11} M${x} ${y - 13} V${y + 13}`, VIT, 5)).join(''))
+    + at(0, -10, 1, barn(p, 150, .8, (q) => ({ hoft: [152, 220], hals: [146, 168], lut: -9, sko: F.brun, v: [q(p.kotte ? 78 : 100, 176), q(p.kotte ? 52 : 68, 154)], h: [q(p.kotte ? 222 : 196, 194), q(p.kotte ? 246 : 234, 182)], tar: [-1, 1], vb: [q(122, 244), q(96, 262)], hb: [q(182, 242), q(212, 258)], inre: K.min('forvanad') + LUVA(p.shirt === F.rav ? F.sjo : F.rod) })))
+    + K.fart('M112 268 H136 M106 280 H124 M172 266 H194 M184 278 H200'),
 
   tovader: K.solen(238, 58, 32) + tapp(38, 58, 17, 78) + tapp(82, 58, 20, 112) + tapp(128, 58, 17, 66) + rr(8, 34, 156, 28, 8, F.rod) + sh('M6 40 C0 12 26 6 46 14 C66 2 90 2 104 14 C130 4 170 10 166 40 C156 54 142 48 134 42 C122 54 106 52 98 42 C86 56 66 54 56 42 C40 56 14 54 6 40Z', VIT) + droppar([[38, 158], [82, 194], [128, 146]], .95)
     + sh('M24 266 C20 244 70 248 100 246 C160 238 280 240 284 266 C286 288 220 286 156 286 C90 286 28 288 24 266Z', F.sjo) + st('M54 268 H84 M238 268 H262', VIT, 7) + ror('M152 206 L112 218', F.brun, 4) + ror('M232 204 L268 224', F.brun, 4) + sh('M126 262 C118 220 140 190 158 190 C146 166 158 140 188 138 C222 138 232 162 224 188 C250 196 262 226 256 264 C240 278 216 262 204 272 C186 280 176 264 160 272 C144 278 130 272 126 262Z', VIT)
@@ -117,5 +122,5 @@ const alla = {
     return X.slice(0, -1).map((x, i) => sh(`M${x} ${o[i]} L${X[i + 1]} ${o[i + 1]} V${u[i + 1]} L${x} ${u[i]}Z`, i % 2 ? VIT : F.rav)).join('') + el(76, 92, 13, 46, F.rav) + el(76, 92, 5, 34, INK, 0); })() + st('M104 176 H216 q20 0 20 16 q0 14 -14 14 M90 206 H176 M112 18 H196 M128 236 H222', F.sjo, 10),
 };
 // Those that reach the edge, a little smaller round the middle: [scale, dx, dy]
-const plats = { snoblandat_regn: [.96, 0, 6], halt_ute: [.97, 0, 0], tovader: [.95, 0, 7], varmebolja: [.98, 2, 0], vaderprognos: [.96, 0, 0], regnmoln: [.94, 7, 14], askmoln: [.96, 0, -2] };
+const plats = { snoblandat_regn: [.96, 0, 6], tovader: [.95, 0, 7], varmebolja: [.98, 2, 0], vaderprognos: [.96, 0, 0], regnmoln: [.94, 7, 14], askmoln: [.96, 0, -2] };
 export const B = Object.fromEntries(Object.entries(alla).map(([id, b]) => { const q = plats[id], i = (v) => (q ? at(150 * (1 - q[0]) + q[1], 150 * (1 - q[0]) + q[2], q[0], v) : v); return [id, typeof b === 'function' ? (p) => i(b(p)) : i(b)]; }));

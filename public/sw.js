@@ -6,7 +6,7 @@
 // Pages and data are network first (always fresh when online); sounds and built files are cache
 // first. A picture is shown from the cache at once and fetched again behind it: a drawing that
 // was hard to understand is redrawn under the same address, and must reach those who have the old.
-const VERSION = 'v17';
+const VERSION = 'v18';
 const SHELL = 'bildstod-skal-' + VERSION;
 const DATA = 'bildstod-data-' + VERSION;
 const MEDIA = 'bildstod-media'; // kept across versions of the app

@@ -29,8 +29,8 @@ const kantiga = (y) => rr(13, y - 41, 82, 82, 7, F.rod) + rr(27, y - 27, 54, 54,
 const gran = (x, y) => stor(x, y, .64, K.gran(0, 0));
 const tatt = (y) => [38, 78, 118, 158, 198, 238, 262].map((x) => gran(x, y - 16)).join('') + [44, 80, 116, 150, 186, 222, 256].map((x) => gran(x, y)).join('') + st(`M8 ${y} H292`, INK, 8), glest = (y) => [52, 246].map((x) => gran(x, y)).join('') + st(`M8 ${y} H292`, INK, 8);
 const tavla = (x, y, r) => at(x, y, 1, st('M-36 -76 L0 -112 L36 -76', INK, 6) + rr(-58, -78, 116, 156, 6, F.sol) + rr(-42, -62, 84, 124, 3, F.is, 6) + sh('M-42 62 V22 Q-12 0 12 22 Q28 10 42 20 V62Z', F.blad, 6) + ci(16, -32, 12, F.sol, 5), r) + ci(x, y - 112, 8, F.gra, 6);
-const adring = (x, y, w, h) => (h > w ? st(`M${x + w * .35} ${y + 24} v44 M${x + w * .65} ${y + h * .45} v56 M${x + w * .35} ${y + h - 60} v34`, F.tra, 5) : st(`M${x + 20} ${y + h * .35} h40 M${x + w * .45} ${y + h * .65} h50 M${x + w - 62} ${y + h * .35} h36`, F.tra, 5));
-const planka = (x, y, w, h) => rr(x, y, w, h, 6, F.ljus) + adring(x, y, w, h);
+const pil = (d) => st(d, INK, 21) + st(d, F.sjo, 9), mark = blek(rr(8, 256, 284, 34, 12, F.blad));
+const staende = rr(30, 14, 50, 246, 10, F.rod) + st('M44 34 V120', VIT, 8) + pil('M116 34 V208 M96 56 L116 32 L136 56 M96 186 L116 210 L136 186'), liggande = rr(148, 206, 142, 50, 10, F.rod) + st('M166 220 H220', VIT, 8) + pil('M170 166 H268 M192 146 L168 166 L192 186 M246 146 L270 166 L246 186'); // the same post, standing and lying
 
 // ---- socks, books, ducks
 const sock = (x, y, c, m, r = 0) => stor(x, y, .82, sh('M-28 -92 H28 V10 Q30 24 52 34 Q76 46 64 72 Q56 88 30 82 Q-28 68 -28 20Z', c) + m + sh('M-32 -98 H32 V-68 H-32Z', VIT), r); // 2-hemma
@@ -77,8 +77,8 @@ export const B = {
     return blek(par2(108, 192, 72, 30, 10)) + par2(44, 256, 210, 17, 10); },
   tat: inom(tat, .95), gles: inom(gles, .95),
   sned: blek(at(30, 28, .9, tavla(220, 158, 0))) + at(114, 60, .96, tavla(0, 112, 0), 16),
-  lodrat: golv + blek(planka(170, 234, 122, 42)) + planka(38, 16, 52, 260) + st('M128 22 V196', INK, 6) + ci(128, 22, 8, F.gra, 6) + sh('M112 198 H144 L142 222 L128 252 L114 222Z', F.rod, 7),
-  vagrat: golv + blek(planka(238, 22, 48, 254)) + planka(12, 214, 208, 62) + rr(30, 142, 172, 70, 10, F.sol) + rr(76, 156, 80, 40, 18, F.blad, 6) + st('M100 156 V196 M132 156 V196', INK, 5) + el(116, 172, 11, 8, VIT, 5) + ci(53, 177, 13, F.gra, 6) + ci(179, 177, 13, F.gra, 6),
+  lodrat: mark + blek(liggande) + staende,
+  vagrat: mark + blek(staende) + liggande,
   par: inom(st('M6 50 Q150 74 294 50', INK, 7) + blek(sock(36, 146, F.sol, prickar(F.rod)) + klyka(36, 58) + sock(238, 146, F.blad, rander(F.lila)) + klyka(238, 58)) + sock(110, 160, F.sjo, rander(F.sol)) + sock(164, 160, F.sjo, rander(F.sol)) + klyka(110, 66) + klyka(164, 66), .97),
   trave: golv + blek(bokrygg(192, 247, 96, F.rod, 29)) + [[34, 140, F.rod], [22, 146, F.sol], [42, 126, F.sjo], [28, 142, F.blad], [40, 134, F.lila], [24, 130, F.rav], [36, 138, F.tall], [30, 122, F.ros], [46, 118, F.sjo]].map(([x, w, c], i) => bokrygg(x, 249 - i * 28, w, c, 27)).join(''),
   rad: inom(blek(anka(60, 48, .8, -18) + anka(140, 62, .8, 24) + anka(228, 44, .8, -8) + anka(92, 126, .8, 40) + anka(196, 124, .8, -30)) + st('M8 262 H292', INK, 9) + [48, 116, 184, 252].map((x) => anka(x, 226, .94)).join(''), .97),

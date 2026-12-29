@@ -3,6 +3,7 @@ import * as K from './kit.mjs';
 import { barn, tofs } from './delar.mjs';
 import { B as B140 } from './140-hem7.mjs';
 import { B as B7 } from './7-djur.mjs';
+import { profil } from './8-saker.mjs';
 import { B as B9 } from './9-fordon-fest.mjs';
 import { B as B30 } from './30-djur2.mjs';
 import { B as B38 } from './38-hemma3.mjs';
@@ -19,6 +20,8 @@ const lit = (i, s, x, y, { ax = 150, ay = 150, w = .75, r = 0, sp = false } = {}
 const P = (p, cx, s, fy = 272) => { const q = (x, y) => [(x - cx) / s + 150, (y - fy) / s + 272], G = (i) => at(cx - 150 * s, fy - 272 * s, s, linje(i, Math.max(1, .74 / s)));
   return { b: (o = {}) => G(figur(p, { v: null, h: null, sko: F.brun, ...(typeof o === 'function' ? o(q) : o) })), a: (d, e, h, o) => G(arm(p, [150 + d * 31, 146], q(...e), q(...h), o)), h: (i) => G(at(150, 78, .84, i)), q }; };
 const RAM = 'M36 14 H264 Q286 14 286 36 V264 Q286 286 264 286 H36 Q14 286 14 264 V36 Q14 14 36 14Z';
+// A head from the side, looking right, its middle at x, y: the one of 8-saker without shoulders and smile; i = on the face
+const sidhuvud = (p, x, y, s, i) => at(x, y, s, linje(at(-124, -142, 1, profil(p).replace(ror('M118 226 V262', p.skin, 40), '').replace(sh('M26 290 C28 262 60 250 96 246 Q120 262 146 246 C182 250 208 262 210 290Z', p.shirt), '').replace(st('M208 190 Q196 202 182 200', INK, 7), '') + i), 1 / s ** .7));
 const pahuvud = (i) => at(150, 78, .84, i);
 
 // ---- clothes, on an adult at x 150; hats in the head's own coordinates (as in 134-yrken3.mjs)
@@ -79,8 +82,8 @@ const bilder = {
   faraherde: (() => { const w = P(W.far, 72, .92, 276); return K.moln(236, 36, .6) + sh('M8 214 Q120 150 292 184 V280 Q292 290 282 290 H18 Q8 290 8 280Z', F.blad) + lit(B30.far_djur, .4, 236, 122, { w: .72 }) + lit(B30.far_djur, .62, 220, 206, { w: .85 }) + w.b({ blick: 7, sko: F.brun, pa: sh('M126 124 L112 160 V224 H138 L150 160 L162 224 H188 V160 L174 124 L150 150Z', F.brun, 7), framfor: at(150, 72, .76, sh('M-46 -40 C-48 -86 -34 -102 -14 -98 Q0 -90 14 -98 C34 -102 48 -86 46 -40Z', F.ljus) + sh('M-47 -56 H47 V-40 H-47Z', F.brun, 5) + sh('M-92 -34 Q-60 -48 0 -46 Q60 -48 92 -34 Q60 -18 0 -20 Q-60 -18 -92 -34Z', F.ljus)) })
     + ror('M136 280 V74 Q136 40 162 40 Q186 42 182 68', F.tra, 8) + w.a(1, [116, 186], [136, 158]) + w.a(-1, [28, 192], [36, 220]) + lit(B7.hund.replaceAll(F.tra, F.gra).replaceAll(F.bark, INK), .36, 164, 250, { w: .7 }); })(),
   // blows into the long pipe, the glass glows; the oven behind
-  glasblasare: (() => { const w = P(W.glas, 74, .95, 278); return golv + rr(172, 10, 118, 128, 12, F.ros) + st('M174 46 H196 M174 88 H190 M266 28 H288 M272 104 H288', INK, 5) + sh('M196 112 V76 Q196 36 232 36 Q268 36 268 76 V112Z', F.rod) + fl('M206 108 V80 Q206 48 232 48 Q258 48 258 80 V108Z', F.sol) + w.b({ blick: 8, face: 'blaser', pa: forklade(F.bark) })
-    + ror('M80 116 L212 186', F.stal, 6) + sh('M196 178 C204 156 250 148 274 176 C296 204 282 254 242 256 C206 256 192 216 196 178Z', F.orange) + sh('M222 188 Q250 178 260 204 Q262 230 240 232 Q220 226 222 188Z', F.sol, 0) + st('M214 196 Q212 218 222 230', VIT, 8) + w.a(-1, [54, 204], [118, 138]) + w.a(1, [130, 194], [158, 159]); })(),
+  glasblasare: (() => { const w = P(W.glas, 62, .88, 278); return golv + rr(172, 10, 118, 128, 12, F.ros) + st('M174 46 H196 M174 88 H190 M266 28 H288 M272 104 H288', INK, 5) + sh('M196 112 V76 Q196 36 232 36 Q268 36 268 76 V112Z', F.rod) + fl('M206 108 V80 Q206 48 232 48 Q258 48 258 80 V108Z', F.sol) + w.b({ hs: .6, pa: forklade(F.bark) }) + sidhuvud(W.glas, 70, 106, .58, el(176, 186, 27, 25, F.ros, 0) + st('M152 172 Q146 198 166 210', INK, 7))
+    + ror('M130 136 L228 204', F.stal, 6) + at(-14, 13, 1, sh('M128 114 Q142 108 148 116 Q152 124 144 130 Q134 132 128 128Z', F.rod, 6)) + at(74, 66, .75, linje(sh('M196 178 C204 156 250 148 274 176 C296 204 282 254 242 256 C206 256 192 216 196 178Z', F.orange) + sh('M222 188 Q250 178 260 204 Q262 230 240 232 Q220 226 222 188Z', F.sol, 0) + st('M214 196 Q212 218 222 230', VIT, 8), 1.25)) + w.a(-1, [78, 214], [157, 155]) + w.a(1, [132, 214], [180, 171]); })(),
   // on the knees, one plank after the other
   golvlaggare: (() => { const w = P(W.golv, 118, .92, 268), rad = (y, x) => rr(12, y, 276, 27, 0, F.tra, 6) + st(x.map((a) => `M${a} ${y} v27`).join(' '), INK, 5) + st(x.map((a) => `M${a + 22} ${y + 14} h24`).join(' '), F.bark, 4); return sh('M12 12 H288 V144 H12Z', F.is) + rr(12, 132, 276, 14, 0, VIT, 6) + sh('M12 146 H288 V288 H12Z', F.stal) + rad(146, [96, 220]) + rad(173, [44, 170]) + rad(200, [96, 226]) + rr(12, 227, 60, 27, 0, F.tra, 6)
     + w.b((q) => ({ hals: q(116, 138), hoft: q(74, 192), huvud: q(130, 84), lut: 10, blick: 6, vb: [q(120, 214), q(62, 216)], hb: [q(104, 216), q(46, 218)], tar: [-1, -1] })) + ci(122, 212, 15, F.sol, 7) + rr(96, 232, 190, 27, 0, F.ljus, 7) + st('M112 246 H130 M224 246 H250', F.tra, 5) + hammaren(212, 208, 80, .85).replace(/#8d99a3/g, F.natt) + at(118 - 150 * .92, 268 - 272 * .92, .92, arm(W.golv, [128, 148], [124, 206], [156, 238]) + arm(W.golv, [162, 144], [196, 186], [214, 238])) + st('M12 12 H288 V288 H12Z'); })(),

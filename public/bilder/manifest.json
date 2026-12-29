@@ -57726,11 +57726,11 @@
   "sokord": [
    "biter ihop",
    "bita ihop",
-   "biter ihop tänderna",
    "stå ut",
    "härda ut",
    "vara tapper",
-   "det svider"
+   "det svider",
+   "dra av plåstret"
   ]
  },
  {
@@ -57782,10 +57782,9 @@
    "hjälplös",
    "hjälplöshet",
    "klarar inte själv",
-   "kan inte",
    "behöver hjälp",
    "vet inte hur man gör",
-   "trassel"
+   "allt går fel"
   ]
  },
  {
@@ -58057,9 +58056,9 @@
    "bortvisad",
    "fick nej",
    "ratad",
-   "blir avvisad",
-   "vill inte ha",
-   "nobbad"
+   "får inte vara med",
+   "nobbad",
+   "vill inte leka med mig"
   ]
  },
  {
@@ -58422,7 +58421,7 @@
    "vad kul",
    "skratta",
    "vad skojigt",
-   "klappa händerna"
+   "skrattar så magen gör ont"
   ]
  },
  {
@@ -59756,8 +59755,8 @@
    "lucka i taket",
    "soltak",
    "takfönster",
-   "öppna taket",
-   "titta ut genom taket"
+   "glastak",
+   "öppna taket i bilen"
   ]
  },
  {
@@ -59927,7 +59926,7 @@
    "vertikal",
    "rakt upp",
    "stående",
-   "lod"
+   "uppifrån och ner"
   ]
  },
  {
@@ -59939,7 +59938,7 @@
    "vågrätt",
    "horisontell",
    "liggande",
-   "vattenpass",
+   "ligger ner",
    "plan"
   ]
  },
