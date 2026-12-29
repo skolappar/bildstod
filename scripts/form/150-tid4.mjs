@@ -15,7 +15,12 @@ const smalt = (p) => (tofs(p) ? { ...p, har: 'lang' } : p);
 const DAG = [F.blad, F.sjo, VIT, F.bark, F.sol, F.rosa, F.rod];
 const blad = (x, y, w, h, c, i) => rr(x, y, w, h, 16, VIT) + sh(`M${x} ${y + h * .22} V${y + 16} Q${x} ${y} ${x + 16} ${y} H${x + w - 16} Q${x + w} ${y} ${x + w} ${y + 16} V${y + h * .22}Z`, c) + ror(`M${x + w * .28} ${y - 10} V${y + 10} M${x + w * .72} ${y - 10} V${y + 10}`, F.stal, w > 100 ? 7 : 4) + i;   // a day, as in 20-tid
 const solkort = (x, y, w, h, c) => blad(x, y, w, h, c, stor(x + w / 2, y + h * .6, w / 134, K.solen(0, 0, 30)));
-const remsa = (x, y, w, h) => { const b = (w - 20) / 7; return rr(x, y, w, h, 14, F.gradde) + DAG.map((c, i) => rr(x + 10 + i * b + 2, y + 12, b - 4, h - 24, 7, c, 6)).join(''); };      // a week: seven colours in a row
+// A week as a page of the calendar, seven days; kors: the days are gone and crossed off.
+const veckosida = (x, y, w, h, kors) => { const b = (w - 22) / 4, t = h * .2, r = (h - t - 18) / 2; return rr(x, y, w, h, 14, VIT) + sh(`M${x} ${y + t} V${y + 14} Q${x} ${y} ${x + 14} ${y} H${x + w - 14} Q${x + w} ${y} ${x + w} ${y + 14} V${y + t}Z`, F.rod) + ror(`M${x + w * .27} ${y - 9} V${y + 11} M${x + w * .73} ${y - 9} V${y + 11}`, F.stal, w > 120 ? 7 : 4)
+  + DAG.map((c, i) => { const k = i < 4 ? i : i - 3.5, a = x + 11 + k * b, q = y + t + 9 + (i > 3) * r, m = [a + b / 2, q + r / 2]; return rr(a + 3, q + 4, b - 6, r - 8, 7, c, 6) + (kors ? st(`M${m[0] - 9} ${m[1] - 14} L${m[0] + 9} ${m[1] + 14} M${m[0] + 9} ${m[1] - 14} L${m[0] - 9} ${m[1] + 14}`, INK, 6) : ''); }).join(''); };
+// This week is pale and the child is in it; the other week is large, to the right (d 1, ahead) or to the left (d -1, gone).
+const veckor = (p, d) => { const X = (x) => (d > 0 ? x : 300 - x), sm = X(60), la = X(203); return blek(veckosida(sm - 50, 164, 100, 122, false)) + veckosida(la - 88, 92, 176, 194, d < 0) + huvud(sm, 238, smalt(p), 'glad', { s: .5, blick: 7 * d })
+  + pil(`M${X(60)} 140 C${X(64)} 40 ${X(170)} 6 ${X(203)} 62`, ` M${X(174)} 54 L${X(204)} 66 L${X(214)} 34`); };
 const pil = (d, spets, c = F.tall) => st(d + spets, INK, 25) + st(d + spets, c, 12);
 const flinga = (x, y, r = 14, c = VIT, w = 6) => st([0, 60, 120].map((v) => { const a = v * Math.PI / 180 + Math.PI / 6, q = Math.cos(a) * r, s = Math.sin(a) * r; return `M${(x - q).toFixed(1)} ${(y - s).toFixed(1)} L${(x + q).toFixed(1)} ${(y + s).toFixed(1)}`; }).join(' '), c, w);
 const RAM = 'M36 12 H264 Q288 12 288 36 V264 Q288 288 264 288 H36 Q12 288 12 264 V36 Q12 12 36 12Z';
@@ -45,14 +50,14 @@ const bilder = {
   // ---- days and weeks from today
   i_forrgar: solkort(8, 92, 122, 196, F.tall) + blek(solkort(146, 164, 64, 104, F.sjo)) + solkort(228, 164, 64, 104, F.sol) + hopp('M260 144 Q222 78 184 140 M174 140 Q132 6 72 72') + stor(221, 88, .62, K.mane(0, 0)) + stor(126, 34, .62, K.mane(0, 0)),
   i_overmorgon: solkort(170, 92, 122, 196, F.lila) + solkort(8, 164, 64, 104, F.sol) + blek(solkort(90, 164, 64, 104, F.rav)) + hopp('M40 144 Q78 78 116 140 M126 140 Q168 6 228 72') + stor(79, 88, .62, K.mane(0, 0)) + stor(174, 34, .62, K.mane(0, 0)),
-  nasta_vecka: blek(remsa(10, 14, 214, 88)) + remsa(8, 128, 284, 160) + pil('M240 56 Q268 58 266 112', ' M246 96 L266 114 L284 94'),
-  forra_veckan: remsa(8, 12, 284, 160) + blek(remsa(76, 198, 214, 88)) + pil('M60 244 Q32 242 34 188', ' M16 206 L34 186 L54 204'),
+  nasta_vecka: (p) => veckor(p, 1),
+  forra_veckan: (p) => veckor(p, -1),
   varannan_vecka: sida(F.rod, [0, 1, 2, 3].map((r) => { const y = 92 + r * 48, rad = rr(30, y, 240, 42, 10, r % 2 ? VIT : F.gradde, 6) + DAG.map((c, i) => rr(38 + i * 32.6, y + 8, 28, 26, 5, c, 5)).join(''); return r % 2 ? blek(rad) : rad; }).join('')),
   vardag: rr(8, 26, 284, 262, 20, F.gradde) + ror('M84 12 V42 M216 12 V42', F.stal, 8) + DAG.map((c, i) => { const x = i < 4 ? 52 + i * 65.4 : 84 + (i - 4) * 65.4, y = i < 4 ? 58 : 172, r = rr(x - 28, y, 56, 102, 10, c, 7); return i < 5 ? r + stor(x, y + 56, .5, K.vaska(0, 0, 1, c === F.sjo ? F.rod : F.sjo)) : blek(r); }).join(''),
 
   // ---- how long
   om_fem_minuter: (p) => vantar(p, [0, 30, F.sol], 'skrattar'),
-  om_en_timme: (p) => vantar(p, [0, 360, F.sol], 'lugn'),
+  om_en_timme: (p) => { const x = 252, s = .5, h = HALS(x, s), X = 122, Y = 126, varv = `M${P(X, Y, 106, 14)} A106 106 0 1 1 ${P(X, Y, 106, 348)}`; return golv + ur(X, Y, 88, 90, 0, [0, 360, F.sol]) + pil(varv, ` M${P(X, Y, 126, 336)} L${P(X, Y, 106, 350)} L${P(X, Y, 84, 338)}`) + fg(p, { cx: x, s, blick: -8, face: 'lugn' }) + ar(p, s, h, -1, [x - 22, 242], [x - 4, 248]) + ar(p, s, h, 1, [x + 22, 242], [x + 6, 250]); },
   for_lange_sedan: (p) => sh('M14 236 L62 96 H98 L140 236Z', F.bark) + sh('M58 108 L62 92 H98 L104 112 L90 128 L80 112 L70 130Z', F.rav, 7) + mini(DJUR.dinosaurie, 116, 150, .68) + st('M10 254 H290', INK, 11) + [30, 74, 118, 162, 206, 250].map((x) => ci(x, 254, 11, F.sol, 7)).join('') + blek(at(0, -30, 1, fg(smalt(p), { cx: 254, s: .42, face: 'glad', blick: -8, v: [[128, 206], [130, 232]].map(([a, b]) => [254 + (a - 150) * .42, 272 + (b - 272) * .42]), h: [[262, 236], [264, 248]] }))),
   i_framtiden: (p) => { const q = { ...smalt(p), vuxen: true }; return sh('M196 254 V190 Q196 172 214 172 Q232 172 232 190 V254Z M240 254 V206 Q240 190 256 190 Q272 190 272 206 V254Z', F.is, 6) + el(214, 206, 28, 8, F.lila, 6) + el(256, 222, 26, 8, F.ros, 6) + st('M10 254 H282 M264 236 L284 254 L264 272', INK, 11) + [44, 104, 164, 224].map((x) => ci(x, 254, 11, F.sol, 7)).join('') + blek(at(0, -30, 1, fg(smalt(p), { cx: 50, s: .46, face: 'glad', blick: 8, v: [[36, 240], [40, 252]], h: [[64, 240], [60, 252]] })))
     + at(188, 104, 1, st('M-40 48 V74 M0 50 V82 M40 48 V74', F.orange, 10) + sh('M-84 6 L-104 -26 H-78 L-60 4Z', F.sjo) + huvud(-2, -26, q, 'skrattar', { s: .6 }) + sh('M-56 6 C-56 -100 56 -100 56 6Z', 'none', 7) + sh('M-92 12 Q-88 0 -70 0 H70 Q96 4 100 24 Q80 50 30 50 H-50 Q-90 46 -92 12Z', F.rod) + ci(78, 20, 8, F.sol, 6) + st('M-60 24 H40', VIT, 7)); },
@@ -86,5 +91,5 @@ const bilder = {
 };
 
 // Everything inside its surface: [dx, dy, scale]
-const plats = { i_forrgar: [3, 3, .98], i_overmorgon: [3, 3, .98], nasta_vecka: [4, 4, .975], forra_veckan: [4, 4, .975], varannan_vecka: [2, 6, .99], vardag: [3, 6, .98], om_fem_minuter: [5, 3, .98], om_en_timme: [5, 3, .98], for_lange_sedan: [3, 3, .98], i_framtiden: [3, 1, .995], middagsdags: [4, 4, .975], skarmfri_tid: [10, 7, .955], vantetid: [2, 3, .99], senast_klar: [4, 6, .975], skottdag: [3, 6, .98], jubileum: [3, 3, .98] };
+const plats = { nasta_vecka: [1, 2, .99], forra_veckan: [2, 2, .99], om_en_timme: [4, 9, .985], i_forrgar: [3, 3, .98], i_overmorgon: [3, 3, .98], varannan_vecka: [2, 6, .99], vardag: [3, 6, .98], om_fem_minuter: [5, 3, .98], for_lange_sedan: [3, 3, .98], i_framtiden: [3, 1, .995], middagsdags: [4, 4, .975], skarmfri_tid: [10, 7, .955], vantetid: [2, 3, .99], senast_klar: [4, 6, .975], skottdag: [3, 6, .98], jubileum: [3, 3, .98] };
 export const B = Object.fromEntries(Object.entries(bilder).map(([id, b]) => { if (!plats[id]) return [id, b]; const i = (v) => at(...plats[id], v); return [id, typeof b === 'function' ? (p) => i(b(p)) : i(b)]; }));

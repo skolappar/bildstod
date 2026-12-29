@@ -1,6 +1,6 @@
 // Travelling 2: the steps of a journey seen from where the child stands. The aeroplane is the one of 9-fordon-fest.mjs, the train and the car those of 59-resa.mjs.
 import * as K from './kit.mjs';
-import { barn, armen, inte, tofs, nacke, nh, oro, bock, inom } from './delar.mjs';
+import { barn, armen, inte, tofs, nacke, nh, oro, bock, inom, blek } from './delar.mjs';
 import { B as B9 } from './9-fordon-fest.mjs';
 import { B as B59 } from './59-resa.mjs';
 import { B as B2 } from './2-hemma.mjs';
@@ -47,10 +47,9 @@ const alla = {
       + rr(130, 206, 162, 72, 8, F.tra) + rr(122, 194, 170, 20, 9, F.tra) + rr(152, 10, 140, 24, 10, F.natt) + barn(p, c, s, () => ({ blick: 8, face: 'lugn', h: null })) + A(p, c, s, 1, [92, 224], [122, 200])
       + at(158, 146, 1, rr(-34, -46, 68, 92, 8, F.rod) + rr(-26, -38, 52, 76, 4, VIT, 5) + at(0, -6, tofs(p) ? .33 : .37, linje(huvud(0, 0, p, 'glad'), 1.7)) + st('M-16 26 H16', F.gra, 6)) + A(v, X, S, -1, [200, 200], [188, 178]) + A(v, X, S, 1, [276, 186], [252, 190]); },
   // the locker above the seats, its door up
-  handbagage: (p) => { const s = .66, c = 150, stolen = (x) => rr(x - 34, 150, 68, 136, 16, F.sjo) + rr(x - 26, 158, 52, 30, 8, VIT, 6);
-    return rum(ruta(26, 122, 40, 52, 18) + ruta(234, 122, 40, 52, 18) + stolen(52) + stolen(248) + rr(26, 26, 248, 78, 8, INK) + sh('M26 34 L40 8 H260 L274 34Z', F.stal) + resv(68, 100, .74, F.sol) + resv(234, 100, .74, F.blad), F.gradde, F.gra, 252)
-      + at(0, 6, 1, barn(p, c, s, () => ({ blick: 0, face: 'glad', v: null, h: null }))) + rr(112, 48, 76, 62, 12, inte(p, F.rod, F.lila)) + rr(126, 72, 48, 30, 7, F.sol, 6) + st('M138 46 V36 H162 V46', INK, 7) + rr(20, 100, 82, 12, 5, F.stal, 7) + rr(198, 100, 82, 12, 5, F.stal, 7)
-      + A(p, c, s, -1, [94, 184], [110, 106]) + A(p, c, s, 1, [206, 184], [190, 106]); },
+  // the small bag one keeps, beside the big one that is checked in
+  handbagage: (p) => { const s = .82, c = tofs(p) ? 84 : 76, X = 156, k = inte(p, F.rod, F.orange); return blek(lit(B59.resvaska, .7, 226, 277, { ay: 284, w: .95 })) + G + barn(p, c, s, () => ({ face: 'glad', blick: 7, h: null }))
+    + ror(`M${X - 22} 196 V180 H${X + 22} V196`, F.natt, 7) + rr(X - 46, 192, 92, 78, 16, k) + rr(X - 32, 226, 64, 32, 8, F.sol, 6) + st(`M${X - 30} 210 H${X + 30}`, INK, 6) + st(`M${X + 22} 184 Q${X + 48} 180 ${X + 56} 204`, INK, 5) + at(X + 54, 224, 1, rr(-26, -22, 62, 44, 9, F.sjo, 7) + planbild(5, 0, .5), 8) + A(p, c, s, 1, [c + 44, 208], [X - 10, 180]); },
   // which way it goes is in the dashed track behind it
   planet_lyfter: K.moln(58, 58, .76) + bana(246) + streck('M20 236 H70 Q112 232 128 186', INK, 8, '2 17') + lit(B9.flygplan, .84, 190, 112, { ax: 158, ay: 156, w: .95, r: -16 }),
   planet_landar: K.moln(240, 48, .8) + bana(246) + streck('M16 24 Q30 74 58 104', INK, 8, '2 17') + at(168, 166, .94, plan_hjul, -5) + K.fart('M84 238 L66 228 M108 236 L98 222'),

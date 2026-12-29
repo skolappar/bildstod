@@ -49249,11 +49249,11 @@
   "kategori": "trafik",
   "sokord": [
    "handbagage",
-   "väska på planet",
-   "bagagehylla",
    "liten väska",
-   "hyllan ovanför sätet",
-   "lägga upp väskan"
+   "kabinväska",
+   "väska på planet",
+   "väskan man tar med på flyget",
+   "resväska"
   ]
  },
  {
@@ -51064,7 +51064,6 @@
    "trummar",
    "fingrarna trummar",
    "otålig",
-   "ha tråkigt",
    "knacka med fingrarna"
   ]
  },
@@ -51075,11 +51074,11 @@
   "sokord": [
    "klämma",
    "krama ur",
+   "klämma ur svampen",
    "trycka ihop",
-   "klämma på tuben",
    "klämmer",
    "pressa",
-   "klämma ut"
+   "krama svampen"
   ]
  },
  {
@@ -51172,8 +51171,8 @@
    "hälla ut",
    "hälla ut vattnet",
    "häller ut",
-   "tömma stöveln",
-   "vatten i stöveln",
+   "tömma hinken",
+   "hälla ut hinken",
    "slå ut vatten"
   ]
  },
@@ -51463,7 +51462,7 @@
    "hur funkar det",
    "visa hur",
    "hur gör jag",
-   "det passar inte"
+   "jag vet inte hur"
   ]
  },
  {
@@ -51489,8 +51488,8 @@
    "vad ska jag göra",
    "vad ska jag göra nu",
    "har inget att göra",
-   "uttråkad",
-   "tråkigt",
+   "vad ska jag välja",
+   "vet inte vad jag ska göra",
    "vad gör jag nu"
   ]
  },
