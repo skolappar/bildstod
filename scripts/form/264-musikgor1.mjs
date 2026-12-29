@@ -5,7 +5,8 @@ import { van, tofs, inte, nacke, not, palm, kupa, pek, blek } from './delar.mjs'
 import { fig, stjarna, stor } from './81-sport2.mjs';
 import { A, L, tredje, fjarde } from './183-lekar2.mjs';
 import { B as MUSIK2 } from './146-musik3.mjs';
-const { figur, huvud, F, INK, VUXEN, ci, el, st, sh, fl, rr, ror, at } = K, VIT = '#fff', golv = K.golv(282, 10, 290);
+import { B as D7 } from './7-djur.mjs';
+const { figur, huvud, F, INK, VUXEN, ci, el, st, sh, fl, rr, ror, at, BARN } = K, VIT = '#fff', golv = K.golv(282, 10, 290);
 
 // ---- parts
 const RAM = 'M36 10 H264 Q290 10 290 36 V264 Q290 290 264 290 H36 Q10 290 10 264 V36 Q10 10 36 10Z';
@@ -32,6 +33,11 @@ const streckad = (d, w = 8) => `<path d="${d}" fill="none" stroke="${F.gra}" str
 const notblad = (x, y, r = 0) => at(x, y, 1, rr(-38, -46, 76, 86, 3, VIT, 6) + st([0, 1].map((k) => [0, 1, 2].map((i) => `M-28 ${-30 + k * 36 + i * 9} H28`).join(' ')).join(' '), F.gra, 3) + [[-18, -14], [12, -22], [-10, 22], [18, 14]].map(([a, b]) => el(a, b, 7.5, 6, INK, 0, -18) + st(`M${a + 6} ${b - 1} v-20`, INK, 4)).join(''), r);
 const DIR = { ...VUXEN.mamma, skin: '#f4c9a0', hair: '#e3e1dd', shirt: F.natt, pants: F.natt, har: 'lugg' };
 
+// the grown-up who leads the song, as tall as her voice and no more
+const LEDARE = { ...VUXEN.mamma, skin: '#efc396', hair: '#1f1a1c', shirt: F.ros, har: 'knut' };
+const spindeln = (x, y) => st(`M${x} 8 V${y}`, F.gra, 5) + stor(x, y, .3, at(-150, -146, 1, D7.spindel.replace(/<path d="M150 8 V90"[^>]*\/>/, '')));
+// a stage curtain on its way up: gathered in swags with a gold hem
+const ridan = sh('M12 30 H190 V86 Q184 116 161 118 Q138 116 131 92 Q124 116 101 118 Q78 116 71 92 Q64 116 41 118 Q18 116 12 86Z', F.rod) + st('M20 94 Q28 108 41 108 Q58 106 65 86 M77 86 Q84 108 101 108 Q118 108 125 86 M137 86 Q144 106 161 108 Q176 108 184 94', F.sol, 6) + st('M71 34 V88 M131 34 V88 M24 70 Q41 84 60 66 M83 66 Q101 84 119 66 M142 66 Q161 84 178 70 M26 46 Q41 58 59 45 M85 45 Q101 58 117 45 M143 45 Q161 58 176 46', INK, 5);
 const bilder = {
   // nothing in the hands: the guitar is only thought of
   spela_luftgitarr: (p) => { const n = [138, 146], g = (i) => at(166, 176, .76, i, 60); return golv + fig(p, 1, { fri: true, hals: n, hoft: [146, 206], huvud: [hx(p, 124, 92), 86], lut: -12, blick: 5, face: 'skrattar', vb: [[112, 232], [86, 266]], hb: [[182, 230], [196, 266]], tar: [-1, 1] })
@@ -50,7 +56,14 @@ const bilder = {
   sjunga_i_kor: (p) => { const rad = [van(p), tredje(p), fjarde(p)], q = { ...VUXEN.mamma, vuxen: false, har: 'page', hair: '#c4622d', skin: '#f8d3b0' }, D = (g) => ({ ...g, shirt: p.shirt, horapparat: g.horapparat }), s = .68; return golv + rr(14, 226, 272, 56, 8, F.tra) + rad.map((g, i) => stafig(D(g), [56, 150, 244][i], 230, s, { face: 'oppen' })).join('')
     + stafig(D(q), 200, 284, s, { face: 'oppen' }) + stafig(D(p), 100, 284, s, { face: 'oppen' }) + not(94, 34, .8, F.lila) + not(196, 34, .8, F.sjo); },
   // both make the same ears with their hands while they sing
-  sjunga_med_rorelser: (p) => { const q = van(p), s = .84, en = (g, x) => stafig(g, x, 276, s, { v: null, h: null, face: 'oppen', hs: tofs(g) ? .8 : .94 }) + [-1, 1].map((d) => A(g, s, axel(g, x, 276, s, d), [x + d * 68, 156], [x + d * 40, 98], { handen: false }) + palm(g, x + d * 28, 88, .36, d * -4, -d)).join(''); return golv + en(q, 220) + en(p, 80) + not(134, 54, .95, F.lila) + st('M24 44 Q14 54 12 68 M276 44 Q286 54 288 68', INK, 6); },
+  // Imse vimse spindel: all three make the same spider of their fingers, the grown-up shows how
+  // Imse vimse spindel: the arms crossed, the fingers spread to both sides are its legs; the grown-up shows how
+  // the song of the little snail: all three make its horns with their fingers, the grown-up shows how
+  // the song of the little snail: all three make its horns with their fingers, the grown-up shows how
+  // the song of the little snail: all three make its horns with their fingers, the grown-up shows how
+  // the song of the little snail: all three make its horns with their fingers, the grown-up shows how
+  sjunga_med_rorelser: (p) => { const s = .66, en = (g, x, y = 0) => stafig(g, x, 280, s, { v: null, h: null, face: 'oppen', hs: tofs(g) ? .78 : .9 }) + [-1, 1].map((d) => A(g, s, axel(g, x, 280, s, d), [x + d * 45, 212 - y], [x + d * 28, 136 - y], { handen: false }) + at(x + d * 27, 128 - y, .7, pek(g, 0, 0, -90 + d * 12, 46))).join('');
+    return golv + en(LEDARE, 248, 13) + en(van(p), 150) + en(p, 52) + stor(150, 48, .3, at(-150, -150, 1, D7.snigel)) + not(44, 48, .95, F.lila) + not(224, 50, .8, F.rav); },
   // from the side: the stick in the air, the players before the conductor
   dirigera_orkestern: (p) => { const s = .86, c = 58, y = 262, t = .56, [a, b, d] = [p, van(p), tredje(p)], O = { v: null, h: null, hs: .92 }, tunn = (i) => i.replace(/stroke-width="([\d.]+)"/g, (_, w) => `stroke-width="${w * 1.5}"`); return golv + rr(12, 256, 92, 26, 7, F.tra)
     + stafig(d, 206, 212, t, { ...O, face: 'glad', blick: -6 }) + A(d, t, [221, 162], [226, 184], [246, 152]) + at(212, 132, .4, tunn(trumpeten), -2) + A(d, t, [191, 162], [196, 184], [232, 156])
@@ -74,8 +87,14 @@ const bilder = {
   buga_pa_scenen: (p) => { const s = .92, Q = [van(p), tredje(p), fjarde(p)]; return rr(10, 10, 280, 220, 8, F.gradde) + sh('M12 10 H60 Q66 130 38 222 H12Z', F.rod) + sh('M288 10 H240 Q234 130 262 222 H288Z', F.rod) + st('M34 14 Q38 120 24 216 M266 14 Q262 120 276 216', INK, 5) + sh('M12 12 H288 V26 Q265 42 242 26 Q219 42 196 26 Q173 42 150 26 Q127 42 104 26 Q81 42 58 26 Q35 42 12 26Z', F.rod, 7) + rr(8, 214, 284, 22, 7, F.tra)
     + A(p, s, [158, 98], [196, 72], [208, 96]) + L(p, s, [196, 108], [200, 158], [192, 204], 0, -1) + L(p, s, [206, 108], [216, 158], [214, 204], 0, -1) + fig(p, s, { ...G, hals: [150, 114], hoft: [204, 106], huvud: [hx(p, 112, 92), 146], hs: .88, lut: -16, blick: -3, face: 'sover' }) + A(p, s, [158, 126], [172, 156], [198, 126]) + st('M126 62 Q88 60 66 88', INK, 7) + Q.map((q, i) => klapp(q, 58 + i * 92, 280, .56)).join('') + st('M104 252 V242 M196 252 V242', INK, 6); },
   // close to: one string is pulled, the one just let go still shivers
-  knappa_pa_strangar: (p) => { const Y = [48, 86, 124, 162, 200, 238], v = (y, a) => `M10 ${y} ` + Array.from({ length: 7 }, (_, i) => `q20 ${i % 2 ? a : -a} 40 0`).join(' '), str = (d) => st(d, INK, 13) + st(d, F.gradde, 5); return tavla('g', F.tra, st('M0 24 H300 M0 276 H300', F.bark, 7) + ci(118, 143, 92, F.ljus) + ci(118, 143, 76, F.brun, 7) + [0, 1, 4, 5].map((i) => str(`M0 ${Y[i]} H300`)).join('') + st(v(124, 24), F.gradde, 5) + st(v(124, -24), F.gradde, 5) + str(v(124, 9)) + str('M0 162 H60 L176 190 L300 162')
-      + ror('M320 330 L262 266', p.shirt, 48) + ror('M232 236 L196 210 L176 196', p.skin, 22) + at(242, 240, 1.25, sh('M-22 -22 Q-8 -36 12 -28 Q34 -14 32 8 Q26 32 4 32 Q-20 30 -28 10 Q-34 -8 -22 -22Z', p.skin, 6) + st('M-20 -4 Q-8 -10 2 -4 M-20 10 Q-8 4 2 10', INK, 5)) + ror('M262 214 Q250 188 226 182', p.skin, 20)); },
+  // one string is hooked and trembles, the note jumps off it; no guitar around it
+  // one string is hooked by the finger and trembles, the note jumps off it; no guitar around it
+  // one string is hooked by the finger and trembles, the note jumps off it; no guitar around it
+  // one string is hooked by the finger and trembles, the note jumps off it; no guitar around it
+  // one string is hooked by the finger and trembles, the note jumps off it; no guitar around it
+  // one string is hooked by the finger and trembles, the note jumps off it; no guitar around it
+  knappa_pa_strangar: (p) => { const Y = [70, 142, 214, 262], str = (d) => st(d, INK, 15) + st(d, F.sol, 6), vag = (k) => `M40 142 q17 ${k + 4} 34 7 t34 7 t34 7 t34 7`; return tavla('g', F.is, [0, 2, 3].map((i) => str(`M30 ${Y[i]} H300`)).join('') + st(vag(-34) + ' ' + vag(34), F.sjo, 6) + str('M30 142 L194 184 L300 142') + rr(-10, -10, 44, 320, 0, F.tra) + Y.map((y) => ci(30, y, 10, F.stal, 6)).join('')
+    + ror('M340 330 L268 262', p.shirt, 56) + ror('M250 232 L226 160 L190 164 L180 192', p.skin, 26) + st('M222 178 L236 173 M203 152 L206 164', INK, 5) + el(180, 194, 6, 9, F.gradde, 4, 14) + at(254, 244, 1.45, sh('M12 -25 H-12 Q-31 -25 -29 -12 Q-37 -6 -31 2 Q-37 9 -30 15 Q-31 27 -14 27 H12 Q30 26 30 0 Q30 -25 12 -25Z', p.skin, 5.5) + st('M-27 -11 H-6 M-29 2 H-8 M-28 14 H-8', INK, 3.8), 14) + not(88, 72, 1.15, F.lila) + st('M160 128 L146 112 M182 128 L176 106', INK, 7)); },
   spela_maracas: (p) => { const s = .96, n = [150, 168]; return golv + fig(p, s, { fri: true, hals: n, hoft: [150, 218], huvud: [150, 112], hs: tofs(p) ? .84 : .9, face: 'skrattar', vb: [[124, 240], [106, 268]], hb: [[176, 240], [194, 268]] }) + stor(50, 90, .82, maraca(F.rod, F.sol), -16) + stor(246, 106, .82, maraca(F.sjo, F.orange), 18) + A(p, s, [124, 181], [86, 204], [70, 162]) + A(p, s, [176, 181], [212, 210], [224, 178])
     + st('M12 36 Q2 58 6 82 M84 32 Q96 44 98 58 M288 50 Q298 72 294 96 M212 44 Q204 54 202 66', INK, 7); },
   // flat hands, one on the skin and one on its way
@@ -92,9 +111,15 @@ const bilder = {
   dansa_pa_ta: (p0) => { const p = { ...p0, rullstol: false, pants: F.rosa }, s = .84, n = [150, 134], c = F.ros, ta = (x, d) => ror(`M${150 + d * 8} 176 L${x} 236`, F.rosa, 16) + sh(`M${x - 13} 230 H${x + 13} L${x + 7} 270 Q${x} 284 ${x - 7} 270Z`, c, 7) + st(`M${x - 10} 208 L${x + 10} 222 M${x + 10} 208 L${x - 10} 222`, INK, 5), v = (w, y, h, f) => sh(`M${150 - w} ${y} Q150 ${y - 34} ${150 + w} ${y} ` + Array.from({ length: 6 }, () => `q-${w / 6} ${h} -${w / 3} 0`).join(' ') + 'Z', f);
     return K.golv(284, 30, 270) + ta(134, -1) + ta(166, 1) + fig(p, s, { ...G, hals: n, hoft: [150, 176], huvud: [150, 88], hs: tofs(p) ? .82 : .9, face: 'glad' }) + v(98, 188, 26, F.rosa) + v(74, 176, 20, F.ros) + A(p, s, [127, 146], [66, 98], [136, 20]) + A(p, s, [173, 146], [234, 98], [164, 20]) + st('M104 264 V276 M196 264 V276', INK, 6); },
   // the rope goes down, the curtain goes up
-  dra_upp_ridan: (p) => { const s = .84, n = [206, 170]; return rr(10, 30, 184, 226, 6, F.gradde) + fl('M70 60 H134 L176 226 H28Z', F.sol, .7) + rr(8, 222, 188, 34, 6, F.tra) + sh('M14 34 H190 V112 q-11 26 -22 0 q-11 26 -22 0 q-11 26 -22 0 q-11 26 -22 0 q-11 26 -22 0 q-11 26 -22 0 q-11 26 -22 0 q-11 26 -22 0Z', F.rod) + st('M36 44 V102 M58 44 V102 M80 44 V102 M102 44 V102 M124 44 V102 M146 44 V102 M168 44 V102', INK, 5)
-      + rr(6, 14, 288, 24, 8, F.tra) + ror('M14 38 V222 M190 38 V222', F.tra, 9) + st('M42 172 V142 M80 188 V146 M118 172 V142', INK, 7) + golv + st('M264 38 V236 Q264 262 280 266', INK, 15) + st('M264 38 V236 Q264 262 280 266', F.gradde, 6) + ci(264, 44, 13, F.stal, 7)
-      + fig(p, s, { fri: true, hals: n, hoft: [208, 218], huvud: [hx(p, 198, 80), 120], hs: tofs(p) ? .8 : .9, lut: -6, blick: -8, face: 'skrattar', vb: [[194, 240], [184, 268]], hb: [[224, 240], [232, 268]] }) + A(p, s, [229, 182], [252, 146], [264, 90]) + A(p, s, [184, 182], [206, 224], [264, 176]); },
+  // the theatre from the seats: the curtain on its way up, the stage light, the audience from behind
+  // the theatre from the seats: the curtain on its way up, the stage light, the audience from behind
+  // the theatre from the seats: the curtain on its way up, the stage light, the audience from behind
+  // the theatre from the seats: the curtain on its way up, the stage light, the audience from behind
+  // the theatre from the seats: the curtain on its way up, the stage light, the audience from behind
+  // the theatre from the seats: the curtain on its way up, the stage light, the audience from behind
+  dra_upp_ridan: (p) => { const s = .6, x = 238, g = (d) => axel(p, x, 206, s, d); return rr(8, 34, 190, 176, 4, F.gradde, 7) + fl('M66 60 H140 L184 200 H22Z', F.sol, .6) + ridan + sh('M4 8 H296 V32 H4Z', F.sol) + rr(4, 8, 14, 200, 4, F.sol, 7) + rr(184, 8, 14, 200, 4, F.sol, 7) + rr(4, 204, 292, 28, 6, F.tra) + ror('M101 190 V136 M74 162 L101 134 L128 162', F.orange, 18)
+    + ci(278, 40, 11, F.stal, 7) + st('M278 50 V186 Q278 200 288 202', INK, 14) + st('M278 50 V186 Q278 200 288 202', F.gradde, 5) + stafig(p, x, 206, s, { v: null, h: null, face: 'skrattar', blick: -6, huvud: [tofs(p) ? 138 : 134, 104], hs: tofs(p) ? .74 : .9 }) + A(p, s, g(1), [270, 144], [278, 98]) + A(p, s, g(-1), [232, 180], [278, 150])
+    + [[46, BARN.nils], [112, BARN.omar], [178, BARN.alva], [244, BARN.mei]].map(([a, q]) => bakhuvud(q, a, 262, .42)).join(''); },
   // dressed up in the dark behind the curtain, another one is on now
   vanta_bakom_scenen: (p) => { const q = van(p), s = .84, n = [76, 170]; return tavla('b', F.gradde, fl('M172 0 H252 L296 240 H150Z', F.sol, .75) + fl('M0 0 H140 V300 H0Z', F.natt) + fl('M0 244 H300 V300 H0Z', F.tra) + st('M0 244 H300', INK, 7) + stafig(q, 230, 252, .62, { face: 'oppen', v: [[106, 176], [82, 140]], h: [[194, 176], [218, 140]] }) + not(238, 60, .8, F.lila) + sh('M118 0 H168 Q152 130 170 262 H112 Q130 130 118 0Z', F.rod) + st('M142 6 Q138 130 142 256', INK, 5)
     + fig(p, s, { fri: true, hals: n, hoft: [76, 220], huvud: [hx(p, 80, 84), 118], hs: .9, blick: 9, lut: 5, face: 'glad', vb: [[64, 240], [62, 262]], hb: [[88, 240], [90, 262]], bak: at(76, 170, s, sh('M-24 -8 L-54 104 Q0 122 54 104 L24 -8Z', F.lila)), hatt: krona }) + A(p, s, [53, 182], [36, 210], [46, 234]) + A(p, s, [99, 182], [122, 204], [140, 178])); },
@@ -111,5 +136,5 @@ const bilder = {
     + ror(`M${X} 206 V240`, p.skin, 32) + sh('M22 306 C26 250 74 232 104 226 Q132 250 160 226 C190 232 238 250 242 306Z', F.rod) + sh('M66 244 Q132 296 198 244 L186 226 Q132 268 78 226Z', VIT, 7) + st('M96 252 v7 M132 262 v7 M168 252 v7', INK, 6) + huvud(X, Y, p, 'glad', { s: k }) + kind(-1) + kind(1) + at(X, Y, k, krona)
     + ror('M246 330 L264 258', m.shirt, 34) + at(X + 46 * k, Y + 27 * k, 1, borste, 34) + grepp(m, 262, 236, 34, 1); },
 };
-const plats = { sla_pa_cymbaler: [.97, 4.5, 6], ringa_i_klockan: [.975, 1, 3], trumma_pa_en_burk: [1, 0, 5], sjunga_i_kor: [.975, 3.5, 10], sjunga_med_rorelser: [.97, 4.5, 6], dirigera_orkestern: [.98, 5, 2], spela_maracas: [.97, 4.5, 0], spela_bongotrummor: [1, 0, 5], dansa_med_band: [1, 3, 0], dansa_framfor_spegeln: [.98, 1, 2], dra_upp_ridan: [.97, 4.5, 4], gora_en_egen_trumma: [1, 0, 4], titta_pa_dockteater: [.96, 6.5, 4] };                                     // [scale, x, y]: a little smaller where something would reach the edge
+const plats = { sla_pa_cymbaler: [.97, 4.5, 6], ringa_i_klockan: [.975, 1, 3], trumma_pa_en_burk: [1, 0, 5], sjunga_i_kor: [.975, 3.5, 10], sjunga_med_rorelser: [.945, 8.3, 14.4], dirigera_orkestern: [.98, 5, 2], spela_maracas: [.97, 4.5, 0], spela_bongotrummor: [1, 0, 5], dansa_med_band: [1, 3, 0], dansa_framfor_spegeln: [.98, 1, 2], dra_upp_ridan: [.96, 6.5, 2.6], gora_en_egen_trumma: [1, 0, 4], titta_pa_dockteater: [.96, 6.5, 4] };                                     // [scale, x, y]: a little smaller where something would reach the edge
 export const B = Object.fromEntries(Object.entries(bilder).map(([k, i]) => { const [s, x, y] = plats[k] || [1]; return [k, plats[k] ? (p) => at(x, y, s, i(p)) : i]; }));

@@ -1,6 +1,7 @@
 // Sentences about what the animals do, the wild ones once more: the animal of the bank, caught in the middle of what it does.
 // The small helpers (a head with its eyes shut, a leg with a soft paw) are shared with 269-djurgor8.
 import * as K from './kit.mjs';
+import { blek } from './delar.mjs';
 import { hel, lem, oga, ogon, rosig, kind, le, glad, nos, SKALLE, djur, slang, rund, ull, gras, par, lov, vitoga } from './54-djur3.mjs';
 import { B as D54 } from './54-djur3.mjs';
 import { B as D7 } from './7-djur.mjs';
@@ -47,8 +48,11 @@ const grodynglet_far_ben = tavla('yng9', himmel(F.is), at(190, 52, .84, yngel(''
 
 // ---- on the ground
 const bjornhuvud = del(D7.bjorn, '190 104');
-const bjornen_reser_sig = grasplan(262) + sh('M86 206 C70 226 72 262 80 268 H136 V210Z M214 206 C230 226 228 262 220 268 H164 V210Z', F.brun) + sh('M150 98 C204 98 226 140 226 186 C226 236 194 252 150 252 C106 252 74 236 74 186 C74 140 96 98 150 98Z', F.brun) + fl('M150 140 C184 140 196 166 194 194 C192 228 174 240 150 240 C126 240 108 228 106 194 C104 166 116 140 150 140Z', F.bark)
-  + sh('M66 276 Q62 252 88 250 H122 Q142 254 138 276Z M234 276 Q238 252 212 250 H178 Q158 254 162 276Z', F.brun) + st('M84 268 V274 M102 266 V274 M216 268 V274 M198 266 V274', INK, 5) + ror('M88 138 C58 146 50 176 70 196', F.brun, 32) + ror('M212 138 C242 146 250 176 230 196', F.brun, 32) + klor(68, 200, -20) + klor(236, 200, 20) + at(150, 82, .98, bjornhuvud) + streck('M36 128 Q26 104 34 82 M264 128 Q274 104 266 82');
+// first on all fours, pale; then up on the hind legs, tall and brown
+const bjornen_reser_sig = grasplan(268) + at(2, 153, .46, blek(linje(D7.bjorn, 1.6))) + ror('M64 138 V44 M36 72 L64 40 L92 72', F.sol, 14)
+  + ror('M178 126 C156 122 140 128 134 146', F.brun, 24) + klor(132, 151, 12) + ci(272, 200, 12, F.brun) + sh('M166 196 V238 C152 240 144 252 146 274 H200 V206Z', F.brun) + sh('M218 200 V238 C204 240 196 252 198 274 H262 C268 250 268 220 262 190Z', F.brun)
+  + sh('M184 92 C166 108 156 140 156 170 C156 204 176 222 210 222 C246 222 268 204 266 168 C264 134 252 106 236 92Z', F.brun) + fl('M176 116 C164 138 160 160 162 178 C166 198 178 206 192 204 C204 184 204 140 196 112Z', F.bark) + fl('M222 200 H258 V232 H222Z', F.brun)
+  + st('M160 266 V273 M174 266 V273 M212 266 V273 M228 266 V273', INK, 5) + ror('M230 130 C220 154 198 164 176 176', F.brun, 26) + klor(170, 178, 60) + at(206, 66, .82, bjornhuvud);
 
 const ekorrhuvud = del(D30.ekorre, '176 112');
 const kvist = (d, w = 15) => ror(d, F.bark, w);

@@ -95756,7 +95756,6 @@
    "granne",
    "gå till grannen",
    "fråga grannen",
-   "sockerbitar",
    "låna"
   ],
   "subject": "drawn by hand in scripts/form (263-vardag9)"
@@ -99091,7 +99090,6 @@
    "ta medicin",
    "flytande medicin",
    "spruta i munnen",
-   "få medicin av mamma",
    "doseringsspruta"
   ],
   "subject": "drawn by hand in scripts/form (273-halsa2)"
@@ -99414,8 +99412,7 @@
    "ont när jag går",
    "skadad fot",
    "stukad fot",
-   "linka",
-   "bandage på foten"
+   "linka"
   ],
   "subject": "drawn by hand in scripts/form (273-halsa2)"
  },
@@ -99571,8 +99568,6 @@
    "ut",
    "komma ut",
    "släpp ut mig",
-   "spjälsäng",
-   "hage",
    "instängd"
   ],
   "subject": "drawn by hand in scripts/form (274-fraser18)"

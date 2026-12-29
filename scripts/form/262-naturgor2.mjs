@@ -37,6 +37,8 @@ const planta = (x, y, s = 1) => at(x, y, s, ror('M0 0 V-34', F.tall, 5) + sh('M0
 const ringar = (x, y, rx, ry, n) => el(x, y, rx, ry, F.ljus) + Array.from({ length: n }, (_, i) => `<ellipse cx="${x}" cy="${y}" rx="${(rx - 12) * (1 - (i + .4) / (n + .4))}" ry="${(ry - 9) * (1 - (i + .4) / (n + .4))}" fill="none" stroke="${F.bark}" stroke-width="5.5"/>`).join('') + el(x, y, 5, 3.5, F.brun, 0);
 const bar = (p) => ({ ...p, rullstol: false });
 
+// the cock of 7-djur with its beak wide open
+const GALER = D7.tupp.replace(/<path d="M240 74 L286 88 L240 104Z"[^>]*\/>/, sh('M238 72 L284 60 L252 88 L280 112 L238 106Z', F.sol));
 const alla = {
   // on its knees, nose to nose with the snail
   titta_pa_en_snigel: (p) => mark(250) + ror('M54 214 L84 252 L30 260', p.pants, 17) + fg(p, { cx: 76, s: S, hals: [72, 170], hoft: [52, 214], huvud: [tofs(p) ? 92 : 80, 116], hs: .95, lut: 8, vb: null, hb: null, inre: ogon(9, 3) + kinder(6, 2) + SKRATT(8) }) + djur(D7.snigel, 218, 193, .57, -1) + ar(p, S, [72, 170], 1, [106, 208], [118, 250]),
@@ -65,8 +67,15 @@ const alla = {
     return sh('M10 226 Q90 216 160 222 T290 218 V272 Q290 288 274 288 H26 Q10 288 10 272Z', F.ljus) + [[34, 246], [70, 274], [156, 268]].map(([x, y]) => spar(x, y, -4)).join('') + prick([[256, 276], [262, 234]], F.bark, 4)
       + vad('M148 184 L122 214 L108 240', 104, 240, 34) + vad('M172 184 L200 212 L208 248', 208, 250, -8) + sh('M136 176 L106 206 L132 230 L160 204 L186 226 L212 204 L186 176Z', q.pants)
       + fg(q, { cx: 160, s, hals: h, hoft: [160, 180], huvud: [162, 74], blick: 8, face: 'skrattar', vb: null, hb: null }) + at(72, 202, .8, st('M8 -34 L-2 -14', INK, 8) + sh('M-24 14 V-22 Q-24 -28 -16 -28 H2 Q6 -12 22 -8 Q36 -4 36 14Z', F.rod, 10) + rr(-30, 10, 72, 12, 6, VIT, 8), 70) + ar(q, s, h, -1, [106, 154], [88, 180]) + ar(q, s, h, 1, [212, 150], [230, 124]); },
-  titta_pa_soluppgangen: (p) => { const t = tofs(p), x = t ? 88 : 80; return tavla('n2so', F.ros, fl('M0 70 H300 V200 H0Z', F.rosa) + fl('M0 112 H300 V200 H0Z', F.gradde) + st([-80, -52, -26, 0, 26, 52, 80].map((v) => { const a = v * Math.PI / 180; return `M${(202 + Math.sin(a) * 98).toFixed(1)} ${(176 - Math.cos(a) * 98).toFixed(1)} L${(202 + Math.sin(a) * 122).toFixed(1)} ${(176 - Math.cos(a) * 122).toFixed(1)}`; }).join(' '), F.orange, 9) + ci(202, 176, 80, F.sol) + sh('M-10 186 Q70 168 160 180 T310 176 V310 H-10Z', F.blad))
-    + klipp('n2sb', RAM, sh(`M${x - 54} 300 C${x - 54} 250 ${x - 34} 234 ${x - 14} 232 H${x + 14} C${x + 34} 234 ${x + 54} 250 ${x + 54} 300Z`, p.shirt) + ror(`M${x} 218 V232`, p.skin, 20) + nacke(x, 176, p, t ? .74 : .82)) + st(RAM); },
+  // morning as in soluppgang (74-natur3): the cock crows on the fence, the sun is on its way up
+  // morning as in soluppgang (74-natur3): the cock crows on the fence, the sun is on its way up
+  // morning as in soluppgang (74-natur3): the cock crows on the fence, the sun is on its way up
+  // morning as in soluppgang (74-natur3): the cock crows on the fence, the sun is on its way up
+  // morning as in soluppgang (74-natur3): the cock crows on the fence, the sun is on its way up
+  // morning as in soluppgang (74-natur3): the cock crows on the fence, the sun is on its way up
+  titta_pa_soluppgangen: (p) => { const t = tofs(p), x = t ? 74 : 66, X = 142, Y = 160; return tavla('n2so', F.is, fl('M0 78 Q150 56 300 78 V240 H0Z', F.gradde) + fl('M0 122 Q150 98 300 122 V240 H0Z', F.sol, .5) + st([-66, -33, 33, 62].map((v) => { const a = v * Math.PI / 180, q = (r) => `${(X + Math.sin(a) * r).toFixed(1)} ${(Y - Math.cos(a) * r).toFixed(1)}`; return `M${q(68)} L${q(86)}`; }).join(' '), INK, 7) + ci(X, Y, 45, F.sol) + ror(`M${X} 98 V36 M${X - 22} 58 L${X} 34 L${X + 22} 58`, F.rav, 14)
+    + sh('M-10 190 Q70 172 160 186 T310 180 V310 H-10Z', F.blad) + sh('M120 248 H310 V264 H120Z', F.tra, 7) + rr(158, 230, 24, 80, 4, F.tra) + rr(254, 230, 24, 80, 4, F.tra) + at(303, 138, .41, `<g transform="scale(-1 1)">${GALER}</g>`))
+    + klipp('n2sb', RAM, sh(`M${x - 50} 300 C${x - 50} 256 ${x - 32} 242 ${x - 13} 240 H${x + 13} C${x + 32} 242 ${x + 50} 256 ${x + 50} 300Z`, p.shirt) + ror(`M${x} 226 V240`, p.skin, 18) + nacke(x, 192, p, t ? .56 : .68)) + st(RAM); },
   klattra_pa_stenar: (p) => { const s = .84, h = [118, 136], q = bar(p); return K.golv(286, 10, 290) + sten(236, 280, 56, 168) + sten(150, 282, 66, 84, F.stal) + sten(56, 282, 46, 52) + st('M214 142 Q226 132 240 134 M126 216 Q138 208 152 210 M36 246 Q44 240 54 242', VIT, 6)
     + be(q, s, [96, 182], [84, 208], [68, 220], 6) + fg(q, { cx: 118, s, hals: h, hoft: [104, 180], huvud: [tofs(p) ? 116 : 112, 80], hs: .94, lut: 6, blick: 8, inre: ogon(7, -6) + kinder(4) + LE(4), vb: null, hb: null }) + be(q, s, [116, 182], [152, 166], [150, 188], 0) + ar(q, s, h, 1, [168, 112], [212, 114]) + ar(q, s, h, -1, [140, 172], [190, 152]); },
   ata_matsack_i_skogen: (p) => { const s = .86, h = [128, 150]; return K.gran(224, 236, 1.12) + K.gran(66, 236, .92) + mark(244) + ror('M34 226 H262', F.brun, 40) + el(266, 226, 16, 27, F.ljus) + el(266, 226, 6, 12, 'none', 5) + fg(bar(p), { cx: 128, s, hals: h, hoft: [128, 200], huvud: [128, 90], face: 'ingen', inre: ogon(3, 2) + kinder(0, 2) + el(3, 31, 13, 10, MUN, 6), vb: [[110, 222], [108, 262]], hb: [[146, 222], [148, 262]] })
