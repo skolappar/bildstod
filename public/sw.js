@@ -6,7 +6,7 @@
 // Pages and data are network first (always fresh when online); sounds and built files are cache
 // first. A picture is shown from the cache at once and fetched again behind it: a drawing that
 // was hard to understand is redrawn under the same address, and must reach those who have the old.
-const VERSION = 'v13';
+const VERSION = 'v14';
 const SHELL = 'bildstod-skal-' + VERSION;
 const DATA = 'bildstod-data-' + VERSION;
 const MEDIA = 'bildstod-media'; // kept across versions of the app
@@ -34,7 +34,7 @@ self.addEventListener('activate', (event) => {
     for (const key of await caches.keys()) if (!keep.has(key)) await caches.delete(key);
     // Pictures kept from an earlier drawing round (src/lib/api.js raises f= when many are redrawn).
     const media = await caches.open(MEDIA);
-    for (const q of await media.keys()) if (q.url.includes('/bilder/') && !q.url.includes('f=12')) await media.delete(q);
+    for (const q of await media.keys()) if (q.url.includes('/bilder/') && !q.url.includes('f=13')) await media.delete(q);
     await self.clients.claim();
   })());
 });

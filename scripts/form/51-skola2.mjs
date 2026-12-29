@@ -32,9 +32,9 @@ const fjarilen = (h, v) => sh('M146 132 C120 60 40 40 30 96 C24 136 70 156 142 1
 
 const BILDER = {
   studiedag: (p) => {   // two pictures: the grown-ups sit at the school desks, the child is at home and plays
-    const bank = (x) => rr(x - 34, 116, 68, 12, 5, F.tra, 6) + st(`M${x - 26} 128 V140 M${x + 26} 128 V140`, INK, 6), elev = (v, x, o) => at(0, -112, 1, vuxen(v, x, .5, (q) => sitt({ hals: q(x, 194), hoft: q(x, 232), face: 'glad', v: null, h: null, ...o }))) + bank(x);
+    const bank = (x) => rr(x - 34, 116, 68, 12, 5, F.tra, 6) + st(`M${x - 26} 128 V140 M${x + 26} 128 V140`, INK, 6), elev = (v, x, o) => at(0, -112, 1, vuxen(v, x, .5, (q) => sitt({ hals: q(x, 194), hoft: q(x, 232), face: 'glad', v: null, h: null, ...o }))) + bank(x) + K.mugg(x + 14, 106, F.rod, .34);
     return rr(10, 8, 280, 138, 16, F.gradde) + tavla(24, 18, 252, 76) + at(0, -114, 1, vuxen(LARARE, 56, .52, (q) => ({ hals: q(58, 196), hoft: q(58, 236), face: 'oppen', blick: 8, h: [q(88, 206), q(104, 190)], vb: null, hb: null }))) + rr(20, 112, 74, 34, 5, F.brun, 6)
-      + elev(LARARE2, 144, { blick: -7 }) + elev({ ...pappa, skagg: false, shirt: F.sjo }, 226, { blick: -7 }) + rr(10, 8, 280, 138, 16, 'none')
+      + elev(LARARE2, 144, { blick: -7 }) + elev(V({ skin: '#f4c9a0', hair: '#e3e1dd', shirt: F.sjo, har: 'knut', glasogon: true }), 226, { blick: -7 }) + rr(10, 8, 280, 138, 16, 'none')
       + rr(10, 154, 280, 138, 16, F.is) + sh('M160 206 L216 164 L272 206Z', F.rod, 6) + rr(172, 206, 88, 68, 4, VIT, 6) + rr(186, 220, 24, 24, 4, F.sol, 5) + rr(222, 226, 24, 46, 4, F.brun, 6)
       + st('M26 278 H274', INK, 6) + barn(p, 74, .47, () => ({ hs: tofs(p) ? .74 : .92, face: 'skrattar', v: [[100, 186], [88, 150]], h: [[204, 186], [222, 176]] })) + ci(134, 262, 14, F.sol, 6);
   },
