@@ -46,7 +46,6 @@ const gummiband = st('M60 240 Q64 290 150 290 Q236 290 240 240', INK, 5);
 // a white table cloth or another colour, from the front
 const dukbord = (y, c, kant = VIT) => sh(`M22 ${y + 8} H278 L286 272 q-17 14 -34 0 t-34 0 t-34 0 t-34 0 t-34 0 t-34 0 t-34 0 t-34 0Z`, c) + rr(12, y, 276, 20, 9, kant);
 // a lady in a long gown, a gentleman in evening dress
-const kjol = (c, w = 88) => sh(`M116 196 C96 214 ${150 - w + 16} 240 ${150 - w} 274 Q150 288 ${150 + w} 274 C${150 + w - 16} 240 204 214 184 196 Q150 208 116 196Z`, c);
 const frack = (f = VIT) => sh('M130 122 L150 180 L170 122Z', VIT, 6) + sh('M150 142 L131 130 V154Z M150 142 L169 130 V154Z', f, 6);
 
 // a paper lantern shaped like a lotus, with a light in it
