@@ -1,6 +1,7 @@
 // What the small and the odd ones do: snake, lizard, frog, birds, insects, the sea and a few from far away – the animal of the bank, caught in
 // the middle of what it does. Two panels, one above the other, only where the animal changes (snail, pufferfish, porcupine).
 import * as K from './kit.mjs';
+import { B as D208 } from './208-djurgor2.mjs';
 import { palm } from './delar.mjs';
 import { hel, lem, oga, rosig, kind, le, glad, nos, vitoga, slang, rund, ull, par, gras, lov, SKALLE } from './54-djur3.mjs';
 import { B as D54 } from './54-djur3.mjs';
@@ -89,7 +90,7 @@ const fjarilen_kommer_ut_ur_puppan = zoom(-2, -14, 1, pupphus) + sh('M104 116 C1
   + sh('M122 176 C130 146 150 132 162 136 Q176 116 192 126 Q212 120 214 138 Q232 146 222 162 C200 184 160 196 134 196Z', F.rav) + sh('M130 194 C120 210 124 232 138 236 Q142 254 160 248 Q176 258 184 242 Q202 238 196 222 C186 200 158 190 130 194Z', F.sol) + st('M144 178 Q166 152 194 142 M156 184 Q186 172 208 160 M146 206 Q160 220 164 234 M156 202 Q176 212 184 226', INK, 5)
   + ror('M112 186 L214 196', F.brun, 22) + st('M142 178 L140 202 M166 180 L164 204', INK, 6) + st('M196 208 L190 232 M178 208 L168 228', INK, 0) + st('M232 172 C234 150 246 140 262 140 M250 180 C260 164 272 160 284 164', INK, 7) + ci(264, 140, 7, INK, 0) + ci(286, 165, 7, INK, 0) + ci(234, 202, 33, F.ljus) + oga(230, 198, .95) + oga(252, 198, .9) + rosig(220, 216) + st('M232 214 Q242 222 252 214', INK, 6) + blott([[208, 262, .9], [168, 278, .8]]);
 
-const landad = fran((await import('./208-djurgor2.mjs')).B.fjarilen_landar, '<path d="M190 150'), fjarilbild = landad.slice(0, landad.indexOf('<ellipse cx="28"'));
+const landad = fran(D208.fjarilen_landar, '<path d="M190 150'), fjarilbild = landad.slice(0, landad.indexOf('<ellipse cx="28"'));
 const fjarilen_suger_nektar = ror('M226 240 V292', F.blad, 10) + sh('M222 290 C208 266 180 262 156 270 C164 290 196 298 222 290Z', F.blad, 7) + [[158, 218, -24], [184, 236, 12], [226, 244, 0], [268, 236, -12], [288, 218, 24]].map(([x, y, r]) => el(Math.min(x, 266), y, 27, 19, F.ros, 8, r)).join('') + el(222, 214, 52, 20, F.ros) + el(222, 206, 38, 15, F.sol)
   + at(-66, -10, 1.02, fjarilbild) + st('M196 156 C240 146 258 172 226 212', INK, 17) + st('M196 156 C240 146 258 172 226 212', F.rav, 6);
 

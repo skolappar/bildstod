@@ -38334,7 +38334,7 @@
   "kategori": "vardag",
   "sokord": [
    "rullgardin",
-   "dra ner rullgardinen",
+   "sommarkväll",
    "mörkt i rummet",
    "gardin",
    "fönster",
@@ -86892,6 +86892,7 @@
    "hjälpa till",
    "bära väskan",
    "hålla i handen",
+   "trappa",
    "snäll"
   ],
   "subject": "drawn by hand in scripts/form (239-meningar2)"
@@ -89674,7 +89675,6 @@
    "ljus kväll",
    "sommarkväll",
    "svårt att somna",
-   "dra ner rullgardinen",
    "solen skiner vid läggdags",
    "ljust ute"
   ],
@@ -89953,8 +89953,7 @@
    "dörren öppnas",
    "kliva på bussen",
    "gå av bussen",
-   "bussens dörrar",
-   "busschaufför"
+   "bussens dörrar"
   ],
   "subject": "drawn by hand in scripts/form (248-fordongor1)"
  },
@@ -90528,8 +90527,7 @@
    "simma",
    "skjuta ifrån",
    "bassängkant",
-   "simlängd",
-   "under vattnet"
+   "simlängd"
   ],
   "subject": "drawn by hand in scripts/form (249-idrottgor1)"
  },
@@ -92858,7 +92856,6 @@
    "armarna i kors",
    "korsa armarna",
    "lägga armarna i kors",
-   "sur",
    "tjurar",
    "vägra",
    "vill inte"

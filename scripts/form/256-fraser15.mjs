@@ -2,9 +2,10 @@
 // the phrase – "I am / I have" with a hand on its own chest or on the sore place, "I need" with a need one can see and an open hand,
 // the thing in the bubble, "I want" reaching for the thing itself, large on the table in front of it.
 import * as K from './kit.mjs';
-import { MUN, ogon, oro, kinder, nh, hand, kupa, pek, tofs, inte, not } from './delar.mjs';
+import { MUN, ogon, oro, kinder, nh, hand, kupa, pek, tofs, inte, not, nacke } from './delar.mjs';
 import { fg, ar, stor, be } from './42-verb1.mjs';
-import { golv, mini, ledsen, flin } from './173-fraser4.mjs';
+import { golv, mini, ledsen, flin, snall, vuxhalv, vuxenvan, smalt } from './173-fraser4.mjs';
+import { ansikte } from './203-fraser11.mjs';
 import { fri, halvt, jag, strack, tag, jubel, tarning } from './231-fraser13.mjs';
 import { B as HEMMA } from './2-hemma.mjs';
 import { B as MAT } from './6-mat.mjs';
@@ -22,6 +23,8 @@ const T = (p) => (tofs(p) ? .84 : 1), rosor = (o = .75, r = 14) => fl(`M${-42 - 
 const kortarm = (p, ...l) => ror(l, p.skin, 15) + ror([l[0], [l[0][0] + (l[1][0] - l[0][0]) * .75, l[0][1] + (l[1][1] - l[0][1]) * .75]], p.shirt, 18);   // a short sleeve, so that the skin is seen
 const nasduken = (x, y, s = 1) => stor(x, y, s, sh('M-42 6 C-36 -16 -46 -34 -30 -40 Q-14 -34 -4 -48 Q10 -36 28 -44 C44 -34 34 -14 40 6Z', VIT) + st('M-14 -22 Q-8 -8 -12 4 M12 -26 Q10 -10 16 4', INK, 5) + rr(-60, 4, 120, 48, 9, F.sjo) + st('M-40 28 q10 -10 20 0 t20 0 t20 0 t20 0', VIT, 6));   // the box of the bank, without the hand
 const ark = (x, y, s = 1, r = 0) => stor(x, y, s, sh('M-46 -60 H22 L46 -36 V60 H-46Z', VIT) + sh('M22 -60 V-36 H46Z', F.stal, 6), r);
+// The checked blanket of 44-mobler, folded twice: the folds on the left, the fringe below. Its middle at x, y.
+const filten = (x, y) => { const d = 'M-64 -30 Q-64 -54 -44 -54 H46 Q62 -54 62 -40 V46 H-54 V-8 Q-64 -12 -64 -30Z'; return at(x, y, 1, st('M-46 46 V64 M-27 46 V64 M-8 46 V64 M11 46 V64 M30 46 V64 M49 46 V64', INK, 6) + sh(d, F.rod) + st('M-26 -48 V40 M22 -48 V40', F.sol, 12) + st('M-56 -30 H57 M-48 24 H57', F.natt, 11) + st(d) + st('M-54 -7 Q0 0 62 -8', INK, 7)); };
 const bordet = rr(8, 258, 284, 28, 10, F.tra);
 // "I need …": the child with its need at the lower left, the open hand, the thing in a bubble of 144 × 124 with its middle at 218, 66.
 const behover = (sak, inre, extra = () => '', lut = 0) => (p) => { const x = tofs(p) ? 94 : 84, y = 164; return K.pratbubbla(146, 4, 144, 124) + sak(p) + halvt(p, x, y, .88, inre, { lut }) + strack(p, x, y, 116, 78, 72) + extra(p, x, y); };
@@ -41,7 +44,18 @@ const bilder = {
   jag_har_ont_i_benet: (p) => { const x = tofs(p) ? 108 : 96, s = .96, h = [x, 164]; return golv + ontbubbla(178, 6) + rr(20, 214, 128, 18, 8, F.tra) + ror('M36 236 V272 M130 236 V272', F.tra, 8) + fg(p, { cx: x, s, hals: h, hoft: [x - 2, 208], inre: varkprat(8), vb: null, hb: null }) + be(p, s, [x - 14, 212], [x + 8, 236], [x + 2, 262]) + ror([[x + 40, 214], [x + 104, 232], [x + 148, 256]], p.skin, 18) + ror([[x + 14, 212], [x + 62, 220]], p.pants, 21)
     + at(x + 158, 258, 1, sh('M-12 14 V-14 Q-10 -26 6 -26 Q18 -20 16 -8 Q30 0 30 14Z', F.rav, 7), 0) + sken(x + 98, 230, 17) + st(`M${x + 98} 200 V186 M${x + 120} 206 L${x + 130} 196`, F.rod, 7) + ar(p, s, h, -1, [x - 46, 206], [x - 34, 226]) + ar(p, s, h, 1, [x + 36, 216], [x + 56, 196], fri) + at(x + 54, 196, .95, pek(p, 0, 0, 36, 34)); },
   jag_har_ont_i_armen: (p) => { const x = 158, y = 112; return ontbubbla(218, 4, 74, 66) + halvt(p, x, y, 1, varkprat(-6, 3), { lut: -4 }) + kortarm(p, [x - 27, y + 78], [x - 76, y + 104], [x - 96, y + 164]) + ci(x - 97, y + 167, 13, p.skin, 7) + sken(x - 86, y + 132, 17) + K.blixt(x - 122, y + 84, .95) + K.blixt(x - 134, y + 130, .75) + kortarm(p, [x + 27, y + 78], [x + 66, y + 154], [x - 22, y + 146]) + pek(p, x - 24, y + 145, 196, 38); },
-  jag_har_ont_i_ryggen: (p) => { const s = .98, h = [168, 168], x = tofs(p) ? 186 : 180; return golv + ontbubbla(218, 4, 74, 66) + ar(p, s, h, 1, [216, 206], [206, 244]) + fg(p, { cx: 150, s, hals: h, hoft: [132, 220], huvud: [x, 112], lut: 6, inre: varkprat(-6), vb: [[124, 242], [122, 262]], hb: [[154, 240], [160, 262]], tar: [1, 1] }) + el(108, 206, 18, 24, F.ros, 0, 24) + el(108, 206, 11, 16, F.rod, 0, 24) + K.blixt(66, 146, 1.15) + K.blixt(46, 200, .95) + ar(p, s, h, -1, [84, 178], [78, 226], fri) + at(74, 232, .95, pek(p, 0, 0, -36, 36)); },
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back beside the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back beside the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  // From behind, so that the back is what one sees; the face that says ow is in the bubble. The hand lies on the back, below the sore place.
+  jag_har_ont_i_ryggen: (p) => { const x = 98, T = tofs(p) ? .74 : .88; return K.pratbubbla(162, 4, 130, 96) + ansikte(smalt(p), 216, 56, .44, 'ont') + K.blixt(268, 52, .95) + at(x, 300, 1, ror('M0 -166 V-120', p.skin, 24) + sh('M-36 -132 C-66 -118 -68 -60 -64 40 H64 C68 -60 66 -118 36 -132Z', p.shirt) + nacke(0, -184, p, T), 9)
+      + ci(106, 212, 36, F.ros, 0) + K.blixt(106, 212, 1.05) + arm(p, [72, 184], [28, 252], [30, 300]) + arm(p, [158, 196], [226, 258], [156, 280], fri) + hand(p, 162, 279, .48, -84, 1); },
 
   // ---- I need …
   jag_behover_en_nasduk: behover(() => nasduken(218, 66, 1), ogon(6, -4) + oro(6) + kinder(3, -4) + el(4, 18, 14, 11, F.ros, 6) + st('M4 42 Q12 36 20 42', INK, 6) + sh('M-4 28 C-10 44 -12 52 -4 54 C4 52 4 42 4 28Z', F.blad, 4.5)),
@@ -60,7 +74,18 @@ const bilder = {
   jag_vill_ha_en_banan: villha(() => mini(MAT.banan, 236, 204, .44, .86), 0),
   jag_vill_ha_godis: villha(() => at(6, 0, 1, [[190, 186, F.rod], [218, 176, F.sol], [248, 180, F.blad], [270, 190, F.lila], [204, 160, F.sjo], [236, 154, F.rav]].map(([x, y, c]) => ci(x, y, 16, c, 7)).join('') + at(218, 134, .9, sh('M-20 0 L-40 -13 V13Z M20 0 L40 -13 V13Z', F.rosa, 6) + ci(0, 0, 21, F.ros, 7) + st('M-8 -14 Q0 0 -8 14 M8 -14 Q16 0 8 14', VIT, 5), -16) + sh('M164 190 H288 Q286 256 246 258 H206 Q166 256 164 190Z', F.is)), 0),
   jag_vill_ha_en_kaka: villha(() => el(230, 250, 60, 13, VIT) + mini(MAT.kaka, 234, 184, .48, .8), 0),
-  jag_vill_ha_filten: (p) => { const x = tofs(p) ? 94 : 78, y = 134; return golv + mini(MOBLER.filt, 218, 188, .54, .9) + halvt(p, x - 8, y, .86, flin(9, 2), { hx: x, lut: 8 }) + arm(p, [x - 35, y + 78], [x - 44, y + 140], [x + 34, y + 122], fri) + hand(p, x + 32, y + 124, .5, 80, -1) + arm(p, [x + 19, y + 78], [x + 32, y + 110], [x + 58, y + 76], fri) + hand(p, x + 56, y + 78, .5, 62, -1); },
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  // Cold and reaching: both hands toward the folded blanket that a grown-up holds out, but it is not there yet.
+  jag_vill_ha_filten: (p) => { const v = { ...vuxenvan(p), shirt: inte(p, F.sjo, F.tall) }, x = tofs(p) ? 72 : 65, y = 134, vx = 238; return vuxhalv(v, vx, 80, .8, snall(-9, 7), { hoft: [vx, 340] }) + ar(v, .8, [vx, 125], -1, [198, 172], [196, 200], fri) + filten(224, 208) + ar(v, .8, [vx, 125], 1, [282, 196], [278, 238], fri) + tag(v, 274, 238, -80, 1, .8)
+      + halvt(p, x, y, .74, ogon(9, -1) + oro(9) + kinder(5) + st('M-10 35 q6 -9 11.5 -2 q5.5 7 11 0 q5.5 -7 11.5 2', INK, 6)) + arm(p, [x - 24, y + 78], [x - 24, y + 140], [x + 28, y + 130], fri) + hand(p, x + 26, y + 132, .42, 76, -1) + arm(p, [x + 20, y + 78], [x + 18, y + 106], [x + 38, y + 88], fri) + hand(p, x + 36, y + 90, .42, 62, -1) + st('M12 188 q-7 6 0 12 q7 6 0 12 M130 92 q-7 6 0 12 q7 6 0 12', F.sjo, 6); },
   jag_vill_dansa: (p) => { const x = tofs(p) ? 112 : 104, s = .86, h = [x, 178]; return golv + K.pratbubbla(172, 4, 120, 96) + not(196, 54, .74, F.rod) + not(244, 56, .74, F.sjo) + fg(p, { cx: x, s, hals: h, hoft: [x - 6, 226], huvud: [x - 2, 122], lut: -9, inre: flin(6), vb: [[x - 22, 246], [x - 18, 262]], hb: [[x + 38, 236], [x + 60, 252]], tar: [-1, 1] }) + ar(p, s, h, 1, [x + 58, 204], [x + 98, 172], fri) + hand(p, x + 96, 175, .46, 44, -1) + ar(p, s, h, -1, [x - 50, 218], [x - 14, 210], fri) + at(x - 14, 208, .9, pek(p, 0, 0, -24, 28)) + K.fart(`M${x + 94} 260 Q${x + 106} 248 ${x + 104} 232 M${x + 112} 268 Q${x + 128} 252 ${x + 126} 230`); },
   jag_vill_spela_spel: (p) => { const x = tofs(p) ? 92 : 82, y = 166, r = (m, n, c) => rr(m, n, 25, 25, 4, c, 5), pj = (m, n, c) => at(m, n, 1, sh('M-13 16 Q-12 -4 -5 -10 H5 Q12 -4 13 16Z', c, 6) + ci(0, -16, 9, c, 6)); return K.pratbubbla(138, 4, 154, 132) + rr(150, 16, 130, 108, 10, F.gradde, 7) + [[156, 22, 0], [181, 22, 1], [206, 22, 2], [231, 22, 3], [249, 22, 0], [249, 47, 1], [249, 72, 2], [249, 93, 3], [224, 93, 0], [199, 93, 1], [174, 93, 2], [156, 93, 3], [156, 68, 0], [156, 45, 1]].map(([m, n, c]) => r(m, n, [F.rod, F.sol, F.sjo, F.blad][c])).join('') + pj(192, 40, F.rod) + pj(262, 76, F.lila) + tarning(218, 72, 14, .74)
     + halvt(p, x, y, .88, flin(8, -4)) + jag(p, x, y) + strack(p, x, y); },

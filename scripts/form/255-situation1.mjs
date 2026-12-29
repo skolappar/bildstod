@@ -1,6 +1,6 @@
 // Feelings together with what causes them: the face and the body large, the cause close by and just as clear. Nothing here may frighten.
 import * as K from './kit.mjs';
-import { armen, tofs, inte, ogon, kinder, oro, van, hand, palm, MUN, mamma, pappa } from './delar.mjs';
+import { armen, tofs, inte, ogon, kinder, oro, van, hand, palm, blek, skola, MUN, mamma, pappa } from './delar.mjs';
 import { golv, stor, bagar, bryn, le, surmun, vagmun, halvoga, vidoga, tar, rodna, nalle, tanke, minska } from './120-lugn2.mjs';
 import { fg, arma, UTAN, HALV, INGEN, natt, PRICK, lock, skratt, RAM } from './246-vardag8.mjs';
 import { B as DJUR } from './7-djur.mjs';
@@ -42,15 +42,38 @@ export const B = {
   stolt_over_teckningen: (p) => { const s = 1.02; return halv(p, 150, s, bagar + kinder(0, -1) + le(0, -3, 21), { hals: [150, 166], huvud: [150, 98], lut: -4 }) + armen(p, 150, s, [122, 180], [62, 206], [72, 246], { handen: false }) + armen(p, 150, s, [178, 180], [238, 206], [228, 246], { handen: false }) + teckning(150, 242, .92) + ci(76, 244, 13, p.skin, 7) + ci(224, 244, 13, p.skin, 7) + st('M52 64 L34 52 M46 100 H26 M248 64 L266 52 M254 100 H274', F.sol, 8); },
   avundsjuk_pa_glassen: (p) => { const q = van(p), s = .9, x = tofs(p) ? 86 : 72, y = 228, k = .82; return golv + fg(q, { cx: y, s: k, blick: -3, face: 'skrattar', ...UTAN }) + arma(q, y, k, 1, [y + 40, 222], [y + 32, 242]) + glass(tofs(p) ? 166 : 158, 170, .92) + arma(q, y, k, -1, [190, 230], [tofs(p) ? 168 : 160, 206])
       + fg(p, { cx: x, s, ...INGEN, ...UTAN, hatt: ogon(12, 1) + st('M-24 -16 L4 -9 M48 -18 L24 -9', INK, 7) + st('M-4 37 Q10 24 24 37', INK, 6.5) }) + arma(p, x, s, -1, [x - 44, 216], [x - 36, 242]) + arma(p, x, s, 1, [x + 40, 220], [x + 34, 242]); },
-  trott_efter_skolan: (p) => { const q = { ...p, rullstol: false }, x = tofs(p) ? 100 : 96, s = .96; return golv + rr(166, 26, 122, 16, 7, F.tra) + ror('M188 44 V56 M228 44 V56 M266 44 V56', F.stal, 4) + sh('M208 62 Q228 48 248 62 L268 92 L254 104 L248 96 V136 H208 V96 L202 104 L188 92Z', inte(p, F.sjo, F.lila)) + st('M228 60 V134', INK, 5) + K.stol(104, 216) + K.vaska(238, 232, .96, F.rod)
-      + fg(q, { cx: 104, s, hals: [104, 164], hoft: [112, 214], huvud: [x, 108], lut: -13, ...INGEN, ...HALV, hatt: halvoga() + kinder(0, 2) + el(0, 33, 10, 11, MUN, 6) }) + ror('M106 220 L158 224 L176 262', q.pants, 18) + ror('M116 224 L142 238 L146 262', q.pants, 18) + [[180, 264], [150, 266]].map(([a, b]) => at(a, b, 1, sh('M-12 12 V-4 Q-12 -10 -4 -10 Q22 -10 24 12Z', F.rav, 7))).join('') + armen(q, 104, s, [80, 180], [58, 212], [62, 246]) + armen(q, 104, s, [130, 180], [146, 206], [150, 238]); },
+  // On the way home: the school behind, the back bent, the bag dragged along the ground.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  // On the way home: the school behind, the back bent, the bag dragged along the ground, a yawn.
+  trott_efter_skolan: (p) => { const q = { ...p, rullstol: false }, s = .92, h = [212, 192], x = tofs(p) ? 208 : 222; return fl('M10 178 H290 V278 H10Z', F.blad) + fl('M74 176 H96 L170 278 H40Z', F.ljus) + golv + skola(86, 178, .58)
+      + ror('M96 224 L150 240', F.rod, 5) + stor(72, 246, .8, K.vaska(0, 0), -72)
+      + fg(q, { cx: 196, s, hals: h, hoft: [184, 230], huvud: [x, 142], lut: 7, ...INGEN, ...UTAN, vb: [[170, 248], [156, 262]], hb: [[204, 248], [206, 262]], tar: [1, 1], hatt: el(-25, 11, 9, 7, INK, 0) + el(25, 11, 9, 7, INK, 0) + st('M-39 11 Q-26 1 -12 3 M39 11 Q26 1 12 3', INK, 7) + st('M-34 -15 L-15 -22 M34 -15 L15 -22 M-34 24 Q-26 28 -18 25 M34 24 Q26 28 18 25', INK, 4.5) + el(0, 36, 14, 15, MUN, 6) + fl('M-9 46 Q0 36 9 46 Q0 54 -9 46Z', F.ros) })
+      + armen(q, 196, s, [190, 206], [162, 218], [148, 240]) + armen(q, 196, s, [228, 206], [246, 230], [246, 254]); },
   trott_pa_att_vanta: (p) => { const q = { ...p, rullstol: false }, s = .98, x = 116; return golv + ror('M40 236 V274 M260 236 V274', F.tra, 11) + rr(16, 214, 268, 20, 9, F.tra) + K.klocka(236, 76, 48, [0, -.5], [.55, .1]) + fg(q, { cx: x, s, hals: [x, 176], hoft: [x, 214], huvud: [x, 120], ...INGEN, ...UTAN, vb: [[x - 22, 232], [x - 24, 262]], hb: [[x + 22, 232], [x + 24, 262]], hatt: halvoga(0, 0) + st('M-12 36 Q0 28 12 36', INK, 6.5) })
       + armen(q, x, s, [x - 27, 190], [x - 40, 220], [x - 48, 156]) + armen(q, x, s, [x + 27, 190], [x + 40, 220], [x + 48, 156]); },
   generad_nar_alla_tittar: (p) => { const [a, b, c, d] = andra(p), k = .6, s = .88, f = (q, x, dy, l) => at(0, dy, 1, fg({ ...q, rullstol: false }, { cx: x, s: k, face: 'skrattar', blick: l })); return golv + f(a, 82, -84, 8) + f(b, 218, -84, -8) + f(c, 44, 0, 9) + f(d, 256, 0, -9)
       + fg(p, { cx: 150, s, ...INGEN, ...UTAN, lut: 5, hatt: rodna(F.rod, .85) + ogon(-3, 8) + oro() + vagmun(0, 1) }) + arma(p, 150, s, -1, [112, 222], [142, 232]) + arma(p, 150, s, 1, [188, 222], [158, 232]); },
-  glad_att_ses: (p) => { const q = van(p), s = .82, f = (c, x, d) => { const P = (u, v) => [x + d * u, v], arms = { bak: [P(-48, 178), P(-66, 156)], fram: [P(44, 186), P(74, 158)] }; const l = { a: [P(-22, 236), P(-46, 252)], b: [P(22, 232), P(24, 260)] };
-      return fg(c, { cx: x, s, hals: P(6, 184), hoft: P(-6, 226), huvud: P(12, 130), lut: 6 * d, blick: 6 * d, face: 'skrattar', v: d > 0 ? arms.bak : arms.fram, h: d > 0 ? arms.fram : arms.bak, vb: d > 0 ? l.a : l.b, hb: d > 0 ? l.b : l.a, tar: [d, d] }); };
-    return golv + f(p, 74, 1) + f(q, 226, -1) + K.hjarta(150, 60, .9) + fart('M10 212 H22 M278 212 H290'); },
+  // Two who meet again: they run toward each other with open arms and have not reached each other yet; one has just put the suitcase down.
+  // Two who meet again: they run toward each other with open arms and have not reached each other yet; one has just put the suitcase down.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  // Two who meet again: they run toward each other with open arms and are not there yet; the suitcase of the one who came stands behind.
+  glad_att_ses: (p) => { const q = { ...van(p), rullstol: false }, s = .66, f = (c, x, d) => { const P = (u, v) => [x + d * u, v], l = { a: [P(-26, 240), P(-34, 254)], b: [P(24, 236), P(32, 258)] };
+      return armen(c, x, s, P(-8, 208), P(-28, 208), P(-36, 184), { handen: false }) + hand(c, ...P(-36, 186), .28, -16 * d, d) + fg(c, { cx: x, s, hals: P(9, 196), hoft: P(-6, 232), huvud: P(11, 150), lut: 8 * d, blick: 7 * d, face: 'skrattar', ...UTAN, vb: d > 0 ? l.a : l.b, hb: d > 0 ? l.b : l.a, tar: [d, d] })
+        + armen(c, x, s, P(24, 206), P(40, 216), P(56, 206), { handen: false }) + hand(c, ...P(54, 207), .28, 66 * d, -d); };
+    return golv + st('M266 214 V186 H284 V214', INK, 7) + rr(256, 210, 36, 60, 8, inte(q, F.sjo, F.rod)) + st('M268 214 V266 M280 214 V266', INK, 4) + f(p, 53, 1) + f(q, 234, -1); },
   besviken_pa_presenten: (p) => { const s = 1, c = inte(p, F.sjo, F.lila), sock = (x, d) => at(x, 200, 1, `<g transform="scale(${d * .56} .56)">` + sh('M-28 -92 H28 V10 Q30 24 52 34 Q76 46 64 72 Q56 88 30 82 Q-28 68 -28 20Z', F.gra, 13) + fl('M-22 -50 H22 V-34 H-22Z M-22 -18 H22 V-2 H-22Z', VIT) + sh('M-32 -98 H32 V-68 H-32Z', VIT, 13) + '</g>'); return halv(p, 150, s, ogon(0, 5) + oro() + surmun(0, 1), { lut: -5, hals: [150, 164], huvud: [150, 100] }) + armen(p, 150, s, [123, 179], [82, 216], [50, 146], { handen: false }) + armen(p, 150, s, [177, 179], [218, 216], [250, 146], { handen: false }) + bordet + at(37.5, 68, .75, lada(c, F.sol)) + sock(50, -1) + sock(250, 1) + ci(50, 142, 13, p.skin, 7) + ci(250, 142, 13, p.skin, 7); },
   trygg_hos_pappa: (p) => { const q = { ...p, rullstol: false }, m = pappa, s = .74, c = F.tall, x = tofs(p) ? 178 : 184; return golv + ror('M52 268 V276 M248 268 V276', F.brun, 9) + rr(36, 36, 228, 220, 46, c) + fg(m, { cx: 122, s: 1.04, hals: [116, 142], huvud: [104, 88], lut: 8, hoft: [130, 230], blick: 6, face: 'lugn', ...HALV }) + ror('M112 240 L104 262 M150 240 L156 262', m.pants, 22) + armen(m, 122, 1.04, [146, 158], [236, 168], [234, 222], { handen: false })
       + fg(q, { cx: 176, s, hals: [180, 202], hoft: [166, 240], huvud: [x, 156], lut: -14, ...INGEN, ...HALV, hatt: bagar + kinder() + le(0, -2, 16) }) + ror('M166 242 L118 238 L102 262', q.pants, 17) + ror('M170 248 L138 248 L130 266', q.pants, 17) + rr(18, 158, 44, 114, 21, c) + rr(238, 158, 44, 114, 21, c) + [[98, 264], [128, 268]].map(([a, b]) => at(a, b, 1, el(0, 0, 13, 11, F.rav, 7))).join('')
@@ -69,8 +92,20 @@ export const B = {
       + armen(q, x, s, [x + 27, 192], [x + 66, 206], [170, 162]); },
   smalla_i_dorren: (p) => { const s = .96, x = tofs(p) ? 92 : 76; return golv + rr(158, 34, 120, 244, 6, F.brun) + sh('M172 48 L266 48 V278 H172Z', INK) + sh('M164 40 L262 50 V278 L164 288Z', F.rav) + sh('M184 70 L244 76 V146 L184 144Z', F.orange, 6) + ci(180, 176, 9, F.sol, 7) + st('M150 28 L138 10 M184 22 L182 6 M222 20 L228 6 M264 24 L276 10', F.rod, 9) + st('M146 62 L130 56 M144 232 L130 240', F.rod, 9)
       + fg(p, { cx: x, s, ...INGEN, ...UTAN, lut: 4, hatt: rodna() + ogon(8) + bryn(-23, -9, 6) + sh('M-14 26 Q6 18 26 26 Q28 44 6 44 Q-16 44 -14 26Z', VIT, 6) + st('M-10 35 H22', INK, 4) }) + arma(p, x, s, -1, [x - 56, 212], [x - 46, 178]) + arma(p, x, s, 1, [130, 204], [170, 178]); },
-  armarna_i_kors: (p) => { const s = 1.14; return halv(p, 150, s, rodna(F.ros, .55) + ogon(-7, 5) + bryn(-20, -8, -4) + st('M-20 37 Q-5 25 10 37', INK, 7), { hals: [150, 184], huvud: [150, 114] }) + ror('M116 204 L72 262 L186 246', p.shirt, 21) + ror('M184 204 L228 262 L110 236', p.shirt, 21) + at(104, 234, 1, sh('M16 16 C2 18 -14 10 -18 -4 Q-20 -14 -10 -14 Q-4 -24 6 -18 Q18 -20 22 -8 Q26 8 16 16Z', p.skin, 7) + st('M-8 -12 L0 0 M6 -16 L10 -4', INK, 5)); },
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  // The arms are the word: only they have their full colour, the rest of the child is pale and the face says nothing.
+  armarna_i_kors: (p) => { const k = tofs(p) ? .8 : .94; return blek(ror('M150 118 V160', p.skin, 28) + sh('M124 142 C88 146 74 168 74 210 L78 310 H222 L226 210 C226 168 212 146 176 142 Q150 158 124 142Z', p.shirt) + huvud(150, 82, p, 'ingen', { s: k }) + at(150, 82, k, ogon() + st('M-12 30 H12', INK, 6.5)))
+    + ror('M206 176 L246 246 L128 226', p.shirt, 32) + at(116, 220, 1.25, sh('M16 16 C2 18 -14 10 -18 -4 Q-20 -14 -10 -14 Q-4 -24 6 -18 Q18 -20 22 -8 Q26 8 16 16Z', p.skin, 6) + st('M-8 -12 L0 0 M6 -16 L10 -4', INK, 4.5))
+    + ror('M94 176 L54 246 L172 262', p.shirt, 32); },
   halla_for_ogonen: (p) => K.nara(p, 'lugn') + ror('M42 304 L30 256 L62 190 M258 304 L270 256 L238 190', p.shirt, 34) + hand(p, 70, 176, .8, 38, -1) + hand(p, 230, 176, .8, -38, 1),
   gomma_sig_bakom_mamma: (p) => { const m = mam(p), q = { ...p, rullstol: false }, s = .82, x = tofs(p) ? 206 : 200; return golv + fg(q, { cx: x, s, huvud: [x, 152], ...INGEN, lut: 8, ...UTAN, hatt: ogon(4) + oro(3) + st('M-4 32 Q5 28 14 32', INK, 6.5) }) + fg(m, { cx: 118, s: 1.02, huvud: [122, 72], lut: 6, blick: 8, face: 'lugn', ...UTAN, v: null }) + arma(m, 118, 1.02, -1, [66, 196], [76, 226]) + arma(m, 118, 1.02, 1, [170, 182], [150, 222]) + armen(q, x, s, [186, 214], [172, 238], [146, 240]); },
 };
-minska(B, { arg_pa_lillebror: [.96, 2, 3], glad_att_ses: [.93, 0, 2], generad_nar_alla_tittar: [.94, 0, 6], gomma_sig_bakom_mamma: [.96, 0, 3], skramma_nagon: [.95, -1, 4], sakna_mormor: [.96, 0, 8], ledsen_att_mamma_gar: [.96, 0, 5], radd_for_ormar: [.98, 1, 2], radd_for_dammsugaren: [.98, 1, 2], avundsjuk_pa_glassen: [.96, 3, 3], sakna_hunden: [.98, 2, 2], bli_trostad_av_hunden: [.96, 0, 3], smalla_i_dorren: [.95, 2, 1] });
+minska(B, { arg_pa_lillebror: [.96, 2, 3], glad_att_ses: [.94, 0, -10], armarna_i_kors: [.98, 0, 5], generad_nar_alla_tittar: [.94, 0, 6], gomma_sig_bakom_mamma: [.96, 0, 3], skramma_nagon: [.95, -1, 4], sakna_mormor: [.96, 0, 8], ledsen_att_mamma_gar: [.96, 0, 5], radd_for_ormar: [.98, 1, 2], radd_for_dammsugaren: [.98, 1, 2], avundsjuk_pa_glassen: [.96, 3, 3], sakna_hunden: [.98, 2, 2], bli_trostad_av_hunden: [.96, 0, 3], smalla_i_dorren: [.95, 2, 1] });

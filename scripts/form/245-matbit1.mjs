@@ -2,7 +2,7 @@
 import * as K from './kit.mjs';
 import { blek } from './delar.mjs';
 import { stor } from './120-lugn2.mjs';
-import { B as MAT28 } from './28-ravaror.mjs';
+import { B as MAT28 } from './28-ravaror.mjs'; import { B as MAT6 } from './6-mat.mjs';
 import { klipp } from './195-socialt4.mjs';
 const { F, INK, ci, el, st, sh, fl, rr, ror, at } = K, VIT = '#fff';
 
@@ -60,15 +60,18 @@ export const B = {
   smorgas_med_ost: brod + ostskiva(126, 126, .94, -9) + ostskiva(176, 178, .94, 5),
   smorgas_med_skinka: brod + [[122, 122, -14], [176, 180, 10]].map(([x, y, r]) => at(x, y, 1, sh('M-84 -10 C-92 -58 -40 -76 2 -72 C52 -76 96 -48 90 0 C92 46 50 70 4 66 C-44 72 -86 48 -84 -10Z', F.gradde) + sh('M-70 -10 C-74 -48 -36 -62 2 -59 C44 -62 80 -40 76 0 C76 36 42 56 4 53 C-38 58 -72 38 -70 -10Z', F.ros, 5) + st('M-44 -14 Q-20 -36 8 -26 M-28 22 Q0 4 34 16 M28 -28 Q46 -26 54 -10', F.rosa, 9), r)).join(''),
   smorgas_med_gurka: brod + [[108, 98], [192, 104], [100, 158], [200, 168], [112, 214], [186, 218], [150, 148]].map(([x, y]) => gurkskiva(x, y, 43)).join(''),
-  full_tallrik: el(150, 196, 142, 86, VIT) + el(150, 188, 116, 64, F.gradde, 5)
-    + [[88, 142, -20], [136, 104, 14], [70, 186, 24], [126, 158, -8]].map(([x, y, r]) => el(x, y, 42, 33, F.ljus, 8, r) + prick([[x - 14, y - 8], [x + 10, y - 14], [x + 2, y + 6]], F.bark, 6)).join('')
-    + [[196, 92], [170, 136], [222, 134], [246, 176], [196, 174]].map(([x, y]) => ci(x, y, 29, F.bark) + st(`M${x - 13} ${y - 6} Q${x - 10} ${y - 14} ${x - 1} ${y - 15}`, F.ljus, 6)).join('')
-    + [[92, 222], [118, 206], [146, 200], [174, 208], [200, 220], [106, 236], [132, 226], [160, 226], [186, 238], [146, 246], [120, 250], [172, 252]].map(([x, y]) => ci(x, y, 14, F.blad, 6)).join(''),
+  // far too much: the heap falls over the edge, the empty plate waits behind
+  full_tallrik: (() => { const kula = (x, y) => ci(x, y, 25, F.bark) + st(`M${x - 12} ${y - 5} Q${x - 9} ${y - 13} ${x - 1} ${y - 14}`, F.ljus, 6), pot = (x, y, r = 0) => el(x, y, 33, 26, F.sol, 8, r) + prick([[x - 11, y - 6], [x + 9, y - 9], [x + 2, y + 7]], F.tra, 6), art = (x, y) => ci(x, y, 11, F.blad, 6);
+    const kor = (x, y, r) => at(x, y, 1, rr(-46, -17, 92, 34, 17, F.rod) + st('M-22 -4 L-12 6 M0 -4 L10 6', INK, 5), r), bro = (x, y, r = 0) => at(x, y, 1, rr(-10, 4, 20, 32, 6, F.blad, 7) + sh('M-34 8 C-50 -6 -34 -28 -20 -24 C-14 -42 16 -42 20 -24 C38 -28 50 -4 34 8 Q0 18 -34 8Z', F.tall), r);
+    return K.golv(288, 10, 290) + blek(K.tallrikupp(240, 62, 50)) + el(146, 246, 128, 36, VIT) + st('M50 254 Q146 284 242 254', INK, 5) + bro(118, 58, -8) + kula(154, 72) + pot(92, 102, -14) + kor(148, 112, 14) + kula(192, 124) + kula(66, 142) + pot(120, 150, 10) + bro(168, 158, 6) + pot(222, 166, 24) + kula(48, 188) + kor(94, 194, -12) + kula(146, 194) + pot(190, 204, -6) + kula(236, 208) + [[66, 216], [84, 224], [106, 220], [128, 228], [150, 224], [170, 232], [192, 232]].map((q) => art(...q)).join('')
+      + pot(36, 228, 50) + kor(256, 240, 62) + art(22, 276) + art(44, 274) + art(276, 212); })(),
   banan_i_bitar: sh('M38 36 Q52 22 66 34 L72 58 C82 110 116 140 164 152 L140 214 C76 198 34 142 42 62Z', F.sol) + sh('M38 36 Q52 22 66 34 L70 54 Q56 64 42 60Z', F.brun, 7) + st('M58 80 C64 128 92 164 134 184', F.tra, 7) + el(152, 183, 22, 35, F.gradde, 8, 21) + prick([[150, 172], [148, 188], [158, 184]], F.tra, 8)
     + [[236, 74], [236, 162], [62, 246], [150, 254], [238, 250]].map(([x, y]) => ci(x, y, 39, F.gradde) + ci(x, y, 19, F.sol, 0) + runt(5, 10, -Math.PI / 2, x, y).map(([a, b]) => ci(a, b, 3, F.brun, 0)).join('')).join(''),
   mango_i_bitar: at(146, 116, 1, stor(0, 0, 1.36, sh('M-88 -16 C-98 40 -44 78 0 78 C44 78 98 40 88 -16Z', F.orange) + [[-58, -34, -22], [-20, -46, -8], [20, -46, 8], [58, -34, 22], [-62, 2, -14], [-21, -8, -5], [21, -8, 5], [62, 2, 14], [-24, 30, -4], [24, 30, 4]].map(([x, y, r]) => at(x, y, 1, rr(-20, -20, 40, 40, 9, F.sol, 7), r)).join('')), -4)
     + kub(50, 250, -6, 1.1) + kub(244, 250, 8, 1.1),
   uppskuren_korv: rr(8, 214, 284, 42, 14, F.tra) + rr(14, 66, 150, 132, 58, F.rod) + st('M46 104 Q62 86 98 86', VIT, 9) + korvskiva(144, 132, 1.27) + korvskiva(200, 148, 1.2, 8) + korvskiva(240, 156, 1.1, 14),
-  matlada_med_frukt: rr(34, 24, 232, 110, 26, F.is) + st('M66 50 H126', VIT, 9) + rr(18, 116, 264, 160, 30, F.sjo) + rr(34, 132, 120, 128, 16, VIT, 6) + rr(166, 132, 100, 58, 14, VIT, 6) + rr(166, 202, 100, 58, 14, VIT, 6)
-    + klyfta(94, 168, .5, -8) + klyfta(94, 226, .5, 6) + [[184, 152], [208, 148], [232, 154], [250, 172], [196, 172], [222, 174]].map(([x, y]) => ci(x, y, 13, F.lila, 6)).join('') + stor(192, 232, .32, jordgubbe()) + stor(240, 232, .32, jordgubbe()),
+  matlada_med_frukt: (() => { const liten = (x, y, s, i, r = 0) => at(x, y, s, i.replace(/stroke-width="([\d.]+)"/g, (_, w) => `stroke-width="${+(w * .7 / s).toFixed(2)}"`), r), fack = (x, y, w, h) => rr(x, y, w, h, 14, VIT, 6);
+    return rr(30, 12, 240, 110, 26, F.is) + st('M62 38 H122', VIT, 9) + rr(10, 98, 280, 190, 30, F.sjo) + fack(26, 114, 146, 76) + fack(184, 114, 90, 76) + fack(26, 202, 110, 70) + fack(148, 202, 126, 70)
+      + liten(98, 160, .45, at(-166, -150, 1, MAT6.banan), 140) + liten(229, 153, .31, at(-150, -170, 1, sh(APPLE, F.rod) + fl('M150 118 C124 94 78 94 62 130 C46 176 80 244 116 254 Q134 258 150 246 Q166 258 184 254 C220 244 254 176 238 130 C222 94 176 94 150 118Z', F.gradde) + st('M150 100 Q148 76 134 58', INK, 12) + karna(126, 180, 12, 2) + karna(174, 180, -12, 2)))
+      + st('M46 237 H32', INK, 7) + [[56, 224], [56, 250], [79, 220], [79, 244], [102, 230], [101, 252], [120, 240]].map(([x, y]) => ci(x, y, 12.500, F.lila, 6) + ci(x - 4, y - 4, 2.500, VIT, 0)).join('') + liten(181, 238, .4, jordgubbe()) + liten(240, 238, .4, jordgubbe()); })(),
 };
