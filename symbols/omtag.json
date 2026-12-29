@@ -15,7 +15,7 @@
  },
  "ambulansbar": {
   "for": "ambulansbår",
-  "say": "Ambulans-bår.",
+  "say": "ambulansbår",
   "speed": 0.85
  },
  "antenner": {
@@ -116,7 +116,7 @@
  },
  "blodigel": {
   "for": "blodigel",
-  "say": "Blod-igel.",
+  "say": "En blodigel.",
   "speed": 0.85
  },
  "boccia": {
@@ -143,7 +143,7 @@
  },
  "braka_som_far": {
   "for": "bräka",
-  "say": "Bräka.",
+  "say": "Får bräka.",
   "speed": 0.85
  },
  "bre": {
@@ -343,7 +343,7 @@
  },
  "fotfil": {
   "for": "fotfil",
-  "say": "Fot-fil.",
+  "say": "Fotfiil.",
   "speed": 0.85
  },
  "gecko": {
@@ -353,7 +353,7 @@
  },
  "geysir": {
   "for": "geysir",
-  "say": "Gejsir.",
+  "say": "Gayser.",
   "speed": 0.85
  },
  "gibbon": {
@@ -437,7 +437,7 @@
  },
  "hjalplos": {
   "for": "hjälplös",
-  "say": "Hjälplös.",
+  "say": "hjälplös",
   "speed": 0.85
  },
  "hjarta": {
@@ -518,7 +518,7 @@
  },
  "juver": {
   "for": "juver",
-  "say": "Juver.",
+  "say": "juver",
   "speed": 0.85
  },
  "kalejdoskop": {
@@ -614,7 +614,7 @@
  },
  "konservburk": {
   "for": "konservburk",
-  "say": "Konserv-burk.",
+  "say": "Konserv, burk.",
   "speed": 0.85
  },
  "konstmuseum": {
@@ -739,7 +739,7 @@
  },
  "morrhar": {
   "for": "morrhår",
-  "say": "Morr-hår.",
+  "say": "Ett morrhår.",
   "speed": 0.85
  },
  "mumie": {
@@ -793,7 +793,7 @@
  },
  "oas": {
   "for": "oas",
-  "say": "Oas.",
+  "say": "oas",
   "speed": 0.85
  },
  "omogen": {
@@ -863,7 +863,7 @@
  },
  "pastasked": {
   "for": "pastasked",
-  "say": "Pasta-sked.",
+  "say": "pastasked",
   "speed": 0.85
  },
  "permobil": {
@@ -873,7 +873,7 @@
  },
  "perserkatt": {
   "for": "perserkatt",
-  "say": "Perser-katt.",
+  "say": "Perser, katt.",
   "speed": 0.85
  },
  "persienn": {
@@ -971,7 +971,7 @@
  },
  "saltkar": {
   "for": "saltkar",
-  "say": "Salt-kar.",
+  "say": "Ett saltkar.",
   "speed": 0.85
  },
  "sari": {
@@ -1003,7 +1003,7 @@
  },
  "seg": {
   "for": "seg",
-  "say": "Seg.",
+  "say": "Seeg.",
   "speed": 0.85
  },
  "senap": {
@@ -1127,7 +1127,7 @@
  },
  "sova_i_ide": {
   "for": "sova i ide",
-  "say": "Sova i ide.",
+  "say": "Björnen sover i ide.",
   "speed": 0.85
  },
  "sovmorgon": {
@@ -1208,7 +1208,7 @@
  },
  "takfonster": {
   "for": "takfönster",
-  "say": "Tak-fönster.",
+  "say": "Taakfönster.",
   "speed": 0.85
  },
  "taklampa": {
@@ -1217,7 +1217,7 @@
  },
  "taklucka": {
   "for": "taklucka",
-  "say": "Tak-lucka.",
+  "say": "Taaklucka.",
   "speed": 0.85
  },
  "tang": {
@@ -1294,7 +1294,7 @@
  },
  "tvestjart": {
   "for": "tvestjärt",
-  "say": "Tve-stjärt.",
+  "say": "tvestjärt",
   "speed": 0.85
  },
  "tyngdlyftning": {
