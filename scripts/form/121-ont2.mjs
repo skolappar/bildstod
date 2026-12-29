@@ -1,6 +1,6 @@
 // Where it hurts, and what a body can do. One language of pain, as in 4-kanslor and 49-kropp2: the squeezed face, the red mark, the bolts, the hand.
 import * as K from './kit.mjs';
-import { MUN, ogon, oro, kinder, nacke, nar, nh, narm, barn, tofs, vrid, inte, blek } from './delar.mjs';
+import { MUN, ogon, oro, kinder, nacke, nar, nh, narm, palm, barn, tofs, vrid, inte, blek } from './delar.mjs';
 import { B as VARD } from './37-varden.mjs';
 const { figur, arm, huvud, F, INK, ci, el, st, sh, fl, rr, ror, at } = K, VIT = '#fff';
 
@@ -45,7 +45,8 @@ export const B = {
       + ror('M22 330 L70 282 L160 268', p.shirt, 33) + nh(p, 178, 264, 80, -1) + ont([268, 196, 1.25], [224, 186, 1.1]),
   ont_i_fingret: (p) => nara2(p, [-30, 42, .72], [-2, 78, .6], 'ont', '', { lut: -5 }) + ror('M222 320 V272', p.shirt, 58) + ror('M200 206 V94', p.skin, 34) + st('M200 116 V94', F.rod, 34) + st('M191 146 H209', INK, 5) + sh('M178 200 Q176 184 194 184 H252 Q272 184 272 206 V232 Q270 264 240 266 H204 Q178 262 178 230Z', p.skin) + st('M226 186 V212 M250 188 V212', INK, 5) + ror('M182 236 L222 226', p.skin, 22)
       + ont([254, 60, 1.25], [258, 122, 1.05], [152, 40, 1]),
-  ont_i_brostet: (p) => at(-30, -12, 1.2, figur(p, { hals: [150, 166], huvud: [tofs(p) ? 154 : 150, 104], hs: tofs(p) ? .92 : 1, face: 'ont', hoft: [150, 244], ...benlos, ...kinna, pa: el(150, 196, 21, 17, F.rod, 0) }) + arm(p, [123, 182], [92, 214], [128, 206]) + arm(p, [177, 182], [208, 214], [172, 206])) + ont([42, 220, 1.15], [258, 220, 1.15]),
+  ont_i_brostet: (p) => { const T = tofs(p); return ror('M150 130 V180', p.skin, 34) + sh('M22 330 C22 232 56 190 120 176 Q150 198 180 176 C244 190 278 232 278 330Z', p.shirt) + [0, 1, 2].map((i) => st(`M${112 - i * 5} ${212 + i * 27} Q${84 - i * 5} ${212 + i * 27} ${72 - i * 5} ${230 + i * 27} M${188 + i * 5} ${212 + i * 27} Q${216 + i * 5} ${212 + i * 27} ${228 + i * 5} ${230 + i * 27}`, VIT, 7)).join('') // pale ribs: this is the chest, not the belly
+      + el(144, 230, 33, 29, F.rod, 0) + huvud(150, 98, p, 'ont', { s: T ? .9 : 1.03 }) + ror('M288 338 L278 298 L246 280', p.shirt, 33) + palm(p, 236, 276, .66, -74, 1) + ont([42, 172, 1.2], [262, 172, 1.2]); },
   ont_i_rumpan: (p) => { const T = tofs(p); return K.golv(282, 24, 276) + K.ben(p, [118, 224], [140, 244], [136, 268]) + K.ben(p, [104, 224], [102, 246], [94, 268]) + sh('M150 206 C152 236 130 246 106 244 C72 242 60 216 72 194 C82 176 110 172 138 178Z', p.pants) + el(92, 212, 23, 22, F.rod, 0)
       + sh('M196 142 C160 134 122 146 106 178 Q130 198 154 208 C166 196 196 190 208 178Z', p.shirt) + huvud(T ? 206 : 208, 96, p, 'ont', { lut: 8, s: T ? .78 : .96 }) + arm(p, [184, 166], [206, 206], [192, 236]) + arm(p, [160, 158], [112, 146], [84, 188]) + ont([34, 172, 1.25], [36, 236, 1.2]); },
   ont_i_tan: (p) => at(10, 0, 1, sh('M104 -8 V96 C100 130 74 160 72 206 Q84 244 150 244 Q222 240 226 200 C222 160 196 130 196 96 V-8Z', p.skin) + rr(84, -20, 132, 60, 16, p.pants) + [[150, 236, 19, 25], [182, 228, 17, 23], [210, 216, 15, 20], [232, 200, 13, 17]].map(([x, y, a, b]) => el(x, y, a, b, p.skin) + el(x, y + b * .35, a * .42, b * .32, F.gradde, 5)).join('')
@@ -62,7 +63,7 @@ export const B = {
   skavsar: (p) => at(84, 96, .98, sh(FOT, p.skin) + st('M92 62 V74 M76 56 V66', INK, 5) + rr(-44, -112, 88, 50, 10, p.pants)) + ci(58, 148, 21, F.ros, 6) + ci(57, 148, 11, F.rod, 0) + ont([22, 104, 1], [22, 186, 1])
       + at(196, 244, 1, sh('M-84 34 V-34 Q-82 -48 -66 -44 Q-54 -30 -30 -30 L-12 -34 Q16 -6 60 -2 Q90 4 88 34Z', F.sjo) + sh('M-88 28 H92 V38 Q92 46 82 46 H-78 Q-88 46 -88 38Z', VIT, 7) + st('M-14 -24 L-26 -10 M4 -14 L-8 0 M22 -8 L12 6', VIT, 6) + st('M-62 -40 Q-52 -14 -62 14', INK, 6)),
   kramp: (p) => at(6, 0, 1, sh('M92 -30 C86 30 52 70 52 124 C52 176 96 200 98 240 C98 276 112 286 138 286 H222 C262 286 262 246 224 238 C196 232 182 216 182 186 C184 150 200 90 196 -30Z', p.skin) + st('M206 252 V264 M224 254 V266', INK, 5) + rr(76, -20, 138, 56, 12, p.pants)
-      + st('M78 128 L106 100 L100 140 L136 106 L126 156 L162 124', INK, 21) + st('M78 128 L106 100 L100 140 L136 106 L126 156 L162 124', F.rod, 10)) + narm(p, 'M-10 262 L32 214') + stor(64, 176, 1.25, nh(p, 0, 0, 42, 1)) + narm(p, 'M320 104 L262 142') + stor(208, 168, 1.25, nh(p, 0, 0, -62, -1)) + ont([30, 70, 1.35], [34, 126, 1], [244, 60, 1.15]),
+      + st('M78 128 L106 100 L100 140 L136 106 L126 156 L162 124', INK, 21) + st('M78 128 L106 100 L100 140 L136 106 L126 156 L162 124', F.rod, 10)) + narm(p, 'M-14 264 L46 196') + stor(64, 176, 1.25, nh(p, 0, 0, 42, 1)) + narm(p, 'M322 232 L232 182') + stor(208, 168, 1.25, nh(p, 0, 0, -62, -1)) + ont([30, 70, 1.35], [34, 126, 1], [244, 60, 1.15]),
   // ---- throat, nose and breath
   hes: (p) => nara2(p, [-32, 24, .86], [2, 62, .7], 'ingen', ogon(4) + oro(3) + kinder() + el(6, 32, 13, 12, MUN, 6)) + at(...(tofs(p) ? [10, 44, .84] : [-14, 8, .92]), sh('M84 208 Q150 236 216 208 Q230 222 222 244 Q150 274 78 244 Q70 222 84 208Z', F.rod) + sh('M170 246 L176 304 H212 L204 238Z', F.rod) + st('M104 218 L100 246 M134 226 L132 256 M166 226 L168 256 M196 218 L200 246 M178 276 H206', F.sol, 7))
       + at(tofs(p) ? 8 : 0, tofs(p) ? 34 : 0, 1, st('M194 188 l8 -26 l9 40 l8 -32 l7 22 M242 180 l7 -20 l9 34 l6 -16 M277 178 l5 -12 l5 18', INK, 7)),
