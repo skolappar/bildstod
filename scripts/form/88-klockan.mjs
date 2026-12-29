@@ -14,6 +14,6 @@ const SIFFRA = {
 const tal = (t, x, y, s = .92) => String(t).split('').map((c, i, a) => `<g transform="translate(${n(x - (a.length * 23 - 3) * s / 2 + i * 23 * s)} ${n(y - 14 * s)}) scale(${s})">${st(SIFFRA[c], INK, 5.5)}</g>`).join('');
 const tavla = ci(150, 150, 138, '#fff', 11) + [...Array(12)].map((_, i) => tal(i + 1, ...punkt(i + 1, 107))).join('');
 const visare = (h, r) => { const [x, y] = punkt(h, r); return `M150 150 L${n(x)} ${n(y)}`; };
-const klocka = (tim, minut) => tavla + st(visare(minut, 82), INK, 11) + ror(visare(tim, 54), F.rod, 13) + ci(150, 150, 11, F.sol, 6);
+export const klocka = (tim, minut) => tavla + st(visare(minut, 82), INK, 11) + ror(visare(tim, 54), F.rod, 13) + ci(150, 150, 11, F.sol, 6);
 
 export const B = Object.fromEntries([...Array(12)].flatMap((_, i) => [[`klockan_${i + 1}`, klocka(i + 1, 12)], [`halv_${i + 1}`, klocka(i + .5, 6)]]));
