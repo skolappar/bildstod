@@ -15,6 +15,7 @@ import { del, hov, moln, himmel, mark, vag, stra, plask, blott, grasplan, lagg }
 import { inre, fran, vatten, blunda, lemmar, linje, fisken } from './269-djurgor8.mjs';
 const { F, INK, st, sh, fl, el, ci, rr, ror, at, golv } = K, VIT = '#fff', MUN = '#8c2f2a';
 const klor = (x, y, r = 0) => at(x, y, 1, st('M-9 -5 V6 M2 -6 V6', INK, 5), r); // the toes of a paw
+const tass = (x, y, r) => at(x, y, 1, sh('M-15 -10 L-13 -28 L-4 -14Z M-5 -14 L1 -32 L7 -14Z M5 -14 L15 -27 L15 -9Z', F.gradde, 5) + ci(0, 0, 18, F.brun), r); // a lifted paw with its claws
 const stjarnor = (l) => prick(l, VIT, 4);
 
 // ---- in the water
@@ -48,11 +49,13 @@ const grodynglet_far_ben = tavla('yng9', himmel(F.is), at(190, 52, .84, yngel(''
 
 // ---- on the ground
 const bjornhuvud = del(D7.bjorn, '190 104');
-// first on all fours, pale; then up on the hind legs, tall and brown
-const bjornen_reser_sig = grasplan(268) + at(2, 153, .46, blek(linje(D7.bjorn, 1.6))) + ror('M64 138 V44 M36 72 L64 40 L92 72', F.sol, 14)
-  + ror('M178 126 C156 122 140 128 134 146', F.brun, 24) + klor(132, 151, 12) + ci(272, 200, 12, F.brun) + sh('M166 196 V238 C152 240 144 252 146 274 H200 V206Z', F.brun) + sh('M218 200 V238 C204 240 196 252 198 274 H262 C268 250 268 220 262 190Z', F.brun)
-  + sh('M184 92 C166 108 156 140 156 170 C156 204 176 222 210 222 C246 222 268 204 266 168 C264 134 252 106 236 92Z', F.brun) + fl('M176 116 C164 138 160 160 162 178 C166 198 178 206 192 204 C204 184 204 140 196 112Z', F.bark) + fl('M222 200 H258 V232 H222Z', F.brun)
-  + st('M160 266 V273 M174 266 V273 M212 266 V273 M228 266 V273', INK, 5) + ror('M230 130 C220 154 198 164 176 176', F.brun, 26) + klor(170, 178, 60) + at(206, 66, .82, bjornhuvud);
+// one bear, twice at the same size: a pale outline where it stood on all fours, brown and up on the same hind legs
+const bjornen_reser_sig = (() => { const pil = 'M276 88 C274 55 246 39 208 43 M228 21 L203 43 L230 65', G = '#a69e98';
+  const forut = at(97, 73, .74, sh('M44 264 V206 C28 184 30 128 92 113 Q112 109 126 112 C118 96 122 84 128 76 C104 62 112 26 140 28 Q154 30 160 44 Q190 36 220 44 Q226 30 240 28 C268 26 276 62 252 76 C264 96 262 134 236 152 Q228 158 222 160 Q226 190 224 264 H184 V240 H88 V264Z', '#ece7e2').replace(`stroke="${INK}" stroke-width="8"`, `stroke="${G}" stroke-width="9" stroke-dasharray="17 17"`)
+    + el(165, 102, 8, 10, G, 0) + el(215, 102, 8, 10, G, 0) + el(190, 134, 36, 26, '#fff', 0) + el(190, 124, 15, 11, G, 0) + st('M190 134 V141 M177 141 Q190 151 203 141', G, 6));
+  return grasplan(268) + forut + st(pil, INK, 27) + st(pil, F.sol, 14) + at(6, 19, .93, ci(36, 214, 13, F.brun) + sh('M66 200 V240 C54 244 46 256 48 274 H102 V210Z', F.brun) + sh('M112 200 V240 C104 246 102 256 104 274 H158 C166 252 164 222 154 196Z', F.brun)
+    + sh('M78 92 C56 112 44 144 44 174 C44 208 66 226 102 226 C142 226 164 206 162 170 C160 134 148 108 130 92Z', F.brun) + fl('M116 122 C140 138 150 160 149 178 C146 202 126 210 108 206 C92 190 96 146 116 122Z', F.bark) + st('M62 266 V273 M78 266 V273 M120 266 V273 M136 266 V273', INK, 5)
+    + ror('M136 136 C154 146 170 140 176 126', F.brun, 25) + tass(179, 118, 24) + ror('M72 132 C60 160 78 182 100 180', F.brun, 25) + tass(110, 177, 70) + at(100, 66, .8, bjornhuvud, -4)); })();
 
 const ekorrhuvud = del(D30.ekorre, '176 112');
 const kvist = (d, w = 15) => ror(d, F.bark, w);

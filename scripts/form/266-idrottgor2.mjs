@@ -1,7 +1,7 @@
 // What one does in sport, the second part: the body in the middle of the movement, the thing in it large. Every hand holds what it holds.
 // Balls, skis, snow, ice and water as in 35-idrott, 81-sport2, 108-sport3 and 249-idrottgor1; the horse as in 9-fordon-fest and 7-djur.
 import * as K from './kit.mjs';
-import { van, tofs, inte } from './delar.mjs';
+import { van, tofs, inte, blek, palm } from './delar.mjs';
 import { fig, falt, fotboll, stjarna, stor } from './81-sport2.mjs';
 import { A, L } from './183-lekar2.mjs';
 import { B as DJUR } from './7-djur.mjs';
@@ -44,11 +44,12 @@ const bilder = {
   // the ball high up, the racket behind the back
   serva_i_tennis: (p) => { const s = .88, n = [128, 162]; return golv + racket(78, 142, -30, .86) + fig(p, s, { fri: true, hals: n, hoft: [122, 214], huvud: [hx(p, 134, 80), 112], lut: 10, blick: 7, face: 'oppen', vb: [[102, 240], [90, 268]], hb: [[142, 240], [156, 268]], tar: [1, 1] }) + A(p, s, [105, 175], [58, 186], [78, 142])
     + A(p, s, [152, 174], [204, 146], [216, 96]) + tennisboll(230, 36, 23) + st('M226 78 V68 M242 76 V66', INK, 6) + nat(206, 292, 206, 274, 20) + ror('M206 196 V276', F.gra, 8); },
-  // high over the net the hand hits, and the ball shoots straight down on the other side
-  smasha: (p) => { const s = .8, n = [84, 124], X = [126, 166]; const mesh = Array.from({ length: 4 }, (_, i) => `M${X[0]} ${150 + i * 20} L${X[1]} ${170 + i * 20}`).join(' ') + ' M136 138 V222 M146 143 V228 M156 148 V232';
-    return golv + el(72, 281, 40, 4, INK, 0) + ror(`M${X[0]} 128 V262`, F.sjo, 8) + st(mesh, F.gra, 4) + st(`M${X[0]} 134 L${X[1]} 154`, INK, 20) + st(`M${X[0]} 134 L${X[1]} 154`, VIT, 8) + ror(`M${X[1]} 146 V276`, F.sjo, 8)
-      + fl('M184 70 L206 66 L272 206 L204 226Z', F.is) + st('M202 112 L214 176 M214 98 L238 178 M222 88 L260 172', INK, 8) + volleyboll(238, 222, 36) + st('M200 268 L188 260 M276 268 L286 260', INK, 7) + stjarna(192, 62, 36, F.sol, 7)
-      + fig(p, s, { fri: true, hals: n, hoft: [66, 172], huvud: [hx(p, 82, 78), 76], blick: 9, face: 'tander', vb: [[36, 184], [22, 212], 50], hb: [[86, 198], [66, 226], 40], tar: [1, 1] }) + A(p, s, [62, 136], [30, 152], [44, 178]) + A(p, s, [106, 136], [146, 104], [178, 66]) + st('M36 238 V256 M66 246 V262', INK, 6); },
+  // the hand flat on top of the ball, high over the net; the ball goes steeply down on the other side
+  smasha: (p) => { const s = .8, n = [66, 142], X = [140, 172], B0 = [192, 80]; const mesh = Array.from({ length: 4 }, (_, i) => `M${X[0]} ${172 + i * 18} L${X[1]} ${186 + i * 18}`).join(' ') + ' M151 162 V232 M162 166 V238';
+    return golv + el(56, 281, 36, 4, INK, 0) + ror(`M${X[0]} 152 V264`, F.sjo, 8) + st(mesh, F.gra, 4) + st(`M${X[0]} 156 L${X[1]} 170`, INK, 20) + st(`M${X[0]} 156 L${X[1]} 170`, VIT, 8) + ror(`M${X[1]} 164 V276`, F.sjo, 8)
+      + blek(volleyboll(256, 246, 30)) + st('M216 130 L240 188 M218 182 L243 198 L255 171', INK, 29) + st('M216 130 L240 188 M218 182 L243 198 L255 171', F.rod, 15)
+      + fig({ ...p, rullstol: false }, s, { fri: true, hals: n, hoft: [50, 190], huvud: [hx(p, 66, 78), 94], blick: 9, face: 'tander', vb: [[26, 204], [14, 230], 50], hb: [[72, 214], [54, 242], 40], tar: [1, 1] }) + A(p, s, [45, 154], [20, 166], [32, 192])
+      + volleyboll(...B0, 38) + A(p, s, [88, 154], [132, 116], [144, 66], { handen: false }) + palm(p, 144, 68, .42, 54, 1) + st('M136 30 L126 16 M160 20 L156 6 M116 52 L102 46', INK, 7); },
   // rolled up in the air above a thick mat
   gora_volt_pa_mattan: (p) => { const s = .9; return dyna(14, 254, 272) + `<g transform="rotate(118 150 140)">` + fig(p, s, { ...G, hals: [136, 128], hoft: [128, 180], huvud: [150, 82], lut: 12, face: 'skrattar' }) + L(p, s, [132, 184], [188, 142], [178, 194], 0, 1) + L(p, s, [136, 190], [196, 154], [188, 206], 0, 1) + A(p, s, [152, 140], [196, 134], [204, 168]) + '</g>'
     + st('M44 214 C6 120 60 24 150 18 C226 16 276 60 280 128', INK, 8) + st('M262 112 L281 132 L294 108', INK, 8); },
@@ -128,5 +129,5 @@ const bilder = {
   samla_ihop_bollarna: (p) => { const s = .86, n = [82, 160], S0 = 'M168 122 C140 164 126 216 158 256 Q206 278 254 256 C286 216 272 164 244 122Z', m = st(Array.from({ length: 7 }, (_, i) => `M${-6 + i * 50} 122 l160 160 M${106 + i * 50} 122 l-160 160`).join(' '), F.gra, 4); return golv + `<clipPath id="i2b"><path d="${S0}"/></clipPath>` + fl(S0, VIT) + `<g clip-path="url(#i2b)">` + volleyboll(238, 176, 34) + basketboll(180, 220, 40) + fotboll(246, 234, 34) + m + '</g>' + st(S0) + st('M162 120 H250', INK, 20) + st('M162 120 H250', F.rod, 8)
     + fig(p, s, { fri: true, hals: n, hoft: [76, 212], huvud: [hx(p, 78, 82), 108], blick: 8, face: 'glad', vb: [[58, 238], [50, 265]], hb: [[92, 238], [96, 265]], tar: [1, 1] }) + tennisboll(200, 58, 26) + A(p, s, [105, 172], [152, 142], [180, 74]) + A(p, s, [60, 174], [96, 214], [164, 122]); },
 };
-const plats = { serva_i_tennis: [.965, 3.5, 6], smasha: [.97, 2, 4], aka_nerfor_backen: [.98, 3, 6], leda_hasten: [.96, 6, -14] };                                     // [scale, x, y]: a little smaller where something would reach the edge
+const plats = { serva_i_tennis: [.965, 3.5, 6], smasha: [.97, 9, 5], aka_nerfor_backen: [.98, 3, 6], leda_hasten: [.96, 6, -14] };                                     // [scale, x, y]: a little smaller where something would reach the edge
 export const B = Object.fromEntries(Object.entries(bilder).map(([k, i]) => { const [s, x, y] = plats[k] || [1]; return [k, plats[k] ? (p) => at(x, y, s, i(p)) : i]; }));
