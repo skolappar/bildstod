@@ -1,6 +1,6 @@
 // Small phrases at the table: who does what with the food. The state of the food is seen on the plate and in the face; the dish, the table and the place are the same from picture to picture.
 import * as K from './kit.mjs';
-import { ogon, kinder, oro, tofs, nar, van, mamma, palm, MUN } from './delar.mjs';
+import { ogon, kinder, oro, tofs, nar, van, mamma, palm, kupa, MUN } from './delar.mjs';
 import { fg, ar, stor } from './42-verb1.mjs';
 import { arma, grepp, greppv, nyp } from './221-steg3.mjs';
 import { timglas } from './123-fraser2.mjs';
@@ -39,9 +39,11 @@ const flingor = (l) => lista(l, (x, y, r) => at(x, y, 1, sh('M-13 2 C-13 -8 -5 -
 // close to: the child at the lower left, the mouth at mx, my (as in 285-kokgor1)
 const vid = (p, inre) => { const a = tofs(p) ? [-2, 34, .72] : [-38, 12, .88], [x, y, s] = a; return [x + 172 * s, y + 174 * s, at(x, y, s, nar(p, 'ingen', inre)) + fl(`M${x + 44 * s} ${y + 300 * s} H${x + 256 * s} V320 H${x + 44 * s}Z`, p.shirt) + st(`M${x + 44 * s} ${y + 300 * s} V320 M${x + 256 * s} ${y + 300 * s} V320`, INK, 8 * s)]; };
 const gap = sh('M-6 18 H30 Q32 48 12 48 Q-8 48 -6 18Z', MUN, 6) + fl('M2 43 Q12 34 23 43 Q12 49 2 43Z', F.ros);
-// two children at the table, the thing on its way from the hands of p to the friend's: same children, same table, only the thing differs
-const skicka = (p, sak, plats, d = 48) => { const q = van(p), s = .8, x1 = tofs(p) ? 82 : 68, x2 = tofs(q) ? 218 : 232, h1 = [x1, 158], h2 = [x2, 158], o = { ...HALV, s }; return fg(p, { ...o, cx: x1, hals: h1, huvud: [x1, 106], hoft: [x1, 250], blick: 8, face: 'glad' }) + fg(q, { ...o, cx: x2, hals: h2, huvud: [x2, 106], hoft: [x2, 250], blick: -8, face: 'skrattar' }) + sh('M14 212 H286 L298 292 H2Z', F.tra) + plats
-  + ar(p, s, h1, 1, [x1 + 36, 208], [112, 194], { handen: false }) + ar(q, s, h2, -1, [x2 - 36, 206], [188, 194], { handen: false }) + sak + ci(150 - d, 198, 11, p.skin, 7) + ci(150 + d, 198, 11, q.skin, 7) + ar(p, s, h1, -1, [x1 - 32, 206], [x1 + 14, 224]) + ar(q, s, h2, 1, [x2 + 32, 206], [x2 - 14, 224]); };
+// two children at the table: p holds out the thing with both hands, the friend reaches for it with both; the friend's place is empty. Only the thing differs
+const skicka = (p, sak, plats, d = 46) => { const q = van(p), s = .72, x1 = tofs(p) ? 74 : 56, x2 = 246, h1 = [x1, 160], h2 = [x2, 160], o = { ...HALV, s }, a = tofs(p) ? 146 : 118, m = 134; return fg(p, { ...o, cx: x1, hals: h1, huvud: [x1, 114], hoft: [x1, 250], blick: 8, face: 'glad' }) + fg(q, { ...o, cx: x2, hals: h2, huvud: [x2, 114], hoft: [x2, 250], blick: -8, face: 'skrattar' }) + sh('M14 222 H286 L298 292 H2Z', F.tra) + plats
+  + ror(`M${a} 72 H176 M156 52 L178 72 L156 92`, F.blad, 11)
+  + ar(p, s, h1, 1, [x1 + 26, 200], [m - d, 190], { handen: false }) + sak + ci(m - d + 2, 188, 10, p.skin, 7) + ar(p, s, h1, -1, [x1 - 22, 210], [m - d + 8, 212])
+  + ar(q, s, h2, -1, [x2 - 26, 196], [214, 182], { handen: false }) + kupa(q, 216, 182, .44, -88, 1) + ar(q, s, h2, 1, [x2 + 20, 212], [216, 212], { handen: false }) + kupa(q, 218, 212, .44, -92, -1); };
 
 // the whole fork or spoon, large, its tip at x, y and the handle down to the right; the hand holds the handle
 const verktyg = (p, i, x, y, v = 24, s = .86) => { const a = v * Math.PI / 180, u = [Math.cos(a), Math.sin(a)], q = (l) => [x + u[0] * l, y + u[1] * l].map((n) => +n.toFixed(1)); return bild(i, ...q(138 * s), s, v - 108) + ror(`M${q(330).join(' ')} L${q(262 * s).join(' ')}`, p.shirt, 38) + at(...q(214 * s), 1, grepp(p, 0, 0, v, 1.12)); };
@@ -63,9 +65,8 @@ export const B = {
 
   svalja_maten: (p) => HEM.svalja(p.har === 'sjal' ? { ...p, har: 'page', hair: K.BARN.mei.hair } : p).replace(st('M192 185 C172 177 138 180 138 214 V228', F.sjo, 10) + el(138, 236, 11, 15, F.sjo, 0) + ci(134, 231, 3.5, VIT, 0), st('M194 187 C172 180 138 184 138 218 V280', INK, 40) + st('M194 187 C172 180 138 184 138 218 V280', F.ros, 28) + lista([[186, 187, 9], [153, 194, 11], [138, 224, 15]], (x, y, r) => ci(x, y, r, F.bark, 6))).replace(K.glas(259, 216, F.sjo, 1.2), gaffel(246, 172, 6, .56) + ci(252, 108, 16, F.bark, 7)),
 
-  skicka_skalen: (p) => skicka(p, skal(150, 190, 50, F.rod, lista([[114, 178, 18], [140, 166, 22], [170, 170, 20], [188, 180, 15]], (x, y, r) => ci(x, y, r, F.blad, 7)) + ci(150, 182, 12, F.rod, 6) + ci(126, 186, 9, F.rod, 6) + ci(176, 188, 10, F.sol, 6), 44), fat(62, 262, lista([[-16, -6, 18], [12, -10, 20], [26, 2, 14]], (x, y, r) => ci(x, y, r, F.blad, 7)) + ci(2, 2, 9, F.rod, 6), .6) + fat(236, 262, '', .6)),
-  skicka_mjolken: (p) => skicka(p, mjolk(150, 190, .54), glas(40, 256, .92, VIT) + glas(260, 256, .92, F.is), 34),
-
+  skicka_skalen: (p) => skicka(p, skal(134, 184, 48, F.rod, lista([[104, 174, 14], [126, 164, 17], [150, 166, 16], [164, 176, 12]], (x, y, r) => ci(x, y, r, F.blad, 7)) + ci(136, 178, 10, F.rod, 6) + ci(116, 182, 8, F.sol, 6), 42), fat(238, 260, '', .56)),
+  skicka_mjolken: (p) => skicka(p, mjolk(140, 188, .57), glas(248, 250, .96, F.is), 38),
   lamna_maten: (p) => { const s = 1.02, x = tofs(p) ? 104 : 86; return K.golv(284, 8, 292) + ror('M180 210 V276 M286 210 V276', F.tra, 9) + sh('M160 118 H292 L298 202 H144Z', F.tra) + rr(140, 198, 162, 16, 6, F.tra) + fat(222, 164, bullar(F.bark, [[30, -20], [48, 0]]) + sh('M-2 -6 C-2 -30 18 -34 22 -12 Q18 8 6 8 Q-2 6 -2 -6Z', F.sol, 6) + artor(F.blad, [[-24, 6], [4, 16], [-38, -4]]), .84) + fg(p, { cx: x, s, blick: -8, face: 'lugn', huvud: [x - 6, 100], lut: -5, hoft: [x + 5, 222], vb: [[x - 18, 244], [x - 44, 262]], hb: [[x + 24, 246], [x + 42, 266]], tar: [-1, -1], v: [[x - 40, 196], [x - 50, 224]], h: [[x + 34, 200], [x + 24, 226]] }); },
 
   spilla_vatten: (p) => { const x = X(p); return kid(p, x, ogon(7, 4) + kinder(3) + st('M-32 -20 Q-20 -30 -8 -21 M18 -21 Q30 -30 42 -20', INK, 6) + el(6, 33, 9, 11, MUN, 6)) + bordet + sh('M196 214 C160 208 96 218 92 238 C60 246 76 268 112 264 C124 270 130 282 134 296 H188 C190 280 196 272 208 268 C246 266 250 236 230 226Z', F.sjo, 7) + st('M112 240 Q136 232 160 236 M150 258 V276', VIT, 7) + at(226, 200, 1.24, sh('M-27 -46 L-20 48 H20 L27 -46Z', F.is) + fl('M8 -42 L23 -42 L17 44 H-2Z', F.sjo) + el(0, -46, 27, 9, F.is, 7), -104) + va(p, x, -1, [x - 44, 206], [x - 24, 232]) + va(p, x, 1, [x + 58, 176], [x + 88, 154], { handen: false }) + palm(p, x + 88, 156, .36, 20, -1) + droppe(96, 0, .01) + fart('M196 142 L186 126 M224 136 V118 M252 142 L262 126'); },
@@ -86,7 +87,11 @@ export const B = {
   ata_fisk: (p) => { const x = X(p); return kid(p, x, ogon(6, 2) + kinder(3) + oppen(2)) + bordet + bild(MAT.fisk, 200, 232, .66) + gaffelbit(p, x, F.gradde) + va(p, x, -1, [x - 44, 208], [x - 18, 242]) + va(p, x, 1, [x + 62, 206], [x + 74, 168]); },
   ata_tacos: (p) => { const [mx, my, b] = vid(p, ogon(7, 0) + kinder(3) + gap); return b + ror('M330 300 L250 226', p.shirt, 38) + bild(TACO.tacos, mx + 74, my + 20, .62, -8) + grepp(p, mx + 118, my + 66, 30, 1.05) + ror(`M${mx - 60} 330 L${mx - 6} ${my + 92}`, p.shirt, 36) + greppv(p, mx + 14, my + 62, -50, 1.05); },
   ata_med_gaffel: (p) => { const [mx, my, b] = vid(p, ogon(7, 2) + kinder(3) + gap); return b + verktyg(p, MAT.gaffel, mx + 2, my - 4) + ci(mx + 20, my + 2, 17, F.bark, 7); },
-  ata_med_sked: (p) => { const [mx, my, b] = vid(p, ogon(7, 2) + kinder(3) + gap); return b + verktyg(p, MAT.sked, mx + 2, my - 4) + el(mx + 40, my + 13, 27, 17, F.orange, 6, 24) + ci(mx + 32, my + 8, 6, F.blad, 4) + ci(mx + 50, my + 18, 6, F.sol, 4); },
+  // the child's own arm, whole, from the shoulder to the spoon in the mouth; the bowl in front
+  ata_med_sked: (p) => { const [mx, my, b] = vid(p, ogon(7, 2) + kinder(3) + gap), T = tofs(p), a = [T ? 166 : 174, 226], h = [mx + 122, my - 6]; return b + rr(6, 274, 288, 34, 10, F.tra)
+    + skal(100, 236, 66, F.sjo, el(100, 236, 50, 10, F.orange, 6) + ci(84, 234, 5, F.blad, 4) + ci(112, 238, 5, F.sol, 4), 44)
+    + ror(`M${h[0] + 16} ${h[1] - 4} L${mx + 44} ${my + 10}`, F.stal, 7) + el(mx + 24, my + 12, 34, 19, F.stal, 7, -10) + el(mx + 24, my + 8, 24, 11, F.orange, 5, -10) + ci(mx + 16, my + 9, 5, F.blad, 4) + ci(mx + 32, my + 7, 5, F.sol, 4)
+    + ror(`M${a.join(' ')} L${h[0] + 26} 250 L${h[0] + 6} ${h[1] + 26}`, p.shirt, 30) + grepp(p, ...h, 0, .98); },
   dricka_ur_glas: (p) => { const [mx, my, b] = vid(p, ogon(4, 0) + kinder(2) + el(10, 32, 13, 10, MUN, 6)), G = [[-36, -72], [36, -72], [27, 72], [-27, 72]], r = -56 * Math.PI / 180, c = [mx + 70, my + 46], W = G.map(([a, d]) => [c[0] + a * Math.cos(r) - d * Math.sin(r), c[1] + a * Math.sin(r) + d * Math.cos(r)]), niva = my + 14; return b + sh(rand(W), F.is) + fl(rand(under(W, niva)), F.sjo) + st(rand(W)) + H(p, c[0] + 46, c[1] + 24, 34, '330 330'); },
   ta_mer_mat: (p) => ta(p, mos() + bullar() + artor(), sleven(sh('M-34 2 C-40 -20 -22 -34 -8 -30 C4 -42 24 -34 26 -20 C40 -14 36 2 30 6 Q0 14 -34 2Z', F.sol, 7)), at(262, 58, .85, sh('M-11 -34 H11 V-11 H34 V11 H11 V34 H-11 V11 H-34 V-11 H-11Z', F.blad))),
   ta_lite_mat: (p) => ta(p, sh('M-22 6 C-24 -10 -8 -16 0 -14 C12 -18 22 -8 20 4 Q0 14 -22 6Z', F.sol, 7), sleven(sh('M-14 0 C-16 -12 -6 -16 0 -14 C10 -16 16 -8 14 0 Q0 6 -14 0Z', F.sol, 6))),

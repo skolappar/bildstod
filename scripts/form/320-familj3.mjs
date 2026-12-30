@@ -42,6 +42,7 @@ const handlar = (m) => { const s = 1, h = [82, 136]; return golv + ar(m, s, h, 1
   + at(50, 46, .83, sh('M182 180 V108 L194 86 H218 L230 108 V180Z', VIT, 7) + fl('M186 124 H226 V148 H186Z', F.sjo) + st('M184 108 H228', INK, 5) + sh('M238 180 V116 Q238 92 257 92 Q276 92 276 116 V180Z', F.tra, 7) + st('M244 120 L262 111 M244 144 L262 135', INK, 5) + at(163, 146, .95, st('M0 -16 Q0 -28 8 -32', INK, 6) + sh('M0 -14 C-18 -26 -30 -8 -22 12 Q-14 28 0 21 Q14 28 22 12 C30 -8 18 -26 0 -14Z', F.rod, 7))
     + ror('M112 142 H128 L150 238 H262', F.gra, 7) + ror('M106 142 H130', F.rod, 8) + sh('M130 162 H288 L272 214 H146Z', F.stal) + st('M166 166 L172 212 M204 166 V212 M246 166 L240 212 M140 188 H278', INK, 5) + ci(166, 258, 16, F.gra, 7) + ci(250, 258, 16, F.gra, 7)) + ar(m, s, h, -1, [60, 192], [146, 168]); };
 // as farmor_cyklar in 240-meningar3
+const STYRE = (c) => ror('M197 154 L190 130 L212 122', c, 7) + ror('M212 122 L232 115', F.natt, 7);   // the handlebar with its grip, on through the hand
 const cyklar = (m, c, pa, hatt, o = {}) => { const s = .84; return K.golv(273, 12, 288) + ci(76, 220, 45, VIT, 12) + ci(226, 220, 45, VIT, 12) + st('M76 184 V256 M40 220 H112 M226 184 V256 M190 220 H262', F.stal, 4) + ror('M76 220 L114 156 H198 L146 220 H76 M114 156 L146 220 M198 156 L226 220 M198 156 L190 126 M190 126 L212 122', c, 6) + ror('M98 146 H128', F.natt, 11)
   + ror('M114 152 L126 204 L146 246', m.pants, 19) + at(150, 252, 1, sh('M-12 10 V-6 H4 Q22 -4 24 10Z', F.rav, 7)) + fg(m, { cx: 128, s, hals: [124, 104], huvud: [138, 60], hoft: [110, 150], blick: 8, face: 'skrattar', ...HALV, hatt, ...o }) + ror('M116 158 L172 182 L164 230', m.pants, 19) + at(168, 238, 1, sh('M-12 10 V-6 H4 Q22 -4 24 10Z', F.rav, 7)) + pa
   + ar(m, s, [124, 104], 1, [168, 146], [206, 126]) + fart('M30 118 H56 M20 144 H48'); };
@@ -52,7 +53,7 @@ const skrattar = (m, o, topp = '') => { const s = 1.24, h = [150, 184]; return f
 
 export const B = {
   mamma_handlar: handlar(mamma), pappa_handlar: handlar(pappa),
-  morfar_cyklar: cyklar(MORFAR, F.tall, st('M112 108 L104 150', INK, 17) + st('M112 110 L104 148', F.rod, 7), morfars(undefined, hjalm(F.sol))), mamma_cyklar: cyklar(mamma, F.sjo, '', hjalm(F.rod)), pappa_cyklar: cyklar(pappa, F.rod, '', hjalm(F.sol)),
+  morfar_cyklar: cyklar(MORFAR, F.tall, st('M112 108 L104 150', INK, 17) + st('M112 110 L104 148', F.rod, 7) + STYRE(F.tall), morfars(undefined, hjalm(F.sol))), mamma_cyklar: cyklar(mamma, F.sjo, STYRE(F.sjo), hjalm(F.rod)), pappa_cyklar: cyklar(pappa, F.rod, STYRE(F.rod), hjalm(F.sol)),
   morfar_sjunger: sjunger(MORFAR, { pa: PA.morfar, hatt: morfars(oh(42, 12)) + sang }), pappa_sjunger: sjunger(pappa, { hatt: sang + oh() }),
   // a little tree, its roots in the hole, the earth pressed down with both hands
   morfar_planterar: (() => { const m = MORFAR, s = .96, h = [92, 146]; return ror('M96 222 L134 262 L76 266', m.pants, 19) + ror('M84 222 L52 262', m.pants, 19) + at(42, 262, 1, sh('M-12 14 V-6 Q-10 -16 2 -14 Q14 -10 12 14Z', F.rav, 7)) + ror('M200 250 Q198 180 202 112', F.brun, 9) + sh('M202 116 C178 104 182 64 206 48 C228 66 230 104 202 116Z', F.blad) + [[200, 150, -1], [200, 172, 1]].map(([x, y, d]) => sh(`M${x} ${y} q${d * 8} -30 ${d * 46} -32 q${d * -4} 34 ${d * -46} 32Z`, F.blad)).join('')

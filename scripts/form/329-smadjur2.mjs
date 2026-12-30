@@ -115,9 +115,14 @@ const hackspetten_i_tradet = golvet + sh('M150 120 C160 180 156 240 140 282 H238
   + zoom(44, 98, .6, el(222, 100, 17, 21, INK, 0) + HACK);
 
 // ---- water
-const kraftan_nyper = (() => { const s = del(D73.krafta, '136 162').replace(/<g transform="translate\(76 -78\) rotate\(10\) scale\(1\)">.*?<\/g>/, '');
-  return tavla('o22kr', himmel() + fl('M-4 262 Q70 250 150 260 T304 254 V304 H-4Z', F.ljus) + st('M-4 262 Q70 250 150 260 T304 254', INK, 7) + at(106, 178, .68, s, 16)
-    + at(184, 146, .95, ror('M0 -50 V-190', F.ljus, 17) + ror('M0 -132 L26 -152', F.ljus, 9) + lov(26, -150, -10, 1.1) + lov(-10, -128, 200, 1) + sh('M0 6 C-46 -2 -62 -66 -30 -108 Q-14 -114 -13 -98 C-20 -78 -16 -58 0 -46 C16 -58 20 -78 13 -98 Q14 -114 30 -108 C62 -66 46 -2 0 6Z', F.brun), 10)) + streck('M256 66 L270 58 M262 92 H278 M148 74 L136 66'); })();
+// seen from above, red-brown, one claw open and the other shut round the toe of a boot
+const kraftan_nyper = (() => { const led = 'M-30 -6 Q-62 -20 -78 -2 M-32 12 Q-66 6 -80 26 M-28 30 Q-58 32 -68 54', ben = st(led, INK, 17) + st(led, F.rav, 5), par = (i) => i + K.spegla(i, 0);
+  const kropp = ror('M-20 -48 C-44 -56 -54 -70 -54 -88', F.rod, 12) + par(ben) + st('M-8 -76 C-14 -106 -26 -118 -30 -140 M8 -76 C14 -110 30 -124 48 -126', INK, 6) + [[104, 17], [88, 21], [71, 25], [54, 28]].map(([y, r]) => el(0, y, r, 13, F.rod, 7)).join('')
+    + par(sh('M4 112 Q36 104 40 130 Q26 144 6 130Z', F.rod, 7)) + sh('M-12 112 H12 Q18 140 0 148 Q-18 140 -12 112Z', F.rod, 7) + sh('M0 -84 C22 -76 38 -44 38 -4 C38 30 24 48 0 48 C-24 48 -38 30 -38 -4 C-38 -44 -22 -76 0 -84Z', F.rod) + st('M-32 4 Q0 -14 32 4 M0 -4 V34', F.brun, 6) + [-17, 17].map((x) => ci(x, -56, 11, VIT, 6) + ci(x + 1, -58, 5.5, INK, 0) + ci(x - 1, -60, 2, VIT, 0)).join('') + st('M-10 -30 Q0 -22 10 -30', INK, 6);
+  const klo = sh('M0 8 C-30 0 -36 -40 -23 -74 Q-11 -80 -9 -64 L-3 -34 L9 -62 Q13 -78 25 -70 C36 -40 28 0 0 8Z', F.rod);
+  const stovel = sh('M232 -10 V60 H280 V-10Z', F.natt) + sh('M222 40 H288 V240 H172 Q154 236 158 218 Q170 200 200 192 Q222 184 222 156Z', F.sjo) + rr(214, 34, 80, 24, 9, F.sol) + sh('M154 236 H290 V262 H172 Q152 258 154 236Z', F.natt) + st('M242 80 V136', VIT, 9);
+  return sh('M8 268 Q80 254 150 262 T292 258 V276 Q292 290 278 290 H22 Q8 290 8 276Z', F.ljus) + stovel + at(76, 168, .74, kropp, 20) + ror('M107 158 Q132 158 138 186', F.rod, 10) + at(61, 94, .86, klo, 2)
+    + at(134, 226, 1.25, sh('M-14 24 C-30 6 -20 -24 8 -32 C32 -38 56 -32 64 -20 Q66 -10 54 -12 C36 -14 24 -8 20 4 C24 18 38 24 52 24 Q62 28 56 38 C36 48 4 46 -14 24Z', F.rod, 6.4)) + streck('M172 166 L166 146 M194 164 L196 144 M154 176 L142 162'); })();
 const maneten_i_vattnet = tavla('o22mn', himmel() + vatten(56) + kula([[44, 120, 9], [60, 96, 6], [258, 214, 9], [246, 240, 6]], F.is, 5) + vag(26, 262) + vag(216, 270), at(36, 58, .76, inre(D55.manet)));
 
 const alla = { nyckelpigan_pa_fingret, biet_surrar, fjarilen_flyger, larven_kryper, myrorna_i_stacken, spindeln_i_taket, spindeln_hanger_i_en_trad, flugan_pa_maten, trollslandan_over_vattnet, skalbaggen_kryper, paddan_pa_vagen, grodynglen_simmar, ormen_i_graset, odlan_pa_stenen, fladdermusen_sover, igelkotten_gar_i_graset, ekorren_pa_grenen, skatan_bar_en_blankande_sak, masen_flyger, krakan_kraxar, anden_simmar, sparven_badar, hackspetten_i_tradet, kraftan_nyper, maneten_i_vattnet };
