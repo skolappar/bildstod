@@ -3,9 +3,10 @@
 //   - the app shell (the page, its scripts and styles, the icons), fetched when it installs;
 //   - every picture and sound that has been used (not all 1 300 – only what this device showed or played);
 //   - the library list and picture data last fetched, for when the network is gone.
-// Pages and data are network first (always fresh when online); sounds and built files are cache
-// first. A picture is shown from the cache at once and fetched again behind it: a drawing that
-// was hard to understand is redrawn under the same address, and must reach those who have the old.
+// Pages and data are network first (always fresh when online); built files are cache first. A
+// picture or a sound comes from the cache at once and is fetched again behind it: a drawing that was
+// hard to understand is redrawn, and a word that was hard to hear is read anew, under the same
+// address, and must reach those who have the old.
 const VERSION = 'v21';
 const SHELL = 'bildstod-skal-' + VERSION;
 const DATA = 'bildstod-data-' + VERSION;
@@ -32,9 +33,13 @@ self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const keep = new Set([SHELL, DATA, MEDIA]);
     for (const key of await caches.keys()) if (!keep.has(key)) await caches.delete(key);
-    // Pictures kept from an earlier drawing round (src/lib/api.js raises f= when many are redrawn).
+    // Pictures kept from an earlier drawing round (src/lib/api.js raises f= when many are redrawn):
+    // the newest round this device has seen stays, so that its pictures still work offline.
     const media = await caches.open(MEDIA);
-    for (const q of await media.keys()) if (q.url.includes('/bilder/') && !q.url.includes('f=15')) await media.delete(q);
+    const pictures = (await media.keys()).filter((q) => q.url.includes('/bilder/'));
+    const roundOf = (q) => Number(new URL(q.url).searchParams.get('f')) || 0;
+    const newest = Math.max(0, ...pictures.map(roundOf));
+    for (const q of pictures) if (roundOf(q) < newest) await media.delete(q);
     await self.clients.claim();
   })());
 });
@@ -93,9 +98,10 @@ async function cacheThenRefresh(event, name) {
   const url = event.request.url;
   const hit = await cache.match(url);
   if (!hit) return cacheFirst(event.request, name);
-  // The browser's own cache answers this for a day, so a picture is fetched at most once a day.
+  // The browser's own cache answers this for a day, so a file is fetched at most once a day.
   event.waitUntil(fetch(url).then((res) => (res.ok && res.status === 200 ? cache.put(url, res) : null)).catch(() => {}));
-  return hit;
+  const range = event.request.headers.get('range');
+  return range ? ranged(hit, range) : hit;
 }
 
 async function networkFirst(request, name, fallback) {
@@ -122,10 +128,8 @@ self.addEventListener('fetch', (event) => {
     // The start page is the shell; other pages (/bild/<id>) are kept by their own address.
     // Without a network an address never visited gets the shell; the app draws the right screen itself.
     event.respondWith(networkFirst(request, p === ROOT ? SHELL : DATA, ROOT));
-  } else if (p.startsWith(ROOT + 'bilder/')) {
-    event.respondWith(cacheThenRefresh(event, MEDIA));
   } else if (isMedia(p)) {
-    event.respondWith(cacheFirst(request, MEDIA));
+    event.respondWith(cacheThenRefresh(event, MEDIA));
   } else if (p.startsWith(ROOT + 'assets/')) {
     event.respondWith(cacheFirst(request, SHELL));
   } else if (isData(p)) {

@@ -13,9 +13,19 @@
   "for": "åker",
   "say": "åker."
  },
+ "akrobat": {
+  "for": "akrobat",
+  "say": "En akrobat.",
+  "speed": 0.85
+ },
  "ambulansbar": {
   "for": "ambulansbår",
   "say": "ambulansbår",
+  "speed": 0.85
+ },
+ "ande_i_flaskan": {
+  "for": "ande i flaskan",
+  "say": "En ande i flaskan.",
   "speed": 0.85
  },
  "antenner": {
@@ -40,6 +50,11 @@
  "avbitartang": {
   "for": "avbitartång",
   "say": "Avbitar-tång.",
+  "speed": 0.85
+ },
+ "avbytarbank": {
+  "for": "avbytarbänk",
+  "say": "Avbytar-bänk.",
   "speed": 0.85
  },
  "avundsjuk": {
@@ -77,6 +92,11 @@
   "say": "Barn-läkare.",
   "speed": 0.85
  },
+ "bearnaisesas": {
+  "for": "bearnaisesås",
+  "say": "Bearnaise-sås.",
+  "speed": 0.85
+ },
  "bebis": {
   "for": "bebis",
   "say": "Bebis!"
@@ -84,6 +104,11 @@
  "ben": {
   "for": "ben",
   "say": "ben."
+ },
+ "bilmekaniker": {
+  "for": "bilmekaniker",
+  "say": "Bil-mekaniker.",
+  "speed": 0.85
  },
  "bistrovagn": {
   "for": "bistrovagn",
@@ -248,6 +273,11 @@
   "say": "Drak-ägg.",
   "speed": 0.85
  },
+ "dunvast": {
+  "for": "dunväst",
+  "say": "Dun-väst.",
+  "speed": 0.85
+ },
  "duschpall": {
   "for": "duschpall",
   "say": "Dusch-pall.",
@@ -301,6 +331,11 @@
   "say": "Fåra-herde.",
   "speed": 0.85
  },
+ "faret_klipps": {
+  "for": "fåret klipps",
+  "say": "Fåret, klipps.",
+  "speed": 0.85
+ },
  "farglagga": {
   "for": "färglägg",
   "say": "färglägg",
@@ -309,6 +344,11 @@
  "fjarilshav": {
   "for": "fjärilshåv",
   "say": "Fjärils-håv.",
+  "speed": 0.85
+ },
+ "fladdermusen_hanger": {
+  "for": "fladdermusen hänger",
+  "say": "Fladder-musen hänger.",
   "speed": 0.85
  },
  "fnissig": {
@@ -346,9 +386,24 @@
   "say": "Fotfiil.",
   "speed": 0.85
  },
+ "fralla": {
+  "for": "fralla",
+  "say": "En fralla.",
+  "speed": 0.85
+ },
+ "gassling": {
+  "for": "gässling",
+  "say": "Gäss-ling.",
+  "speed": 0.85
+ },
  "gecko": {
   "for": "gecko",
   "say": "Gecko.",
+  "speed": 0.85
+ },
+ "geolog": {
+  "for": "geolog",
+  "say": "En geolog.",
   "speed": 0.85
  },
  "geysir": {
@@ -370,14 +425,39 @@
   "say": "Girlang.",
   "speed": 0.85
  },
+ "gitarrist": {
+  "for": "gitarrist",
+  "say": "En gitarrist.",
+  "speed": 0.85
+ },
+ "glitterlim": {
+  "for": "glitterlim",
+  "say": "Glitter-lim.",
+  "speed": 0.85
+ },
  "golvlampa": {
   "for": "golvlampa",
   "say": "Golvlampa.",
   "speed": 0.85
  },
+ "gomma_nagot": {
+  "for": "gömma något",
+  "say": "Att gömma något.",
+  "speed": 0.85
+ },
+ "grankotte": {
+  "for": "grankotte",
+  "say": "En grankotte.",
+  "speed": 0.85
+ },
  "griptang": {
   "for": "griptång",
   "say": "Grip-tång.",
+  "speed": 0.85
+ },
+ "gulaschsoppa": {
+  "for": "gulaschsoppa",
+  "say": "Gulasch-soppa.",
   "speed": 0.85
  },
  "guldlock": {
@@ -418,6 +498,11 @@
  "hargele": {
   "for": "hårgelé",
   "say": "Hår-gelé.",
+  "speed": 0.85
+ },
+ "havreflarn": {
+  "for": "havreflarn",
+  "say": "Ett havreflarn.",
   "speed": 0.85
  },
  "havtorn": {
@@ -474,9 +559,19 @@
   "say": "idrottskläder",
   "speed": 0.85
  },
+ "imam": {
+  "for": "imam",
+  "say": "En imam.",
+  "speed": 0.85
+ },
  "inelek": {
   "for": "inelek",
   "say": "Inne-lek.",
+  "speed": 0.85
+ },
+ "ingenjor": {
+  "for": "ingenjör",
+  "say": "En ingenjör.",
   "speed": 0.85
  },
  "inte_an": {
@@ -493,6 +588,11 @@
   "say": "Isbergs-sallad.",
   "speed": 0.85
  },
+ "islands_flagga": {
+  "for": "islands flagga",
+  "say": "Is-lands flagga.",
+  "speed": 0.85
+ },
  "istapp": {
   "for": "istapp",
   "say": "Istapp."
@@ -507,6 +607,16 @@
   "say": "jag",
   "speed": 1.05
  },
+ "jag_ar_bajsnodig": {
+  "for": "jag är bajsnödig",
+  "say": "Jag är bajs-nödig.",
+  "speed": 0.85
+ },
+ "jag_ar_yr": {
+  "for": "jag är yr",
+  "say": "Jag är yr!",
+  "speed": 0.85
+ },
  "juicepress": {
   "for": "juicepress",
   "say": "Juice-press.",
@@ -515,6 +625,16 @@
  "julgran": {
   "for": "julgran",
   "say": "Julgran!"
+ },
+ "julpyssel": {
+  "for": "julpyssel",
+  "say": "Jul-pyssel.",
+  "speed": 0.85
+ },
+ "julros": {
+  "for": "julros",
+  "say": "Jul-ros.",
+  "speed": 0.85
  },
  "juver": {
   "for": "juver",
@@ -530,6 +650,16 @@
   "for": "källsortera",
   "say": "källsortera."
  },
+ "kalpudding": {
+  "for": "kålpudding",
+  "say": "Kål-pudding.",
+  "speed": 0.85
+ },
+ "kalrabbi": {
+  "for": "kålrabbi",
+  "say": "Kål-rabbi.",
+  "speed": 0.85
+ },
  "kalrot": {
   "for": "kålrot",
   "say": "Kål-rot.",
@@ -538,6 +668,16 @@
  "kalsonger": {
   "for": "kalsonger",
   "say": "kalsonger.",
+  "speed": 0.85
+ },
+ "kan_du_klia_mig_pa_ryggen": {
+  "for": "kan du klia mig på ryggen?",
+  "say": "Kan du kli-a mig på ryggen?",
+  "speed": 0.85
+ },
+ "kanjon": {
+  "for": "kanjon",
+  "say": "Kan-jon.",
   "speed": 0.85
  },
  "kanna_om_vattnet_ar_varmt": {
@@ -552,6 +692,16 @@
  "kanot": {
   "for": "kanot",
   "say": "kanot."
+ },
+ "kapprum": {
+  "for": "kapprum",
+  "say": "Kapp-rum.",
+  "speed": 0.85
+ },
+ "karlavagnen": {
+  "for": "karlavagnen",
+  "say": "Karlavagnen!",
+  "speed": 0.85
  },
  "karljohan": {
   "for": "karljohan",
@@ -607,6 +757,11 @@
   "say": "Kompis-gunga.",
   "speed": 0.85
  },
+ "kon_mjolkas": {
+  "for": "kon mjölkas",
+  "say": "Kon, mjölkas.",
+  "speed": 0.85
+ },
  "kondor": {
   "for": "kondor",
   "say": "Kondor.",
@@ -625,6 +780,11 @@
  "kortspel": {
   "for": "kortspel",
   "say": "kortspel?"
+ },
+ "koskalla": {
+  "for": "koskälla",
+  "say": "En koskälla.",
+  "speed": 0.85
  },
  "kranforare": {
   "for": "kranförare",
@@ -705,6 +865,26 @@
   "say": "Lunch-rast.",
   "speed": 0.85
  },
+ "luskam": {
+  "for": "luskam",
+  "say": "Lus-kam.",
+  "speed": 0.85
+ },
+ "manbil": {
+  "for": "månbil",
+  "say": "Mån-bil.",
+  "speed": 0.85
+ },
+ "manformorkelse": {
+  "for": "månförmörkelse",
+  "say": "En månförmörkelse.",
+  "speed": 0.85
+ },
+ "manlandning": {
+  "for": "månlandning",
+  "say": "Mån-landning.",
+  "speed": 0.85
+ },
  "mas": {
   "for": "mås",
   "say": "Mås.",
@@ -752,6 +932,11 @@
   "say": "Mur-slev.",
   "speed": 0.85
  },
+ "musmatta": {
+  "for": "musmatta",
+  "say": "Mus-matta.",
+  "speed": 0.85
+ },
  "myror_pa_rad": {
   "for": "myror på rad",
   "say": "Myror på rad.",
@@ -765,6 +950,11 @@
  "nalkudde": {
   "for": "nålkudde",
   "say": "Nål-kudde.",
+  "speed": 0.85
+ },
+ "nasskoljning": {
+  "for": "nässköljning",
+  "say": "Näs-sköljning.",
   "speed": 0.85
  },
  "nastappt": {
@@ -861,6 +1051,11 @@
   "for": "parläsning",
   "say": "Parläsning!"
  },
+ "parldjur": {
+  "for": "pärldjur",
+  "say": "Pärl-djur.",
+  "speed": 0.85
+ },
  "pastasked": {
   "for": "pastasked",
   "say": "pastasked",
@@ -895,6 +1090,11 @@
   "say": "Polo-tröja.",
   "speed": 0.85
  },
+ "potatistryck": {
+  "for": "potatistryck",
+  "say": "Potatis-tryck.",
+  "speed": 0.85
+ },
  "prinsessan_pa_arten": {
   "for": "prinsessan på ärten",
   "say": "Prinsessan på ärten.",
@@ -903,6 +1103,11 @@
  "prispall": {
   "for": "prispall",
   "say": "Pris-pall.",
+  "speed": 0.85
+ },
+ "projektorduk": {
+  "for": "projektorduk",
+  "say": "Projektor-duk.",
   "speed": 0.85
  },
  "rakapparat": {
@@ -929,6 +1134,11 @@
   "say": "Regn-stav.",
   "speed": 0.85
  },
+ "reservhjul": {
+  "for": "reservhjul",
+  "say": "Reserv-hjul.",
+  "speed": 0.85
+ },
  "resten": {
   "for": "resten",
   "say": "Resten.",
@@ -951,14 +1161,29 @@
   "say": "Rodna.",
   "speed": 0.85
  },
+ "rodstjart": {
+  "for": "rödstjärt",
+  "say": "En rödstjärt.",
+  "speed": 0.85
+ },
  "rosmarin": {
   "for": "rosmarin",
   "say": "Rosmarin.",
   "speed": 0.85
  },
+ "rufsigt_har": {
+  "for": "rufsigt hår",
+  "say": "Rufsigt hår!",
+  "speed": 0.85
+ },
  "rutschkana": {
   "for": "rutschkana",
   "say": "rutschkana."
+ },
+ "sackhopp": {
+  "for": "säckhopp",
+  "say": "Hoppa i säck: säckhopp.",
+  "speed": 0.85
  },
  "sadesarla": {
   "for": "sädesärla",
@@ -1046,6 +1271,11 @@
   "for": "skåp",
   "say": "skåp."
  },
+ "skarmflygare": {
+  "for": "skärmflygare",
+  "say": "Skärm-flygare.",
+  "speed": 0.85
+ },
  "skarmvagg": {
   "for": "skärmvägg",
   "say": "Skärmvägg.",
@@ -1054,6 +1284,11 @@
  "skelett": {
   "for": "skelett",
   "say": "Skelett."
+ },
+ "skelett_i_klassrummet": {
+  "for": "skelett i klassrummet",
+  "say": "Skelettet står i klassrummet.",
+  "speed": 0.85
  },
  "skidskytte": {
   "for": "skidskytte",
@@ -1094,6 +1329,11 @@
  "slickepott": {
   "for": "slickepott",
   "say": "Slickepott."
+ },
+ "slottstorn": {
+  "for": "slottstorn",
+  "say": "Slotts-torn.",
+  "speed": 0.85
  },
  "slut": {
   "for": "slut",
@@ -1202,6 +1442,11 @@
   "say": "Ta på overallen.",
   "speed": 0.85
  },
+ "ta_ut_stickan": {
+  "for": "ta ut stickan",
+  "say": "Ta ut stickan!",
+  "speed": 0.85
+ },
  "tacos": {
   "for": "tacos",
   "say": "tacos."
@@ -1246,6 +1491,11 @@
   "for": "torka bordet",
   "say": "torka bordet."
  },
+ "tornuggla": {
+  "for": "tornuggla",
+  "say": "Torn-uggla.",
+  "speed": 0.85
+ },
  "trafikkon": {
   "for": "trafikkon",
   "say": "trafik-kon"
@@ -1261,6 +1511,11 @@
  "triceratops": {
   "for": "triceratops",
   "say": "tri-seratops.",
+  "speed": 0.85
+ },
+ "trolldegsfigur": {
+  "for": "trolldegsfigur",
+  "say": "Trolldegs-figur.",
   "speed": 0.85
  },
  "trottoar": {
@@ -1301,6 +1556,11 @@
   "for": "tyngdlyftning",
   "say": "tyngdlyftning?"
  },
+ "ugglan_hoar": {
+  "for": "ugglan hoar",
+  "say": "Ugglan hoar: ho ho.",
+  "speed": 0.85
+ },
  "underklader": {
   "for": "underkläder",
   "say": "underkläder."
@@ -1313,6 +1573,11 @@
   "for": "utter",
   "say": "Utter."
  },
+ "vajningsplikt": {
+  "for": "väjningsplikt",
+  "say": "Väjnings-plikt.",
+  "speed": 0.85
+ },
  "valurna": {
   "for": "valurna",
   "say": "Val-urna.",
@@ -1322,13 +1587,33 @@
   "for": "våningssäng",
   "say": "Våningssäng."
  },
+ "vanskapsarmband": {
+  "for": "vänskapsarmband",
+  "say": "Ett vänskaps-armband.",
+  "speed": 0.85
+ },
  "var_ar": {
   "for": "var",
   "say": "Var."
  },
+ "var_ar_du": {
+  "for": "var är du?",
+  "say": "Var är du?",
+  "speed": 0.85
+ },
+ "var_ar_min_mamma": {
+  "for": "var är min mamma?",
+  "say": "Varr är min mamma?",
+  "speed": 0.85
+ },
  "var_ar_min_mossa": {
   "for": "var är min mössa?",
   "say": "Var är min mössa?",
+  "speed": 0.85
+ },
+ "var_ar_min_pappa": {
+  "for": "var är min pappa?",
+  "say": "Varr är min pappa?",
   "speed": 0.85
  },
  "var_ar_toaletten": {
@@ -1336,9 +1621,29 @@
   "say": "Var är toaletten?",
   "speed": 0.85
  },
+ "var_ar_utgangen": {
+  "for": "var är utgången?",
+  "say": "Varr är utgången?",
+  "speed": 0.85
+ },
+ "var_gor_det_ont": {
+  "for": "var gör det ont?",
+  "say": "Varr gör det ont?",
+  "speed": 0.85
+ },
+ "var_ska_vi": {
+  "for": "var ska vi?",
+  "say": "Varr ska vi?",
+  "speed": 0.85
+ },
  "vargen_och_de_sju_killingarna": {
   "for": "vargen och de sju killingarna",
   "say": "Vargen och de sju killingarna.",
+  "speed": 0.85
+ },
+ "vilorum": {
+  "for": "vilorum",
+  "say": "Ett vilorum.",
   "speed": 0.85
  },
  "vilostund": {
