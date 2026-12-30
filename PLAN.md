@@ -4,7 +4,7 @@ Bildstöd blir en systersajt till Skolappar: ett fritt bibliotek med talande bil
 Schemamakaren är ett av verktygen i det. Skolappar länkar hit, och listar Bildstöd i katalogen som förut.
 
 ## Vad som finns i dag
-- Ett bibliotek med 6 060 ritade bilder, en för varje ord i `symbols/katalog.json`, sorterade i kategorier.
+- Ett bibliotek med 7 060 ritade bilder, en för varje ord i `symbols/katalog.json`, sorterade i kategorier.
 - Schemamakaren, som gör tal eller text till ett schema med bilder.
 - Spel (memory och läsa), artiklar och en sida för agenter.
 - Ett eget MCP på `/mcp`. Det har sex verktyg:

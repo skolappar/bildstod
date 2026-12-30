@@ -1,0 +1,86 @@
+// Where things are, part two (241-lage1 is the first): exactly two things in every picture, both large and both in colour, the place obvious.
+// The same key, the same bridge and the same cap wherever they come back.
+import * as K from './kit.mjs';
+import { barn, armen, liten, tofs, nh, mamma, pappa, MUN } from './delar.mjs';
+import { stor } from './120-lugn2.mjs';
+import { B as DJUR } from './7-djur.mjs';
+import { B as VARD } from './37-varden.mjs';
+import { B as MAT } from './6-mat.mjs';
+import { B as FORDON } from './9-fordon-fest.mjs';
+import { B as HEM } from './2-hemma.mjs';
+const { figur, nara, F, INK, BARN, st, sh, fl, el, ci, rr, ror, at } = K, VIT = '#fff', GOLV = 280, golv = K.golv(GOLV, 10, 290);
+
+// ---- helpers
+const RAM = 'M36 10 H264 Q290 10 290 36 V264 Q290 290 264 290 H36 Q10 290 10 264 V36 Q10 10 36 10Z';
+const klipp = (id, i, d = RAM) => `<clipPath id="lt-${id}"><path d="${d}"/></clipPath><g clip-path="url(#lt-${id})">${i}</g>`, tavla = (id, i) => klipp(id, i) + st(RAM);
+const brador = (y) => fl(`M0 ${y} H300 V300 H0Z`, F.ljus) + st(`M0 ${y} H300`, INK, 7);
+const utan = (p) => ({ ...p, glasogon: false });
+// the key of 2-hemma: its bow at 0,0, the bit downwards
+const nyckel = (l = 118) => ror(`M0 40 V${l}`, F.sol, 15) + ror(`M10 ${l - 34} H32 M10 ${l - 6} H32`, F.sol, 11) + st(`M0 40 V${l}`, F.sol, 15);
+const ogla = (r = 44, h = 19) => ci(0, 0, r, F.sol) + ci(0, 0, h, VIT);
+// a stone bridge: the middle of the road at y, the top of its arch at a, the arch begins at b; water under it
+const bron = (y, a, b, under = '') => sh('M46 262 q11 -11 22 0' + ' t22 0'.repeat(9) + ' V290 H46Z', F.sjo) + under + sh(`M10 ${y + 26} Q150 ${y - 26} 290 ${y + 26} V290 H248 V${b} Q242 ${a} 150 ${a} Q58 ${a} 52 ${b} V290 H10Z`, F.tra) + st(`M14 ${y + 45} Q150 ${y - 6} 286 ${y + 45}`, INK, 6)
+  + st(Array.from({ length: 7 }, (_, i) => y + 76 + i * 30).filter((v) => v < 284).map((v, i) => `M${i % 2 ? 19 : 28} ${v} h13 M${i % 2 ? 268 : 259} ${v} h13`).join(' '), INK, 6);
+const HAL = ci(100, 128, 25, INK, 0) + sh('M92 140 H108 L124 184 H76Z', INK, 6);                     // the keyhole of nyckeln_i_laset
+const krus = (l) => st(l.map(([x, y]) => `M${x} ${y} q9 -8 18 0 t18 0`).join(' '), VIT, 6);
+// the rubber duck of 119-hygien3, its waterline at y 232
+const ANKA = sh('M66 174 C66 150 96 140 122 150 C150 160 190 160 214 142 Q240 122 262 128 Q272 134 266 152 C270 214 236 246 168 246 C100 246 66 218 66 174Z', F.sol) + st('M150 186 Q176 214 222 184', INK, 7) + ci(124, 100, 62, F.sol) + st('M116 40 Q112 22 130 20', INK, 8) + sh('M70 100 Q42 96 24 112 Q30 122 44 120 Q34 130 46 134 Q66 136 78 122Z', F.rav) + el(104, 90, 10, 13, INK, 0) + ci(100, 85, 4, VIT, 0) + el(124, 118, 11, 7, F.ros, 0);
+const skum = (l) => l.map(([x, y, r]) => ci(x, y, r + 7, INK, 0)).join('') + l.map(([x, y, r]) => ci(x, y, r, VIT, 0)).join('');
+// the engine of 9-fordon-fest, its front at 290 and its wheels on y 247
+const hjul = (x, y, q = 25) => ci(x, y, q, INK, 0) + ci(x, y, q * .46, F.stal, 0), ruta = (x, y, w, h) => rr(x, y, w, h, 9, F.is, 7);
+const TAG = st('M80 198 H150', INK, 14) + rr(18, 118, 104, 96, 16, F.sol) + ruta(34, 138, 72, 36) + hjul(44, 222) + hjul(98, 222) + ci(246, 64, 11, VIT) + K.moln(204, 44, .8) + sh('M264 196 L290 236 H246Z', F.sol) + sh('M232 130 L236 102 H226 V84 H270 V102 H260 L264 130Z', F.natt) + rr(180, 126, 100, 86, 30, F.rod) + rr(142, 92, 62, 120, 10, F.rod) + rr(132, 78, 82, 20, 10, F.natt) + ruta(156, 114, 34, 38) + el(278, 156, 7, 11, F.sol, 6) + hjul(170, 222) + hjul(224, 222);
+const SPINDEL = DJUR.spindel.replace(/<path d="M150 8 V90"[^>]*\/>/, '').replaceAll('M126 198 Q100 212 96 232 Q92 252 98 278', 'M112 206 Q88 216 78 238 Q72 252 58 262').replaceAll('M112 176 Q74 176 66 200 Q58 228 58 262', 'M106 184 Q58 180 44 204 Q34 226 22 242');   // the innermost legs further apart
+const penna = rr(-12, -84, 24, 138, 3, F.sol, 7) + st('M0 -62 V50', INK, 4) + rr(-12, -92, 24, 18, 2, F.stal, 6) + sh('M-12 -92 V-104 Q-12 -114 0 -114 Q12 -114 12 -104 V-92Z', F.ros, 7) + sh('M-12 54 L0 90 L12 54Z', F.ljus, 7) + sh('M-5 74 L0 90 L5 74Z', INK, 4);
+// a bare foot from the front with its leg (160-hygien2)
+const foten = (p, x, d, y) => ror(`M${x} 40 V${y - 22}`, p.skin, 40) + at(x + d * 2, y, 1, `<g transform="scale(${d} 1)">` + sh('M-23 -40 C-34 -14 -42 6 -40 24 Q-30 38 0 36 Q30 38 38 22 C38 4 28 -18 23 -40Z', p.skin) + fl('M-19 -48 H19 V-30 H-19Z', p.skin) + [[-29, 26, 14], [-7, 32, 10], [9, 32, 9.5], [23, 29, 9], [35, 23, 8]].map(([a, b, r]) => ci(a, b, r, p.skin, 6)).join('') + '</g>');
+
+const HELKAKA = MAT.kaka.replace('C172 22 188 34 196 38 C190 64 206 80 226 78 C228 100 246 110 268 104 C280 128 276 150 272 164', 'C172 22 188 34 200 40 C226 46 242 62 244 82 C264 98 280 130 272 164').replace(/<ellipse cx="2(36|64)"[^>]*\/>/g, '');   // nobody has bitten it
+
+export const B = {
+  nyckeln_pa_kroken: rr(76, 10, 100, 136, 20, F.tra) + ci(96, 30, 6, F.stal, 5) + ci(156, 30, 6, F.stal, 5) + (() => { const a = 'M126 52 V112 Q126 156 164 156 Q202 156 202 112'; return st(a, INK, 34) + st(a, F.stal, 19) + ci(126, 52, 17, F.stal) + at(164, 182, 1, `<circle r="37" fill="none" stroke="${INK}" stroke-width="33"/><circle r="37" fill="none" stroke="${F.sol}" stroke-width="19"/>` + nyckel(104)) + klipp('kr', st(a, INK, 34) + st(a, F.stal, 19) + ci(202, 100, 15, F.stal, 7), 'M164 78 H230 V200 H164Z'); })(),
+  // the bit is halfway in: the dark of the keyhole covers the end of the key
+  // the bit is halfway in: the dark of the keyhole covers the end of the key
+  // the bit is halfway in: the dark of the keyhole covers the end of the key
+  // the bit is halfway in: the dark of the keyhole covers the end of the key
+  // the bit is halfway in: the dark of the keyhole covers the end of the key
+  // the bit is halfway in: the dark of the keyhole covers the end of the key
+  nyckeln_i_laset: tavla('la', fl('M0 0 H300 V300 H0Z', F.rav) + rr(28, 26, 144, 236, 60, F.stal) + ci(100, 52, 8, F.gra, 6) + ci(100, 236, 8, F.gra, 6) + ci(100, 142, 62, F.sol) + at(0, 0, 1, HAL)
+    + at(222, 198, 1, st('M0 40 V136', INK, 28) + st('M-8 98 H-32 M-8 124 H-32', INK, 25) + st('M-8 98 H-32 M-8 124 H-32', F.sol, 12) + st('M0 40 V136', F.sol, 15) + ci(0, 0, 54, F.sol) + ci(0, 0, 23, F.rav), 115) + klipp('lh', HAL, 'M0 0 H92 L112 300 H0Z')),
+  // the door mat of 45-hemma4 before the front door, a hand lifts its corner: the whole key lies there
+  // the door mat of 45-hemma4 before the front door, a hand lifts its corner: the whole key lies there
+  // the door mat of 45-hemma4 before the front door, a hand lifts its corner: the whole key lies there
+  // the door mat of 45-hemma4 before the front door, a hand lifts its corner: the whole key lies there
+  // the door mat of 45-hemma4 before the front door, a hand lifts its corner: the whole key lies there
+  // the door mat of 45-hemma4 before the front door, a hand lifts its corner: the whole key lies there
+  nyckeln_under_mattan: tavla('ma', fl('M0 0 H300 V300 H0Z', F.gradde) + rr(44, -20, 212, 112, 4, VIT, 7) + rr(62, -20, 176, 112, 3, F.rav, 7) + rr(86, 12, 90, 54, 6, 'none', 6) + ci(216, 22, 8, F.sol, 6) + fl('M0 112 H300 V300 H0Z', F.stal) + rr(-10, 92, 320, 22, 4, F.gra, 7)
+    + st([...Array(5)].map((_, i) => `M${32 + i * 14} 274 V286`).join(' '), INK, 7) + sh('M46 132 H238 L250 176 L92 274 H20Z', F.bark) + sh('M62 148 H214 L222 172 L84 258 H42Z', F.tra, 6)
+    + at(256, 214, 1, `<circle r="20" fill="none" stroke="${INK}" stroke-width="27"/><circle r="20" fill="none" stroke="${F.sol}" stroke-width="13"/>` + ror('M0 30 V112', F.sol, 11) + ror('M8 84 H21 M8 106 H21', F.sol, 8) + st('M0 28 V112', F.sol, 11), 62)
+    + ror('M330 70 L252 104', F.lila, 34) + sh('M250 176 L92 274 C96 224 116 160 190 118 C216 122 240 148 250 176Z', F.brun) + st('M118 236 C126 200 150 164 188 142', F.bark, 6) + at(212, 122, 1, nh(BARN.alva, 0, 0, 0, 1), -70)),
+  blomman_i_haret: (p) => nara(p, 'glad') + at(tofs(p) ? 206 : 214, 74, 1, [0, 60, 120, 180, 240, 300].map((v) => at(0, 0, 1, el(0, -30, 18, 23, F.rod, 7), v)).join('') + ci(0, 0, 18, F.sol, 7)),
+  kakan_pa_fatet: ci(150, 150, 138, VIT) + ci(150, 150, 104, F.is, 5) + [...Array(16)].map((_, i) => ci(+(150 + 121 * Math.cos(i * Math.PI / 8)).toFixed(1), +(150 + 121 * Math.sin(i * Math.PI / 8)).toFixed(1), 6, F.sjo, 0)).join('') + stor(150, 150, .7, at(-150, -152, 1, HELKAKA)),
+  mossan_pa_golvet: tavla('mo', fl('M0 0 H300 V110 H0Z', F.gradde) + brador(96) + rr(-10, 70, 320, 26, 0, VIT, 7) + st('M96 100 L60 300 M150 100 V300 M204 100 L240 300 M0 184 H80 M156 156 H214 M100 226 H146 M232 240 H300 M30 100 L-40 240 M270 100 L340 240', F.tra, 6) + stor(154, 178, .74, at(-150, -156, 1, HEM.mossa), -14)),
+  skeden_i_koppen: st('M210 160 q58 -4 52 44 q-8 40 -62 34', INK, 29) + st('M210 160 q58 -4 52 44 q-8 40 -62 34', F.rod, 13) + el(136, 128, 88, 24, F.brun) + st('M150 146 L184 74', INK, 24) + st('M150 146 L184 74', F.stal, 11) + el(196, 46, 24, 34, F.stal, 8, 24) + st('M184 48 Q188 30 200 26', VIT, 6) + sh('M48 128 Q136 176 224 128 V226 Q224 280 172 280 H100 Q48 280 48 226Z', F.rod) + st('M72 170 V218', F.ros, 9),
+  brodet_i_pasen: at(154, 122, 1, rr(-60, -112, 120, 210, 56, F.tra) + [-66, -22, 22].map((y) => sh(`M-38 ${y + 16} Q-6 ${y - 26} 38 ${y - 18} Q18 ${y + 18} -38 ${y + 16}Z`, F.gradde, 6)).join(''), 9) + sh('M40 142 L62 158 L84 142 L106 158 L128 142 L150 158 L172 142 L194 158 L216 142 L238 158 L260 142 L254 274 Q254 286 242 286 H58 Q46 286 46 274Z', F.ljus) + st('M68 178 L74 266 M232 178 L226 266 M96 266 H204', F.bark, 6),
+  applet_pa_grenen: at(4, 6, .98, ror('M18 74 C60 46 110 70 160 64 C210 58 250 40 280 46', F.brun, 19) + ror('M196 60 Q222 82 248 86', F.brun, 9) + [[70, 58, -30, .95], [220, 44, 24, .8], [250, 88, 118, .8], [44, 74, 200, 1.1]].map(([x, y, r, s]) => stor(x, y, s, sh('M0 0 C-22 -12 -20 -38 0 -52 C20 -38 22 -12 0 0Z', F.blad, 7) + st('M0 -4 V-30', INK, 4), r)).join('') + stor(146, 194, .8, at(-150, -170, 1, MAT.apple.replace(/M150 104 Q146 70 134 42/g, 'M150 104 Q146 60 150 12')))),
+  bilen_pa_bron: bron(172, 214, 262) + krus([[96, 278], [168, 278]]) + stor(150, 98, .8, at(-150, -162, 1, FORDON.bil)),
+  baten_under_bron: bron(36, 82, 160, rr(120, 148, 76, 60, 8, VIT) + ruta(132, 162, 22, 22) + ruta(164, 162, 22, 22) + rr(110, 136, 98, 16, 7, F.sjo) + sh('M66 204 H240 Q232 262 200 270 H106 Q76 262 66 204Z', F.rod) + st('M82 224 H226', VIT, 8) + sh('M44 262 q11 -11 22 0' + ' t22 0'.repeat(9) + ' V290 H44Z', F.sjo) + krus([[86, 278], [168, 278]])),
+  taget_i_tunneln: st('M100 268 H292', INK, 8) + sh('M8 268 C4 120 56 26 132 26 C204 26 230 100 236 268Z', F.blad) + sh('M108 268 V146 Q108 66 164 66 Q224 66 224 146 V268Z', F.stal) + st('M111 156 H126 M111 206 H126 M122 104 L134 112 M164 70 V84 M208 104 L198 112', INK, 6) + sh('M130 268 V154 Q130 88 168 88 Q208 88 208 154 V268Z', INK, 4) + klipp('tu', stor(292, 247, .8, at(-290, -226, 1, TAG.replace(K.moln(204, 44, .8), '').replace(ci(246, 64, 11, VIT), ''))), 'M130 268 V154 Q130 88 168 88 V0 H300 V300 H130Z') + st('M130 268 V154 Q130 88 168 88', INK, 7),
+  barnet_bakom_gardinen: (p) => { const t = tofs(p), x = t ? 210 : 218; return golv + ror('M18 24 H282', F.tra, 9) + figur({ ...p, rullstol: false }, { hals: [158, 172], huvud: [x, 120], hs: t ? .82 : 1, lut: 5, blick: -4, face: 'skrattar', hoft: [148, 222], v: null, h: null, vb: [[124, 244], [112, 262]], hb: [[158, 244], [166, 262]] })
+    + sh('M24 34 H176 C172 80 166 110 172 140 C200 160 204 206 186 238 Q172 252 156 240 Q140 254 122 240 Q104 254 86 240 Q68 254 50 240 Q34 250 24 238Z', F.rod) + st('M56 44 V226 M90 44 V226 M126 44 C124 110 128 140 132 170 M150 44 C146 100 148 130 152 156 M160 172 Q172 200 164 226', INK, 5) + ci(182, 178, 13, p.skin, 7); },
+  barnet_under_bordet: (p) => golv + at(150, 167, .86, liten(p, 0, 0, { face: 'glad' })) + ror('M36 84 V274 M264 84 V274', F.tra, 14) + rr(10, 58, 280, 30, 12, F.tra),
+  spindeln_pa_vaggen: tavla('va', fl('M0 0 H300 V300 H0Z', F.gradde) + st([40, 95, 150, 205, 260].map((x) => `M${x} 0 V240`).join(' '), F.rosa, 14) + brador(262) + rr(-10, 236, 320, 26, 0, VIT, 7) + stor(150, 122, .82, at(-150, -150, 1, SPINDEL))),
+  trojan_i_ladan: rr(26, 24, 248, 262, 8, F.tra) + rr(12, 10, 276, 28, 10, F.tra) + rr(44, 52, 212, 60, 5, INK, 0) + sh('M46 54 H254 L280 166 H20Z', F.brun) + sh('M70 78 Q72 66 86 66 H214 Q228 66 230 78 L244 176 H56Z', F.rod) + el(150, 78, 40, 13, MUN, 6) + ror('M112 76 Q150 112 188 76', MUN, 7) + fl('M64 126 H237 L239 146 H61Z', F.sol) + st('M64 126 H237 M61 146 H240', INK, 6) + rr(46, 246, 208, 32, 5, F.ljus) + ci(150, 262, 8, F.sol, 6) + rr(10, 160, 280, 74, 10, F.ljus) + ci(70, 198, 13, F.sol) + ci(150, 198, 13, F.sol) + ror('M206 104 C226 116 236 150 232 210', F.rod, 32) + fl('M192 98 L214 90 L222 128 L200 130Z', F.rod) + st('M212 200 H252', INK, 6),
+  fjarilen_pa_nasan: (p) => { const T = tofs(p), Z = T ? 1.04 : 1.2, hs = T ? 1.3 : 1.45, vinge = sh('M0 6 C-4 -26 -26 -46 -44 -40 C-58 -34 -52 4 -34 12 C-46 20 -42 42 -26 42 C-12 42 -2 26 0 10Z', F.sjo, 6) + ci(-35, -20, 7, F.sol, 0) + ci(-26, 27, 5, F.sol, 0);   // the eyes further apart, so that the butterfly has the nose for itself
+    return at(150 * (1 - Z), 158 - 130 * Z, Z, nara(utan(p), 'ingen', { s: hs }) + at(150, 130, hs, [-41, 41].map((x) => el(x, 0, 9.5, 12, INK, 0) + ci(x - (x > 0 ? 5 : -2), -2, 3.6, VIT, 0)).join('') + st('M-13 39 Q0 50 13 39', INK, 6))
+      + stor(150, 145, .76 * hs / 1.45, vinge + K.spegla(vinge, 0) + st('M-3 -14 Q-6 -34 -16 -42 M3 -14 Q6 -34 16 -42', INK, 5) + rr(-7, -20, 14, 56, 7, F.brun, 6))); },
+  grodan_pa_stenen: sh('M34 250 C30 190 74 168 150 168 C226 168 270 190 266 250Z', F.gra) + st('M72 206 Q88 190 112 186 M206 212 L222 220', VIT, 7) + sh('M10 240 q17.5 -14 35 0' + ' t35 0'.repeat(7) + ' V286 H10Z', F.sjo, 7) + krus([[60, 266], [190, 266]]) + stor(150, 106, .66, at(-150, -150, 1, DJUR.groda)),
+  ankan_i_badkaret: ror('M262 160 V92 Q262 62 238 62 Q216 62 216 82', F.gra, 10) + stor(140, 162, .72, at(-165, -232, 1, ANKA)) + sh('M66 250 L56 280 M234 250 L244 280', F.gra, 16) + skum([[44, 152, 15], [70, 146, 17], [100, 150, 16], [132, 146, 16], [164, 150, 17], [196, 146, 16], [228, 148, 18], [254, 154, 14]]) + sh('M30 172 H270 C270 234 244 262 206 262 H94 C56 262 30 234 30 172Z', F.is) + rr(12, 156, 276, 28, 14, VIT),
+  pennan_bakom_orat: (p) => { const q = utan(p), sj = p.har === 'sjal', x = 60; return nara(q, 'glad') + at(x + 2, 128, 1, penna, 14) + (sj ? sh('M40 116 Q46 96 66 100 Q82 108 78 146 Q74 170 56 164 Q36 150 40 116Z', p.hair, 7) : sh('M74 112 C50 98 32 118 38 142 C42 164 58 172 72 164Z', p.skin) + st('M62 126 Q48 124 50 142 Q54 152 64 150', INK, 5)); },
+  glasogonen_pa_huvudet: (p) => nara(utan(p), 'glad') + ((d) => st(d, INK, 11) + st(d, F.sol, 5))('M86 62 L74 88 M214 62 L226 88 M140 58 Q150 48 160 58') + [113, 187].map((x) => `<circle cx="${x}" cy="62" r="27" fill="${VIT}" fill-opacity=".82"/>` + ci(x, 62, 27, 'none', 11) + `<circle cx="${x}" cy="62" r="27" fill="none" stroke="${F.sol}" stroke-width="5"/>`).join(''),
+  snon_pa_taket: tavla('sn', fl('M0 0 H300 V300 H0Z', F.sjo) + rr(-10, 268, 320, 40, 0, VIT) + rr(60, 158, 180, 112, 4, F.gradde) + rr(128, 200, 44, 70, 4, F.brun, 7) + ci(160, 236, 4, INK, 0) + [92, 208].map((x) => K.fonster(x - 18, 186, 36, 38)).join('') + rr(196, 40, 34, 70, 3, F.bark) + sh('M22 180 L150 56 L278 180Z', F.rod) + sh('M26 136 Q22 120 40 108 L128 34 Q150 16 172 34 L260 108 Q278 120 274 136 Q264 152 250 138 Q238 122 224 136 Q210 152 196 134 Q184 116 168 130 Q150 148 134 130 Q120 116 106 134 Q90 152 74 136 Q60 122 48 138 Q34 152 26 136Z', VIT) + sh('M188 48 Q186 28 204 26 Q214 16 226 26 Q242 30 238 48Z', VIT, 7)),
+  getingen_i_glaset: golv + sh('M78 40 Q80 22 96 22 H204 Q220 22 222 40 L240 280 H60Z', F.is) + fl('M82 38 Q84 26 96 26 H204 Q216 26 218 38 L219 54 H81Z', VIT) + st('M78 58 H222', INK, 6) + stor(152, 174, .54, at(-150, -150, 1, VARD.geting)) + st('M92 84 L84 176', VIT, 11) + st('M78 40 Q80 22 96 22 H204 Q220 22 222 40 L240 280 H60Z') + rr(50, 264, 200, 18, 9, F.is),
+  fotterna_i_vattnet: (p) => tavla('fo', fl('M0 0 H300 V300 H0Z', F.is) + [24, 276].map((x) => rr(x - 14, 60, 28, 240, 4, F.brun)).join('') + fl('M0 176 H300 V300 H0Z', F.sjo) + rr(-10, -10, 320, 82, 4, F.tra) + st('M0 38 H300 M62 -10 V38 M150 -10 V38 M238 -10 V38', INK, 6)
+    + foten(p, 106, -1, 226) + foten(p, 194, 1, 226) + rr(70, -20, 72, 116, 13, p.pants) + rr(158, -20, 72, 116, 13, p.pants) + st('M72 78 H140 M160 78 H228', INK, 6) + fl('M0 176 H300 V300 H0Z', F.sjo, .2) + st('M0 176 q15 -12 30 0' + ' t30 0'.repeat(9), INK, 7) + [106, 194].map((x) => st(`M${x - 36} 192 Q${x} 212 ${x + 36} 192`, VIT, 6)).join('') + krus([[36, 252], [230, 256]])),
+  barnet_mellan_mamma_och_pappa: (p) => { const s = .66, S = .88, h = [[110, 208], [190, 208]]; return golv + barn(mamma, 66, S, (x) => ({ v: [x(32, 180), x(34, 212)], h: null, blick: 6 })) + barn(pappa, 234, S, (x) => ({ h: [x(268, 180), x(266, 212)], v: null, blick: -6 })) + barn(p, 150, s, () => ({ v: null, h: null, face: 'skrattar' }))
+    + armen(mamma, 66, S, [92, 163], [102, 186], h[0]) + armen(pappa, 234, S, [208, 163], [198, 186], h[1]) + armen(p, 150, s, [134, 214], [120, 218], h[0]) + armen(p, 150, s, [166, 214], [180, 218], h[1]); },
+};
