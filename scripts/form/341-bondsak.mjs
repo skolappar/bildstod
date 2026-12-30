@@ -17,11 +17,14 @@ const nack = 'M112 128 C146 136 150 104 164 74 L214 92 C204 122 216 150 226 230 
 const hals = blek(sh(nack, F.bark) + HEST), stort = (i) => zoom(-148, -4, 1.5, i);
 const ring = (x, y, r = 9) => ci(x, y, r + 3, F.stal, 6) + ci(x, y, 4, INK, 0);
 
-const band = (c, r, ...p) => sh(slang(p.map(([x, y]) => [x, y, r])), c, 5);                                       // a strap with straight ends, which meet the edge of the head: it goes on round the other side
-const trans = stort(hals + band(F.rod, 4.5, [188, 48], [175, 80], [180, 112], [196, 131], [218, 137]) + band(F.rod, 4.5, [251, 124], [234, 164], [192, 184], [150, 168], [129, 138], [120, 104]) + band(F.rod, 4.5, [190, 54], [208, 57], [231, 43]) + band(F.rod, 4.5, [193, 27], [189, 62], [202, 92], [224, 109], [250, 120])
-  + band(F.rod, 4.5, [251, 54], [237, 90], [239, 132]) + ring(250, 119, 9));
+// a strap that goes on round the other side: it is cut along the edge it crosses, and the edge is dark there. k: the edges, each with a name, its curve and the way back round the strap
+const runt = (n, c, r, k, ...p) => { const d = (q) => slang(p.map(([x, y]) => [x, y, q])); return k.reduce((i, [m, e, z]) => klipp(`b1${n}${m}`, e + z, i), sh(d(r), c, 5)) + k.map(([m, e]) => klipp(`b1${n}${m}k`, d(r + 1.8), st(e, INK, 8))).join(''); };
+const HJASSA = ['h', 'M196 30 C170 20 138 44 132 78', ' V300 H300 V30Z'], MANKAM = ['m', 'M132 78 C126 104 118 116 112 130', ' V300 H300 V78Z'], NOS = ['n', 'M222 42 C250 54 282 84 284 108', ' V300 H100 V42Z'], KAK = ['k', 'M244 130 C228 120 214 120 200 118', ' V0 H300 V130Z'], STRUPE = ['s', 'M214 92 C204 122 216 150 226 230', ' H100 V20 H214Z'];
+const nackrem = (n, c, r, ...p) => runt(n + 'a', c, r, [STRUPE], [167, 54], [164, 82], [174, 108], [193, 125], [212, 130], [226, 131]) + runt(n + 'b', c, r, [HJASSA], [148, 27], [156, 37], [166, 51], [180, 76], [200, 98], ...p);
+const trans = stort(hals + runt('t1', F.rod, 4.5, [MANKAM], [250, 122], [236, 158], [202, 174], [166, 156], [142, 122], [122, 108], [106, 102]) + runt('t2', F.rod, 4.5, [NOS], [176, 64], [198, 54], [216, 51], [229, 46], [237, 32]) + runt('t3', F.rod, 4.5, [NOS, KAK], [262, 43], [252, 57], [240, 76], [233.500, 100], [229.5, 124], [226, 138])
+  + nackrem('t', F.rod, 4.5, [224, 111], [250, 119]) + ring(250, 119, 9));
 const rep = (d) => st(d, INK, 21) + st(d, F.sol, 11);
-const grimma = zoom(-118, 2, 1.32, hals + band(F.sjo, 5.5, [188, 48], [174, 80], [179, 112], [196, 132], [219, 138]) + band(F.sjo, 5.5, [193, 26], [188, 62], [202, 90], [234, 100]) + band(F.sjo, 5.5, [251, 53], [233, 92], [238, 134]) + ci(233, 100, 8, F.stal, 6)
+const grimma = zoom(-118, 2, 1.32, hals + nackrem('g', F.sjo, 5.5, [233, 101]) + runt('g1', F.sjo, 5.5, [NOS], [262, 43], [252, 57], [236, 76], [233.500, 100], [237, 134]) + ci(233, 100, 8, F.stal, 6)
   + rep('M238 160 C240 180 232 196 236 240') + st('M233 170 L243 165 M233 183 L243 178 M230 196 L240 191 M229 209 L240 204 M230 222 L241 217', INK, 4) + rr(232, 144, 12, 18, 4, F.stal, 6) + ring(238, 140, 7));
 const mule = klipp('b1mule', 'M6 6 H294 V310 H6Z', zoom(-232, -10, 1.85, blek(sh('M112 128 C146 136 150 104 164 74 L214 92 C204 122 216 146 222 190 H124 C118 160 108 146 112 128Z', F.bark) + HEST)
   + sh('M250 70 C268 84 284 96 284 110 C284 128 262 138 245 127 C237 110 238 86 250 70Z', F.ros) + el(267, 97, 5, 6.5, INK, 0, -20) + st('M251 117 Q264 123 275 114', INK, 7) + st('M249 100 h.1 M253 108 h.1 M257 100 h.1', INK, 6)));
