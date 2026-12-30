@@ -63,10 +63,11 @@ const pingvinen_simmar = tavla('o22ps', himmel() + vatten(52) + kula([[36, 142, 
 
 const pingvinen_med_unge = golvet + at(2, 2, .98, PING) + at(150 - 150 * .46, 146, .46, linje(del(D236.pingvinunge, '98 92'), 1.6)) + sh('M88 284 Q74 264 98 260 Q120 256 134 266 Q142 274 136 284Z M212 284 Q226 264 202 260 Q180 256 166 266 Q158 274 164 284Z', F.rav);
 
-const SALARM = 'M-74 -26 C-96 6 -92 52 -58 62 C-34 66 -14 44 -4 8 C2 -14 2 -34 -8 -36 C-18 -36 -24 -18 -34 -4 C-42 6 -50 2 -56 -20', salarm = fl(SALARM, F.gra) + st(SALARM);
-const salen_klappar = golvet + sh('M96 246 C64 236 34 244 20 268 C40 284 76 284 104 272Z M196 246 C228 238 250 246 262 268 C244 284 220 284 188 272Z', F.gra) + hel(F.gra, 'M146 24 C196 24 214 58 212 94 C212 124 236 160 236 210 C236 258 204 276 146 276 C88 276 56 258 56 210 C56 160 80 124 80 94 C78 58 96 24 146 24Z') + fl('M100 146 Q146 164 192 146 C222 190 212 264 146 270 C80 264 70 190 100 146Z', VIT)
-  + el(130, 112, 21, 17, F.stal, 6) + el(162, 112, 21, 17, F.stal, 6) + ogon(146, 76, 33, 1.15) + kind(146, 100, 50) + sh('M132 122 H160 Q158 142 146 142 Q134 142 132 122Z', MUN, 7) + at(146, 98, 1.35, nos(0, 0)) + st('M110 108 L84 102 M110 118 L86 122 M182 108 L208 102 M182 118 L206 122', INK, 5)
-  + at(146, 204, 1.08, salarm + K.spegla(salarm, 0)) + st('M126 172 L112 154 M166 172 L180 154', INK, 8);
+// turned to the side, so that the clap is seen beside the body: two flippers right at the clap, the strokes above as in the bank's appladera
+const SKLAPP = 'M224 96 V72 M202 99 L193 80 M252 98 L264 78', simfena = (...l) => hel(F.gra, slang(l), rund(...l[0]), rund(...l.at(-1)));
+const salen_klappar = golvet + sh('M66 254 C40 236 18 236 8 248 C16 258 18 264 12 276 C34 284 62 282 78 274Z', F.gra) + simfena([146, 170, 15], [176, 194, 17], [202, 188, 18], [206, 158, 17], [196, 128, 9]) + hel(F.gra, 'M108 20 C152 20 170 50 168 84 C170 120 186 160 184 206 C182 252 160 276 118 276 H72 C44 276 40 246 50 214 C62 176 56 126 52 90 C48 46 70 20 108 20Z') + fl('M96 146 Q138 152 168 126 C186 170 188 230 166 258 C150 274 124 272 112 260 C92 232 86 184 96 146Z', VIT)
+  + at(114, 84, .9, el(-16, 28, 21, 17, F.stal, 6) + el(16, 28, 21, 17, F.stal, 6) + ogon(0, -10, 33, 1.15) + kind(0, 16, 48) + sh('M-18 34 H18 Q16 60 0 60 Q-16 60 -18 34Z', MUN, 7) + fl('M-9 52 Q0 44 9 52 Q0 60 -9 52Z', F.ros) + at(0, 14, 1.35, nos(0, 0)) + st('M-36 24 L-56 18 M-36 34 L-54 38 M36 24 L56 18 M36 34 L54 38', INK, 5))
+  + simfena([108, 190, 16], [150, 226, 19], [210, 226, 20], [242, 192, 20], [248, 156, 16], [254, 128, 9]) + st(SKLAPP, INK, 19) + st(SKLAPP, F.sol, 9);
 
 const flak = (x, y, w, h) => sh(`M${x} ${y} H${x + w} L${x + w + 16} ${y + h * .45} L${x + w - 10} ${y + h} H${x + 12} L${x - 14} ${y + h * .45}Z`, VIT) + fl(`M${x - 8} ${y + h * .5} H${x + w + 10} L${x + w - 12} ${y + h - 4} H${x + 14}Z`, F.is) + st(`M${x - 14} ${y + h * .45} H${x + w + 16}`, INK, 5);
 const SALU = inre(D142.salunge), SALUNGEN = SALU.slice(SALU.indexOf('<path d="M62 206'));

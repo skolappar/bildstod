@@ -105,9 +105,9 @@ export const B = {
       + rals(-24.6, -10.5, 0) + rals(10.5, 24.6, 0) + tagg(50, 230, .9, F.rod) + rals(-10, 10, -48) + st('M118 238 V252 M182 238 V252', INK, 7)
       + A(p, s, [x - 25, 146], [x - 66, 168], [x - 38, 188]) + A(p, s, [x + 25, 146], [x + 66, 168], [x + 38, 188]); },
   // the plank goes up on the blocks, the car waits in the other hand
-  bygga_en_ramp: (p) => { const s = .96, x = 134; return golv + bil(44, 279, .56, F.rod) + bit(204, 236, 44, 44, F.sjo) + bit(248, 236, 44, 44, F.sol) + bit(204, 192, 44, 44, F.blad) + bit(248, 192, 44, 44, F.sjo)
-    + fig({ ...p, rullstol: false }, s, { ...G, hals: [x, 170], hoft: [x, 222], huvud: [hx(p, x, 90), 112], blick: 7, vb: [[x - 17, 244], [x - 18, 268]], hb: [[x + 17, 244], [x + 18, 268]] }) + at(172, 212, 1, rr(-92, -14, 184, 28, 6, F.tra) + st('M-76 -3 H-20 M34 4 H76', F.bark, 5), -35.5)
-    + A(p, s, [x - 26, 184], [x - 48, 214], [x - 4, 238]) + A(p, s, [x + 26, 184], [x + 40, 210], [x + 60, 194]) + st('M262 172 V182 M280 172 V182', INK, 6); },
+  bygga_en_ramp: (p) => { const s = .86, x = tofs(p) ? 84 : 72; return golv + bit(204, 236, 44, 44, F.sjo) + bit(248, 236, 44, 44, F.sol) + bit(204, 192, 44, 44, F.blad) + bit(248, 192, 44, 44, F.lila)
+    + fig({ ...p, rullstol: false }, s, { ...G, hals: [x, 176], hoft: [x, 226], huvud: [x, 122], blick: 8, vb: [[x - 15, 246], [x - 16, 268]], hb: [[x + 15, 246], [x + 16, 268]] }) + at(145, 215, 1, rr(-102, -12, 204, 24, 5, F.tra) + st('M-84 0 H-30 M10 2 H70', F.bark, 5), -30) + bil(179, 178.5, .6, F.rod, -30)
+    + A(p, s, [x - 23, 188], [x - 42, 218], [x - 4, 246]) + A(p, s, [x + 23, 188], [x + 34, 212], [x + 36, 224]) + ror('M182 98 L246 61 M223 54 L248 60 L241 85', F.blad, 11); },
   // two walls, a car inside, and the roof on its way down
   bygga_ett_garage: (p) => { const s = .9, x = tofs(p) ? 90 : 68; return golv + kna(p, s, x, { lut: 0 }) + fl('M160 158 H280 V276 H160Z', F.natt) + bil(222, 276, .72, F.sol) + [0, 1, 2, 3].map((i) => bit(142, 246 - i * 30, 28, 30, [F.rod, F.sjo, F.blad, F.lila][i]) + bit(264, 246 - i * 30, 28, 30, [F.sjo, F.blad, F.lila, F.rod][i])).join('') + rr(136, 134, 156, 22, 6, F.tra) + sh('M146 118 L216 56 L286 118Z', F.rod) + st('M150 128 V122 M282 128 V122', INK, 6)
     + A(p, s, ax(s, x, -1), [x - 4, 224], [x + 26, 212]) + A(p, s, ax(s, x, 1), [x + 58, 168], [168, 96]); },
