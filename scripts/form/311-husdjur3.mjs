@@ -69,12 +69,13 @@ const kaninen_sitter_i_famnen = (p) => { const x = tofs(p) ? 116 : 104, s = 1.24
 const kattlugn = sh('M-46 -30 L-46 -86 Q-42 -92 -34 -88 L4 -54Z M4 -52 L30 -92 Q38 -94 40 -84 L42 -36Z', F.gra) + fl('M-36 -50 L-36 -74 L-14 -56Z', F.rosa) + sh('M-60 8 C-64 -36 -34 -60 2 -58 C32 -56 50 -40 56 -22 Q76 -20 76 -2 Q76 26 52 32 C24 52 -52 54 -60 8Z', F.gra) + fl('M42 -8 Q56 -18 70 -10 Q76 22 48 28 Q30 30 24 18 Q26 0 42 -8Z', VIT) + sh('M62 -24 Q76 -26 78 -16 Q72 -8 64 -12Z', F.ros, 5) + st('M68 -8 Q64 8 46 8', INK, 5) + oga(18, -20) + st('M34 10 L2 6 M34 18 L4 24', INK, 5);
 const kattsvans = ror('M76 262 C30 270 10 236 28 206 C36 190 52 196 50 208', F.gra, 15);
 const kattgap = kattlugn.replace(/<path d="M68 -8[^>]*>/, sh('M66 0 Q52 10 34 8 Q36 28 54 28 Q66 22 66 0Z', MUN, 5));
-const katten_jagar_svansen = streck('M30 84 Q46 42 88 24 M206 22 Q250 38 270 82 M276 212 Q262 250 226 272')
-  + lemmar(F.gra, [[72, 156, 20], [40, 146, 14], [20, 158, 12]]) + lemmar(F.gra, [[226, 128, 18], [258, 132, 13], [274, 116, 12]])
-  + ror('M70 168 C56 214 74 252 104 252 C126 252 136 242 134 226', F.gra, 16)
-  + hel(F.gra, slang([[74, 160, 32], [88, 106, 31], [144, 74, 32], [204, 92, 31], [232, 140, 29], [234, 190, 26]]), rund(74, 160, 32)) + st('M52 118 L68 124 M84 66 L95 81 M142 44 V60 M202 60 L193 74', F.natt, 7)
-  + lemmar(F.gra, [[80, 170, 20], [44, 200, 14], [30, 224, 12]]) + lemmar(F.gra, [[216, 124, 17], [172, 134, 13], [138, 172, 12]]) + fl(rund(84, 162, 24) + ' ' + rund(222, 120, 21), F.gra)
-  + `<g transform="translate(214 220) scale(-.82 .82) rotate(6)">${kattgap}</g>`;
+const varv = (d) => ror(d, F.blad, 10);   // the way round, on the ground
+const katten_jagar_svansen = varv('M252 284 Q292 274 280 234 M262 246 L279 232 L294 248') + varv('M18 222 Q8 266 48 280 M36 262 L50 281 L28 291') + at(18, 0, .9, lemmar(F.gra, [[92, 206, 18], [108, 236, 13], [102, 258, 11]])
+  + ror('M64 192 C22 178 10 112 40 76 C60 52 94 56 106 84', F.gra, 17)
+  + hel(F.gra, slang([[80, 196, 34], [130, 208, 33], [186, 198, 36], [214, 158, 35], [204, 122, 32]]), rund(80, 196, 34), slang([[78, 208, 26], [56, 242, 15], [62, 264, 12]]), rund(63, 264, 13), slang([[204, 208, 22], [194, 244, 14], [198, 268, 12]]), rund(199, 268, 13))
+  + lemmar(F.gra, [[178, 188, 18], [138, 172, 13], [110, 134, 12]]) + fl(rund(184, 190, 21), F.gra) + st('M104 130 V138 M113 126 V134', INK, 4)
+  + `<g transform="translate(198 96) scale(-.94 .94) rotate(4)">${kattgap}</g>`
+  + streck('M84 36 Q98 38 108 48 M66 26 Q90 20 112 28'));
 
 const fonsterdorr = rr(150, 8, 142, 274, 6, VIT) + rr(170, 28, 102, 190, 4, F.is) + fl('M173 160 Q220 146 269 158 V215 H173Z', F.blad) + st('M172 160 Q220 146 270 158', INK, 6) + st('M222 214 V178', INK, 13) + st('M222 214 V178', F.tall, 5) + [0, 72, 144, 216, 288].map((v) => at(222, 160, 1, el(0, -15, 8, 11, F.rod, 5), v)).join('') + ci(222, 160, 8, F.sol, 5) + st('M171 218 H271') + ror('M278 240 H252', F.sol, 10);
 const katten_vill_ut = golvet + fonsterdorr + at(-6, 6, 1, kattsvans + sitt(F.gra)) + fl('M140 174 H168 C176 196 174 214 168 230 C150 222 136 196 140 174Z', VIT) + lemmar(F.gra, [[146, 200, 16], [172, 182, 13], [186, 148, 12]]) + st('M180 142 V150 M191 142 V150', INK, 5) + at(112, 114, .96, kattlugn, -26);
@@ -99,10 +100,12 @@ const rida_pa_ponnyn = (p) => { const x = 102, s = .62; return at(4, 24, .92, D5
   + st('M236 158 Q190 178 146 150', INK, 6) + armen(p, x, s, [112, 126], [124, 148], [148, 148]); };
 
 const hv21 = (x, w, y) => `<path d="${lem(x, y - 22, w, y)}" fill="${INK}"/>`, folhuvud = fran(inre(D30.fol), '<path d="M212 42 L220 8');
-const folet_springer = tavla('fol21', fl('M0 0 H300 V300 H0Z', F.is) + mark(166, F.blad, 14) + zoom(22, 66, .36, blek(D7.hast)) + gras([[40, 274], [150, 280], [262, 276]]),
-  streck('M22 176 H48 M18 196 H40') + at(24, 26, .84, sh('M84 146 C62 118 40 116 26 128 Q36 132 34 140 Q24 142 20 152 Q34 152 38 160 C54 168 74 166 88 158Z', F.brun)
-  + folben([[108, 172, 17], [90, 222, 10], [58, 262, 8]]) + folben([[186, 172, 15], [214, 222, 10], [242, 266, 8]])
-  + hel(F.bark, slang([[104, 162, 28], [144, 160, 25], [184, 156, 28]]), rund(104, 162, 28), rund(184, 156, 28), slang([[184, 150, 27], [208, 122, 22], [220, 98, 21]]), slang([[96, 168, 23], [54, 208, 10.5], [6, 236, 8]]), slang([[194, 168, 19], [246, 188, 10.5], [288, 224, 8]])) + hov([[54, 208, 10], [6, 236, 8]], INK, 15) + hov([[246, 188, 10], [288, 224, 8]], INK, 15) + at(26, 24, .94, folhuvud)));
+// small beside its mother, who stands still; the mane of a foal is a short brush
+const folhuvudet = folhuvud.replace(/<path d="M194 26[^>]*>/, sh('M208 26 L192 12 L184 28 L166 22 L163 40 L144 42 L148 60 L131 66 L139 82 L124 92 L138 112 C150 108 156 100 160 88 C164 72 176 62 196 52 Q212 44 208 26Z', F.brun));
+const folet_springer = tavla('fol21', fl('M0 0 H300 V300 H0Z', F.is) + mark(150, F.blad, 12) + gras([[30, 262], [96, 280]]) + zoom(4, 6, .73, D7.hast),
+  streck('M92 222 H116 M82 242 H108') + zoom(130, 136, .52, sh('M88 142 L70 118 L62 130 L44 112 L42 128 L22 124 L32 142 L16 152 L34 158 L30 172 L50 166 L60 176 L88 160Z', F.brun)
+  + folben([[108, 172, 17], [88, 222, 10], [56, 262, 8]]) + folben([[186, 172, 15], [214, 222, 10], [246, 262, 8]])
+  + hel(F.bark, slang([[104, 162, 27], [144, 160, 25], [184, 156, 27]]), rund(104, 162, 27), rund(184, 156, 27), slang([[184, 150, 26], [208, 122, 22], [220, 98, 21]]), slang([[96, 168, 22], [52, 206, 10.5], [4, 230, 8]]), slang([[194, 168, 19], [244, 184, 10.5], [288, 216, 8]])) + hov([[52, 206, 10], [4, 230, 8]], INK, 15) + hov([[244, 184, 10], [288, 216, 8]], INK, 15) + at(26, 24, .94, folhuvudet)));
 
 // ---- the farm
 const koP = sh('M-14 -44 C-40 -52 -46 -76 -34 -92 C-28 -76 -12 -70 4 -58Z', F.gradde) + sh('M-54 6 C-62 -36 -34 -60 2 -54 C32 -50 48 -40 66 -36 C98 -40 114 -20 108 -2 Q106 30 80 34 L24 40 C2 56 -48 48 -54 6Z', VIT) + fl('M-50 4 C-56 -32 -32 -54 0 -50 C24 -46 38 -40 44 -34 C48 -8 24 10 2 8 C-20 10 -34 24 -40 26 Q-48 18 -50 4Z', INK) + fl('M66 -32 C92 -36 108 -20 104 -4 Q102 26 80 30 L66 31 C52 -4 54 -22 66 -32Z', F.rosa) + st('M66 -34 C52 -14 54 14 66 34', INK, 6) + el(94, -18, 6, 7, INK, 0) + st('M104 10 Q92 20 76 16', INK, 6);
@@ -150,5 +153,5 @@ const stada_kaninburen = (p) => { const x = tofs(p) ? 70 : 60, s = .84, halm = '
 
 const alla = { stada_kaninburen, katten_sover_i_knat, katten_jagar_svansen, katten_vill_ut, hasten_ater_ho, rida_pa_ponnyn, mata_lammet_med_flaska, marsvinen_sitter_tillsammans, valpen_sover_i_knat, hunden_skaller, hunden_far_medicin, hunden_har_tratt, kattungen_sover, valpen_springer, grisungarna_diar, kon_ater_gras, tuppen_gal, folet_springer, katten_tittar_pa_faglar, kaninen_sitter_i_famnen, hunden_nosar_pa_handen, ankungarna_simmar, hamstern_kommer_ut_ur_huset, hunden_vantar_pa_maten, odlan_i_terrariet };
 // Each picture in the middle of its surface: [dx, dy, scale]
-const plats = { katten_jagar_svansen: [9, 6, .96], marsvinen_sitter_tillsammans: [13, -10, .93], stada_kaninburen: [12, 4, .94], katten_sover_i_knat: [11, 20, .925], katten_vill_ut: [5, 3, .98], mata_lammet_med_flaska: [7, 14, .93], valpen_springer: [4, 0, .98], grisungarna_diar: [2, 6, .96], kon_ater_gras: [5, -30, .98], tuppen_gal: [10, 10, .945], katten_tittar_pa_faglar: [10, 1, .96], kaninen_sitter_i_famnen: [16, 15, .95], hunden_nosar_pa_handen: [13, -8, .955], hunden_vantar_pa_maten: [2, 2, .98] };
+const plats = { katten_jagar_svansen: [2, 6, .95], marsvinen_sitter_tillsammans: [13, -10, .93], stada_kaninburen: [12, 4, .94], katten_sover_i_knat: [11, 20, .925], katten_vill_ut: [5, 3, .98], mata_lammet_med_flaska: [7, 14, .93], valpen_springer: [4, 0, .98], grisungarna_diar: [2, 6, .96], kon_ater_gras: [5, -30, .98], tuppen_gal: [10, 10, .945], katten_tittar_pa_faglar: [10, 1, .96], kaninen_sitter_i_famnen: [16, 15, .95], hunden_nosar_pa_handen: [13, -8, .955], hunden_vantar_pa_maten: [2, 2, .98] };
 export const B = lagg(alla, plats);
