@@ -1,7 +1,7 @@
 // Things of the stable and the farm. What belongs to an animal sits on a pale animal; tools and heaps are drawn alone and large.
 import * as K from './kit.mjs';
 import { blek } from './delar.mjs';
-import { hel, lem, ull, gras, SKALLE } from './54-djur3.mjs';
+import { hel, lem, ull, gras, slang, SKALLE } from './54-djur3.mjs';
 import { zoom } from './166-djurkropp.mjs';
 import { tavla, klipp, prick } from './207-djurgor1.mjs';
 import { himmel, mark, grasplan } from './237-djurgor3.mjs';
@@ -17,11 +17,12 @@ const nack = 'M112 128 C146 136 150 104 164 74 L214 92 C204 122 216 150 226 230 
 const hals = blek(sh(nack, F.bark) + HEST), stort = (i) => zoom(-148, -4, 1.5, i);
 const ring = (x, y, r = 9) => ci(x, y, r + 3, F.stal, 6) + ci(x, y, 4, INK, 0);
 
-const trans = stort(hals + rem('M190 50 Q206 54 225 45', F.rod) + rem('M189 48 C176 78 180 104 196 117', F.rod) + rem('M190 34 C186 66 192 96 212 106 L248 119', F.rod) + rem('M240 54 C230 76 229 104 236 126', F.rod)
-  + rem('M250 124 C238 178 182 190 148 164 C132 150 126 134 123 112', F.rod) + ring(250, 120, 9));
+const band = (c, r, ...p) => sh(slang(p.map(([x, y]) => [x, y, r])), c, 5);                                       // a strap with straight ends, which meet the edge of the head: it goes on round the other side
+const trans = stort(hals + band(F.rod, 4.5, [188, 48], [175, 80], [180, 112], [196, 131], [218, 137]) + band(F.rod, 4.5, [251, 124], [234, 164], [192, 184], [150, 168], [129, 138], [120, 104]) + band(F.rod, 4.5, [190, 54], [208, 57], [231, 43]) + band(F.rod, 4.5, [193, 27], [189, 62], [202, 92], [224, 109], [250, 120])
+  + band(F.rod, 4.5, [251, 54], [237, 90], [239, 132]) + ring(250, 119, 9));
 const rep = (d) => st(d, INK, 21) + st(d, F.sol, 11);
-const grimma = zoom(-118, 2, 1.32, hals + rem('M189 46 C176 80 184 108 200 118', F.sjo, 10) + rem('M190 34 C186 66 190 92 230 100', F.sjo, 10) + rem('M242 52 C230 74 228 104 234 130', F.sjo, 10) + ci(231, 100, 8, F.stal, 6)
-  + rep('M235 156 C232 184 256 186 262 200') + st('M230 166 L239 162 M232 178 L242 172 M241 189 L249 182 M250 197 L258 190', INK, 4) + st('M262 204 L256 220 M264 204 L268 220 M266 202 L280 214', INK, 13) + st('M262 204 L256 220 M264 204 L268 220 M266 202 L280 214', F.sol, 4) + ci(262, 201, 9, F.sol, 6) + rr(229, 140, 12, 18, 4, F.stal, 6) + ring(235, 136, 7));
+const grimma = zoom(-118, 2, 1.32, hals + band(F.sjo, 5.5, [188, 48], [174, 80], [179, 112], [196, 132], [219, 138]) + band(F.sjo, 5.5, [193, 26], [188, 62], [202, 90], [234, 100]) + band(F.sjo, 5.5, [251, 53], [233, 92], [238, 134]) + ci(233, 100, 8, F.stal, 6)
+  + rep('M238 160 C240 180 232 196 236 240') + st('M233 170 L243 165 M233 183 L243 178 M230 196 L240 191 M229 209 L240 204 M230 222 L241 217', INK, 4) + rr(232, 144, 12, 18, 4, F.stal, 6) + ring(238, 140, 7));
 const mule = klipp('b1mule', 'M6 6 H294 V310 H6Z', zoom(-232, -10, 1.85, blek(sh('M112 128 C146 136 150 104 164 74 L214 92 C204 122 216 146 222 190 H124 C118 160 108 146 112 128Z', F.bark) + HEST)
   + sh('M250 70 C268 84 284 96 284 110 C284 128 262 138 245 127 C237 110 238 86 250 70Z', F.ros) + el(267, 97, 5, 6.5, INK, 0, -20) + st('M251 117 Q264 123 275 114', INK, 7) + st('M249 100 h.1 M253 108 h.1 M257 100 h.1', INK, 6)));
 
@@ -89,8 +90,11 @@ const samaskin = tavla('b1saa', himl + fl('M0 212 H300 V300 H0Z', F.brun) + trak
   + sh('M14 66 H172 L146 148 H40Z', F.rod) + sh('M20 66 q14 -20 32 -12 q18 -16 38 -2 q20 -14 38 0 q22 -6 38 14Z', F.sol, 7) + st('M8 68 H178', INK, 17) + st('M8 68 H178', F.ros, 5) + ror('M160 124 L204 152', F.gra, 7) + [[14, 262], [38, 266], [62, 260], [86, 266], [110, 260], [134, 266]].map(([x, y]) => el(x, y, 8, 5.5, F.sol, 5, -20)).join('') + st('M176 236 h22 M222 252 h24 M186 272 h24 M252 278 h22 M256 232 h20', INK, 6));
 const komocka = grasplan(166) + zoom(150, 14, .5, blek(D7.ko)) + at(0, 14, 1, sh('M30 222 C14 196 50 172 92 172 C116 160 178 160 202 170 C248 168 282 190 272 218 C278 246 226 262 180 256 C146 268 98 266 78 254 C44 254 22 240 30 222Z', F.brun)
   + st('M72 214 C68 192 118 184 152 186 C196 186 226 196 220 214 C214 234 160 238 128 232 C104 226 108 208 138 206 C160 204 176 208 172 214', INK, 7)) + fluga(104, 118, 1.5) + st('M44 128 q8 -16 18 -2 q10 14 20 -4', INK, 5) + gras([[36, 192]]);
-const klov = zoom(-2, 118, .6, blek(D7.ko)) + blek(sh('M158 10 H254 C248 60 242 92 246 124 C250 142 260 150 262 172 H150 C152 150 162 142 166 124 C170 92 164 60 158 10Z', VIT) + st('M176 92 Q206 102 236 92', INK, 6))
-  + sh('M176 176 Q168 196 178 204 Q194 200 194 178Z M236 176 Q244 196 234 204 Q218 200 218 178Z', F.brun, 6) + sh('M202 194 C176 180 152 182 146 196 C136 226 126 252 126 268 Q126 282 142 282 H186 Q200 282 201 262Z', F.brun) + sh('M210 194 C236 180 260 182 266 196 C276 226 286 252 286 268 Q286 282 270 282 H226 Q212 282 211 262Z', F.brun) + st('M160 212 L152 254 M252 212 L260 254', F.tra, 7);
+// one hoof from the front: two halves with a gap that opens downwards, the hair of the leg hanging over them, and the print it has left
+const halva = 'M93 148 C62 144 34 164 24 196 C14 228 22 262 46 276 Q74 290 88 270 C98 240 86 190 93 148Z', andra = 'M103 148 C134 144 162 164 172 196 C182 228 174 262 150 276 Q122 290 108 270 C98 240 110 190 103 148Z';
+const klov = sh('M196 154 C200 134 226 140 240 134 C262 126 288 142 286 168 C296 192 292 216 290 238 C292 266 270 282 248 278 C226 288 198 280 198 256 C188 232 200 212 194 192 Q190 172 196 154Z', F.tra) + fl('M239 256 C214 266 204 244 208 218 C212 192 224 172 236 158 C242 190 236 224 239 256Z M247 256 C272 266 282 244 278 218 C274 192 262 172 250 158 C244 190 250 224 247 256Z', F.brun)
+  + sh(halva, F.brun) + sh(andra, F.brun) + st('M34 206 Q56 194 80 202 M30 236 Q54 224 80 232 M162 206 Q140 194 116 202 M166 236 Q142 224 116 232', F.tra, 6)
+  + blek(sh('M52 10 H144 C140 48 138 74 144 96 C158 108 166 126 166 152 L148 146 L138 164 L122 152 L98 170 L74 152 L58 164 L48 146 L30 152 C30 126 38 108 52 96 C58 74 56 48 52 10Z', VIT) + fl('M56 14 H110 C114 42 102 62 84 64 C70 66 64 58 62 52 C62 38 58 26 56 14Z', INK) + st('M84 82 l-4 18 M114 78 l4 18 M62 118 l-6 14 M98 116 v18 M134 118 l6 14 M126 36 l2 18', INK, 6));
 const hasttacke = golv(278) + zoom(2, 6, 1, blek(D7.hast)) + zoom(2, 6, 1, sh('M58 134 C82 126 118 138 148 116 L156 98 C172 108 192 112 208 108 C206 130 218 146 219 176 L216 214 Q190 222 176 206 L170 222 Q110 230 48 218 C44 180 42 150 58 134Z', F.sjo) + st('M52 202 Q110 214 174 206', F.sol, 9) + rem('M150 122 C168 136 190 136 210 128', F.sol, 6) + rem('M118 224 C140 250 160 246 178 212', F.sol, 5) + st('M80 152 V194 M112 154 V198 M144 146 V198', F.natt, 6));
 
 const koh = (x, y, s) => zoom(x, y, s, D7.ko);
@@ -101,9 +105,9 @@ const saltsten = zoom(-104, -8, 1.12, blek(sh('M112 128 C146 136 150 104 164 74 
   + sh('M176 126 Q196 124 214 130 Q224 142 214 152 Q196 156 174 144Z', F.ros, 7)) + sh('M190 282 Q242 264 292 282Z', F.blad, 7);
 const ridbana = (p) => {
   const st1 = (a, b, y, h) => { const n = Math.round((b - a) / 44); return Array.from({ length: n + 1 }, (_, i) => rr(a + (b - a) * i / n - 5, y - h, 10, h, 3, VIT, 5)).join('') + ror(`M${a} ${y - h * .72} H${b}`, VIT, 1).replace(/stroke-width="1"/g, 'stroke-width="4"'); };
-  return sh('M50 74 H250 L292 270 H8Z', F.ljus) + st1(50, 250, 80, 34) + zoom(126, 78, .46, B9.rida(p)) + ror('M50 58 L10 246 M250 58 L290 246', VIT, 4)
-    + ror('M58 142 V196 M118 142 V196', VIT, 6) + ror('M58 154 H118', F.rod, 6) + ror('M58 174 H118', F.sjo, 6) + st('M70 218 q10 8 20 0 M120 222 q10 8 20 0', F.tra, 6) + st1(10, 290, 284, 46);
+  return sh('M50 74 H250 L292 270 H8Z', F.ljus) + st1(50, 250, 80, 34) + ror('M50 58 L10 246 M250 58 L290 246', VIT, 4)
+    + ror('M42 158 V210 M94 158 V210', VIT, 5) + ror('M42 170 H94', F.rod, 5) + ror('M42 188 H94', F.sjo, 5) + at(82, 48, .67, B9.rida(p)) + st1(10, 290, 284, 40);
 };
 const alla = { trans, grimma, sadel, stigbygel, hastsko, ryktborste, hobal, foderhink, ridstovlar, ridbana, ridspo, elstangsel, mjolkmaskin, sack_med_ull, silo, godselhog, harv, samaskin, komocka, mule, klov, hasttacke, hovkrats, kohage, saltsten };
-const plats = { hobal: [6, -8, .96], ridstovlar: [7, 8, .96], ridbana: [5, 0, .97], ridspo: [2, 0, .98], elstangsel: [6, 3, .96], mjolkmaskin: [10, 5, .96], sack_med_ull: [-8, 6, .93], klov: [6, 3, .97], stigbygel: [0, 4], hovkrats: [16, 10] };
+const plats = { hobal: [6, -8, .96], ridstovlar: [7, 8, .96], ridbana: [5, 0, .97], ridspo: [2, 0, .98], elstangsel: [6, 3, .96], mjolkmaskin: [10, 5, .96], sack_med_ull: [-8, 6, .93], klov: [-1, 4], stigbygel: [0, 4], hovkrats: [16, 10] };
 export const B = Object.fromEntries(Object.entries(alla).map(([k, v]) => { const q = plats[k], f = (i) => at(q[0], q[1], q[2] || 1, i); return [k, !q ? v : typeof v === 'function' ? (p) => f(v(p)) : f(v)]; }));

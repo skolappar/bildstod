@@ -2,6 +2,7 @@
 import * as K from './kit.mjs';
 import { blek, vrid, tofs } from './delar.mjs';
 import { stor } from './42-verb1.mjs';
+import { B as HEMMA3 } from './38-hemma3.mjs';
 const { F, INK, BARN, st, sh, fl, el, ci, rr, ror, at, huvud, nara } = K;
 const VIT = '#fff';
 const golv = K.golv(280, 14, 286), glans = (d, w = 7) => st(d, VIT, w), prick = (l, r, c, w = 0) => l.map(([x, y]) => ci(x, y, r, c, w)).join('');
@@ -99,11 +100,9 @@ export const B = {
   blommig_klanning: galge(150, 50, 62) + sh('M104 72 C70 72 48 96 44 124 L82 142 L108 118Z M196 72 C230 72 252 96 256 124 L218 142 L192 118Z', F.sol) + `<clipPath id="blkl"><path d="M106 66 H124 Q150 100 176 66 H194 Q210 104 192 150 C214 190 246 230 262 276 Q150 300 38 276 C54 230 86 190 108 150 Q90 104 106 66Z"/></clipPath>` + sh('M106 66 H124 Q150 100 176 66 H194 Q210 104 192 150 C214 190 246 230 262 276 Q150 300 38 276 C54 230 86 190 108 150 Q90 104 106 66Z', F.sol)
     + '<g clip-path="url(#blkl)">' + blomma(150, 122, 21, F.rod, VIT) + blomma(108, 196, 28, F.rod, VIT) + blomma(168, 188, 26, F.lila, VIT) + blomma(78, 256, 28, F.sjo, VIT) + blomma(142, 250, 30, F.rosa, F.rod) + blomma(212, 252, 30, F.rod, VIT) + sh('M118 230 q-16 -4 -18 -18 q16 2 18 18Z M190 220 q14 -8 26 0 q-12 12 -26 0Z M176 268 q12 -10 24 -2 q-10 12 -24 2Z', F.blad, 5) + '</g>' + st('M108 150 Q150 162 192 150', INK, 22) + st('M108 150 Q150 162 192 150', F.tall, 9) + st('M106 66 H124 Q150 100 176 66 H194 Q210 104 192 150 C214 190 246 230 262 276 Q150 300 38 276 C54 230 86 190 108 150 Q90 104 106 66Z') + blomma(70, 108, 15, F.rod, VIT, 5) + blomma(230, 108, 15, F.rod, VIT, 5),
 };
-// ---- the wooden food: held together with velcro, wood where it is cut
-const karr = (x, y, s = 1) => at(x, y, s, rr(-11, -12, 22, 24, 4, F.gra, 5) + prick([[-4, -5], [4, -5], [-4, 4], [4, 4]], 2.2, INK));
-const skiva = (x, ry) => el(x, 0, 17, ry, F.ljus, 7) + karr(x, 0, .78);
-B.leksaksmat = rr(8, 26, 284, 262, 30, F.tra) + ci(264, 54, 9, VIT, 6)
-  + at(0, 98, 1, st('M52 0 C34 -8 26 -22 30 -40 M50 2 C32 0 20 -8 14 -18 M52 6 C36 14 26 16 18 14', INK, 18) + st('M52 0 C34 -8 26 -22 30 -40 M50 2 C32 0 20 -8 14 -18 M52 6 C36 14 26 16 18 14', F.blad, 7)
-    + sh('M110 -40 H72 Q44 -36 44 0 Q44 36 72 40 H110Z', F.orange) + skiva(110, 40) + sh('M184 -34 L148 -37 Q132 0 148 37 L184 34Z', F.orange) + skiva(184, 34) + sh('M222 -29 Q206 0 222 29 Q262 20 282 4 Q286 0 282 -4 Q262 -20 222 -29Z', F.orange) + st('M70 -18 H82 M62 10 H76 M160 14 H172 M240 -8 H252', INK, 5))
-  + ci(72, 216, 50, F.rod) + ci(72, 216, 36, F.ljus, 5) + st('M50 208 Q56 192 74 192', F.tra, 5) + karr(72, 218, 1.2) + ci(168, 220, 46, F.rod) + sh('M168 184 L174 200 L190 200 L178 212 L182 228 L168 218 L154 228 L158 212 L146 200 L162 200Z', F.blad, 5) + st('M168 206 V192', INK, 6) + glans('M136 214 Q138 200 146 192', 6)
-  + at(252, 216, 1, sh('M-16 -58 Q14 -52 16 -10 V10 H-16Z', F.ljus, 7) + rr(-15, 8, 30, 52, 11, F.sjo, 7));
+// ---- the wooden food: painted wood, pale wood with year rings where it is cut, and the teddy is the guest
+const arsringar = (x, y, rx, ry) => el(x, y, rx, ry, F.ljus, 7) + el(x, y, rx * .58, ry * .58, 'none', 4).replaceAll(INK, F.bark) + el(x, y, rx * .2, ry * .2, F.bark, 0);
+B.leksaksmat = at(150 - 150 * .6, -5, .6, HEMMA3.gosedjur) + rr(8, 132, 284, 158, 26, F.sjo)
+  + at(0, 180, 1, sh('M124 -32 H84 Q52 -30 52 0 Q52 30 84 32 H124Z', F.orange) + st('M54 0 C36 -4 26 -14 28 -28 M54 3 C36 8 28 12 22 20', INK, 18) + st('M54 0 C36 -4 26 -14 28 -28 M54 3 C36 8 28 12 22 20', F.blad, 7) + st('M84 -14 H98 M76 10 H92', INK, 5) + arsringar(126, 0, 21, 33) + sh('M174 -28 Q160 0 174 28 Q222 24 264 5 Q270 0 264 -5 Q222 -24 174 -28Z', F.orange) + st('M196 -6 H210 M216 8 H228', INK, 5))
+  + ci(56, 250, 33, F.rod, 7) + arsringar(56, 250, 23, 23) + ci(138, 250, 33, F.rod, 7) + sh('M138 228 L144 241 L158 242 L147 251 L151 265 L138 257 L125 265 L129 251 L118 242 L132 241Z', F.blad, 5)
+  + at(230, 250, 1, sh('M-46 -12 Q-16 -30 14 -17 V13 H-30 Q-44 8 -46 -12Z', F.ljus, 7) + st('M-32 -8 Q-12 -16 4 -11', F.bark, 4) + rr(12, -18, 42, 32, 11, F.sol, 7));
