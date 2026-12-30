@@ -91,9 +91,11 @@ export const B = {
   torka_hunden: (p) => { const c = inte(p, F.rav, F.sol); return K.golv(284, 8, 292) + bild(B7.hund, 160, 158, .96) + sh('M26 168 Q22 112 66 114 Q100 106 124 122 Q146 140 146 176 L164 238 L148 228 L134 246 L118 232 L100 248 L84 234 L66 248 L50 234 L30 246 L20 230Z', c) + st('M30 212 Q60 222 92 216 Q126 222 154 210', VIT, 10) + st('M88 134 Q94 160 86 190 M122 150 Q120 170 128 190', INK, 5)
     + arma(p, 'M30 -20 L58 74', 38) + greppv(p, 72, 112, 60, 1.05) + arma(p, 'M-20 262 L14 206', 38) + greppv(p, 46, 178, -20, 1.05) + droppar([[176, 262, .9], [150, 58, 1], [274, 54, 1], [280, 200, 1], [180, 24, .9], [264, 246, .9], [20, 88, .9]]) + fart('M100 78 Q112 80 120 88 M16 142 Q8 156 10 170'); },
 
-  // the chair is up in the arms, on its way to the table
-  bara_stolen_till_bordet: (p) => { const s = .68, x = tofs(p) ? 69 : 62, h = [x, 200], c = inte(p, F.rod, F.sjo); return golv + ror('M200 184 V272 M278 184 V272', F.tra, 12) + rr(184, 164, 108, 22, 9, F.tra) + ror('M142 70 Q206 24 238 128 M211 111 L238 128 L252 99', F.blad, 11)
-    + fg(p, { cx: x, s, hals: h, hoft: [x - 3, 236], blick: 9, vb: [[x - 18, 252], [x - 34, 267]], hb: [[x + 14, 252], [x + 26, 267]], tar: [1, 1] }) + ror('M122 92 V226 M162 182 V226', c, 12) + rr(110, 166, 64, 20, 9, c) + ar(p, s, h, 1, [x + 44, 190], [124, 142]) + ar(p, s, h, -1, [x + 6, 238], [134, 194]) + fart('M122 252 V262 M162 252 V262'); },
+  // both hands on the chair in front of the body; its empty place waits on the floor at the table, and the arrow runs along the floor to it
+  bara_stolen_till_bordet: (p) => { const s = .75, x = tofs(p) ? 70 : 65, h = [x, 194], c = inte(p, F.rod, F.sjo), l = c === F.rod ? F.rosa : F.is;
+    return golv + ror('M250 192 V272 M280 192 V272', F.tra, 10) + sh('M184 152 H203 V212 H242 V280 H223 V232 H203 V280 H184Z', l, 5).replace('stroke-linecap', 'stroke-dasharray="11 10" stroke-linecap') + rr(214, 172, 78, 20, 8, F.tra)
+      + fg(p, { cx: x, s, hals: h, hoft: [x - 2, 232], blick: 9, vb: [[x - 18, 250], [x - 34, 266]], hb: [[x + 14, 250], [x + 24, 266]], tar: [1, 1] })
+      + ror('M126 112 V228 M162 184 V228', c, 11) + rr(116, 170, 58, 18, 8, c) + ar(p, s, h, 1, [x + 46, 190], [126, 146]) + ar(p, s, h, -1, [x + 6, 234], [140, 194]) + ror('M122 262 H168 M155 249 L169 262 L155 275', F.blad, 7); },
 
   // one end of the rug goes up: the bare floor and a toy car come out from under it
   lyfta_undan_mattan: (p) => { const s = .8, x = tofs(p) ? 216 : 228, h = [x, 178], kant = (d) => st(d, INK, 5); return fl('M6 188 H294 V294 H6Z', F.ljus) + st('M8 188 H292 M8 224 H292 M8 260 H292 M250 188 V224 M60 260 V292 M200 260 V292', F.tra, 5) + fg(p, { cx: x, s, blick: -9, lut: -5, hals: h, face: 'oppen' })
