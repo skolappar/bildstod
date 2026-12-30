@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { inflateSync } from 'node:zlib';
-import { png8 } from '../scripts/png8.mjs';
+import { png8 } from '../src/lib/png8.js';
 
 // Reads the picture back: palette, rows, colours.
 const las = (b) => {
