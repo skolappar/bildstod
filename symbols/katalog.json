@@ -93998,5 +93998,7270 @@
    "obehagligt"
   ],
   "subject": "drawn by hand in scripts/form (258-fraser17)"
+ },
+ {
+  "id": "mamma_borstar_haret",
+  "namn": "Mamma borstar håret",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mamma borstar håret",
+   "mamma",
+   "borsta håret",
+   "hårborste",
+   "reda ut",
+   "morgonrutin"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "mamma_lyfter_barnet",
+  "namn": "Mamma lyfter barnet",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mamma lyfter barnet",
+   "mamma",
+   "lyfta",
+   "lyfta upp",
+   "högt upp",
+   "bära"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "mamma_pumpar_cykeln",
+  "namn": "Mamma pumpar cykeln",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mamma pumpar cykeln",
+   "mamma",
+   "pumpa",
+   "cykelpump",
+   "cykel",
+   "däck",
+   "punktering"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "mamma_springer",
+  "namn": "Mamma springer",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mamma springer",
+   "mamma",
+   "springa",
+   "jogga",
+   "löpning",
+   "träna"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "pappa_leker_med_barnet",
+  "namn": "Pappa leker med barnet",
+  "kategori": "kommunikation",
+  "sokord": [
+   "pappa leker med barnet",
+   "pappa",
+   "leka",
+   "rida på ryggen",
+   "häst",
+   "busa"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "pappa_borstar_barnets_har",
+  "namn": "Pappa borstar barnets hår",
+  "kategori": "kommunikation",
+  "sokord": [
+   "pappa borstar barnets hår",
+   "pappa",
+   "borsta håret",
+   "hårborste",
+   "reda ut",
+   "morgonrutin"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "pappa_badar_bebisen",
+  "namn": "Pappa badar bebisen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "pappa badar bebisen",
+   "pappa",
+   "bada",
+   "bebis",
+   "badbalja",
+   "tvätta",
+   "skum"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "pappa_grillar",
+  "namn": "Pappa grillar",
+  "kategori": "kommunikation",
+  "sokord": [
+   "pappa grillar",
+   "pappa",
+   "grilla",
+   "grill",
+   "korv",
+   "sommar"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "pappa_vinkar_hejda",
+  "namn": "Pappa vinkar hejdå",
+  "kategori": "kommunikation",
+  "sokord": [
+   "pappa vinkar hejdå",
+   "pappa",
+   "vinka",
+   "hejdå",
+   "lämna",
+   "gå till jobbet",
+   "lämning"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "mormor_dricker_te",
+  "namn": "Mormor dricker te",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mormor dricker te",
+   "mormor",
+   "dricka",
+   "te",
+   "tekopp",
+   "tekanna",
+   "fika"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "mormor_sjunger",
+  "namn": "Mormor sjunger",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mormor sjunger",
+   "mormor",
+   "sjunga",
+   "sång",
+   "noter",
+   "musik"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "mormor_sar_fron",
+  "namn": "Mormor sår frön",
+  "kategori": "kommunikation",
+  "sokord": [
+   "mormor sår frön",
+   "mormor",
+   "så",
+   "frön",
+   "odla",
+   "jord",
+   "plantera"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "morfar_matar_ankorna",
+  "namn": "Morfar matar ankorna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "morfar matar ankorna",
+   "morfar",
+   "mata",
+   "ankor",
+   "änder",
+   "bröd",
+   "damm"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "morfar_berattar_en_saga",
+  "namn": "Morfar berättar en saga",
+  "kategori": "kommunikation",
+  "sokord": [
+   "morfar berättar en saga",
+   "morfar",
+   "berätta",
+   "saga",
+   "lyssna",
+   "drake",
+   "slott"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "farmor_virkar",
+  "namn": "Farmor virkar",
+  "kategori": "kommunikation",
+  "sokord": [
+   "farmor virkar",
+   "farmor",
+   "virka",
+   "virknål",
+   "garn",
+   "handarbete"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "farfar_lagger_pussel",
+  "namn": "Farfar lägger pussel",
+  "kategori": "kommunikation",
+  "sokord": [
+   "farfar lägger pussel",
+   "farfar",
+   "pussel",
+   "lägga pussel",
+   "pusselbit"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "lararen_laser_for_barnen",
+  "namn": "Läraren läser för barnen",
+  "kategori": "kommunikation",
+  "sokord": [
+   "läraren läser för barnen",
+   "lärare",
+   "läsa",
+   "bok",
+   "sagostund",
+   "högläsning",
+   "samling"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "lararen_hjalper_barnet",
+  "namn": "Läraren hjälper barnet",
+  "kategori": "kommunikation",
+  "sokord": [
+   "läraren hjälper barnet",
+   "lärare",
+   "hjälpa",
+   "hjälp",
+   "förklara",
+   "skolarbete",
+   "visa"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "barnen_ater_lunch",
+  "namn": "Barnen äter lunch",
+  "kategori": "kommunikation",
+  "sokord": [
+   "barnen äter lunch",
+   "barn",
+   "äta",
+   "lunch",
+   "mat",
+   "matsal",
+   "köttbullar"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "barnen_klattrar",
+  "namn": "Barnen klättrar",
+  "kategori": "kommunikation",
+  "sokord": [
+   "barnen klättrar",
+   "barn",
+   "klättra",
+   "klätterställning",
+   "ribbstol",
+   "lekplats"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "barnen_bygger_med_klossar",
+  "namn": "Barnen bygger med klossar",
+  "kategori": "kommunikation",
+  "sokord": [
+   "barnen bygger med klossar",
+   "barn",
+   "bygga",
+   "klossar",
+   "leka tillsammans",
+   "slott",
+   "samarbeta"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "barnen_springer",
+  "namn": "Barnen springer",
+  "kategori": "kommunikation",
+  "sokord": [
+   "barnen springer",
+   "barn",
+   "springa",
+   "kapplöpning",
+   "jaga",
+   "leka"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "kompisarna_kramas",
+  "namn": "Kompisarna kramas",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kompisarna kramas",
+   "kompisar",
+   "vänner",
+   "krama",
+   "kram",
+   "tycka om"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "kompisarna_delar_en_smorgas",
+  "namn": "Kompisarna delar en smörgås",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kompisarna delar en smörgås",
+   "kompisar",
+   "dela",
+   "smörgås",
+   "macka",
+   "hälften",
+   "dela med sig"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "barnen_vinkar",
+  "namn": "Barnen vinkar",
+  "kategori": "kommunikation",
+  "sokord": [
+   "barnen vinkar",
+   "barn",
+   "vinka",
+   "hej",
+   "hejdå",
+   "hälsa"
+  ],
+  "subject": "drawn by hand in scripts/form (259-meningar4)"
+ },
+ {
+  "id": "tung_lada",
+  "namn": "Tung låda",
+  "kategori": "begrepp",
+  "sokord": [
+   "tung låda",
+   "tung kartong",
+   "det är tungt",
+   "bära tungt",
+   "lyfta något tungt",
+   "orka inte lyfta"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "latt_fjader",
+  "namn": "Lätt fjäder",
+  "kategori": "begrepp",
+  "sokord": [
+   "lätt fjäder",
+   "lätt som en fjäder",
+   "fjädern svävar",
+   "väger inget",
+   "fjäder i handen"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "oppet_fonster",
+  "namn": "Öppet fönster",
+  "kategori": "begrepp",
+  "sokord": [
+   "öppet fönster",
+   "fönstret är öppet",
+   "vädra",
+   "gardinen blåser",
+   "frisk luft"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "stangt_fonster",
+  "namn": "Stängt fönster",
+  "kategori": "begrepp",
+  "sokord": [
+   "stängt fönster",
+   "fönstret är stängt",
+   "igen",
+   "fönster med hake",
+   "inte öppet"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "trasig_penna",
+  "namn": "Trasig penna",
+  "kategori": "begrepp",
+  "sokord": [
+   "trasig penna",
+   "pennan är av",
+   "pennan gick sönder",
+   "bruten penna",
+   "knäckt blyertspenna"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "grona_lov",
+  "namn": "Gröna löv",
+  "kategori": "begrepp",
+  "sokord": [
+   "gröna löv",
+   "gröna blad",
+   "sommarlöv",
+   "tre löv",
+   "björklöv",
+   "grönt"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "tjock_troja",
+  "namn": "Tjock tröja",
+  "kategori": "begrepp",
+  "sokord": [
+   "tjock tröja",
+   "varm tröja",
+   "stickad tröja",
+   "vintertröja",
+   "ylletröja",
+   "polotröja"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "slackt_ljus",
+  "namn": "Släckt ljus",
+  "kategori": "begrepp",
+  "sokord": [
+   "släckt ljus",
+   "ljuset har slocknat",
+   "ljuset är släckt",
+   "utblåst ljus",
+   "det ryker om ljuset",
+   "inte tänt"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "bred_vag",
+  "namn": "Bred väg",
+  "kategori": "begrepp",
+  "sokord": [
+   "bred väg",
+   "stor väg",
+   "vägen är bred",
+   "landsväg",
+   "bred och smal"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "rod_bil",
+  "namn": "Röd bil",
+  "kategori": "begrepp",
+  "sokord": [
+   "röd bil",
+   "bilen är röd",
+   "rött fordon",
+   "personbil"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "gul_boll",
+  "namn": "Gul boll",
+  "kategori": "begrepp",
+  "sokord": [
+   "gul boll",
+   "bollen är gul",
+   "gult",
+   "leksaksboll"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "bla_troja",
+  "namn": "Blå tröja",
+  "kategori": "begrepp",
+  "sokord": [
+   "blå tröja",
+   "tröjan är blå",
+   "blått",
+   "långärmad tröja",
+   "blå jumper"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "stor_fisk",
+  "namn": "Stor fisk",
+  "kategori": "begrepp",
+  "sokord": [
+   "stor fisk",
+   "fisken är stor",
+   "jättefisk",
+   "stor och liten fisk",
+   "större fisk"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "liten_fisk",
+  "namn": "Liten fisk",
+  "kategori": "begrepp",
+  "sokord": [
+   "liten fisk",
+   "fisken är liten",
+   "minsta fisken",
+   "småfisk",
+   "stor och liten fisk"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "stort_hus",
+  "namn": "Stort hus",
+  "kategori": "begrepp",
+  "sokord": [
+   "stort hus",
+   "huset är stort",
+   "störst hus",
+   "stort och litet hus",
+   "villa"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "litet_hus",
+  "namn": "Litet hus",
+  "kategori": "begrepp",
+  "sokord": [
+   "litet hus",
+   "huset är litet",
+   "liten stuga",
+   "minsta huset",
+   "stort och litet hus"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "rund_matta",
+  "namn": "Rund matta",
+  "kategori": "begrepp",
+  "sokord": [
+   "rund matta",
+   "mattan är rund",
+   "golvmatta",
+   "samlingsmatta",
+   "matta med fransar"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "randig_strumpa",
+  "namn": "Randig strumpa",
+  "kategori": "begrepp",
+  "sokord": [
+   "randig strumpa",
+   "strumpa med ränder",
+   "en strumpa",
+   "randig socka",
+   "ränder"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "en_sko",
+  "namn": "En sko",
+  "kategori": "begrepp",
+  "sokord": [
+   "en sko",
+   "bara en sko",
+   "ensam sko",
+   "den andra skon är borta",
+   "tappad sko",
+   "en sko saknas"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "fem_ljus",
+  "namn": "Fem ljus",
+  "kategori": "begrepp",
+  "sokord": [
+   "fem ljus",
+   "fem tända ljus",
+   "räkna till fem",
+   "ljus i rad",
+   "5 ljus",
+   "tända ljus"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "smutsigt_golv",
+  "namn": "Smutsigt golv",
+  "kategori": "begrepp",
+  "sokord": [
+   "smutsigt golv",
+   "lera på golvet",
+   "skitigt golv",
+   "leriga skospår",
+   "fotspår inne",
+   "golvet måste städas"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "stokigt_rum",
+  "namn": "Stökigt rum",
+  "kategori": "begrepp",
+  "sokord": [
+   "stökigt rum",
+   "rörigt rum",
+   "ostädat rum",
+   "saker på golvet",
+   "röran i rummet",
+   "det är stökigt"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "stadat_rum",
+  "namn": "Städat rum",
+  "kategori": "begrepp",
+  "sokord": [
+   "städat rum",
+   "fint i rummet",
+   "ordning och reda",
+   "rent rum",
+   "färdigstädat",
+   "undanplockat"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "tom_korg",
+  "namn": "Tom korg",
+  "kategori": "begrepp",
+  "sokord": [
+   "tom korg",
+   "korgen är tom",
+   "inget i korgen",
+   "slut i korgen",
+   "tom och full korg"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "rod_ballong",
+  "namn": "Röd ballong",
+  "kategori": "begrepp",
+  "sokord": [
+   "röd ballong",
+   "ballongen är röd",
+   "kalasballong",
+   "ballong med snöre"
+  ],
+  "subject": "drawn by hand in scripts/form (260-tvaord3)"
+ },
+ {
+  "id": "nyckeln_pa_kroken",
+  "namn": "Nyckeln på kroken",
+  "kategori": "begrepp",
+  "sokord": [
+   "nyckeln på kroken",
+   "hänga upp nyckeln",
+   "nyckelkrok",
+   "nyckeln hänger",
+   "var är nyckeln"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "nyckeln_i_laset",
+  "namn": "Nyckeln i låset",
+  "kategori": "begrepp",
+  "sokord": [
+   "nyckeln i låset",
+   "låsa upp",
+   "låsa dörren",
+   "nyckel i nyckelhålet",
+   "nyckeln sitter i dörren"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "nyckeln_under_mattan",
+  "namn": "Nyckeln under mattan",
+  "kategori": "begrepp",
+  "sokord": [
+   "nyckeln under mattan",
+   "gömd nyckel",
+   "nyckel under dörrmattan",
+   "reservnyckel",
+   "under mattan"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "blomman_i_haret",
+  "namn": "Blomman i håret",
+  "kategori": "begrepp",
+  "sokord": [
+   "blomman i håret",
+   "blomma i håret",
+   "hårblomma",
+   "fin i håret",
+   "sommarblomma i håret"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "kakan_pa_fatet",
+  "namn": "Kakan på fatet",
+  "kategori": "begrepp",
+  "sokord": [
+   "kakan på fatet",
+   "kaka på tallrik",
+   "en kaka",
+   "fikabröd",
+   "kakfat",
+   "chokladkaka på fat"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "mossan_pa_golvet",
+  "namn": "Mössan på golvet",
+  "kategori": "begrepp",
+  "sokord": [
+   "mössan på golvet",
+   "tappad mössa",
+   "mössan ligger på golvet",
+   "plocka upp mössan",
+   "mössa i hallen"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "skeden_i_koppen",
+  "namn": "Skeden i koppen",
+  "kategori": "begrepp",
+  "sokord": [
+   "skeden i koppen",
+   "sked i mugg",
+   "röra i koppen",
+   "tesked",
+   "kopp med sked"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "brodet_i_pasen",
+  "namn": "Brödet i påsen",
+  "kategori": "begrepp",
+  "sokord": [
+   "brödet i påsen",
+   "bröd i papperspåse",
+   "brödpåse",
+   "limpa i påse",
+   "handla bröd"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "applet_pa_grenen",
+  "namn": "Äpplet på grenen",
+  "kategori": "begrepp",
+  "sokord": [
+   "äpplet på grenen",
+   "äpple i trädet",
+   "äpplet hänger",
+   "äppelgren",
+   "moget äpple"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "bilen_pa_bron",
+  "namn": "Bilen på bron",
+  "kategori": "begrepp",
+  "sokord": [
+   "bilen på bron",
+   "bil på en bro",
+   "köra över bron",
+   "bro över vatten",
+   "på bron"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "baten_under_bron",
+  "namn": "Båten under bron",
+  "kategori": "begrepp",
+  "sokord": [
+   "båten under bron",
+   "båt under en bro",
+   "åka under bron",
+   "kanalbåt",
+   "under bron"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "taget_i_tunneln",
+  "namn": "Tåget i tunneln",
+  "kategori": "begrepp",
+  "sokord": [
+   "tåget i tunneln",
+   "tågtunnel",
+   "tåget kör genom tunneln",
+   "tåget kommer ut",
+   "tåg i berget"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "barnet_bakom_gardinen",
+  "namn": "Barnet bakom gardinen",
+  "kategori": "begrepp",
+  "sokord": [
+   "barnet bakom gardinen",
+   "gömma sig bakom gardinen",
+   "kurragömma",
+   "titt ut",
+   "kika fram",
+   "bakom gardinen"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "barnet_under_bordet",
+  "namn": "Barnet under bordet",
+  "kategori": "begrepp",
+  "sokord": [
+   "barnet under bordet",
+   "sitta under bordet",
+   "gömma sig under bordet",
+   "koja under bordet",
+   "under bordet"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "spindeln_pa_vaggen",
+  "namn": "Spindeln på väggen",
+  "kategori": "begrepp",
+  "sokord": [
+   "spindeln på väggen",
+   "spindel på tapeten",
+   "spindel inne",
+   "en spindel i rummet",
+   "på väggen"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "trojan_i_ladan",
+  "namn": "Tröjan i lådan",
+  "kategori": "begrepp",
+  "sokord": [
+   "tröjan i lådan",
+   "tröja i byrån",
+   "lägga in kläder",
+   "byrålåda",
+   "kläder i lådan"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "fjarilen_pa_nasan",
+  "namn": "Fjärilen på näsan",
+  "kategori": "begrepp",
+  "sokord": [
+   "fjärilen på näsan",
+   "fjäril på näsan",
+   "fjärilen landade på mig",
+   "sitta still",
+   "blå fjäril"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "grodan_pa_stenen",
+  "namn": "Grodan på stenen",
+  "kategori": "begrepp",
+  "sokord": [
+   "grodan på stenen",
+   "groda på en sten",
+   "grodan sitter",
+   "groda i dammen",
+   "på stenen"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "ankan_i_badkaret",
+  "namn": "Ankan i badkaret",
+  "kategori": "begrepp",
+  "sokord": [
+   "ankan i badkaret",
+   "badanka",
+   "gummianka",
+   "bada med ankan",
+   "skumbad",
+   "leksak i badet"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "pennan_bakom_orat",
+  "namn": "Pennan bakom örat",
+  "kategori": "begrepp",
+  "sokord": [
+   "pennan bakom örat",
+   "penna vid örat",
+   "ha pennan bakom örat",
+   "bakom örat",
+   "var är pennan"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "glasogonen_pa_huvudet",
+  "namn": "Glasögonen på huvudet",
+  "kategori": "begrepp",
+  "sokord": [
+   "glasögonen på huvudet",
+   "glasögon i håret",
+   "var är glasögonen",
+   "uppskjutna glasögon",
+   "på huvudet"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "snon_pa_taket",
+  "namn": "Snön på taket",
+  "kategori": "begrepp",
+  "sokord": [
+   "snön på taket",
+   "snö på huset",
+   "snöigt tak",
+   "vinterhus",
+   "mycket snö på taket"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "getingen_i_glaset",
+  "namn": "Getingen i glaset",
+  "kategori": "begrepp",
+  "sokord": [
+   "getingen i glaset",
+   "fånga en geting",
+   "geting under ett glas",
+   "instängd geting",
+   "fångad geting"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "fotterna_i_vattnet",
+  "namn": "Fötterna i vattnet",
+  "kategori": "begrepp",
+  "sokord": [
+   "fötterna i vattnet",
+   "doppa fötterna",
+   "sitta på bryggan",
+   "svalka fötterna",
+   "bada fötterna"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "barnet_mellan_mamma_och_pappa",
+  "namn": "Barnet mellan mamma och pappa",
+  "kategori": "begrepp",
+  "sokord": [
+   "barnet mellan mamma och pappa",
+   "hålla mamma och pappa i handen",
+   "familjen",
+   "mellan föräldrarna",
+   "mamma pappa barn"
+  ],
+  "subject": "drawn by hand in scripts/form (261-lage2)"
+ },
+ {
+  "id": "titta_pa_en_snigel",
+  "namn": "Titta på en snigel",
+  "kategori": "natur",
+  "sokord": [
+   "titta på en snigel",
+   "snigel",
+   "titta på djur",
+   "snäcka med hus",
+   "studera en snigel",
+   "småkryp",
+   "leta sniglar"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "rakna_arsringar",
+  "namn": "Räkna årsringar",
+  "kategori": "natur",
+  "sokord": [
+   "räkna årsringar",
+   "årsringar",
+   "stubbe",
+   "trädets ålder",
+   "hur gammalt är trädet",
+   "räkna ringar",
+   "träd"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "mata_tradet",
+  "namn": "Mäta trädet",
+  "kategori": "natur",
+  "sokord": [
+   "mäta trädet",
+   "måttband",
+   "mäta runt stammen",
+   "trädets omkrets",
+   "hur tjockt är trädet",
+   "mäta",
+   "trädstam"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "bygga_damm_i_backen",
+  "namn": "Bygga damm i bäcken",
+  "kategori": "natur",
+  "sokord": [
+   "bygga damm i bäcken",
+   "bygga en damm",
+   "fördämning",
+   "leka i bäcken",
+   "stapla stenar i vatten",
+   "stenar och pinnar",
+   "bäck"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "kittla_med_grasstra",
+  "namn": "Kittla med grässtrå",
+  "kategori": "natur",
+  "sokord": [
+   "kittla med grässtrå",
+   "kittlas",
+   "grässtrå",
+   "det kittlar",
+   "kittla på kinden",
+   "kittla någon",
+   "strå"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "titta_i_hinken",
+  "namn": "Titta i hinken",
+  "kategori": "natur",
+  "sokord": [
+   "titta i hinken",
+   "hink",
+   "krabba i hinken",
+   "fånga krabbor",
+   "vad finns i hinken",
+   "krabbfiske",
+   "titta ner"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "fanga_grodyngel",
+  "namn": "Fånga grodyngel",
+  "kategori": "natur",
+  "sokord": [
+   "fånga grodyngel",
+   "grodyngel",
+   "håva",
+   "burk med yngel",
+   "grodungar",
+   "grodbarn",
+   "håv"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "smyga_pa_faglar",
+  "namn": "Smyga på fåglar",
+  "kategori": "natur",
+  "sokord": [
+   "smyga på fåglar",
+   "smyga",
+   "fågelskådning",
+   "vara tyst",
+   "titta på fåglar",
+   "gå tyst",
+   "skrämma inte fågeln"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "hitta_en_snacka",
+  "namn": "Hitta en snäcka",
+  "kategori": "natur",
+  "sokord": [
+   "hitta en snäcka",
+   "snäcka",
+   "leta snäckor",
+   "hitta på stranden",
+   "snäckskal",
+   "titta vad jag hittade",
+   "strandfynd"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "ga_barfota_i_sanden",
+  "namn": "Gå barfota i sanden",
+  "kategori": "natur",
+  "sokord": [
+   "gå barfota i sanden",
+   "barfota",
+   "gå på stranden",
+   "sand mellan tårna",
+   "fotspår i sanden",
+   "bara fötter",
+   "utan skor"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "titta_pa_soluppgangen",
+  "namn": "Titta på soluppgången",
+  "kategori": "natur",
+  "sokord": [
+   "titta på soluppgången",
+   "soluppgång",
+   "solen går upp",
+   "tidig morgon",
+   "gryning",
+   "se solen",
+   "morgonsol"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "klattra_pa_stenar",
+  "namn": "Klättra på stenar",
+  "kategori": "natur",
+  "sokord": [
+   "klättra på stenar",
+   "klättra",
+   "stora stenar",
+   "klippor",
+   "klättra på klippor",
+   "stenblock",
+   "klättra ute"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "ata_matsack_i_skogen",
+  "namn": "Äta matsäck i skogen",
+  "kategori": "natur",
+  "sokord": [
+   "äta matsäck i skogen",
+   "matsäck",
+   "utflykt",
+   "mellanmål ute",
+   "picknick i skogen",
+   "äta ute",
+   "fika i skogen",
+   "termos"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "dricka_ur_backen",
+  "namn": "Dricka ur bäcken",
+  "kategori": "natur",
+  "sokord": [
+   "dricka ur bäcken",
+   "dricka vatten",
+   "bäckvatten",
+   "dricka ur händerna",
+   "kupa händerna",
+   "törstig ute",
+   "bäck"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "plocka_kantareller",
+  "namn": "Plocka kantareller",
+  "kategori": "natur",
+  "sokord": [
+   "plocka kantareller",
+   "kantareller",
+   "plocka svamp",
+   "svampplockning",
+   "svampkorg",
+   "gula svampar",
+   "leta kantareller"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "fraga_om_svampen",
+  "namn": "Fråga om svampen",
+  "kategori": "natur",
+  "sokord": [
+   "fråga om svampen",
+   "vilken svamp är det",
+   "får man äta den",
+   "visa svampen",
+   "är svampen giftig",
+   "fråga en vuxen",
+   "svamp"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "fjarilen_pa_fingret",
+  "namn": "Fjärilen på fingret",
+  "kategori": "natur",
+  "sokord": [
+   "fjärilen på fingret",
+   "fjäril",
+   "fjäril på handen",
+   "fjärilen landade",
+   "sitta på fingret",
+   "hålla handen stilla"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "vattna_plantorna",
+  "namn": "Vattna plantorna",
+  "kategori": "natur",
+  "sokord": [
+   "vattna plantorna",
+   "vattna",
+   "vattenkanna",
+   "små plantor",
+   "vattna landet",
+   "odla",
+   "grönsaksland",
+   "skott"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "kratta_landet",
+  "namn": "Kratta landet",
+  "kategori": "natur",
+  "sokord": [
+   "kratta landet",
+   "kratta",
+   "kratta jorden",
+   "trädgårdsland",
+   "grönsaksland",
+   "göra i ordning landet",
+   "trädgårdsarbete"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "lasa_kartan",
+  "namn": "Läsa kartan",
+  "kategori": "natur",
+  "sokord": [
+   "läsa kartan",
+   "karta",
+   "hitta vägen",
+   "orientera",
+   "följa kartan",
+   "var ska vi gå",
+   "skattkarta"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "ga_uppfor_berget",
+  "namn": "Gå uppför berget",
+  "kategori": "natur",
+  "sokord": [
+   "gå uppför berget",
+   "bestiga berg",
+   "vandra uppför",
+   "fjällvandring",
+   "gå uppåt",
+   "klättra upp på berget",
+   "uppförsbacke"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "sta_pa_toppen",
+  "namn": "Stå på toppen",
+  "kategori": "natur",
+  "sokord": [
+   "stå på toppen",
+   "toppen",
+   "bergstopp",
+   "komma fram till toppen",
+   "vi klarade det",
+   "högst upp",
+   "bestiga berg"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "sova_under_stjarnorna",
+  "namn": "Sova under stjärnorna",
+  "kategori": "natur",
+  "sokord": [
+   "sova under stjärnorna",
+   "sova ute",
+   "sovsäck",
+   "stjärnhimmel",
+   "övernatta ute",
+   "sova utomhus",
+   "camping"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "titta_i_teleskopet",
+  "namn": "Titta i teleskopet",
+  "kategori": "natur",
+  "sokord": [
+   "titta i teleskopet",
+   "teleskop",
+   "stjärnkikare",
+   "titta på månen",
+   "rymden",
+   "astronomi",
+   "titta på stjärnor"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "hoppa_pa_stenar",
+  "namn": "Hoppa på stenar",
+  "kategori": "natur",
+  "sokord": [
+   "hoppa på stenar",
+   "hoppa från sten till sten",
+   "stenar i vattnet",
+   "ta sig över bäcken",
+   "hoppa över vattnet",
+   "balansera på stenar"
+  ],
+  "subject": "drawn by hand in scripts/form (262-naturgor2)"
+ },
+ {
+  "id": "brottas_pa_lek",
+  "namn": "Brottas på lek",
+  "kategori": "vardag",
+  "sokord": [
+   "brottas på lek",
+   "brottas",
+   "busa",
+   "brottningslek",
+   "låtsasbråka",
+   "kivas på skoj",
+   "busbrottas",
+   "matta"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "rulla_runt_pa_golvet",
+  "namn": "Rulla runt på golvet",
+  "kategori": "vardag",
+  "sokord": [
+   "rulla runt på golvet",
+   "rulla",
+   "snurra på golvet",
+   "rulla på golvet",
+   "rulla sig",
+   "rulla åt sidan",
+   "busa inne"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "hoppa_i_sangen",
+  "namn": "Hoppa i sängen",
+  "kategori": "vardag",
+  "sokord": [
+   "hoppa i sängen",
+   "hoppa på sängen",
+   "studsa i sängen",
+   "busa i sängen",
+   "skutta",
+   "inte hoppa i sängen"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "leka_kiosk",
+  "namn": "Leka kiosk",
+  "kategori": "vardag",
+  "sokord": [
+   "leka kiosk",
+   "kiosk",
+   "leka affär",
+   "sälja glass",
+   "låtsaskiosk",
+   "låtsaspengar",
+   "rollek",
+   "sälja och köpa"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "duka_for_frukost",
+  "namn": "Duka för frukost",
+  "kategori": "vardag",
+  "sokord": [
+   "duka för frukost",
+   "duka",
+   "frukostbord",
+   "frukost",
+   "ställa fram skålar",
+   "morgonmat",
+   "duka fram på morgonen"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "laga_en_leksak",
+  "namn": "Laga en leksak",
+  "kategori": "vardag",
+  "sokord": [
+   "laga en leksak",
+   "laga",
+   "trasig leksak",
+   "skruva",
+   "skruvmejsel",
+   "laga leksaksbilen",
+   "skruva fast hjulet",
+   "reparera"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "bara_ut_disken",
+  "namn": "Bära ut disken",
+  "kategori": "vardag",
+  "sokord": [
+   "bära ut disken",
+   "disk",
+   "bära tallrikar",
+   "ta undan efter maten",
+   "plocka undan disken",
+   "bära ut i köket",
+   "hjälpa till",
+   "smutsiga tallrikar"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "rada_upp_skor",
+  "namn": "Rada upp skor",
+  "kategori": "vardag",
+  "sokord": [
+   "rada upp skor",
+   "skor på rad",
+   "ställa skorna fint",
+   "ordna skorna",
+   "städa i hallen",
+   "skor",
+   "ställa i ordning"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "soka_i_ladan",
+  "namn": "Söka i lådan",
+  "kategori": "vardag",
+  "sokord": [
+   "söka i lådan",
+   "leta i lådan",
+   "rota i lådan",
+   "byrålåda",
+   "var är den",
+   "leta kläder",
+   "rota"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "stada_garderoben",
+  "namn": "Städa garderoben",
+  "kategori": "vardag",
+  "sokord": [
+   "städa garderoben",
+   "garderob",
+   "hänga in kläder",
+   "ordna kläderna",
+   "hänga upp kläder",
+   "städa kläder",
+   "galge"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "klappa_bebisen",
+  "namn": "Klappa bebisen",
+  "kategori": "vardag",
+  "sokord": [
+   "klappa bebisen",
+   "bebis",
+   "klappa försiktigt",
+   "snäll mot bebisen",
+   "klappa på huvudet",
+   "lillasyskon",
+   "mjuka händer"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "ha_picknick_pa_golvet",
+  "namn": "Ha picknick på golvet",
+  "kategori": "vardag",
+  "sokord": [
+   "ha picknick på golvet",
+   "picknick inne",
+   "äta på golvet",
+   "filt på golvet",
+   "picknick hemma",
+   "innepicknick",
+   "picknickkorg"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "titta_pa_tecknat",
+  "namn": "Titta på tecknat",
+  "kategori": "vardag",
+  "sokord": [
+   "titta på tecknat",
+   "tecknad film",
+   "barnprogram",
+   "titta på tv",
+   "tecknade figurer",
+   "film",
+   "tv"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "kissa_pa_natten",
+  "namn": "Kissa på natten",
+  "kategori": "vardag",
+  "sokord": [
+   "kissa på natten",
+   "gå upp och kissa",
+   "kissnödig på natten",
+   "toaletten på natten",
+   "nattkiss",
+   "gå på toa",
+   "vakna och kissa"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "dricka_vatten_pa_natten",
+  "namn": "Dricka vatten på natten",
+  "kategori": "vardag",
+  "sokord": [
+   "dricka vatten på natten",
+   "törstig på natten",
+   "vatten vid sängen",
+   "dricka i sängen",
+   "glas vatten",
+   "vakna och dricka"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "slappa_ut_hunden",
+  "namn": "Släppa ut hunden",
+  "kategori": "vardag",
+  "sokord": [
+   "släppa ut hunden",
+   "hund",
+   "hunden ska ut",
+   "öppna för hunden",
+   "rasta hunden",
+   "hunden går ut",
+   "släppa ut"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "sa_i_kruka",
+  "namn": "Så i kruka",
+  "kategori": "vardag",
+  "sokord": [
+   "så i kruka",
+   "så",
+   "frön",
+   "plantera frön",
+   "kruka",
+   "odla inne",
+   "så frön",
+   "jord"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "plocka_tomater",
+  "namn": "Plocka tomater",
+  "kategori": "vardag",
+  "sokord": [
+   "plocka tomater",
+   "tomater",
+   "tomatplanta",
+   "skörda tomater",
+   "odla tomater",
+   "plocka grönsaker",
+   "växthus"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "plocka_agg",
+  "namn": "Plocka ägg",
+  "kategori": "vardag",
+  "sokord": [
+   "plocka ägg",
+   "ägg",
+   "hämta ägg",
+   "hönshus",
+   "höna",
+   "samla ägg",
+   "äggkorg",
+   "plocka ägg hos hönorna"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "bara_en_stol",
+  "namn": "Bära en stol",
+  "kategori": "vardag",
+  "sokord": [
+   "bära en stol",
+   "bära stolen",
+   "flytta stolen",
+   "hämta en stol",
+   "lyfta en stol",
+   "ta med stolen",
+   "stol"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "flytta_bordet",
+  "namn": "Flytta bordet",
+  "kategori": "vardag",
+  "sokord": [
+   "flytta bordet",
+   "flytta",
+   "bära bord",
+   "hjälpas åt",
+   "lyfta bordet",
+   "möblera om",
+   "bära tillsammans",
+   "bord"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "skaka_tacket",
+  "namn": "Skaka täcket",
+  "kategori": "vardag",
+  "sokord": [
+   "skaka täcket",
+   "täcke",
+   "skaka ut täcket",
+   "bädda",
+   "vädra täcket",
+   "skaka sängkläder",
+   "fluffa täcket"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "oppna_dorren_for_budet",
+  "namn": "Öppna dörren för budet",
+  "kategori": "vardag",
+  "sokord": [
+   "öppna dörren för budet",
+   "bud",
+   "paket hem",
+   "leverans",
+   "det ringer på",
+   "ta emot paket",
+   "budet kommer",
+   "paketbud"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "lana_socker",
+  "namn": "Låna socker",
+  "kategori": "vardag",
+  "sokord": [
+   "låna socker",
+   "socker",
+   "låna av grannen",
+   "granne",
+   "gå till grannen",
+   "fråga grannen",
+   "låna"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "spela_skiva",
+  "namn": "Spela skiva",
+  "kategori": "vardag",
+  "sokord": [
+   "spela skiva",
+   "skivspelare",
+   "vinylskiva",
+   "lyssna på musik",
+   "lp",
+   "grammofon",
+   "sätta på musik"
+  ],
+  "subject": "drawn by hand in scripts/form (263-vardag9)"
+ },
+ {
+  "id": "spela_luftgitarr",
+  "namn": "Spela luftgitarr",
+  "kategori": "fritid",
+  "sokord": [
+   "spela luftgitarr",
+   "luftgitarr",
+   "låtsas spela gitarr",
+   "rocka",
+   "spela på låtsas"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "sla_pa_cymbaler",
+  "namn": "Slå på cymbaler",
+  "kategori": "fritid",
+  "sokord": [
+   "slå på cymbaler",
+   "cymbaler",
+   "cymbal",
+   "slå ihop",
+   "instrument",
+   "orkester"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "ringa_i_klockan",
+  "namn": "Ringa i klockan",
+  "kategori": "fritid",
+  "sokord": [
+   "ringa i klockan",
+   "ringa",
+   "klocka",
+   "klockan ringer",
+   "dra i repet",
+   "skeppsklocka",
+   "pling"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "trumma_pa_en_burk",
+  "namn": "Trumma på en burk",
+  "kategori": "fritid",
+  "sokord": [
+   "trumma på en burk",
+   "trumma",
+   "burk",
+   "plåtburk",
+   "trumpinnar",
+   "spela på en burk",
+   "slå takten"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "sjunga_i_kor",
+  "namn": "Sjunga i kör",
+  "kategori": "fritid",
+  "sokord": [
+   "sjunga i kör",
+   "kör",
+   "körsång",
+   "barnkör",
+   "sjunga tillsammans",
+   "sånger",
+   "luciakör"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "sjunga_med_rorelser",
+  "namn": "Sjunga med rörelser",
+  "kategori": "fritid",
+  "sokord": [
+   "sjunga med rörelser",
+   "rörelsesång",
+   "sjunga och göra rörelser",
+   "sångsamling",
+   "sång med tecken",
+   "sånglek"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "dirigera_orkestern",
+  "namn": "Dirigera orkestern",
+  "kategori": "fritid",
+  "sokord": [
+   "dirigera orkestern",
+   "dirigent",
+   "dirigera",
+   "orkester",
+   "taktpinne",
+   "leda orkestern",
+   "konsert"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "spela_pa_glas",
+  "namn": "Spela på glas",
+  "kategori": "fritid",
+  "sokord": [
+   "spela på glas",
+   "vattenglas",
+   "glasspel",
+   "spela med sked",
+   "musik med glas",
+   "olika toner"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "stamma_gitarren",
+  "namn": "Stämma gitarren",
+  "kategori": "fritid",
+  "sokord": [
+   "stämma gitarren",
+   "stämma",
+   "stämma gitarr",
+   "vrida på skruvarna",
+   "gitarr",
+   "stämskruv",
+   "rätt ton"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "spela_for_publik",
+  "namn": "Spela för publik",
+  "kategori": "fritid",
+  "sokord": [
+   "spela för publik",
+   "uppträda",
+   "konsert",
+   "spela trumpet",
+   "publik",
+   "scen",
+   "spela upp"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "ova_pa_fiol",
+  "namn": "Öva på fiol",
+  "kategori": "fritid",
+  "sokord": [
+   "öva på fiol",
+   "öva",
+   "fiol",
+   "spela fiol",
+   "träna",
+   "notställ",
+   "läxa i fiol",
+   "musikskola"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "stanga_av_musiken",
+  "namn": "Stänga av musiken",
+  "kategori": "fritid",
+  "sokord": [
+   "stänga av musiken",
+   "stänga av",
+   "stäng av musiken",
+   "tyst",
+   "musik av",
+   "högtalare",
+   "knappen"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "buga_pa_scenen",
+  "namn": "Buga på scenen",
+  "kategori": "fritid",
+  "sokord": [
+   "buga på scenen",
+   "buga",
+   "bocka",
+   "tacka publiken",
+   "applåd",
+   "scen",
+   "uppträdande"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "knappa_pa_strangar",
+  "namn": "Knäppa på strängar",
+  "kategori": "fritid",
+  "sokord": [
+   "knäppa på strängar",
+   "knäppa",
+   "strängar",
+   "sträng",
+   "gitarrsträng",
+   "plocka på strängen",
+   "spela gitarr"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "spela_maracas",
+  "namn": "Spela maracas",
+  "kategori": "fritid",
+  "sokord": [
+   "spela maracas",
+   "maracas",
+   "maraca",
+   "skaka",
+   "skallra",
+   "rytm",
+   "instrument"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "spela_bongotrummor",
+  "namn": "Spela bongotrummor",
+  "kategori": "fritid",
+  "sokord": [
+   "spela bongotrummor",
+   "bongotrummor",
+   "bongo",
+   "trumma med händerna",
+   "trummor",
+   "spela trumma"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "dansa_med_band",
+  "namn": "Dansa med band",
+  "kategori": "fritid",
+  "sokord": [
+   "dansa med band",
+   "dansband",
+   "gymnastikband",
+   "band på pinne",
+   "rytmisk gymnastik",
+   "dansa",
+   "svänga bandet"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "dansa_framfor_spegeln",
+  "namn": "Dansa framför spegeln",
+  "kategori": "fritid",
+  "sokord": [
+   "dansa framför spegeln",
+   "dansa",
+   "spegel",
+   "dansa hemma",
+   "öva dans",
+   "titta på sig själv"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "dansa_pa_ta",
+  "namn": "Dansa på tå",
+  "kategori": "fritid",
+  "sokord": [
+   "dansa på tå",
+   "balett",
+   "ballerina",
+   "dansa balett",
+   "tåspets",
+   "tutu",
+   "tåskor"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "dra_upp_ridan",
+  "namn": "Dra upp ridån",
+  "kategori": "fritid",
+  "sokord": [
+   "dra upp ridån",
+   "ridå",
+   "ridån går upp",
+   "teaterridå",
+   "börja teatern",
+   "dra i repet",
+   "scen"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "vanta_bakom_scenen",
+  "namn": "Vänta bakom scenen",
+  "kategori": "fritid",
+  "sokord": [
+   "vänta bakom scenen",
+   "bakom scenen",
+   "bakom ridån",
+   "vänta på sin tur",
+   "uppträda",
+   "kika fram",
+   "teater"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "sjunga_duett",
+  "namn": "Sjunga duett",
+  "kategori": "fritid",
+  "sokord": [
+   "sjunga duett",
+   "duett",
+   "sjunga två",
+   "sjunga tillsammans",
+   "mikrofon",
+   "sångare",
+   "sångpar"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "gora_en_egen_trumma",
+  "namn": "Göra en egen trumma",
+  "kategori": "fritid",
+  "sokord": [
+   "göra en egen trumma",
+   "göra en trumma",
+   "bygga instrument",
+   "egen trumma",
+   "pyssla",
+   "tejpa",
+   "burk"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "titta_pa_dockteater",
+  "namn": "Titta på dockteater",
+  "kategori": "fritid",
+  "sokord": [
+   "titta på dockteater",
+   "dockteater",
+   "handdockor",
+   "kasperteater",
+   "se på teater",
+   "dockor",
+   "föreställning"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "sminkas_till_teatern",
+  "namn": "Sminkas till teatern",
+  "kategori": "fritid",
+  "sokord": [
+   "sminkas till teatern",
+   "teatersmink",
+   "sminka",
+   "bli sminkad",
+   "rouge",
+   "klä ut sig",
+   "kung",
+   "pjäs"
+  ],
+  "subject": "drawn by hand in scripts/form (264-musikgor1)"
+ },
+ {
+  "id": "skal_med_chips",
+  "namn": "Skål med chips",
+  "kategori": "mat",
+  "sokord": [
+   "skål med chips",
+   "chipsskål",
+   "chips i en skål",
+   "potatischips",
+   "snacks",
+   "fredagsmys",
+   "ta chips"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "skal_med_popcorn",
+  "namn": "Skål med popcorn",
+  "kategori": "mat",
+  "sokord": [
+   "skål med popcorn",
+   "popcornskål",
+   "popcorn i en skål",
+   "snacks",
+   "poppade majskorn",
+   "fredagsmys",
+   "film och popcorn"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "skal_med_jordgubbar",
+  "namn": "Skål med jordgubbar",
+  "kategori": "mat",
+  "sokord": [
+   "skål med jordgubbar",
+   "jordgubbsskål",
+   "jordgubbar i en skål",
+   "sommarbär",
+   "bär",
+   "jordgubbe"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "smorpaket",
+  "namn": "Smörpaket",
+  "kategori": "mat",
+  "sokord": [
+   "smörpaket",
+   "paket med smör",
+   "smör",
+   "öppna smöret",
+   "bordssmör",
+   "smöret"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "sylburk",
+  "namn": "Sylburk",
+  "kategori": "mat",
+  "sokord": [
+   "sylburk",
+   "syltburk",
+   "burk med sylt",
+   "sylt",
+   "hallonsylt",
+   "sked med sylt"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "chokladask",
+  "namn": "Chokladask",
+  "kategori": "mat",
+  "sokord": [
+   "chokladask",
+   "ask med choklad",
+   "praliner",
+   "chokladbitar",
+   "bjuda på choklad",
+   "present",
+   "chokladpraliner"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "glasspaket",
+  "namn": "Glasspaket",
+  "kategori": "mat",
+  "sokord": [
+   "glasspaket",
+   "paket med glass",
+   "glass i paket",
+   "glasslåda",
+   "glass från frysen",
+   "skopa glass"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "pastapaket",
+  "namn": "Pastapaket",
+  "kategori": "mat",
+  "sokord": [
+   "pastapaket",
+   "paket med pasta",
+   "pastapåse",
+   "torr pasta",
+   "okokt pasta",
+   "makaroner i påse"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "sockerpase",
+  "namn": "Sockerpåse",
+  "kategori": "mat",
+  "sokord": [
+   "sockerpåse",
+   "påse med socker",
+   "socker",
+   "strösocker",
+   "sockerpaket",
+   "sockerbitar"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "flingpaket",
+  "namn": "Flingpaket",
+  "kategori": "mat",
+  "sokord": [
+   "flingpaket",
+   "paket med flingor",
+   "frukostflingor",
+   "flingor",
+   "frukost",
+   "flingkartong"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "kexpaket",
+  "namn": "Kexpaket",
+  "kategori": "mat",
+  "sokord": [
+   "kexpaket",
+   "paket med kex",
+   "kexrulle",
+   "kex",
+   "öppna kexen",
+   "rulle med kex"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "fisk_med_potatis",
+  "namn": "Fisk med potatis",
+  "kategori": "mat",
+  "sokord": [
+   "fisk med potatis",
+   "fisk och potatis",
+   "kokt potatis och fisk",
+   "middag",
+   "lunch",
+   "fiskrätt"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "pannkaka_med_sylt",
+  "namn": "Pannkaka med sylt",
+  "kategori": "mat",
+  "sokord": [
+   "pannkaka med sylt",
+   "pannkaka och sylt",
+   "pannkakor med sylt",
+   "sylt på pannkakan",
+   "jordgubbssylt",
+   "pannkaka"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "vaffla_med_gradde",
+  "namn": "Våffla med grädde",
+  "kategori": "mat",
+  "sokord": [
+   "våffla med grädde",
+   "våffla och grädde",
+   "våfflor med grädde",
+   "vispgrädde på våfflan",
+   "våffeldagen",
+   "våffla"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "grot_med_banan",
+  "namn": "Gröt med banan",
+  "kategori": "mat",
+  "sokord": [
+   "gröt med banan",
+   "gröt och banan",
+   "bananskivor på gröten",
+   "havregrynsgröt",
+   "frukost",
+   "gröt"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "yoghurt_med_bar",
+  "namn": "Yoghurt med bär",
+  "kategori": "mat",
+  "sokord": [
+   "yoghurt med bär",
+   "yoghurt och bär",
+   "bär i yoghurten",
+   "bäryoghurt",
+   "fil med bär",
+   "mellanmål",
+   "frukost"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "kottbullar_med_makaroner",
+  "namn": "Köttbullar med makaroner",
+  "kategori": "mat",
+  "sokord": [
+   "köttbullar med makaroner",
+   "köttbullar och makaroner",
+   "makaroner med köttbullar",
+   "middag",
+   "lunch",
+   "köttbullar och pasta"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "soppa_med_brod",
+  "namn": "Soppa med bröd",
+  "kategori": "mat",
+  "sokord": [
+   "soppa med bröd",
+   "soppa och bröd",
+   "bröd till soppan",
+   "grönsakssoppa",
+   "lunch",
+   "soppa och smörgås"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "glass_med_chokladsas",
+  "namn": "Glass med chokladsås",
+  "kategori": "mat",
+  "sokord": [
+   "glass med chokladsås",
+   "glass och chokladsås",
+   "chokladsås på glassen",
+   "hälla på sås",
+   "efterrätt",
+   "vaniljglass",
+   "glasskål"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "tva_kulor_glass",
+  "namn": "Två kulor glass",
+  "kategori": "mat",
+  "sokord": [
+   "två kulor glass",
+   "två glasskulor",
+   "två kulor",
+   "glasstrut med två kulor",
+   "kulglass",
+   "strut",
+   "glass"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "kaka_med_chokladbitar",
+  "namn": "Kaka med chokladbitar",
+  "kategori": "mat",
+  "sokord": [
+   "kaka med chokladbitar",
+   "chokladkaka",
+   "kaka med choklad",
+   "chocolate chip cookie",
+   "cookie",
+   "småkaka",
+   "bryta kakan"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "spagetti_pa_gaffeln",
+  "namn": "Spagetti på gaffeln",
+  "kategori": "mat",
+  "sokord": [
+   "spagetti på gaffeln",
+   "snurra spagetti",
+   "spagetti på gaffel",
+   "äta spagetti",
+   "pasta på gaffeln",
+   "gaffel med spagetti"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "soppa_pa_skeden",
+  "namn": "Soppa på skeden",
+  "kategori": "mat",
+  "sokord": [
+   "soppa på skeden",
+   "soppa på sked",
+   "sked med soppa",
+   "äta soppa",
+   "en sked soppa",
+   "smaka på soppan"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "godisskal",
+  "namn": "Godisskål",
+  "kategori": "mat",
+  "sokord": [
+   "godisskål",
+   "skål med godis",
+   "godis i en skål",
+   "godis",
+   "lördagsgodis",
+   "karameller",
+   "bjuda på godis"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "kanderat_apple",
+  "namn": "Kanderat äpple",
+  "kategori": "mat",
+  "sokord": [
+   "kanderat äpple",
+   "kanderade äpplen",
+   "sockrat äpple",
+   "äpple på pinne",
+   "karamelläpple",
+   "äpple på tivoli",
+   "rött äpple på pinne"
+  ],
+  "subject": "drawn by hand in scripts/form (265-matbit2)"
+ },
+ {
+  "id": "serva_i_tennis",
+  "namn": "Serva i tennis",
+  "kategori": "fritid",
+  "sokord": [
+   "serva i tennis",
+   "serva",
+   "serve",
+   "tennis",
+   "kasta upp bollen",
+   "slå i gång bollen",
+   "racket"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "smasha",
+  "namn": "Smasha",
+  "kategori": "fritid",
+  "sokord": [
+   "smasha",
+   "smash",
+   "smasha bollen",
+   "slå hårt",
+   "volleyboll",
+   "slå över nätet",
+   "poäng"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "gora_volt_pa_mattan",
+  "namn": "Göra volt på mattan",
+  "kategori": "fritid",
+  "sokord": [
+   "göra volt på mattan",
+   "volt",
+   "frivolt",
+   "snurra i luften",
+   "gymnastik",
+   "gymnastikmatta",
+   "akrobatik"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "aka_nerfor_backen",
+  "namn": "Åka nerför backen",
+  "kategori": "fritid",
+  "sokord": [
+   "åka nerför backen",
+   "åka skidor",
+   "utför",
+   "slalombacke",
+   "skidbacke",
+   "störtlopp",
+   "nerför",
+   "fort"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "aka_slalom_mellan_portarna",
+  "namn": "Åka slalom mellan portarna",
+  "kategori": "fritid",
+  "sokord": [
+   "åka slalom mellan portarna",
+   "slalom",
+   "portar",
+   "svänga på skidor",
+   "skidtävling",
+   "åka skidor",
+   "slalombana"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "hoppa_pa_snowboard",
+  "namn": "Hoppa på snowboard",
+  "kategori": "fritid",
+  "sokord": [
+   "hoppa på snowboard",
+   "snowboard",
+   "hopp",
+   "göra ett trick",
+   "bräda",
+   "snö",
+   "flyga i luften"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "aka_ikapp",
+  "namn": "Åka ikapp",
+  "kategori": "fritid",
+  "sokord": [
+   "åka ikapp",
+   "tävla",
+   "kapplöpning",
+   "åka pulka",
+   "vem är snabbast",
+   "pulka",
+   "tävla i backen"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "styra_segelbaten",
+  "namn": "Styra segelbåten",
+  "kategori": "fritid",
+  "sokord": [
+   "styra segelbåten",
+   "segla",
+   "segelbåt",
+   "roder",
+   "rorkult",
+   "styra båten",
+   "seglare",
+   "seglarskola"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "rida_i_galopp",
+  "namn": "Rida i galopp",
+  "kategori": "fritid",
+  "sokord": [
+   "rida i galopp",
+   "galopp",
+   "galoppera",
+   "rida fort",
+   "ridning",
+   "häst",
+   "ridskola"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "falla_i_judo",
+  "namn": "Fälla i judo",
+  "kategori": "fritid",
+  "sokord": [
+   "fälla i judo",
+   "judo",
+   "kast",
+   "judokast",
+   "fälla",
+   "kampsport",
+   "kasta omkull",
+   "tatami"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "trosta_lagkompisen",
+  "namn": "Trösta lagkompisen",
+  "kategori": "fritid",
+  "sokord": [
+   "trösta lagkompisen",
+   "trösta",
+   "lagkompis",
+   "förlora",
+   "ledsen efter matchen",
+   "hålla om",
+   "lagkamrat"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "leda_hasten",
+  "namn": "Leda hästen",
+  "kategori": "fritid",
+  "sokord": [
+   "leda hästen",
+   "leda",
+   "häst",
+   "grimma",
+   "grimskaft",
+   "gå med hästen",
+   "stall"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "mocka_i_stallet",
+  "namn": "Mocka i stallet",
+  "kategori": "fritid",
+  "sokord": [
+   "mocka i stallet",
+   "mocka",
+   "mocka i boxen",
+   "stall",
+   "hästskit",
+   "grep",
+   "skottkärra",
+   "städa hos hästen"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "hoppa_upp_pa_hasten",
+  "namn": "Hoppa upp på hästen",
+  "kategori": "fritid",
+  "sokord": [
+   "hoppa upp på hästen",
+   "sitta upp",
+   "stiga upp på hästen",
+   "stigbygel",
+   "rida",
+   "kliva upp",
+   "sadel"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "knyta_skridskorna",
+  "namn": "Knyta skridskorna",
+  "kategori": "fritid",
+  "sokord": [
+   "knyta skridskorna",
+   "skridskor",
+   "knyta",
+   "snöra skridskorna",
+   "snören",
+   "ta på skridskor",
+   "ishall"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "passa_pucken",
+  "namn": "Passa pucken",
+  "kategori": "fritid",
+  "sokord": [
+   "passa pucken",
+   "passa",
+   "passning",
+   "puck",
+   "ishockey",
+   "hockey",
+   "spela tillsammans",
+   "lagkompis"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "packa_idrottsvaskan",
+  "namn": "Packa idrottsväskan",
+  "kategori": "fritid",
+  "sokord": [
+   "packa idrottsväskan",
+   "idrottsväska",
+   "gympapåse",
+   "träningsväska",
+   "packa",
+   "gympakläder",
+   "handduk",
+   "gympaskor"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "springa_runt_konerna",
+  "namn": "Springa runt konerna",
+  "kategori": "fritid",
+  "sokord": [
+   "springa runt konerna",
+   "springa",
+   "koner",
+   "kon",
+   "sicksack",
+   "hinderbana",
+   "springa mellan konerna",
+   "idrott"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "kasta_artpase",
+  "namn": "Kasta ärtpåse",
+  "kategori": "fritid",
+  "sokord": [
+   "kasta ärtpåse",
+   "ärtpåse",
+   "ärtpåsar",
+   "kasta",
+   "pricka",
+   "kasta i hinken",
+   "kastlek"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "balansera_pa_en_boll",
+  "namn": "Balansera på en boll",
+  "kategori": "fritid",
+  "sokord": [
+   "balansera på en boll",
+   "balansera",
+   "stå på en boll",
+   "cirkus",
+   "hålla balansen",
+   "balans",
+   "akrobat"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "studsa_pa_en_stor_boll",
+  "namn": "Studsa på en stor boll",
+  "kategori": "fritid",
+  "sokord": [
+   "studsa på en stor boll",
+   "hoppboll",
+   "studsboll",
+   "studsa",
+   "stor boll",
+   "hoppa på boll",
+   "boll med öron"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "ga_armgang",
+  "namn": "Gå armgång",
+  "kategori": "fritid",
+  "sokord": [
+   "gå armgång",
+   "armgång",
+   "klättra med armarna",
+   "hänga",
+   "klätterställning",
+   "lekplats",
+   "armstyrka"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "simma_med_platta",
+  "namn": "Simma med platta",
+  "kategori": "fritid",
+  "sokord": [
+   "simma med platta",
+   "simplatta",
+   "simma",
+   "simskola",
+   "bensim",
+   "simhall",
+   "sparka med benen"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "flyta_pa_rygg",
+  "namn": "Flyta på rygg",
+  "kategori": "fritid",
+  "sokord": [
+   "flyta på rygg",
+   "flyta",
+   "ligga på rygg i vattnet",
+   "ryggflyt",
+   "simskola",
+   "bada",
+   "slappna av i vattnet"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "samla_ihop_bollarna",
+  "namn": "Samla ihop bollarna",
+  "kategori": "fritid",
+  "sokord": [
+   "samla ihop bollarna",
+   "samla bollar",
+   "plocka upp bollar",
+   "bollnät",
+   "bollar",
+   "städa undan bollarna",
+   "efter träningen"
+  ],
+  "subject": "drawn by hand in scripts/form (266-idrottgor2)"
+ },
+ {
+  "id": "bygga_en_robot_av_kartong",
+  "namn": "Bygga en robot av kartong",
+  "kategori": "skola",
+  "sokord": [
+   "bygga en robot av kartong",
+   "kartongrobot",
+   "robot av kartonger",
+   "göra en robot",
+   "pyssla en robot",
+   "bygga robot",
+   "återbruk"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "klippa_ut_ur_tidning",
+  "namn": "Klippa ut ur tidning",
+  "kategori": "skola",
+  "sokord": [
+   "klippa ut ur tidning",
+   "klippa i tidning",
+   "klippa ut bilder",
+   "tidningsurklipp",
+   "klippa ur en tidning",
+   "göra kollage"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "gora_en_fingerdocka",
+  "namn": "Göra en fingerdocka",
+  "kategori": "skola",
+  "sokord": [
+   "göra en fingerdocka",
+   "fingerdocka",
+   "fingerdockor",
+   "docka på fingret",
+   "pyssla en docka",
+   "limma en fingerdocka"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "sy_med_stora_stygn",
+  "namn": "Sy med stora stygn",
+  "kategori": "skola",
+  "sokord": [
+   "sy med stora stygn",
+   "sy",
+   "stora stygn",
+   "sy för hand",
+   "nål och tråd",
+   "sy i tyg",
+   "förstygn"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "kla_en_pinne_med_garn",
+  "namn": "Klä en pinne med garn",
+  "kategori": "skola",
+  "sokord": [
+   "klä en pinne med garn",
+   "linda garn",
+   "garnpinne",
+   "linda garn runt en pinne",
+   "snurra garn",
+   "pyssla med garn"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "spara_i_mappen",
+  "namn": "Spara i mappen",
+  "kategori": "skola",
+  "sokord": [
+   "spara i mappen",
+   "lägga i mappen",
+   "sätta in i mappen",
+   "spara teckningen",
+   "samla i mapp",
+   "lägga in pappret"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "knyckla_silkespapper",
+  "namn": "Knyckla silkespapper",
+  "kategori": "skola",
+  "sokord": [
+   "knyckla silkespapper",
+   "silkespapper",
+   "knöla ihop silkespapper",
+   "pappersbollar",
+   "göra bollar av papper",
+   "skrynkla papper"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "lagga_teckningen_pa_tork",
+  "namn": "Lägga teckningen på tork",
+  "kategori": "skola",
+  "sokord": [
+   "lägga teckningen på tork",
+   "torka målningen",
+   "låta målningen torka",
+   "torkställning",
+   "lägga målningen på tork",
+   "våt målning"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "rita_en_katt",
+  "namn": "Rita en katt",
+  "kategori": "skola",
+  "sokord": [
+   "rita en katt",
+   "rita katt",
+   "teckna en katt",
+   "katteckning",
+   "rita ett djur",
+   "jag ritar en katt"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "rita_en_blomma",
+  "namn": "Rita en blomma",
+  "kategori": "skola",
+  "sokord": [
+   "rita en blomma",
+   "rita blomma",
+   "teckna en blomma",
+   "blomteckning",
+   "rita blommor",
+   "jag ritar en blomma"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "rita_en_gubbe",
+  "namn": "Rita en gubbe",
+  "kategori": "skola",
+  "sokord": [
+   "rita en gubbe",
+   "rita gubbe",
+   "streckgubbe",
+   "huvudfoting",
+   "rita en människa",
+   "rita mig själv"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "rita_en_bil",
+  "namn": "Rita en bil",
+  "kategori": "skola",
+  "sokord": [
+   "rita en bil",
+   "rita bil",
+   "teckna en bil",
+   "bilteckning",
+   "rita bilar",
+   "jag ritar en bil"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "rita_en_regnbage",
+  "namn": "Rita en regnbåge",
+  "kategori": "skola",
+  "sokord": [
+   "rita en regnbåge",
+   "rita regnbåge",
+   "teckna en regnbåge",
+   "färglägga en regnbåge",
+   "rita med kritor",
+   "alla färger"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "gora_en_blomma_av_papper",
+  "namn": "Göra en blomma av papper",
+  "kategori": "skola",
+  "sokord": [
+   "göra en blomma av papper",
+   "pappersblomma",
+   "pappersblommor",
+   "blomma av papper",
+   "limma blomblad",
+   "blomma på sugrör"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "bygga_en_bil_av_klossar",
+  "namn": "Bygga en bil av klossar",
+  "kategori": "skola",
+  "sokord": [
+   "bygga en bil av klossar",
+   "bygga bil",
+   "klossbil",
+   "bil av klossar",
+   "bygga med klossar",
+   "byggklossar"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "bygga_ett_hus_av_klossar",
+  "namn": "Bygga ett hus av klossar",
+  "kategori": "skola",
+  "sokord": [
+   "bygga ett hus av klossar",
+   "bygga hus",
+   "klosshus",
+   "hus av klossar",
+   "bygga med klossar",
+   "byggklossar"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "bygga_en_bro_av_klossar",
+  "namn": "Bygga en bro av klossar",
+  "kategori": "skola",
+  "sokord": [
+   "bygga en bro av klossar",
+   "bygga bro",
+   "klossbro",
+   "bro av klossar",
+   "bygga med klossar",
+   "byggklossar"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "klippa_remsor",
+  "namn": "Klippa remsor",
+  "kategori": "skola",
+  "sokord": [
+   "klippa remsor",
+   "klippa strimlor",
+   "pappersremsor",
+   "remsor",
+   "klippa raka streck",
+   "klippa papper i remsor"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "gora_en_papperskedja",
+  "namn": "Göra en papperskedja",
+  "kategori": "skola",
+  "sokord": [
+   "göra en papperskedja",
+   "papperskedja",
+   "pappersgirlang",
+   "ringar av papper",
+   "girlang",
+   "julpynt",
+   "limma ringar"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "gora_en_fjaril_av_papper",
+  "namn": "Göra en fjäril av papper",
+  "kategori": "skola",
+  "sokord": [
+   "göra en fjäril av papper",
+   "pappersfjäril",
+   "fjäril av papper",
+   "vika en fjäril",
+   "fjäril med piprensare",
+   "pyssla en fjäril"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "vika_en_hatt",
+  "namn": "Vika en hatt",
+  "kategori": "skola",
+  "sokord": [
+   "vika en hatt",
+   "pappershatt",
+   "vika en pappershatt",
+   "hatt av papper",
+   "vika papper",
+   "göra en hatt"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "gora_ett_halsband_av_pasta",
+  "namn": "Göra ett halsband av pasta",
+  "kategori": "skola",
+  "sokord": [
+   "göra ett halsband av pasta",
+   "pastahalsband",
+   "makaronhalsband",
+   "trä pasta på snöre",
+   "trä halsband",
+   "makaroner på snöre"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "trycka_med_lov",
+  "namn": "Trycka med löv",
+  "kategori": "skola",
+  "sokord": [
+   "trycka med löv",
+   "lövtryck",
+   "trycka löv",
+   "måla med löv",
+   "stämpla med löv",
+   "bladtryck",
+   "höstpyssel"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "gora_en_igelkott_av_lera",
+  "namn": "Göra en igelkott av lera",
+  "kategori": "skola",
+  "sokord": [
+   "göra en igelkott av lera",
+   "lerigelkott",
+   "igelkott av lera",
+   "forma lera",
+   "igelkott med pinnar",
+   "leka med lera"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "klistra_fast_bomull",
+  "namn": "Klistra fast bomull",
+  "kategori": "skola",
+  "sokord": [
+   "klistra fast bomull",
+   "klistra bomull",
+   "limma bomull",
+   "bomullsfår",
+   "får av bomull",
+   "pyssla med bomull"
+  ],
+  "subject": "drawn by hand in scripts/form (267-pysselgor2)"
+ },
+ {
+  "id": "prinsen_kommer_pa_hasten",
+  "namn": "Prinsen kommer på hästen",
+  "kategori": "fritid",
+  "sokord": [
+   "prinsen kommer på hästen",
+   "prins",
+   "häst",
+   "rida",
+   "saga",
+   "krona",
+   "vit häst"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "haxan_skrattar",
+  "namn": "Häxan skrattar",
+  "kategori": "fritid",
+  "sokord": [
+   "häxan skrattar",
+   "häxa",
+   "skratta",
+   "saga",
+   "hatt",
+   "trolla"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "trollet_ater_grot",
+  "namn": "Trollet äter gröt",
+  "kategori": "fritid",
+  "sokord": [
+   "trollet äter gröt",
+   "troll",
+   "gröt",
+   "äta",
+   "saga",
+   "skål"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "vargen_klar_ut_sig",
+  "namn": "Vargen klär ut sig",
+  "kategori": "fritid",
+  "sokord": [
+   "vargen klär ut sig",
+   "varg",
+   "mormor",
+   "rödluvan",
+   "klä ut sig",
+   "saga",
+   "nattmössa",
+   "spegel"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "grisen_bygger_hus_av_pinnar",
+  "namn": "Grisen bygger hus av pinnar",
+  "kategori": "fritid",
+  "sokord": [
+   "grisen bygger hus av pinnar",
+   "gris",
+   "tre små grisar",
+   "bygga",
+   "hus",
+   "pinnar",
+   "saga"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "bjornarna_kommer_hem",
+  "namn": "Björnarna kommer hem",
+  "kategori": "fritid",
+  "sokord": [
+   "björnarna kommer hem",
+   "björnar",
+   "tre björnar",
+   "guldlock",
+   "komma hem",
+   "saga",
+   "dörr"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "jatten_sover",
+  "namn": "Jätten sover",
+  "kategori": "fritid",
+  "sokord": [
+   "jätten sover",
+   "jätte",
+   "sova",
+   "saga",
+   "stor",
+   "berg"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "tomten_smyger_in",
+  "namn": "Tomten smyger in",
+  "kategori": "fritid",
+  "sokord": [
+   "tomten smyger in",
+   "tomte",
+   "jul",
+   "smyga",
+   "tyst",
+   "julklappar",
+   "säck"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "spoket_flyger",
+  "namn": "Spöket flyger",
+  "kategori": "fritid",
+  "sokord": [
+   "spöket flyger",
+   "spöke",
+   "flyga",
+   "natt",
+   "halloween",
+   "bu"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "piraten_seglar",
+  "namn": "Piraten seglar",
+  "kategori": "fritid",
+  "sokord": [
+   "piraten seglar",
+   "pirat",
+   "skepp",
+   "segla",
+   "hav",
+   "båt",
+   "sjörövare"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "sjojungfrun_simmar",
+  "namn": "Sjöjungfrun simmar",
+  "kategori": "fritid",
+  "sokord": [
+   "sjöjungfrun simmar",
+   "sjöjungfru",
+   "simma",
+   "hav",
+   "saga",
+   "under vattnet"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "trollkarlen_drar_fram_en_kanin",
+  "namn": "Trollkarlen drar fram en kanin",
+  "kategori": "fritid",
+  "sokord": [
+   "trollkarlen drar fram en kanin",
+   "trollkarl",
+   "trolla",
+   "kanin",
+   "hatt",
+   "trolleri"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "enhorningen_springer",
+  "namn": "Enhörningen springer",
+  "kategori": "fritid",
+  "sokord": [
+   "enhörningen springer",
+   "enhörning",
+   "springa",
+   "regnbåge",
+   "saga",
+   "galopp"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "dinosaurien_ryter",
+  "namn": "Dinosaurien ryter",
+  "kategori": "fritid",
+  "sokord": [
+   "dinosaurien ryter",
+   "dinosaurie",
+   "ryta",
+   "vråla",
+   "tänder",
+   "arg"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "anden_kommer_ur_lampan",
+  "namn": "Anden kommer ur lampan",
+  "kategori": "fritid",
+  "sokord": [
+   "anden kommer ur lampan",
+   "ande",
+   "lampa",
+   "önskning",
+   "aladdin",
+   "saga",
+   "rök"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "roboten_dansar",
+  "namn": "Roboten dansar",
+  "kategori": "fritid",
+  "sokord": [
+   "roboten dansar",
+   "robot",
+   "dansa",
+   "musik",
+   "maskin"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "utomjordingen_landar",
+  "namn": "Utomjordingen landar",
+  "kategori": "fritid",
+  "sokord": [
+   "utomjordingen landar",
+   "utomjording",
+   "rymdskepp",
+   "ufo",
+   "landa",
+   "rymden",
+   "flygande tefat"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "vampyren_sover",
+  "namn": "Vampyren sover",
+  "kategori": "fritid",
+  "sokord": [
+   "vampyren sover",
+   "vampyr",
+   "sova",
+   "kista",
+   "natt",
+   "halloween"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "skelettet_dansar",
+  "namn": "Skelettet dansar",
+  "kategori": "fritid",
+  "sokord": [
+   "skelettet dansar",
+   "skelett",
+   "dansa",
+   "ben",
+   "musik",
+   "halloween"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "bocken_gar_over_bron",
+  "namn": "Bocken går över bron",
+  "kategori": "fritid",
+  "sokord": [
+   "bocken går över bron",
+   "bock",
+   "bockarna bruse",
+   "bro",
+   "troll",
+   "saga",
+   "get"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "pinocchios_nasa_vaxer",
+  "namn": "Pinocchios näsa växer",
+  "kategori": "fritid",
+  "sokord": [
+   "pinocchios näsa växer",
+   "pinocchio",
+   "näsa",
+   "växa",
+   "ljuga",
+   "saga"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "bonstjalken_vaxer",
+  "namn": "Bönstjälken växer",
+  "kategori": "fritid",
+  "sokord": [
+   "bönstjälken växer",
+   "bönstjälk",
+   "jack",
+   "växa",
+   "saga",
+   "moln",
+   "böna"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "tandfen_hamtar_tanden",
+  "namn": "Tandfen hämtar tanden",
+  "kategori": "fritid",
+  "sokord": [
+   "tandfen hämtar tanden",
+   "tandfe",
+   "tand",
+   "tappa tand",
+   "kudde",
+   "natt"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "alvan_flyger",
+  "namn": "Älvan flyger",
+  "kategori": "fritid",
+  "sokord": [
+   "älvan flyger",
+   "älva",
+   "fe",
+   "flyga",
+   "vingar",
+   "saga"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "drakungen_klacks",
+  "namn": "Drakungen kläcks",
+  "kategori": "fritid",
+  "sokord": [
+   "drakungen kläcks",
+   "drake",
+   "drakunge",
+   "ägg",
+   "kläckas",
+   "saga"
+  ],
+  "subject": "drawn by hand in scripts/form (268-sagogor2)"
+ },
+ {
+  "id": "grisen_ater",
+  "namn": "Grisen äter",
+  "kategori": "djur",
+  "sokord": [
+   "grisen äter",
+   "gris",
+   "äta",
+   "mat",
+   "tråg",
+   "ho",
+   "bondgård"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "kaninen_sover",
+  "namn": "Kaninen sover",
+  "kategori": "djur",
+  "sokord": [
+   "kaninen sover",
+   "kanin",
+   "sova",
+   "vila",
+   "trött",
+   "hö"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "marsvinet_ater",
+  "namn": "Marsvinet äter",
+  "kategori": "djur",
+  "sokord": [
+   "marsvinet äter",
+   "marsvin",
+   "äta",
+   "sallad",
+   "blad",
+   "husdjur"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "folet_reser_sig",
+  "namn": "Fölet reser sig",
+  "kategori": "djur",
+  "sokord": [
+   "fölet reser sig",
+   "föl",
+   "häst",
+   "nyfödd",
+   "halm",
+   "ställa sig upp",
+   "resa sig"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "kattungen_leker",
+  "namn": "Kattungen leker",
+  "kategori": "djur",
+  "sokord": [
+   "kattungen leker",
+   "kattunge",
+   "leka",
+   "garnnystan",
+   "garn",
+   "busa",
+   "katt"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "valpen_leker",
+  "namn": "Valpen leker",
+  "kategori": "djur",
+  "sokord": [
+   "valpen leker",
+   "valp",
+   "leka",
+   "boll",
+   "busa",
+   "hund"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "valparna_sover",
+  "namn": "Valparna sover",
+  "kategori": "djur",
+  "sokord": [
+   "valparna sover",
+   "valpar",
+   "valp",
+   "sova",
+   "vila",
+   "tillsammans",
+   "hundar"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "hunden_springer",
+  "namn": "Hunden springer",
+  "kategori": "djur",
+  "sokord": [
+   "hunden springer",
+   "hund",
+   "springa",
+   "rusa",
+   "snabb",
+   "fort"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "hunden_ligger_pa_rygg",
+  "namn": "Hunden ligger på rygg",
+  "kategori": "djur",
+  "sokord": [
+   "hunden ligger på rygg",
+   "hund",
+   "rygg",
+   "rulla",
+   "mage",
+   "klia"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "hunden_drar_sladen",
+  "namn": "Hunden drar släden",
+  "kategori": "djur",
+  "sokord": [
+   "hunden drar släden",
+   "hund",
+   "dra",
+   "släde",
+   "draghund",
+   "snö",
+   "vinter"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "hunden_luktar_pa_blomman",
+  "namn": "Hunden luktar på blomman",
+  "kategori": "djur",
+  "sokord": [
+   "hunden luktar på blomman",
+   "hund",
+   "lukta",
+   "nosa",
+   "blomma",
+   "nos"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "hunden_ylar",
+  "namn": "Hunden ylar",
+  "kategori": "djur",
+  "sokord": [
+   "hunden ylar",
+   "hund",
+   "yla",
+   "låta",
+   "natt",
+   "måne"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "katten_ater",
+  "namn": "Katten äter",
+  "kategori": "djur",
+  "sokord": [
+   "katten äter",
+   "katt",
+   "äta",
+   "kattmat",
+   "skål",
+   "mat"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "katten_fangar_en_fisk",
+  "namn": "Katten fångar en fisk",
+  "kategori": "djur",
+  "sokord": [
+   "katten fångar en fisk",
+   "katt",
+   "fånga",
+   "fiska",
+   "fisk",
+   "tass",
+   "vatten"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "katten_gommer_sig",
+  "namn": "Katten gömmer sig",
+  "kategori": "djur",
+  "sokord": [
+   "katten gömmer sig",
+   "katt",
+   "gardin",
+   "kurragömma",
+   "svans",
+   "gömma sig"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "papegojan_flyger",
+  "namn": "Papegojan flyger",
+  "kategori": "djur",
+  "sokord": [
+   "papegojan flyger",
+   "papegoja",
+   "flyga",
+   "vingar",
+   "fågel",
+   "färgglad"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "guldfisken_simmar",
+  "namn": "Guldfisken simmar",
+  "kategori": "djur",
+  "sokord": [
+   "guldfisken simmar",
+   "guldfisk",
+   "simma",
+   "akvarium",
+   "skål",
+   "husdjur"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "undulaten_sitter_pa_fingret",
+  "namn": "Undulaten sitter på fingret",
+  "kategori": "djur",
+  "sokord": [
+   "undulaten sitter på fingret",
+   "undulat",
+   "finger",
+   "sitta",
+   "tam",
+   "fågel",
+   "hand"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "ankungarna_gar_pa_rad",
+  "namn": "Ankungarna går på rad",
+  "kategori": "djur",
+  "sokord": [
+   "ankungarna går på rad",
+   "ankungar",
+   "and",
+   "anka",
+   "gå",
+   "rad",
+   "följa efter"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "gasen_vaser",
+  "namn": "Gåsen väser",
+  "kategori": "djur",
+  "sokord": [
+   "gåsen väser",
+   "gås",
+   "väsa",
+   "arg",
+   "hota",
+   "fågel"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "asnan_skriar",
+  "namn": "Åsnan skriar",
+  "kategori": "djur",
+  "sokord": [
+   "åsnan skriar",
+   "åsna",
+   "skria",
+   "låta",
+   "skrika",
+   "läte"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "faret_betar",
+  "namn": "Fåret betar",
+  "kategori": "djur",
+  "sokord": [
+   "fåret betar",
+   "får",
+   "beta",
+   "äta",
+   "gräs",
+   "hage"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "hasten_sover",
+  "namn": "Hästen sover",
+  "kategori": "djur",
+  "sokord": [
+   "hästen sover",
+   "häst",
+   "sova",
+   "vila",
+   "ligga",
+   "hö"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "lammet_diar",
+  "namn": "Lammet diar",
+  "kategori": "djur",
+  "sokord": [
+   "lammet diar",
+   "lamm",
+   "dia",
+   "tacka",
+   "får",
+   "mjölk"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "kon_slickar_kalven",
+  "namn": "Kon slickar kalven",
+  "kategori": "djur",
+  "sokord": [
+   "kon slickar kalven",
+   "ko",
+   "kalv",
+   "slicka",
+   "tvätta",
+   "tunga"
+  ],
+  "subject": "drawn by hand in scripts/form (269-djurgor8)"
+ },
+ {
+  "id": "tigern_simmar",
+  "namn": "Tigern simmar",
+  "kategori": "djur",
+  "sokord": [
+   "tigern simmar",
+   "tiger",
+   "simma",
+   "vatten",
+   "bada",
+   "kattdjur"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "bjornen_reser_sig",
+  "namn": "Björnen reser sig",
+  "kategori": "djur",
+  "sokord": [
+   "björnen reser sig",
+   "björn",
+   "stå",
+   "bakben",
+   "ställa sig",
+   "resa sig"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "algen_badar",
+  "namn": "Älgen badar",
+  "kategori": "djur",
+  "sokord": [
+   "älgen badar",
+   "älg",
+   "bada",
+   "vatten",
+   "sjö",
+   "äta",
+   "växt"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "ekorren_hoppar",
+  "namn": "Ekorren hoppar",
+  "kategori": "djur",
+  "sokord": [
+   "ekorren hoppar",
+   "ekorre",
+   "hoppa",
+   "gren",
+   "träd",
+   "skog"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "gravlingen_tittar_ut",
+  "namn": "Grävlingen tittar ut",
+  "kategori": "djur",
+  "sokord": [
+   "grävlingen tittar ut",
+   "grävling",
+   "titta",
+   "gryt",
+   "håla",
+   "bo"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "fladdermusen_flyger",
+  "namn": "Fladdermusen flyger",
+  "kategori": "djur",
+  "sokord": [
+   "fladdermusen flyger",
+   "fladdermus",
+   "flyga",
+   "natt",
+   "måne",
+   "vingar"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "pingvinen_vaggar_fram",
+  "namn": "Pingvinen vaggar fram",
+  "kategori": "djur",
+  "sokord": [
+   "pingvinen vaggar fram",
+   "pingvin",
+   "vagga",
+   "gå",
+   "tulta",
+   "fågel"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "isbjornen_simmar",
+  "namn": "Isbjörnen simmar",
+  "kategori": "djur",
+  "sokord": [
+   "isbjörnen simmar",
+   "isbjörn",
+   "simma",
+   "isflak",
+   "hav",
+   "is"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "krokodilen_solar",
+  "namn": "Krokodilen solar",
+  "kategori": "djur",
+  "sokord": [
+   "krokodilen solar",
+   "krokodil",
+   "sola",
+   "sol",
+   "strand",
+   "vila"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "ormen_ater_ett_agg",
+  "namn": "Ormen äter ett ägg",
+  "kategori": "djur",
+  "sokord": [
+   "ormen äter ett ägg",
+   "orm",
+   "äta",
+   "ägg",
+   "svälja",
+   "sluka"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "koalan_ater",
+  "namn": "Koalan äter",
+  "kategori": "djur",
+  "sokord": [
+   "koalan äter",
+   "koala",
+   "äta",
+   "blad",
+   "eukalyptus",
+   "löv"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "struten_gommer_huvudet",
+  "namn": "Struten gömmer huvudet",
+  "kategori": "djur",
+  "sokord": [
+   "struten gömmer huvudet",
+   "struts",
+   "gömma",
+   "huvud",
+   "sand",
+   "hals"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "ugglan_flyger_pa_natten",
+  "namn": "Ugglan flyger på natten",
+  "kategori": "djur",
+  "sokord": [
+   "ugglan flyger på natten",
+   "uggla",
+   "flyga",
+   "natt",
+   "måne",
+   "vingar"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "krabban_gar_i_sidled",
+  "namn": "Krabban går i sidled",
+  "kategori": "djur",
+  "sokord": [
+   "krabban går i sidled",
+   "krabba",
+   "sidled",
+   "gå",
+   "strand",
+   "åt sidan"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "uttern_ater_fisk",
+  "namn": "Uttern äter fisk",
+  "kategori": "djur",
+  "sokord": [
+   "uttern äter fisk",
+   "utter",
+   "äta",
+   "fisk",
+   "vatten",
+   "tassar"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "gorillan_bar_sin_unge",
+  "namn": "Gorillan bär sin unge",
+  "kategori": "djur",
+  "sokord": [
+   "gorillan bär sin unge",
+   "gorilla",
+   "bära",
+   "unge",
+   "rygg",
+   "apa",
+   "mamma"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "zebran_dricker",
+  "namn": "Zebran dricker",
+  "kategori": "djur",
+  "sokord": [
+   "zebran dricker",
+   "zebra",
+   "dricka",
+   "vatten",
+   "vattenhål",
+   "törstig"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "skunken_luktar",
+  "namn": "Skunken luktar",
+  "kategori": "djur",
+  "sokord": [
+   "skunken luktar",
+   "skunk",
+   "lukta",
+   "stinka",
+   "illa",
+   "lukt"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "flodhasten_badar",
+  "namn": "Flodhästen badar",
+  "kategori": "djur",
+  "sokord": [
+   "flodhästen badar",
+   "flodhäst",
+   "bada",
+   "vatten",
+   "simma"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "leoparden_vilar_i_tradet",
+  "namn": "Leoparden vilar i trädet",
+  "kategori": "djur",
+  "sokord": [
+   "leoparden vilar i trädet",
+   "leopard",
+   "vila",
+   "sova",
+   "träd",
+   "gren"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "valen_med_sin_unge",
+  "namn": "Valen med sin unge",
+  "kategori": "djur",
+  "sokord": [
+   "valen med sin unge",
+   "val",
+   "unge",
+   "mamma",
+   "kalv",
+   "hav"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "laxen_hoppar_i_forsen",
+  "namn": "Laxen hoppar i forsen",
+  "kategori": "djur",
+  "sokord": [
+   "laxen hoppar i forsen",
+   "lax",
+   "hoppa",
+   "fors",
+   "fisk",
+   "vattenfall"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "grodynglet_far_ben",
+  "namn": "Grodynglet får ben",
+  "kategori": "djur",
+  "sokord": [
+   "grodynglet får ben",
+   "grodyngel",
+   "ben",
+   "groda",
+   "växa",
+   "förvandling"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "humlan_sover_i_blomman",
+  "namn": "Humlan sover i blomman",
+  "kategori": "djur",
+  "sokord": [
+   "humlan sover i blomman",
+   "humla",
+   "sova",
+   "blomma",
+   "vila",
+   "insekt"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "storken_star_i_boet",
+  "namn": "Storken står i boet",
+  "kategori": "djur",
+  "sokord": [
+   "storken står i boet",
+   "stork",
+   "bo",
+   "stå",
+   "skorsten",
+   "fågelbo"
+  ],
+  "subject": "drawn by hand in scripts/form (270-djurgor9)"
+ },
+ {
+  "id": "stolt_over_diplomet",
+  "namn": "Stolt över diplomet",
+  "kategori": "kanslor",
+  "sokord": [
+   "stolt över diplomet",
+   "stolt",
+   "diplom",
+   "jag fick diplom",
+   "duktig",
+   "klarade det",
+   "bra jobbat",
+   "stolthet"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "nervos_infor_provet",
+  "namn": "Nervös inför provet",
+  "kategori": "kanslor",
+  "sokord": [
+   "nervös inför provet",
+   "nervös",
+   "prov",
+   "räkneprov",
+   "läxförhör",
+   "biter på naglarna",
+   "provångest",
+   "orolig för provet"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "orolig_for_mamma",
+  "namn": "Orolig för mamma",
+  "kategori": "kanslor",
+  "sokord": [
+   "orolig för mamma",
+   "orolig",
+   "mamma är sjuk",
+   "oro",
+   "sjuk förälder",
+   "rädd om mamma",
+   "bekymrad"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "lattad_att_det_ar_over",
+  "namn": "Lättad att det är över",
+  "kategori": "kanslor",
+  "sokord": [
+   "lättad att det är över",
+   "lättad",
+   "det är över",
+   "klart nu",
+   "det gick bra",
+   "äntligen färdig",
+   "puh",
+   "skönt att det är klart"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "langta_efter_jul",
+  "namn": "Längta efter jul",
+  "kategori": "kanslor",
+  "sokord": [
+   "längta efter jul",
+   "längtar",
+   "jul",
+   "snart är det jul",
+   "julafton",
+   "advent",
+   "vänta på julen"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "sakna_en_kompis",
+  "namn": "Sakna en kompis",
+  "kategori": "kanslor",
+  "sokord": [
+   "sakna en kompis",
+   "saknar min kompis",
+   "ensam",
+   "sakna någon",
+   "kompisen är inte här",
+   "längtar efter en vän",
+   "ledsen"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "bli_overraskad",
+  "namn": "Bli överraskad",
+  "kategori": "kanslor",
+  "sokord": [
+   "bli överraskad",
+   "överraskad",
+   "överraskning",
+   "överraskningskalas",
+   "häpen",
+   "grattis",
+   "förvånad"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "skratta_at_ett_skamt",
+  "namn": "Skratta åt ett skämt",
+  "kategori": "kanslor",
+  "sokord": [
+   "skratta åt ett skämt",
+   "skrattar",
+   "skämt",
+   "rolig historia",
+   "berätta en vits",
+   "roligt",
+   "skoja",
+   "fnissa"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "grata_i_kudden",
+  "namn": "Gråta i kudden",
+  "kategori": "kanslor",
+  "sokord": [
+   "gråta i kudden",
+   "gråter",
+   "kudde",
+   "ledsen i sängen",
+   "gråta för sig själv",
+   "jätteledsen",
+   "tårar"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "grata_hos_mamma",
+  "namn": "Gråta hos mamma",
+  "kategori": "kanslor",
+  "sokord": [
+   "gråta hos mamma",
+   "gråter",
+   "tröst",
+   "sitta i mammas knä",
+   "bli tröstad",
+   "mamma tröstar",
+   "ledsen",
+   "famn"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "krama_en_kudde",
+  "namn": "Krama en kudde",
+  "kategori": "kanslor",
+  "sokord": [
+   "krama en kudde",
+   "krama kudden",
+   "kudde",
+   "trygghet",
+   "mysa",
+   "lugna sig",
+   "hålla om något mjukt"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "rita_hur_det_kanns",
+  "namn": "Rita hur det känns",
+  "kategori": "kanslor",
+  "sokord": [
+   "rita hur det känns",
+   "rita känslor",
+   "visa med en bild",
+   "berätta hur jag mår",
+   "känslor",
+   "teckna",
+   "måla vad man känner"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "peka_pa_kanslan",
+  "namn": "Peka på känslan",
+  "kategori": "kanslor",
+  "sokord": [
+   "peka på känslan",
+   "peka",
+   "hur mår du",
+   "känslokort",
+   "visa vad jag känner",
+   "glad ledsen arg",
+   "välja känsla",
+   "känslor"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "full_av_energi",
+  "namn": "Full av energi",
+  "kategori": "kanslor",
+  "sokord": [
+   "full av energi",
+   "energi",
+   "pigg",
+   "fulladdad",
+   "massor av energi",
+   "spring i benen",
+   "orkar allt",
+   "batteriet är fullt"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "slut_pa_energi",
+  "namn": "Slut på energi",
+  "kategori": "kanslor",
+  "sokord": [
+   "slut på energi",
+   "trött",
+   "energin är slut",
+   "orkar inte",
+   "helt slut",
+   "urladdad",
+   "batteriet är tomt",
+   "utmattad"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "springa_av_sig",
+  "namn": "Springa av sig",
+  "kategori": "kanslor",
+  "sokord": [
+   "springa av sig",
+   "springa",
+   "bli av med ilskan",
+   "röra på sig",
+   "göra av med energi",
+   "arg",
+   "lugna sig",
+   "rörelsepaus"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "skrika_i_kudden",
+  "namn": "Skrika i kudden",
+  "kategori": "kanslor",
+  "sokord": [
+   "skrika i kudden",
+   "skrika",
+   "arg",
+   "kudde",
+   "få ut ilskan",
+   "vråla",
+   "strategi när man är arg"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "knyta_navarna",
+  "namn": "Knyta nävarna",
+  "kategori": "kanslor",
+  "sokord": [
+   "knyta nävarna",
+   "knutna nävar",
+   "nävar",
+   "arg",
+   "spänd",
+   "ilska",
+   "knyta händerna",
+   "hålla sig"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "vanda_ryggen_till",
+  "namn": "Vända ryggen till",
+  "kategori": "kanslor",
+  "sokord": [
+   "vända ryggen till",
+   "vända ryggen",
+   "inte vilja prata",
+   "sur på kompisen",
+   "arg på en vän",
+   "osams",
+   "strunta i",
+   "vända sig bort"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "hanga_med_huvudet",
+  "namn": "Hänga med huvudet",
+  "kategori": "kanslor",
+  "sokord": [
+   "hänga med huvudet",
+   "hänger med huvudet",
+   "ledsen",
+   "nedstämd",
+   "uppgiven",
+   "besviken",
+   "titta ner",
+   "deppig"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "tappa_hakan",
+  "namn": "Tappa hakan",
+  "kategori": "kanslor",
+  "sokord": [
+   "tappa hakan",
+   "häpen",
+   "jätteförvånad",
+   "gapa",
+   "öppna munnen stort",
+   "chockad",
+   "wow",
+   "förvåning"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "darra_av_kyla",
+  "namn": "Darra av kyla",
+  "kategori": "kanslor",
+  "sokord": [
+   "darra av kyla",
+   "fryser",
+   "kallt",
+   "darrar",
+   "huttrar",
+   "skakar tänder",
+   "frusen",
+   "kall"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "darra_av_radsla",
+  "namn": "Darra av rädsla",
+  "kategori": "kanslor",
+  "sokord": [
+   "darra av rädsla",
+   "rädd",
+   "darrar",
+   "skakar av rädsla",
+   "skugga",
+   "skräckslagen",
+   "knäna skakar",
+   "livrädd"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "kasta_sig_pa_golvet",
+  "namn": "Kasta sig på golvet",
+  "kategori": "kanslor",
+  "sokord": [
+   "kasta sig på golvet",
+   "utbrott",
+   "trotsanfall",
+   "ligga på golvet och skrika",
+   "sparka",
+   "jättearg",
+   "raseriutbrott",
+   "tappa kontrollen"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "dra_luvan_over_huvudet",
+  "namn": "Dra luvan över huvudet",
+  "kategori": "kanslor",
+  "sokord": [
+   "dra luvan över huvudet",
+   "luva",
+   "gömma sig",
+   "luvtröja",
+   "blyg",
+   "vill inte synas",
+   "skärma av",
+   "dra upp luvan"
+  ],
+  "subject": "drawn by hand in scripts/form (271-situation2)"
+ },
+ {
+  "id": "bussen_kor_ivag",
+  "namn": "Bussen kör iväg",
+  "kategori": "trafik",
+  "sokord": [
+   "bussen kör iväg",
+   "bussen åker",
+   "bussen går",
+   "avgång",
+   "vinka av",
+   "vinka hej då",
+   "bussen har åkt"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "bilen_startar",
+  "namn": "Bilen startar",
+  "kategori": "trafik",
+  "sokord": [
+   "bilen startar",
+   "starta bilen",
+   "starta motorn",
+   "vrida om nyckeln",
+   "motorn går igång",
+   "bilnyckel"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "bilen_svanger",
+  "namn": "Bilen svänger",
+  "kategori": "trafik",
+  "sokord": [
+   "bilen svänger",
+   "svänga",
+   "svänga höger",
+   "kurva",
+   "svänga med bilen",
+   "blinka",
+   "ta av"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "bilen_parkerar",
+  "namn": "Bilen parkerar",
+  "kategori": "trafik",
+  "sokord": [
+   "bilen parkerar",
+   "parkera",
+   "parkering",
+   "parkeringsplats",
+   "parkeringsruta",
+   "ställa bilen",
+   "köra in i rutan"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "bilen_laddas",
+  "namn": "Bilen laddas",
+  "kategori": "trafik",
+  "sokord": [
+   "bilen laddas",
+   "ladda bilen",
+   "elbil",
+   "laddstolpe",
+   "laddstation",
+   "ladda elbilen",
+   "elektrisk bil"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "farjan_lagger_till",
+  "namn": "Färjan lägger till",
+  "kategori": "trafik",
+  "sokord": [
+   "färjan lägger till",
+   "färja",
+   "färjan kommer",
+   "lägga till",
+   "hamn",
+   "kaj",
+   "förtöja",
+   "bilfärja"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "helikoptern_flyger",
+  "namn": "Helikoptern flyger",
+  "kategori": "trafik",
+  "sokord": [
+   "helikoptern flyger",
+   "helikopter",
+   "flyga helikopter",
+   "högt upp i luften",
+   "över molnen",
+   "propeller"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "raketen_flyger",
+  "namn": "Raketen flyger",
+  "kategori": "trafik",
+  "sokord": [
+   "raketen flyger",
+   "raket",
+   "rymdraket",
+   "åka till rymden",
+   "flyga i rymden",
+   "rymden",
+   "stjärnor"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "motorcykeln_kor",
+  "namn": "Motorcykeln kör",
+  "kategori": "trafik",
+  "sokord": [
+   "motorcykeln kör",
+   "motorcykel",
+   "åka motorcykel",
+   "köra motorcykel",
+   "köra mc",
+   "motorcyklist",
+   "hoj"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "sparvagnen_svanger",
+  "namn": "Spårvagnen svänger",
+  "kategori": "trafik",
+  "sokord": [
+   "spårvagnen svänger",
+   "spårvagn",
+   "åka spårvagn",
+   "spårvagnen kommer",
+   "räls",
+   "spår",
+   "kurva"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "betongbilen_haller_betong",
+  "namn": "Betongbilen häller betong",
+  "kategori": "trafik",
+  "sokord": [
+   "betongbilen häller betong",
+   "betongbil",
+   "cementbil",
+   "hälla betong",
+   "cement",
+   "gjuta",
+   "byggarbetsplats",
+   "bygga"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "racerbilen_kor_i_mal",
+  "namn": "Racerbilen kör i mål",
+  "kategori": "trafik",
+  "sokord": [
+   "racerbilen kör i mål",
+   "racerbil",
+   "mål",
+   "vinna loppet",
+   "målgång",
+   "köra snabbt",
+   "biltävling",
+   "komma först"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "hissen_aker_upp",
+  "namn": "Hissen åker upp",
+  "kategori": "trafik",
+  "sokord": [
+   "hissen åker upp",
+   "åka upp",
+   "hiss",
+   "åka hiss",
+   "hissen går upp",
+   "uppåt",
+   "högre upp"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "hissen_aker_ner",
+  "namn": "Hissen åker ner",
+  "kategori": "trafik",
+  "sokord": [
+   "hissen åker ner",
+   "åka ner",
+   "hiss",
+   "åka hiss",
+   "hissen går ner",
+   "neråt",
+   "längre ner"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "linbanan_aker_upp",
+  "namn": "Linbanan åker upp",
+  "kategori": "trafik",
+  "sokord": [
+   "linbanan åker upp",
+   "linbana",
+   "åka linbana",
+   "kabinbana",
+   "gondol",
+   "upp på berget",
+   "fjället"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "kliva_ur_bilen",
+  "namn": "Kliva ur bilen",
+  "kategori": "trafik",
+  "sokord": [
+   "kliva ur bilen",
+   "gå ur bilen",
+   "stiga ur",
+   "kliva ut",
+   "gå ut ur bilen",
+   "vi är framme",
+   "komma fram"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "cykeln_star_i_cykelstallet",
+  "namn": "Cykeln står i cykelstället",
+  "kategori": "trafik",
+  "sokord": [
+   "cykeln står i cykelstället",
+   "cykelställ",
+   "parkera cykeln",
+   "ställa cykeln",
+   "cykelparkering",
+   "cykeln står still"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "angloket_puffar",
+  "namn": "Ångloket puffar",
+  "kategori": "trafik",
+  "sokord": [
+   "ångloket puffar",
+   "ånglok",
+   "tuff tuff",
+   "rök",
+   "ånga",
+   "tåg",
+   "tuffa",
+   "gammalt tåg"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "flygplanet_flyger_genom_moln",
+  "namn": "Flygplanet flyger genom moln",
+  "kategori": "trafik",
+  "sokord": [
+   "flygplanet flyger genom moln",
+   "flygplan",
+   "flyga",
+   "i molnen",
+   "genom molnen",
+   "åka flygplan",
+   "flyget"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "gaffeltrucken_lyfter_ladan",
+  "namn": "Gaffeltrucken lyfter lådan",
+  "kategori": "trafik",
+  "sokord": [
+   "gaffeltrucken lyfter lådan",
+   "gaffeltruck",
+   "truck",
+   "lyfta",
+   "lyfta lådan",
+   "lager",
+   "pall",
+   "truckförare"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "traktorn_drar_vagnen",
+  "namn": "Traktorn drar vagnen",
+  "kategori": "trafik",
+  "sokord": [
+   "traktorn drar vagnen",
+   "traktor",
+   "släp",
+   "traktor med vagn",
+   "hö",
+   "köra hö",
+   "dra",
+   "bondgård"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "fallskarmen_landar",
+  "namn": "Fallskärmen landar",
+  "kategori": "trafik",
+  "sokord": [
+   "fallskärmen landar",
+   "fallskärm",
+   "landa",
+   "hoppa fallskärm",
+   "komma ner på marken",
+   "fallskärmshoppare"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "kanoten_valter",
+  "namn": "Kanoten välter",
+  "kategori": "trafik",
+  "sokord": [
+   "kanoten välter",
+   "välta",
+   "kanot",
+   "ramla i vattnet",
+   "kantra",
+   "trilla ur båten",
+   "flytväst"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "tagets_dorrar_stangs",
+  "namn": "Tågets dörrar stängs",
+  "kategori": "trafik",
+  "sokord": [
+   "tågets dörrar stängs",
+   "dörrarna stängs",
+   "tågdörr",
+   "tåget ska åka",
+   "stänga dörrarna",
+   "tunnelbanedörr",
+   "se upp för dörrarna"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "rullstolen_aker_uppfor_rampen",
+  "namn": "Rullstolen åker uppför rampen",
+  "kategori": "trafik",
+  "sokord": [
+   "rullstolen åker uppför rampen",
+   "rullstol",
+   "ramp",
+   "rullstolsramp",
+   "uppför",
+   "åka rullstol",
+   "köra upp",
+   "tillgänglighet"
+  ],
+  "subject": "drawn by hand in scripts/form (272-fordongor2)"
+ },
+ {
+  "id": "medicinspruta_i_munnen",
+  "namn": "Medicinspruta i munnen",
+  "kategori": "kroppen",
+  "sokord": [
+   "medicinspruta i munnen",
+   "medicin",
+   "oral spruta",
+   "ta medicin",
+   "flytande medicin",
+   "spruta i munnen",
+   "doseringsspruta"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "trycka_pa_saret",
+  "namn": "Trycka på såret",
+  "kategori": "kroppen",
+  "sokord": [
+   "trycka på såret",
+   "sår",
+   "kompress",
+   "stoppa blodet",
+   "första hjälpen",
+   "hålla tryck",
+   "blöder"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "ta_pa_ortos",
+  "namn": "Ta på ortos",
+  "kategori": "kroppen",
+  "sokord": [
+   "ta på ortos",
+   "ortos",
+   "skena",
+   "stöd för foten",
+   "fotortos",
+   "spänna remmen",
+   "benstöd",
+   "kardborre"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "byta_batteri_i_horapparaten",
+  "namn": "Byta batteri i hörapparaten",
+  "kategori": "kroppen",
+  "sokord": [
+   "byta batteri i hörapparaten",
+   "hörapparat",
+   "batteri",
+   "nytt batteri",
+   "hörapparaten är tyst",
+   "hörselskadad",
+   "hörapparatsbatteri"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "ova_med_logoped",
+  "namn": "Öva med logoped",
+  "kategori": "kroppen",
+  "sokord": [
+   "öva med logoped",
+   "logoped",
+   "talträning",
+   "öva ljud",
+   "träna munnen",
+   "spegel",
+   "uttal",
+   "talpedagog"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "fa_spruta_i_laret",
+  "namn": "Få spruta i låret",
+  "kategori": "kroppen",
+  "sokord": [
+   "få spruta i låret",
+   "spruta",
+   "vaccin",
+   "vaccination",
+   "sprutan i benet",
+   "stick",
+   "låret",
+   "sjuksköterska"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "sitta_i_vantrummet",
+  "namn": "Sitta i väntrummet",
+  "kategori": "kroppen",
+  "sokord": [
+   "sitta i väntrummet",
+   "väntrum",
+   "vänta",
+   "vänta på doktorn",
+   "vårdcentral",
+   "sitta och vänta",
+   "mottagning"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "ropas_upp_av_skoterskan",
+  "namn": "Ropas upp av sköterskan",
+  "kategori": "kroppen",
+  "sokord": [
+   "ropas upp av sköterskan",
+   "min tur",
+   "sköterskan ropar",
+   "bli uppropad",
+   "komma in",
+   "sjuksköterska",
+   "väntrum",
+   "det är din tur"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "prata_med_doktorn",
+  "namn": "Prata med doktorn",
+  "kategori": "kroppen",
+  "sokord": [
+   "prata med doktorn",
+   "läkare",
+   "doktor",
+   "läkarbesök",
+   "berätta för doktorn",
+   "samtal",
+   "fråga läkaren"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "rita_pa_gipset",
+  "namn": "Rita på gipset",
+  "kategori": "kroppen",
+  "sokord": [
+   "rita på gipset",
+   "gips",
+   "gipsad arm",
+   "skriva på gipset",
+   "måla på gips",
+   "bruten arm",
+   "tuschpenna"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "klattra_upp_pa_britsen",
+  "namn": "Klättra upp på britsen",
+  "kategori": "kroppen",
+  "sokord": [
+   "klättra upp på britsen",
+   "brits",
+   "undersökning",
+   "kliva upp",
+   "undersökningsbrits",
+   "pall",
+   "läkarbesök"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "nallen_far_ocksa_plaster",
+  "namn": "Nallen får också plåster",
+  "kategori": "kroppen",
+  "sokord": [
+   "nallen får också plåster",
+   "nalle",
+   "plåster",
+   "leka doktor",
+   "nallen har ont",
+   "likadant plåster",
+   "sätta på plåster"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "mamma_sitter_vid_sangen",
+  "namn": "Mamma sitter vid sängen",
+  "kategori": "kroppen",
+  "sokord": [
+   "mamma sitter vid sängen",
+   "sjukhus",
+   "mamma är med",
+   "ligga på sjukhus",
+   "hålla handen",
+   "mamma stannar kvar",
+   "besök",
+   "inlagd"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "fa_mat_pa_sjukhuset",
+  "namn": "Få mat på sjukhuset",
+  "kategori": "kroppen",
+  "sokord": [
+   "få mat på sjukhuset",
+   "sjukhusmat",
+   "mat på bricka",
+   "äta i sängen",
+   "lunch på sjukhuset",
+   "inlagd",
+   "soppa"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "rulla_sangen_i_korridoren",
+  "namn": "Rulla sängen i korridoren",
+  "kategori": "kroppen",
+  "sokord": [
+   "rulla sängen i korridoren",
+   "sjukhussäng",
+   "åka säng",
+   "köras till operation",
+   "korridor",
+   "säng på hjul",
+   "sjukhus",
+   "rulla iväg"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "titta_bort_vid_sprutan",
+  "namn": "Titta bort vid sprutan",
+  "kategori": "kroppen",
+  "sokord": [
+   "titta bort vid sprutan",
+   "spruta",
+   "titta på mamma",
+   "inte titta",
+   "vända bort huvudet",
+   "spruträdd",
+   "vaccin",
+   "blunda för sprutan"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "blasa_pa_vindsnurran",
+  "namn": "Blåsa på vindsnurran",
+  "kategori": "kroppen",
+  "sokord": [
+   "blåsa på vindsnurran",
+   "vindsnurra",
+   "blåsa",
+   "andas ut",
+   "andningsövning",
+   "lugna andetag",
+   "snurra"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "sta_pa_balansplatta",
+  "namn": "Stå på balansplatta",
+  "kategori": "kroppen",
+  "sokord": [
+   "stå på balansplatta",
+   "balansplatta",
+   "balansera",
+   "balansbräda",
+   "sjukgymnastik",
+   "träna balans",
+   "fysioterapi"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "satta_in_linser",
+  "namn": "Sätta in linser",
+  "kategori": "kroppen",
+  "sokord": [
+   "sätta in linser",
+   "linser",
+   "kontaktlinser",
+   "lins i ögat",
+   "sätta i lins",
+   "linsetui",
+   "se bättre"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "borsta_tandstallningen",
+  "namn": "Borsta tandställningen",
+  "kategori": "kroppen",
+  "sokord": [
+   "borsta tandställningen",
+   "tandställning",
+   "borsta tänderna",
+   "räls",
+   "tandborste",
+   "rengöra tandställningen",
+   "tandreglering"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "suga_ut_vatten_ur_munnen",
+  "namn": "Suga ut vatten ur munnen",
+  "kategori": "kroppen",
+  "sokord": [
+   "suga ut vatten ur munnen",
+   "salivsug",
+   "tandläkaren",
+   "sug i munnen",
+   "suga saliv",
+   "vatten i munnen",
+   "slang i munnen"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "halta",
+  "namn": "Halta",
+  "kategori": "kroppen",
+  "sokord": [
+   "halta",
+   "haltar",
+   "ont i foten",
+   "ont när jag går",
+   "skadad fot",
+   "stukad fot",
+   "linka"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "ga_med_rollator",
+  "namn": "Gå med rollator",
+  "kategori": "kroppen",
+  "sokord": [
+   "gå med rollator",
+   "rollator",
+   "gåhjälpmedel",
+   "gå med stöd",
+   "gåstol",
+   "hjälpmedel",
+   "träna att gå"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "blasa_upp_kinderna",
+  "namn": "Blåsa upp kinderna",
+  "kategori": "kroppen",
+  "sokord": [
+   "blåsa upp kinderna",
+   "kinder",
+   "puffa ut kinderna",
+   "munmotorik",
+   "luft i munnen",
+   "tjocka kinder",
+   "grimasera"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "dricka_ur_pipmugg",
+  "namn": "Dricka ur pipmugg",
+  "kategori": "kroppen",
+  "sokord": [
+   "dricka ur pipmugg",
+   "pipmugg",
+   "dricka",
+   "mugg med pip",
+   "dricker själv",
+   "törstig",
+   "barnmugg"
+  ],
+  "subject": "drawn by hand in scripts/form (273-halsa2)"
+ },
+ {
+  "id": "jag_behover_mina_horlurar",
+  "namn": "Jag behöver mina hörlurar",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag behöver mina hörlurar",
+   "hörlurar",
+   "behöver",
+   "lyssna",
+   "musik",
+   "hörselkåpor"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_vill_ha_juice",
+  "namn": "Jag vill ha juice",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill ha juice",
+   "juice",
+   "apelsinjuice",
+   "dricka",
+   "törstig",
+   "vill ha"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_vill_ha_min_napp",
+  "namn": "Jag vill ha min napp",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill ha min napp",
+   "napp",
+   "vill ha",
+   "trösta",
+   "ledsen",
+   "sova"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_vill_ha_ett_klistermarke",
+  "namn": "Jag vill ha ett klistermärke",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill ha ett klistermärke",
+   "klistermärke",
+   "klistermärken",
+   "belöning",
+   "vill ha",
+   "stjärna"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_vill_aka_skidor",
+  "namn": "Jag vill åka skidor",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill åka skidor",
+   "skidor",
+   "åka skidor",
+   "vinter",
+   "snö",
+   "stavar"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_vill_sitta_har",
+  "namn": "Jag vill sitta här",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill sitta här",
+   "sitta",
+   "här",
+   "stol",
+   "plats",
+   "min plats"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_vill_ga_ner",
+  "namn": "Jag vill gå ner",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill gå ner",
+   "ner",
+   "gå ner",
+   "komma ner",
+   "för högt",
+   "hjälp mig ner"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_vill_komma_ut",
+  "namn": "Jag vill komma ut",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag vill komma ut",
+   "ut",
+   "komma ut",
+   "släpp ut mig",
+   "instängd"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_ont_i_ogat",
+  "namn": "Jag har ont i ögat",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ont i ögat",
+   "ont",
+   "öga",
+   "ögat",
+   "rött öga",
+   "svider"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_ont_i_fingret",
+  "namn": "Jag har ont i fingret",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ont i fingret",
+   "ont",
+   "finger",
+   "fingret",
+   "klämt mig",
+   "sår"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_ar_kall",
+  "namn": "Jag är kall",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är kall",
+   "kall",
+   "fryser",
+   "frusen",
+   "huttra",
+   "kyla"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_ar_snuvig",
+  "namn": "Jag är snuvig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag är snuvig",
+   "snuvig",
+   "snuva",
+   "förkyld",
+   "rinner",
+   "näsa",
+   "näsduk"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_en_ny_troja",
+  "namn": "Jag har en ny tröja",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har en ny tröja",
+   "tröja",
+   "ny tröja",
+   "nya kläder",
+   "fin",
+   "stolt"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_klippt_mig",
+  "namn": "Jag har klippt mig",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har klippt mig",
+   "klippt",
+   "klippa håret",
+   "frisör",
+   "ny frisyr",
+   "kort hår"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_bakat_en_kaka",
+  "namn": "Jag har bakat en kaka",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har bakat en kaka",
+   "baka",
+   "bakat",
+   "kaka",
+   "sockerkaka",
+   "stolt"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_byggt_ett_torn",
+  "namn": "Jag har byggt ett torn",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har byggt ett torn",
+   "bygga",
+   "byggt",
+   "torn",
+   "klossar",
+   "stolt"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_ritat_en_teckning",
+  "namn": "Jag har ritat en teckning",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har ritat en teckning",
+   "rita",
+   "ritat",
+   "teckning",
+   "bild",
+   "titta vad jag ritat"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_borstat_tanderna",
+  "namn": "Jag har borstat tänderna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har borstat tänderna",
+   "borsta tänderna",
+   "tandborste",
+   "rena tänder",
+   "tänder",
+   "klar"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_hittat_en_skatt",
+  "namn": "Jag har hittat en skatt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har hittat en skatt",
+   "skatt",
+   "skattkista",
+   "guld",
+   "hittat",
+   "guldpeng"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_har_hal_i_strumpan",
+  "namn": "Jag har hål i strumpan",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag har hål i strumpan",
+   "hål",
+   "strumpa",
+   "strumpan",
+   "trasig",
+   "tå"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_kan_cykla",
+  "namn": "Jag kan cykla",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag kan cykla",
+   "cykla",
+   "cykel",
+   "kan själv",
+   "utan hjälp",
+   "stolt"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_kan_simma",
+  "namn": "Jag kan simma",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag kan simma",
+   "simma",
+   "simning",
+   "bad",
+   "vatten",
+   "kan själv"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_kan_vissla",
+  "namn": "Jag kan vissla",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag kan vissla",
+   "vissla",
+   "visslar",
+   "visselljud",
+   "läppar",
+   "kan själv"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_kan_hoppa_hogt",
+  "namn": "Jag kan hoppa högt",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag kan hoppa högt",
+   "hoppa",
+   "höjdhopp",
+   "hoppa högt",
+   "hopp",
+   "kan själv"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "jag_kan_knyta_skorna",
+  "namn": "Jag kan knyta skorna",
+  "kategori": "kommunikation",
+  "sokord": [
+   "jag kan knyta skorna",
+   "knyta",
+   "skor",
+   "skosnören",
+   "rosett",
+   "kan själv"
+  ],
+  "subject": "drawn by hand in scripts/form (274-fraser18)"
+ },
+ {
+  "id": "kan_du_hamta_den",
+  "namn": "Kan du hämta den?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du hämta den?",
+   "hämta",
+   "kan du hämta",
+   "når inte",
+   "ta ner",
+   "be om hjälp"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "kan_du_satta_pa_plaster",
+  "namn": "Kan du sätta på plåster?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du sätta på plåster?",
+   "plåster",
+   "sår",
+   "skrubbsår",
+   "ont i knät",
+   "ramlat",
+   "be om hjälp"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "kan_du_torka_upp_det",
+  "namn": "Kan du torka upp det?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du torka upp det?",
+   "torka",
+   "spillt",
+   "spilla",
+   "trasa",
+   "blött på bordet",
+   "be om hjälp"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "kan_du_laga_min_cykel",
+  "namn": "Kan du laga min cykel?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du laga min cykel?",
+   "laga",
+   "cykel",
+   "trasig cykel",
+   "kedja",
+   "verktyg",
+   "be om hjälp"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "kan_du_hjalpa_mig_med_jackan",
+  "namn": "Kan du hjälpa mig med jackan?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du hjälpa mig med jackan?",
+   "jacka",
+   "ta på jackan",
+   "klä på sig",
+   "ytterkläder",
+   "hjälp med kläder"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "kan_du_hjalpa_mig_med_skorna",
+  "namn": "Kan du hjälpa mig med skorna?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du hjälpa mig med skorna?",
+   "skor",
+   "knyta skorna",
+   "ta på skor",
+   "skosnören",
+   "hjälp med skor"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "kan_du_hjalpa_mig_med_laxan",
+  "namn": "Kan du hjälpa mig med läxan?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du hjälpa mig med läxan?",
+   "läxa",
+   "läxhjälp",
+   "matte",
+   "räkna",
+   "skolarbete",
+   "be om hjälp"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "kan_du_ta_kort_pa_mig",
+  "namn": "Kan du ta kort på mig?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "kan du ta kort på mig?",
+   "kamera",
+   "foto",
+   "fotografera",
+   "ta bild",
+   "porträtt"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "far_jag_kopa_den",
+  "namn": "Får jag köpa den?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag köpa den?",
+   "köpa",
+   "affär",
+   "leksak",
+   "pengar",
+   "få lov",
+   "handla"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "far_jag_ga_ner_fran_bordet",
+  "namn": "Får jag gå ner från bordet?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "får jag gå ner från bordet?",
+   "gå från bordet",
+   "tack för maten",
+   "ätit klart",
+   "matbord",
+   "få lov"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vill_du_mala_med_mig",
+  "namn": "Vill du måla med mig?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vill du måla med mig?",
+   "måla",
+   "måla tillsammans",
+   "pensel",
+   "färg",
+   "fråga chans",
+   "leka ihop"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vill_du_vara_min_kompis",
+  "namn": "Vill du vara min kompis?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vill du vara min kompis?",
+   "kompis",
+   "vän",
+   "bli kompisar",
+   "bli vänner",
+   "fråga chans"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vill_du_hora_en_hemlighet",
+  "namn": "Vill du höra en hemlighet?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vill du höra en hemlighet?",
+   "hemlighet",
+   "viska",
+   "berätta",
+   "tyst",
+   "säg inget"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vad_ar_det_som_luktar",
+  "namn": "Vad är det som luktar?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vad är det som luktar?",
+   "lukt",
+   "luktar illa",
+   "näsa",
+   "stinker",
+   "lukta"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vad_letar_du_efter",
+  "namn": "Vad letar du efter?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vad letar du efter?",
+   "leta",
+   "söka",
+   "borttappad",
+   "hitta",
+   "tappat bort"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vad_ater_du",
+  "namn": "Vad äter du?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vad äter du?",
+   "äta",
+   "mat",
+   "smaka",
+   "vad är det",
+   "tugga"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vad_ritar_du",
+  "namn": "Vad ritar du?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vad ritar du?",
+   "rita",
+   "teckning",
+   "penna",
+   "papper",
+   "kompis ritar"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vem_ar_det_som_ringer",
+  "namn": "Vem är det som ringer?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vem är det som ringer?",
+   "telefon",
+   "ringa",
+   "mobil",
+   "samtal",
+   "svara",
+   "okänt nummer"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vem_vill_borja",
+  "namn": "Vem vill börja?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vem vill börja?",
+   "börja",
+   "först",
+   "spel",
+   "tärning",
+   "turordning",
+   "vems tur"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "den_ar_for_varm",
+  "namn": "Den är för varm",
+  "kategori": "kommunikation",
+  "sokord": [
+   "den är för varm",
+   "varm",
+   "het",
+   "bränns",
+   "soppa",
+   "varm mat",
+   "blåsa på maten"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "den_ar_for_kall",
+  "namn": "Den är för kall",
+  "kategori": "kommunikation",
+  "sokord": [
+   "den är för kall",
+   "kall",
+   "kallt vatten",
+   "bada",
+   "fryser",
+   "doppa tån",
+   "is"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "pappret_ar_slut",
+  "namn": "Pappret är slut",
+  "kategori": "kommunikation",
+  "sokord": [
+   "pappret är slut",
+   "toapapper",
+   "toalettpapper",
+   "slut",
+   "toalett",
+   "tom rulle"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "var_ar_alla",
+  "namn": "Var är alla?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är alla?",
+   "alla",
+   "ensam",
+   "borta",
+   "tomma stolar",
+   "klasskompisar",
+   "var är de"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "vad_finns_i_pasen",
+  "namn": "Vad finns i påsen?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "vad finns i påsen?",
+   "påse",
+   "titta i påsen",
+   "innehåll",
+   "överraskning",
+   "nyfiken"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "var_ar_lararen",
+  "namn": "Var är läraren?",
+  "kategori": "kommunikation",
+  "sokord": [
+   "var är läraren?",
+   "lärare",
+   "fröken",
+   "borta",
+   "klassrum",
+   "leta efter läraren"
+  ],
+  "subject": "drawn by hand in scripts/form (275-fraser19)"
+ },
+ {
+  "id": "betala_rakningen",
+  "namn": "Betala räkningen",
+  "kategori": "vardag",
+  "sokord": [
+   "betala räkningen",
+   "räkning",
+   "faktura",
+   "betala faktura",
+   "betala med mobilen",
+   "autogiro",
+   "betala på banken"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "boka_tid_i_telefon",
+  "namn": "Boka tid i telefon",
+  "kategori": "vardag",
+  "sokord": [
+   "boka tid i telefon",
+   "boka tid",
+   "ringa och boka",
+   "beställa tid",
+   "tidsbokning",
+   "ringa vårdcentralen",
+   "bokad dag"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "lasa_ett_brev",
+  "namn": "Läsa ett brev",
+  "kategori": "vardag",
+  "sokord": [
+   "läsa ett brev",
+   "läsa brev",
+   "brev",
+   "få post",
+   "posten har kommit",
+   "öppna brevet",
+   "kuvert"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "fylla_i_en_blankett",
+  "namn": "Fylla i en blankett",
+  "kategori": "vardag",
+  "sokord": [
+   "fylla i en blankett",
+   "blankett",
+   "formulär",
+   "fylla i",
+   "ansökan",
+   "kryssa i",
+   "skriva sina uppgifter"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "betala_i_sjalvscanningen",
+  "namn": "Betala i självscanningen",
+  "kategori": "vardag",
+  "sokord": [
+   "betala i självscanningen",
+   "självscanning",
+   "självskanning",
+   "snabbkassa",
+   "skanna varor",
+   "betala med kort",
+   "betala i affären",
+   "blippa"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "ta_pa_arbetsklader",
+  "namn": "Ta på arbetskläder",
+  "kategori": "vardag",
+  "sokord": [
+   "ta på arbetskläder",
+   "arbetskläder",
+   "byta om till jobbet",
+   "reflexjacka",
+   "varselkläder",
+   "hjälm",
+   "klä på sig för jobbet"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "ata_lunch_pa_jobbet",
+  "namn": "Äta lunch på jobbet",
+  "kategori": "vardag",
+  "sokord": [
+   "äta lunch på jobbet",
+   "lunchrast",
+   "lunch",
+   "matlåda",
+   "äta med kollegor",
+   "rast på jobbet",
+   "lunchpaus"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "prata_med_kollegan",
+  "namn": "Prata med kollegan",
+  "kategori": "vardag",
+  "sokord": [
+   "prata med kollegan",
+   "kollega",
+   "arbetskamrat",
+   "prata på jobbet",
+   "fika på jobbet",
+   "småprata",
+   "kafferast"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "stalla_varor_pa_hyllan",
+  "namn": "Ställa varor på hyllan",
+  "kategori": "vardag",
+  "sokord": [
+   "ställa varor på hyllan",
+   "plocka upp varor",
+   "fylla på hyllan",
+   "jobba i affär",
+   "butiksarbete",
+   "burkar",
+   "varor"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "packa_lador",
+  "namn": "Packa lådor",
+  "kategori": "vardag",
+  "sokord": [
+   "packa lådor",
+   "packa",
+   "packa kartonger",
+   "lägga i lådan",
+   "lager",
+   "packning",
+   "packa paket"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "sortera_skruvar",
+  "namn": "Sortera skruvar",
+  "kategori": "vardag",
+  "sokord": [
+   "sortera skruvar",
+   "sortera",
+   "skruvar",
+   "sortera efter storlek",
+   "montering",
+   "skruvlåda",
+   "små och stora skruvar"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "packa_pasar",
+  "namn": "Packa påsar",
+  "kategori": "vardag",
+  "sokord": [
+   "packa påsar",
+   "packa",
+   "lägga i påsar",
+   "fylla påsar",
+   "förpacka",
+   "packa pennor",
+   "daglig verksamhet"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "diska_pa_kafeet",
+  "namn": "Diska på kaféet",
+  "kategori": "vardag",
+  "sokord": [
+   "diska på kaféet",
+   "diska",
+   "diska koppar",
+   "jobba på kafé",
+   "kafé",
+   "diska på jobbet",
+   "disk"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "servera_kaffe",
+  "namn": "Servera kaffe",
+  "kategori": "vardag",
+  "sokord": [
+   "servera kaffe",
+   "servera",
+   "ge kaffe",
+   "jobba på kafé",
+   "servitris",
+   "kaffe till gästen",
+   "hälla upp kaffe"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "kopiera_papper",
+  "namn": "Kopiera papper",
+  "kategori": "vardag",
+  "sokord": [
+   "kopiera papper",
+   "kopiera",
+   "kopiator",
+   "kopieringsmaskin",
+   "skriva ut",
+   "kopior",
+   "ta kopior"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "posta_brev",
+  "namn": "Posta brev",
+  "kategori": "vardag",
+  "sokord": [
+   "posta brev",
+   "skicka brev",
+   "lägga på lådan",
+   "brevlåda",
+   "posta",
+   "lägga brev i brevlådan",
+   "skicka post"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "jobba_hemifran",
+  "namn": "Jobba hemifrån",
+  "kategori": "vardag",
+  "sokord": [
+   "jobba hemifrån",
+   "hemarbete",
+   "distansarbete",
+   "jobba hemma",
+   "arbeta hemifrån",
+   "jobba på distans",
+   "dator hemma"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "vika_kartonger",
+  "namn": "Vika kartonger",
+  "kategori": "vardag",
+  "sokord": [
+   "vika kartonger",
+   "vika",
+   "vika lådor",
+   "kartong",
+   "vika ihop kartong",
+   "göra lådor",
+   "lager"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "klistra_etiketter",
+  "namn": "Klistra etiketter",
+  "kategori": "vardag",
+  "sokord": [
+   "klistra etiketter",
+   "etikett",
+   "sätta på etiketter",
+   "klistra",
+   "märka burkar",
+   "klistermärke",
+   "syltburk"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "vava_pa_verkstaden",
+  "namn": "Väva på verkstaden",
+  "kategori": "vardag",
+  "sokord": [
+   "väva på verkstaden",
+   "väva",
+   "vävstol",
+   "vävning",
+   "väva matta",
+   "daglig verksamhet",
+   "hantverk"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "plocka_fran_bandet",
+  "namn": "Plocka från bandet",
+  "kategori": "vardag",
+  "sokord": [
+   "plocka från bandet",
+   "löpande band",
+   "jobba på fabrik",
+   "plocka",
+   "band",
+   "fabrik",
+   "ta från bandet"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "kratta_i_parken",
+  "namn": "Kratta i parken",
+  "kategori": "vardag",
+  "sokord": [
+   "kratta i parken",
+   "kratta",
+   "kratta löv",
+   "parkarbetare",
+   "jobba i parken",
+   "löv",
+   "höstlöv",
+   "jobba ute"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "aka_till_jobbet",
+  "namn": "Åka till jobbet",
+  "kategori": "vardag",
+  "sokord": [
+   "åka till jobbet",
+   "gå till jobbet",
+   "pendla",
+   "resa till arbetet",
+   "buss till jobbet",
+   "börja jobba"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "ga_hem_fran_jobbet",
+  "namn": "Gå hem från jobbet",
+  "kategori": "vardag",
+  "sokord": [
+   "gå hem från jobbet",
+   "sluta jobbet",
+   "sluta för dagen",
+   "gå hem",
+   "jobbet är slut",
+   "hej då på jobbet",
+   "färdig för idag"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "fraga_chefen",
+  "namn": "Fråga chefen",
+  "kategori": "vardag",
+  "sokord": [
+   "fråga chefen",
+   "fråga",
+   "chef",
+   "prata med chefen",
+   "be om hjälp på jobbet",
+   "jag har en fråga",
+   "undra"
+  ],
+  "subject": "drawn by hand in scripts/form (276-jobb1)"
+ },
+ {
+  "id": "leka_kock",
+  "namn": "Leka kock",
+  "kategori": "fritid",
+  "sokord": [
+   "leka kock",
+   "låtsas",
+   "laga mat",
+   "kock",
+   "rollek",
+   "leksaksspis"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_polis",
+  "namn": "Leka polis",
+  "kategori": "fritid",
+  "sokord": [
+   "leka polis",
+   "låtsas",
+   "polis",
+   "rollek",
+   "bil",
+   "stopp"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_tandlakare",
+  "namn": "Leka tandläkare",
+  "kategori": "fritid",
+  "sokord": [
+   "leka tandläkare",
+   "låtsas",
+   "tandläkare",
+   "rollek",
+   "nalle",
+   "tänder"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_busschauffor",
+  "namn": "Leka busschaufför",
+  "kategori": "fritid",
+  "sokord": [
+   "leka busschaufför",
+   "låtsas",
+   "buss",
+   "köra buss",
+   "rollek",
+   "stolar"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_riddare",
+  "namn": "Leka riddare",
+  "kategori": "fritid",
+  "sokord": [
+   "leka riddare",
+   "låtsas",
+   "riddare",
+   "svärd",
+   "sköld",
+   "rollek"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_superhjalte",
+  "namn": "Leka superhjälte",
+  "kategori": "fritid",
+  "sokord": [
+   "leka superhjälte",
+   "låtsas",
+   "superhjälte",
+   "mantel",
+   "flyga",
+   "rollek"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_dinosaurie",
+  "namn": "Leka dinosaurie",
+  "kategori": "fritid",
+  "sokord": [
+   "leka dinosaurie",
+   "låtsas",
+   "dinosaurie",
+   "ryta",
+   "klä ut sig",
+   "rollek"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_hast",
+  "namn": "Leka häst",
+  "kategori": "fritid",
+  "sokord": [
+   "leka häst",
+   "låtsas",
+   "häst",
+   "rida på ryggen",
+   "krypa",
+   "rollek"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_robot",
+  "namn": "Leka robot",
+  "kategori": "fritid",
+  "sokord": [
+   "leka robot",
+   "låtsas",
+   "robot",
+   "kartong",
+   "låda",
+   "klä ut sig"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_veterinar",
+  "namn": "Leka veterinär",
+  "kategori": "fritid",
+  "sokord": [
+   "leka veterinär",
+   "låtsas",
+   "veterinär",
+   "djurdoktor",
+   "hund",
+   "stetoskop",
+   "rollek"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_bondgard",
+  "namn": "Leka bondgård",
+  "kategori": "fritid",
+  "sokord": [
+   "leka bondgård",
+   "bondgård",
+   "leksaksdjur",
+   "ko",
+   "gris",
+   "traktor",
+   "lada"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_raket_i_en_lada",
+  "namn": "Leka raket i en låda",
+  "kategori": "fritid",
+  "sokord": [
+   "leka raket i en låda",
+   "raket",
+   "kartong",
+   "låda",
+   "rymden",
+   "låtsas"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_bat_i_soffan",
+  "namn": "Leka båt i soffan",
+  "kategori": "fritid",
+  "sokord": [
+   "leka båt i soffan",
+   "båt",
+   "soffa",
+   "låtsas",
+   "ro",
+   "segla"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_spoke_med_lakan",
+  "namn": "Leka spöke med lakan",
+  "kategori": "fritid",
+  "sokord": [
+   "leka spöke med lakan",
+   "spöke",
+   "lakan",
+   "klä ut sig",
+   "låtsas",
+   "bu"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_kafe",
+  "namn": "Leka kafé",
+  "kategori": "fritid",
+  "sokord": [
+   "leka kafé",
+   "kafé",
+   "låtsas",
+   "servera",
+   "fika",
+   "rollek"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_med_dockhuset",
+  "namn": "Leka med dockhuset",
+  "kategori": "fritid",
+  "sokord": [
+   "leka med dockhuset",
+   "dockhus",
+   "dockskåp",
+   "docka",
+   "leka",
+   "möbler"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_i_bollhavet",
+  "namn": "Leka i bollhavet",
+  "kategori": "fritid",
+  "sokord": [
+   "leka i bollhavet",
+   "bollhav",
+   "bollar",
+   "lekland",
+   "leka",
+   "kasta boll"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_i_snon",
+  "namn": "Leka i snön",
+  "kategori": "fritid",
+  "sokord": [
+   "leka i snön",
+   "snö",
+   "vinter",
+   "pulka",
+   "snöboll",
+   "leka ute"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "leka_i_skogen",
+  "namn": "Leka i skogen",
+  "kategori": "fritid",
+  "sokord": [
+   "leka i skogen",
+   "skog",
+   "koja",
+   "träd",
+   "leka ute",
+   "pinnar"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "ha_tebjudning_med_nallar",
+  "namn": "Ha tebjudning med nallar",
+  "kategori": "fritid",
+  "sokord": [
+   "ha tebjudning med nallar",
+   "tebjudning",
+   "kalas",
+   "nallar",
+   "te",
+   "fika",
+   "låtsas"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "skjuta_dockvagnen",
+  "namn": "Skjuta dockvagnen",
+  "kategori": "fritid",
+  "sokord": [
+   "skjuta dockvagnen",
+   "dockvagn",
+   "docka",
+   "vagn",
+   "promenad",
+   "köra vagn"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "bygga_kuddberg",
+  "namn": "Bygga kuddberg",
+  "kategori": "fritid",
+  "sokord": [
+   "bygga kuddberg",
+   "kuddar",
+   "bygga",
+   "stapla",
+   "hög",
+   "kuddkoja"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "turas_om_pa_gungan",
+  "namn": "Turas om på gungan",
+  "kategori": "fritid",
+  "sokord": [
+   "turas om på gungan",
+   "turas om",
+   "gunga",
+   "vänta på sin tur",
+   "dela",
+   "min tur"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "gomma_sig_i_en_lada",
+  "namn": "Gömma sig i en låda",
+  "kategori": "fritid",
+  "sokord": [
+   "gömma sig i en låda",
+   "gömma sig",
+   "kurragömma",
+   "låda",
+   "kartong",
+   "tittut"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "kla_ut_sig_till_lejon",
+  "namn": "Klä ut sig till lejon",
+  "kategori": "fritid",
+  "sokord": [
+   "klä ut sig till lejon",
+   "lejon",
+   "klä ut sig",
+   "maskerad",
+   "utklädning",
+   "ryta"
+  ],
+  "subject": "drawn by hand in scripts/form (277-lekgor1)"
+ },
+ {
+  "id": "skriva_pa_tavlan",
+  "namn": "Skriva på tavlan",
+  "kategori": "skola",
+  "sokord": [
+   "skriva på tavlan",
+   "tavla",
+   "skriva",
+   "krita",
+   "siffror",
+   "klassrum",
+   "gå fram till tavlan"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "dela_ut_bocker",
+  "namn": "Dela ut böcker",
+  "kategori": "skola",
+  "sokord": [
+   "dela ut böcker",
+   "dela ut",
+   "böcker",
+   "hjälpa till",
+   "klassrum",
+   "ordningsvärd"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "jobba_vid_datorn",
+  "namn": "Jobba vid datorn",
+  "kategori": "skola",
+  "sokord": [
+   "jobba vid datorn",
+   "dator",
+   "skriva på dator",
+   "tangentbord",
+   "skärm",
+   "skolarbete"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "lasa_hogt_for_lararen",
+  "namn": "Läsa högt för läraren",
+  "kategori": "skola",
+  "sokord": [
+   "läsa högt för läraren",
+   "läsa högt",
+   "läsa",
+   "högläsning",
+   "bok",
+   "lästräning",
+   "lärare"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "stada_banken",
+  "namn": "Städa bänken",
+  "kategori": "skola",
+  "sokord": [
+   "städa bänken",
+   "städa",
+   "skolbänk",
+   "bänk",
+   "slänga skräp",
+   "ordning",
+   "rensa"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "packa_skolvaskan",
+  "namn": "Packa skolväskan",
+  "kategori": "skola",
+  "sokord": [
+   "packa skolväskan",
+   "skolväska",
+   "ryggsäck",
+   "packa",
+   "böcker",
+   "väska",
+   "göra i ordning"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "fa_tillbaka_provet",
+  "namn": "Få tillbaka provet",
+  "kategori": "skola",
+  "sokord": [
+   "få tillbaka provet",
+   "prov",
+   "rättat prov",
+   "resultat",
+   "alla rätt",
+   "betyg",
+   "lärare"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "ga_till_skolskoterskan",
+  "namn": "Gå till skolsköterskan",
+  "kategori": "skola",
+  "sokord": [
+   "gå till skolsköterskan",
+   "skolsköterska",
+   "sjuksköterska",
+   "elevhälsa",
+   "ont",
+   "hälsobesök"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "ga_till_matsalen",
+  "namn": "Gå till matsalen",
+  "kategori": "skola",
+  "sokord": [
+   "gå till matsalen",
+   "matsal",
+   "lunch",
+   "skollunch",
+   "matkö",
+   "skolmat",
+   "gå på led"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "ta_mat_sjalv",
+  "namn": "Ta mat själv",
+  "kategori": "skola",
+  "sokord": [
+   "ta mat själv",
+   "ta mat",
+   "buffé",
+   "servera sig",
+   "skolmat",
+   "matkö",
+   "lägga upp mat"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "slanga_matresterna",
+  "namn": "Slänga matresterna",
+  "kategori": "skola",
+  "sokord": [
+   "slänga matresterna",
+   "matrester",
+   "slänga mat",
+   "kompost",
+   "skrapa tallriken",
+   "matavfall"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "stalla_in_brickan",
+  "namn": "Ställa in brickan",
+  "kategori": "skola",
+  "sokord": [
+   "ställa in brickan",
+   "bricka",
+   "duka av",
+   "diskvagn",
+   "brickställ",
+   "efter maten"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "ga_ut_pa_rast",
+  "namn": "Gå ut på rast",
+  "kategori": "skola",
+  "sokord": [
+   "gå ut på rast",
+   "rast",
+   "gå ut",
+   "utelek",
+   "jacka på",
+   "utgång"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "spela_boll_pa_rasten",
+  "namn": "Spela boll på rasten",
+  "kategori": "skola",
+  "sokord": [
+   "spela boll på rasten",
+   "boll",
+   "fotboll",
+   "rast",
+   "sparka boll",
+   "skolgård",
+   "leka"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "sitta_ensam_pa_rasten",
+  "namn": "Sitta ensam på rasten",
+  "kategori": "skola",
+  "sokord": [
+   "sitta ensam på rasten",
+   "ensam",
+   "ledsen",
+   "utanför",
+   "bänk",
+   "rast",
+   "ingen att leka med"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "rakna_med_pengar",
+  "namn": "Räkna med pengar",
+  "kategori": "skola",
+  "sokord": [
+   "räkna med pengar",
+   "pengar",
+   "mynt",
+   "räkna",
+   "matte",
+   "betala",
+   "affär"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "visa_laxan",
+  "namn": "Visa läxan",
+  "kategori": "skola",
+  "sokord": [
+   "visa läxan",
+   "läxa",
+   "visa läraren",
+   "lämna in läxan",
+   "färdig läxa",
+   "skrivbok"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "gora_laxan_hemma",
+  "namn": "Göra läxan hemma",
+  "kategori": "skola",
+  "sokord": [
+   "göra läxan hemma",
+   "läxa",
+   "läxläsning",
+   "plugga",
+   "hemma",
+   "köksbord",
+   "skriva"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "halla_foredrag",
+  "namn": "Hålla föredrag",
+  "kategori": "skola",
+  "sokord": [
+   "hålla föredrag",
+   "föredrag",
+   "redovisa",
+   "berätta inför klassen",
+   "presentation",
+   "muntligt"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "titta_pa_film_i_klassen",
+  "namn": "Titta på film i klassen",
+  "kategori": "skola",
+  "sokord": [
+   "titta på film i klassen",
+   "film",
+   "titta på film",
+   "filmduk",
+   "klassrum",
+   "projektor"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "byta_om_till_idrott",
+  "namn": "Byta om till idrott",
+  "kategori": "skola",
+  "sokord": [
+   "byta om till idrott",
+   "byta om",
+   "idrott",
+   "gympa",
+   "gympakläder",
+   "idrottspåse",
+   "omklädning"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "lagga_pussel_med_en_kompis",
+  "namn": "Lägga pussel med en kompis",
+  "kategori": "skola",
+  "sokord": [
+   "lägga pussel med en kompis",
+   "pussel",
+   "pusselbit",
+   "lägga pussel",
+   "kompis",
+   "samarbeta",
+   "leka inne"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "leka_pa_skolgarden",
+  "namn": "Leka på skolgården",
+  "kategori": "skola",
+  "sokord": [
+   "leka på skolgården",
+   "skolgård",
+   "hoppa hage",
+   "hopprep",
+   "rast",
+   "leka ute"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "gunga_pa_rasten",
+  "namn": "Gunga på rasten",
+  "kategori": "skola",
+  "sokord": [
+   "gunga på rasten",
+   "gunga",
+   "gungställning",
+   "rast",
+   "skolgård",
+   "leka ute"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
+ },
+ {
+  "id": "fraga_lararen",
+  "namn": "Fråga läraren",
+  "kategori": "skola",
+  "sokord": [
+   "fråga läraren",
+   "fråga",
+   "lärare",
+   "räcka upp handen",
+   "be om hjälp",
+   "undra"
+  ],
+  "subject": "drawn by hand in scripts/form (278-skolgor1)"
  }
 ]
