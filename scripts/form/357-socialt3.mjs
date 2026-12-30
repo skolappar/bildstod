@@ -1,6 +1,6 @@
 // Between people, once more: friends, families and manners. Two children do one thing, and their bodies carry the word.
 import * as K from './kit.mjs';
-import { barn, armen, van, tofs, ogon, kinder, blund, MUN, palm, nacke, mamma, pappa, bock, not, inte } from './delar.mjs';
+import { barn, armen, van, tofs, ogon, kinder, blund, MUN, palm, nacke, mamma, pappa, bock, not, inte, pek } from './delar.mjs';
 import { ar } from './120-lugn2.mjs';
 import { tredje, fjarde } from './183-lekar2.mjs';
 import { stor } from './42-verb1.mjs';
@@ -82,11 +82,10 @@ export const B = {
       + upp(-8, barn(v, b, s, () => ({ ...UTAN, blick: -8, face: 'skrattar' })) + ar(v, b, s, 1, [282, 224], [274, 246]) + ar(v, b, s, -1, [204, 224], [234, 206]) + barn(p, x, s, () => ({ ...UTAN, hals: [160, 172], huvud: [168, 116], lut: 14, blick: 8, face: 'glad' })) + ar(p, x + 8, s, -1, [28, 208], [56, 228]) + ar(p, x + 8, s, 1, [118, 226], [146, 216], fri) + at(146, 217, 1, sh('M-8 -9 Q8 -12 18 -14 L40 -16 Q48 -14 44 -7 L30 -3 Q34 8 14 11 Q-2 14 -10 8Z', p.skin, 7)))
       + not(134, 44, .84, F.rod) + not(196, 52, .7, F.sjo) + not(60, 32, .62, F.sol); },
   ge_en_blomma: (p) => { const v = van(p), s = .92, a = X(p, 68, 90), b = 234; return golv + barn(p, a, s, () => ({ ...UTAN, blick: 8, face: 'glad' })) + barn(v, b, s, () => ({ ...UTAN, blick: -8, inre: ogon(-8) + rod.replace(F.rod, F.ros) + flin })) + tulpan(152, 126, 1.08) + ar(p, a, s, -1, [a - 42, 222], [a - 34, 246]) + ar(p, a, s, 1, [118, 226], [150, 214]) + ar(v, b, s, 1, [272, 222], [264, 246]) + ar(v, b, s, -1, [192, 226], [178, 194]); },
-  ga_arm_i_arm: (p) => { const v = van(p), a = 88, b = 212, hs = (q) => (tofs(q) ? .64 : .74), W = p.kotte ? 10 : 15;   // the two inner arms are hooks, linked like a chain: over at the top, under at the bottom, each hand on its own belly
-    const g = (q, x, d) => figur({ ...q, rullstol: false }, { ...UTAN, x, hals: [x, 118], huvud: [x + d * (tofs(q) ? 8 : 0), 72], hoft: [x, 230], hs: hs(q), face: 'skrattar', blick: 7, vb: [[x - 20, 250], [x - 30, 264]], hb: [[x + 22, 246], [x + 27, 262]], tar: [1, 1] }) + K.arm(q, [x + d * 27, 132], [x + d * 46, 178], [x + d * 52, 210]);
-    const krok = (x, d) => [[x + d * 27, 132], [x + d * 96, 174], [x + d * 2, 224]], [, va, vh] = krok(a, 1), [ax, ab, hd] = krok(b, -1);
-    const bit = (q, w, u, z, t1, t2, i = 0) => { const m = (t) => [0, 1].map((n) => u[n] + (z[n] - u[n]) * t); return st([m(t1 - i), m(t2 + i)], q, w).replace('linecap="round"', 'linecap="butt"'); };   // a piece of a forearm, laid on the same arm without a seam
-    return golv + g(v, a, -1) + g(p, b, 1) + K.arm(p, ab, ab, hd) + K.arm(v, ...krok(a, 1)) + ror([ax, ab], p.shirt, W) + bit(p.shirt, W, ab, hd, 0, .22) + bit(INK, W + 13, va, vh, .3, .8) + bit(v.shirt, W, va, vh, .3, .8, .02); },
+  rakna_godisar: (p) => { const s = .76, y = -66, a = 118, C = [F.sjo, F.sol, F.rod, F.blad], xs = [57, 119, 181, 243], N = ['M-7 -10 L4 -19 V19', 'M-12 -9 Q-10 -20 1 -20 Q14 -19 12 -7 Q10 2 -12 19 H13', 'M-11 -19 H11 L-1 -4 Q13 -3 12 8 Q10 20 -1 20 Q-9 20 -13 13'];   // one, two, three: the finger is at the third sweet, the fourth is still to be counted
+    return upp(y, barn(p, a, s, () => ({ ...UTAN, blick: 8, face: 'glad' })))
+      + sh('M34 162 H266 Q276 162 278 170 L293 274 Q294 290 278 290 H22 Q6 290 7 274 L22 170 Q24 162 34 162Z', F.gradde) + xs.map((x, i) => godis(x, 212, C[i], 0, 1)).join('') + N.map((d, i) => at(xs[i], 258, .95, st(d, INK, 9))).join('')
+      + upp(y, ar(p, a, s, -1, [a - 42, 222], [a - 58, 238])) + upp(y, ar(p, a, s, 1, [a + 50, 206], [a + 63, 224], fri)) + pek(p, 181, 160, 90, 36); },
   gruppkram: (p) => { const s = .73, q = [tredje(p), van(p), p, fjarde(p)].map((k) => ({ ...smal(k), rullstol: k === p && p.rullstol })), m = (d) => ({ ...UTAN, lut: d, inre: blund() + kinder() + le }), b = (i, x, dy, d) => upp(dy, barn(q[i], x, s, () => m(d))), hd = (k, x, y) => ci(x, y, 11, q[k].skin, 7);   // hands on the backs and round the waist: everybody holds two others
     return el(150, 254, 140, 38, F.sol) + b(0, 150, -84, 0) + ar(q[2], 150, s, -1, [108, 208], [70, 200]) + ar(q[2], 150, s, 1, [192, 208], [230, 200]) + b(1, 64, -30, 11) + b(3, 236, -30, -11) + b(2, 150, 6, 0)
       + upp(-30, ar(q[1], 64, s, -1, [42, 254], [134, 266]) + ar(q[3], 236, s, 1, [258, 254], [166, 266])) + hd(0, 46, 184) + hd(0, 254, 184); },
