@@ -54,10 +54,14 @@ const kidbild = D236.radjurskid, kidet = kidbild.slice(kidbild.indexOf('<path d=
 const radjurskidet_ligger_i_graset = tuva(66, 244, 1, F.tall) + tuva(104, 214, 1.1) + tuva(238, 250, .95, F.tall) + at(4, 6, .98, kidet) + tuva(64, 286, .9) + tuva(128, 288, .66, F.tall) + tuva(186, 288, .55) + tuva(238, 286, .85) + st('M12 288 H288');
 
 const lav = (x, y, s, r = 0) => at(x, y, s, sh('M-32 0 C-46 -8 -40 -24 -28 -22 C-32 -38 -14 -44 -8 -32 C-4 -46 14 -46 14 -30 C24 -40 38 -28 30 -18 C44 -16 42 0 32 0Z', F.gradde, 7) + st('M-18 -4 V-16 M0 -4 V-22 M18 -4 V-14 M0 -14 L8 -22', F.gra, 5), r);
-const renhuvud = del(D55.ren_djur, '192 142');
-const renen_ater_lav = sh('M8 262 Q80 252 150 258 T292 256 V274 Q292 288 278 288 H22 Q8 288 8 274Z', VIT)
-  + at(-22, -14, 1, djur(F.gra, { bak: sh('M46 160 Q28 160 26 176 Q40 184 56 176Z', VIT, 7), kropp: 'M42 184 C40 150 70 140 118 142 C164 142 204 148 206 184 C206 216 176 224 124 224 C76 224 44 214 42 184Z', ben: [54, 146], bort: [88, 174], w: 26, y: 276, hov: INK, hh: 14, monster: fl('M46 188 C54 206 90 212 150 210 L170 220 Q124 222 90 219 C62 214 48 204 46 188Z', F.stal) }))
-  + hel(F.gradde, slang([[166, 156, 26], [194, 166, 28], [212, 180, 26]])) + fl(rund(160, 156, 24), F.gra) + at(214, 184, .84, renhuvud, 4) + lav(218, 256, .72) + lav(192, 272, .8) + lav(242, 274, .85) + lav(140, 274, .7) + lav(280, 270, .6);
+// the head from the side, the nose to the right; the antlers of ren_djur stand up when the head is down
+const renhorn = (d) => st(d, INK, 22) + st(d, F.ljus, 10);
+const renhuvud = at(-10, -34, 1, renhorn('M8 0 C16 -34 44 -48 66 -44 M34 -38 L42 -64'), -38) + sh('M-36 -20 C-58 -40 -80 -36 -88 -22 C-78 -6 -56 0 -36 -4Z', F.gra)
+  + sh('M-48 4 C-54 -28 -30 -46 -2 -42 C28 -38 56 -18 80 -8 C96 0 96 30 78 34 L34 34 C6 48 -40 40 -48 4Z', F.gra) + fl('M58 -14 C74 -8 90 -4 90 12 Q90 30 76 30 L52 30 Q40 6 58 -14Z', VIT) + sh('M70 -13 Q93 -12 93 6 Q82 14 70 4Z', INK, 5) + st('M84 24 Q66 26 56 18', INK, 5) + oga(8, -14)
+  + at(-14, -36, 1, renhorn('M0 0 C-22 -30 -22 -74 10 -98 C22 -106 36 -106 46 -100 M-15 -44 L14 -48 M-4 -80 L-26 -98 M22 -102 L22 -124'), -38);
+const renen_ater_lav = sh('M8 258 Q80 250 150 256 T292 252 V272 Q292 288 278 288 H22 Q8 288 8 272Z', F.blad)
+  + at(-10, 18, .89, djur(F.gra, { bak: sh('M46 150 Q28 150 26 166 Q40 174 56 166Z', VIT, 7), kropp: 'M42 174 C40 140 70 130 118 132 C164 132 204 134 208 170 C208 206 176 214 124 214 C76 214 44 204 42 174Z', ben: [54, 150], bort: [86, 178], w: 25, y: 284, hov: INK, hh: 15, monster: fl('M46 178 C54 196 90 202 150 200 L170 210 Q124 212 90 209 C62 204 48 194 46 178Z', F.stal) }))
+  + hel(F.gra, slang([[150, 164, 26], [178, 168, 25], [202, 188, 24]])) + fl(rund(142, 166, 27), F.gra) + sh('M156 184 Q160 200 156 214 L170 208 L176 224 L188 214 L198 228 L212 214 L200 190Z', F.gradde, 7) + lav(254, 280, .85) + at(206, 190, .8, at(76, 34, 1, lav(-2, 18, .6, 8), -38) + renhuvud, 38);
 
 // ---- the pond, the garden, the web
 const anden_dyker = tavla('and21', himmel() + vatten(74) + at(158, 176, .72, at(-150, -140, 1, st('M56 214 L20 236 M88 232 L58 262', INK, 21) + st('M56 214 L20 236 M88 232 L58 262', F.rav, 8) + sh('M24 222 L-14 228 L6 262 L30 246Z M62 248 L26 262 L50 292 L72 272Z', F.rav, 7) + fran(D7.anka, '<path d="M42 150')), 56),
@@ -126,5 +130,5 @@ const tigern_sover = golvet + `<g transform="translate(300 0) scale(-1 1)">` + r
 
 const alla = { bjornungen_klattrar, radjuret_ater_applen, ekorren_gommer_notter, ugglan_sitter_pa_grenen, anden_dyker, ormen_ringlar, flugan_fastnar_i_natet, salen_ligger_pa_stenen, isbjornen_pa_isflaket, kangurun_med_unge, strutsen_springer, apan_gungar_i_lianen, mullvaden_kommer_upp, lodjuret_smyger, vargen_springer, geparden_springer, tigern_sover, skoldpaddan_lagger_agg, sjostjarnan_pa_stenen, uggleungarna_i_boet, hajen_jagar_fiskar, krokodilen_i_vattnet, radjurskidet_ligger_i_graset, renen_ater_lav, delfinen_leker_med_boll };
 // Each picture in the middle of its surface: [dx, dy, scale]
-const plats = { bjornungen_klattrar: [5, 17, .91], radjuret_ater_applen: [-9, 5, .97], ugglan_sitter_pa_grenen: [4, 13, .87], ormen_ringlar: [10, -14, 1.03], lodjuret_smyger: [6, -8, .965], vargen_springer: [5, -4, .955], tigern_sover: [11, -40, .985], uggleungarna_i_boet: [20, 5, .895], apan_gungar_i_lianen: [12, 12, .92], radjurskidet_ligger_i_graset: [0, -22, 1], renen_ater_lav: [4, -8, .93] };
+const plats = { bjornungen_klattrar: [5, 17, .91], radjuret_ater_applen: [-9, 5, .97], ugglan_sitter_pa_grenen: [4, 13, .87], ormen_ringlar: [10, -14, 1.03], lodjuret_smyger: [6, -8, .965], vargen_springer: [5, -4, .955], tigern_sover: [11, -40, .985], uggleungarna_i_boet: [20, 5, .895], apan_gungar_i_lianen: [12, 12, .92], radjurskidet_ligger_i_graset: [0, -22, 1], renen_ater_lav: [0, -8, 1] };
 export const B = lagg(alla, plats);

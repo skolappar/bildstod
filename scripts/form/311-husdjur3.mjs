@@ -1,6 +1,6 @@
 // Sentences about the animals at home and on the farm, the third file: the animal of the bank and what it does, equally large.
 import * as K from './kit.mjs';
-import { barn, armen, kupa, liten, not, tofs } from './delar.mjs';
+import { barn, armen, blek, kupa, liten, not, tofs } from './delar.mjs';
 import { hel, lem, oga, rosig, kind, le, nos, SKALLE, TOFS, slang, rund, gras, lov } from './54-djur3.mjs';
 import { B as D54 } from './54-djur3.mjs';
 import { B as D7 } from './7-djur.mjs';
@@ -42,7 +42,8 @@ const hunden_nosar_pa_handen = (p) => golvet + at(-14, 14, .95, sitthund + halsb
 
 const benet = (x, y, s, r = 0) => at(x, y, s, st('M-20 0 H20', INK, 27) + kula([[-26, -9, 11], [-26, 9, 11], [26, -9, 11], [26, 9, 11]], VIT, 7) + st('M-24 0 H24', VIT, 14) + kula([[-26, -9, 8], [-26, 9, 8], [26, -9, 8], [26, 9, 8]], VIT, 0), r);
 const matskal = (x, y, s) => at(x, y, s, fl('M-58 -20 q10 -22 28 -16 q12 -18 30 -6 q18 -12 28 6 q20 -4 28 16Z', F.brun) + st('M-58 -20 q10 -22 28 -16 q12 -18 30 -6 q18 -12 28 6 q20 -4 28 16', INK, 7) + sh('M-68 -20 H68 L52 26 Q50 32 42 32 H-42 Q-50 32 -52 26Z', F.rod) + benet(0, 6, .62));
-const hunden_vantar_pa_maten = (p) => golv(286) + at(-10, 46, .86, sitthund + halsband('M112 170 Q142 186 176 164')) + at(80, 160, .84, hundstangd, -24) + klipp('mat21', 'M150 0 H294 V300 H150Z', ror('M330 16 L278 32', p.shirt, 34)) + matskal(220, 70, .84) + kupa(p, 284, 36, .8, 216);
+const tomskal = (x, y, s) => at(x, y, s, sh('M-60 -14 H60 L50 34 Q48 42 38 42 H-38 Q-48 42 -50 34Z', F.rod) + el(0, -14, 62, 18, F.rod) + el(0, -12, 46, 10, F.stal, 6) + benet(0, 20, .62));   // empty: one sees its bottom
+const hunden_vantar_pa_maten = golv(286) + at(-6, 12, .98, sitthund + halsband('M112 170 Q142 186 176 164')) + at(94, 118, .96, sh('M66 26 C62 50 68 66 80 64 C94 62 92 40 88 22Z', F.ros, 7) + hundstangd, -24) + tomskal(238, 240, .84) + K.klocka(242, 62, 44, [0, -.5], [.42, .3]);
 
 const valphuvud = del(del(D54.valp, '82 92'), '180 116'), valpsov = blunda(valphuvud, 14).replace(/<path d="M-10 44 V56[^>]*>/, '');
 const valpen_springer = grasplan(256) + gras([[60, 280], [160, 278], [262, 280]]) + streck('M10 96 H40 M6 126 H30 M12 156 H34')
@@ -67,11 +68,13 @@ const kaninen_sitter_i_famnen = (p) => { const x = tofs(p) ? 116 : 104, s = 1.24
 // ---- the cat
 const kattlugn = sh('M-46 -30 L-46 -86 Q-42 -92 -34 -88 L4 -54Z M4 -52 L30 -92 Q38 -94 40 -84 L42 -36Z', F.gra) + fl('M-36 -50 L-36 -74 L-14 -56Z', F.rosa) + sh('M-60 8 C-64 -36 -34 -60 2 -58 C32 -56 50 -40 56 -22 Q76 -20 76 -2 Q76 26 52 32 C24 52 -52 54 -60 8Z', F.gra) + fl('M42 -8 Q56 -18 70 -10 Q76 22 48 28 Q30 30 24 18 Q26 0 42 -8Z', VIT) + sh('M62 -24 Q76 -26 78 -16 Q72 -8 64 -12Z', F.ros, 5) + st('M68 -8 Q64 8 46 8', INK, 5) + oga(18, -20) + st('M34 10 L2 6 M34 18 L4 24', INK, 5);
 const kattsvans = ror('M76 262 C30 270 10 236 28 206 C36 190 52 196 50 208', F.gra, 15);
-const katten_jagar_svansen = golvet + streck('M34 96 Q56 52 104 36 M284 206 Q292 246 266 264')
-  + lemmar(F.gra, [[92, 214, 18], [104, 250, 13], [92, 268, 11]]) + lemmar(F.gra, [[204, 206, 17], [236, 240, 12], [248, 268, 11]])
-  + ror('M66 190 C30 170 30 110 74 88 C98 78 118 88 128 100', F.gra, 16)
-  + hel(F.gra, slang([[86, 200, 34], [136, 214, 34], [190, 200, 36], [216, 160, 36], [208, 130, 34]]), rund(86, 200, 34), slang([[84, 212, 26], [60, 248, 15], [66, 268, 12]]), rund(67, 268, 13), slang([[176, 214, 22], [176, 248, 14], [184, 268, 12]]), rund(185, 268, 13)) + st('M124 186 L122 202 M150 188 L150 204 M176 182 L180 196', F.natt, 7)
-  + `<g transform="translate(200 104) scale(-1 1) rotate(6)">${kattlugn}</g>`;
+const kattgap = kattlugn.replace(/<path d="M68 -8[^>]*>/, sh('M66 0 Q52 10 34 8 Q36 28 54 28 Q66 22 66 0Z', MUN, 5));
+const katten_jagar_svansen = streck('M30 84 Q46 42 88 24 M206 22 Q250 38 270 82 M276 212 Q262 250 226 272')
+  + lemmar(F.gra, [[72, 156, 20], [40, 146, 14], [20, 158, 12]]) + lemmar(F.gra, [[226, 128, 18], [258, 132, 13], [274, 116, 12]])
+  + ror('M70 168 C56 214 74 252 104 252 C126 252 136 242 134 226', F.gra, 16)
+  + hel(F.gra, slang([[74, 160, 32], [88, 106, 31], [144, 74, 32], [204, 92, 31], [232, 140, 29], [234, 190, 26]]), rund(74, 160, 32)) + st('M52 118 L68 124 M84 66 L95 81 M142 44 V60 M202 60 L193 74', F.natt, 7)
+  + lemmar(F.gra, [[80, 170, 20], [44, 200, 14], [30, 224, 12]]) + lemmar(F.gra, [[216, 124, 17], [172, 134, 13], [138, 172, 12]]) + fl(rund(84, 162, 24) + ' ' + rund(222, 120, 21), F.gra)
+  + `<g transform="translate(214 220) scale(-.82 .82) rotate(6)">${kattgap}</g>`;
 
 const fonsterdorr = rr(150, 8, 142, 274, 6, VIT) + rr(170, 28, 102, 190, 4, F.is) + fl('M173 160 Q220 146 269 158 V215 H173Z', F.blad) + st('M172 160 Q220 146 270 158', INK, 6) + st('M222 214 V178', INK, 13) + st('M222 214 V178', F.tall, 5) + [0, 72, 144, 216, 288].map((v) => at(222, 160, 1, el(0, -15, 8, 11, F.rod, 5), v)).join('') + ci(222, 160, 8, F.sol, 5) + st('M171 218 H271') + ror('M278 240 H252', F.sol, 10);
 const katten_vill_ut = golvet + fonsterdorr + at(-6, 6, 1, kattsvans + sitt(F.gra)) + fl('M140 174 H168 C176 196 174 214 168 230 C150 222 136 196 140 174Z', VIT) + lemmar(F.gra, [[146, 200, 16], [172, 182, 13], [186, 148, 12]]) + st('M180 142 V150 M191 142 V150', INK, 5) + at(112, 114, .96, kattlugn, -26);
@@ -96,9 +99,10 @@ const rida_pa_ponnyn = (p) => { const x = 102, s = .62; return at(4, 24, .92, D5
   + st('M236 158 Q190 178 146 150', INK, 6) + armen(p, x, s, [112, 126], [124, 148], [148, 148]); };
 
 const hv21 = (x, w, y) => `<path d="${lem(x, y - 22, w, y)}" fill="${INK}"/>`, folhuvud = fran(inre(D30.fol), '<path d="M212 42 L220 8');
-const folet_star_upp = tavla('fol21', fl('M0 0 H300 V220 H0Z', F.is) + mark(206, F.blad, 10) + hel(F.bark, slang([[340, 120, 70], [280, 66, 44], [232, 58, 30]]), lem(246, 110, 38, 254)) + hv21(246, 38, 254) + sh('M206 26 C236 -6 290 -10 320 10 V60 C300 40 282 40 270 58 C262 40 250 34 240 52 C232 40 220 36 206 26Z', F.brun)
-  + `<g transform="translate(222 62) scale(-.8 .8) rotate(34)">${hastS}</g>`,
-  at(6, 88, .74, ror('M52 116 C26 118 24 144 30 160', F.brun, 16) + folben([[92, 142, 17], [122, 186, 11], [104, 238, 9]]) + folben([[168, 140, 16], [150, 186, 11], [172, 238, 9]]) + hel(F.bark, slang([[78, 128, 31], [124, 124, 30], [174, 116, 32]]), rund(78, 128, 31), rund(174, 116, 32), slang([[174, 110, 30], [198, 82, 23], [210, 58, 21]]), slang([[74, 138, 24], [62, 186, 12], [22, 238, 9]]), slang([[186, 132, 18], [214, 182, 11], [256, 236, 9]])) + hov([[62, 186, 12], [21, 240, 9]], INK, 15) + hov([[214, 182, 11], [258, 238, 9]], INK, 15) + at(16, -16, .94, folhuvud)));
+const folet_springer = tavla('fol21', fl('M0 0 H300 V300 H0Z', F.is) + mark(166, F.blad, 14) + zoom(22, 66, .36, blek(D7.hast)) + gras([[40, 274], [150, 280], [262, 276]]),
+  streck('M22 176 H48 M18 196 H40') + at(24, 26, .84, sh('M84 146 C62 118 40 116 26 128 Q36 132 34 140 Q24 142 20 152 Q34 152 38 160 C54 168 74 166 88 158Z', F.brun)
+  + folben([[108, 172, 17], [90, 222, 10], [58, 262, 8]]) + folben([[186, 172, 15], [214, 222, 10], [242, 266, 8]])
+  + hel(F.bark, slang([[104, 162, 28], [144, 160, 25], [184, 156, 28]]), rund(104, 162, 28), rund(184, 156, 28), slang([[184, 150, 27], [208, 122, 22], [220, 98, 21]]), slang([[96, 168, 23], [54, 208, 10.5], [6, 236, 8]]), slang([[194, 168, 19], [246, 188, 10.5], [288, 224, 8]])) + hov([[54, 208, 10], [6, 236, 8]], INK, 15) + hov([[246, 188, 10], [288, 224, 8]], INK, 15) + at(26, 24, .94, folhuvud)));
 
 // ---- the farm
 const koP = sh('M-14 -44 C-40 -52 -46 -76 -34 -92 C-28 -76 -12 -70 4 -58Z', F.gradde) + sh('M-54 6 C-62 -36 -34 -60 2 -54 C32 -50 48 -40 66 -36 C98 -40 114 -20 108 -2 Q106 30 80 34 L24 40 C2 56 -48 48 -54 6Z', VIT) + fl('M-50 4 C-56 -32 -32 -54 0 -50 C24 -46 38 -40 44 -34 C48 -8 24 10 2 8 C-20 10 -34 24 -40 26 Q-48 18 -50 4Z', INK) + fl('M66 -32 C92 -36 108 -20 104 -4 Q102 26 80 30 L66 31 C52 -4 54 -22 66 -32Z', F.rosa) + st('M66 -34 C52 -14 54 14 66 34', INK, 6) + el(94, -18, 6, 7, INK, 0) + st('M104 10 Q92 20 76 16', INK, 6);
@@ -144,7 +148,7 @@ const stada_kaninburen = (p) => { const x = tofs(p) ? 70 : 60, s = .84, halm = '
   + st(halm, INK, 13) + st(halm, F.sol, 5) + sh('M128 214 H188 L180 270 Q178 278 170 278 H146 Q138 278 136 270Z', F.sjo) + sh('M130 212 q8 -20 24 -10 q18 -12 32 10Z', F.sol, 7) + zoom(188, 164, .43, kaninsida)
   + barn(p, x, s, () => ({ blick: 9, v: [[x < 65 ? 118 : 118, 196], [112, 222]], h: null })) + ror('M116 176 L150 130', F.tra, 8) + at(162, 124, 1, st('M-10 6 V22 M2 6 V24 M14 6 V22', INK, 14) + st('M-10 6 V22 M2 6 V24 M14 6 V22', F.gradde, 5) + rr(-20, -10, 44, 18, 6, F.tall, 7), -20) + armen(p, x, s, [x + 20, 182], [x + 42, 200], [120, 170]); };
 
-const alla = { stada_kaninburen, katten_sover_i_knat, katten_jagar_svansen, katten_vill_ut, hasten_ater_ho, rida_pa_ponnyn, mata_lammet_med_flaska, marsvinen_sitter_tillsammans, valpen_sover_i_knat, hunden_skaller, hunden_far_medicin, hunden_har_tratt, kattungen_sover, valpen_springer, grisungarna_diar, kon_ater_gras, tuppen_gal, folet_star_upp, katten_tittar_pa_faglar, kaninen_sitter_i_famnen, hunden_nosar_pa_handen, ankungarna_simmar, hamstern_kommer_ut_ur_huset, hunden_vantar_pa_maten, odlan_i_terrariet };
+const alla = { stada_kaninburen, katten_sover_i_knat, katten_jagar_svansen, katten_vill_ut, hasten_ater_ho, rida_pa_ponnyn, mata_lammet_med_flaska, marsvinen_sitter_tillsammans, valpen_sover_i_knat, hunden_skaller, hunden_far_medicin, hunden_har_tratt, kattungen_sover, valpen_springer, grisungarna_diar, kon_ater_gras, tuppen_gal, folet_springer, katten_tittar_pa_faglar, kaninen_sitter_i_famnen, hunden_nosar_pa_handen, ankungarna_simmar, hamstern_kommer_ut_ur_huset, hunden_vantar_pa_maten, odlan_i_terrariet };
 // Each picture in the middle of its surface: [dx, dy, scale]
-const plats = { marsvinen_sitter_tillsammans: [13, -10, .93], stada_kaninburen: [12, 4, .94], katten_sover_i_knat: [11, 20, .925], katten_vill_ut: [5, 3, .98], mata_lammet_med_flaska: [7, 14, .93], valpen_springer: [4, 0, .98], grisungarna_diar: [2, 6, .96], kon_ater_gras: [5, -30, .98], tuppen_gal: [10, 10, .945], katten_tittar_pa_faglar: [10, 1, .96], kaninen_sitter_i_famnen: [16, 15, .95], hunden_nosar_pa_handen: [13, -8, .955], hunden_vantar_pa_maten: [10, 6, .96] };
+const plats = { katten_jagar_svansen: [9, 6, .96], marsvinen_sitter_tillsammans: [13, -10, .93], stada_kaninburen: [12, 4, .94], katten_sover_i_knat: [11, 20, .925], katten_vill_ut: [5, 3, .98], mata_lammet_med_flaska: [7, 14, .93], valpen_springer: [4, 0, .98], grisungarna_diar: [2, 6, .96], kon_ater_gras: [5, -30, .98], tuppen_gal: [10, 10, .945], katten_tittar_pa_faglar: [10, 1, .96], kaninen_sitter_i_famnen: [16, 15, .95], hunden_nosar_pa_handen: [13, -8, .955], hunden_vantar_pa_maten: [2, 2, .98] };
 export const B = lagg(alla, plats);
