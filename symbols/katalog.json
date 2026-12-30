@@ -111100,11 +111100,11 @@
   "subject": "drawn by hand in scripts/form (310-hushall3)"
  },
  {
-  "id": "lagga_tvatt_i_maskinen",
-  "namn": "Lägga tvätt i maskinen",
+  "id": "sopa_altanen",
+  "namn": "Sopa altanen",
   "kategori": "vardag",
   "sokord": [
-   "lägga tvätt i maskinen"
+   "sopa altanen"
   ],
   "subject": "drawn by hand in scripts/form (310-hushall3)"
  },
@@ -111127,11 +111127,11 @@
   "subject": "drawn by hand in scripts/form (310-hushall3)"
  },
  {
-  "id": "putsa_fonstret",
-  "namn": "Putsa fönstret",
+  "id": "rensa_avloppet",
+  "namn": "Rensa avloppet",
   "kategori": "vardag",
   "sokord": [
-   "putsa fönstret"
+   "rensa avloppet"
   ],
   "subject": "drawn by hand in scripts/form (310-hushall3)"
  },
@@ -111235,11 +111235,11 @@
   "subject": "drawn by hand in scripts/form (310-hushall3)"
  },
  {
-  "id": "skara_brodet",
-  "namn": "Skära brödet",
+  "id": "fylla_pa_toapapper",
+  "namn": "Fylla på toapapper",
   "kategori": "vardag",
   "sokord": [
-   "skära brödet"
+   "fylla på toapapper"
   ],
   "subject": "drawn by hand in scripts/form (310-hushall3)"
  },
@@ -112954,11 +112954,11 @@
   "subject": "drawn by hand in scripts/form (318-fraser24)"
  },
  {
-  "id": "far_jag_titta_pa_teve",
-  "namn": "Får jag titta på teve?",
+  "id": "far_jag_rida_pa_hasten",
+  "namn": "Får jag rida på hästen?",
   "kategori": "kommunikation",
   "sokord": [
-   "får jag titta på teve"
+   "får jag rida på hästen"
   ],
   "subject": "drawn by hand in scripts/form (318-fraser24)"
  },
