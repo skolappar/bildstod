@@ -114160,11 +114160,11 @@
   "subject": "drawn by hand in scripts/form (323-kladbit)"
  },
  {
-  "id": "ta_pa_trojan",
-  "namn": "Ta på tröjan",
+  "id": "ta_pa_badrock",
+  "namn": "Ta på badrock",
   "kategori": "vardag",
   "sokord": [
-   "ta på tröjan"
+   "ta på badrock"
   ],
   "subject": "drawn by hand in scripts/form (323-kladbit)"
  },
@@ -116005,20 +116005,20 @@
   "subject": "drawn by hand in scripts/form (331-bondgard3)"
  },
  {
-  "id": "valparna_leker",
-  "namn": "Valparna leker",
+  "id": "valpen_badar",
+  "namn": "Valpen badar",
   "kategori": "djur",
   "sokord": [
-   "valparna leker"
+   "valpen badar"
   ],
   "subject": "drawn by hand in scripts/form (331-bondgard3)"
  },
  {
-  "id": "kattungarna_leker",
-  "namn": "Kattungarna leker",
+  "id": "kattungen_dricker_mjolk",
+  "namn": "Kattungen dricker mjölk",
   "kategori": "djur",
   "sokord": [
-   "kattungarna leker"
+   "kattungen dricker mjölk"
   ],
   "subject": "drawn by hand in scripts/form (331-bondgard3)"
  },
@@ -117364,11 +117364,11 @@
   "subject": "drawn by hand in scripts/form (337-fraser26)"
  },
  {
-  "id": "stang_av_teven",
-  "namn": "Stäng av teven",
+  "id": "titta_bakom_dig",
+  "namn": "Titta bakom dig",
   "kategori": "kommunikation",
   "sokord": [
-   "stäng av teven"
+   "titta bakom dig"
   ],
   "subject": "drawn by hand in scripts/form (337-fraser26)"
  },
