@@ -1,7 +1,7 @@
 // Two words together, part four: the thing and how it is – nothing else in the picture (relatives: 40-motsats, 243-tvaord1, 244-tvaord2, 260-tvaord3).
 // What is only seen by comparison has the same thing beside it, the other way round and washed out.
 import * as K from './kit.mjs';
-import { blek } from './delar.mjs';
+import { blek, kinder } from './delar.mjs';
 import { stor } from './120-lugn2.mjs';
 import { B as DJUR } from './7-djur.mjs';
 import { B as FORDON } from './9-fordon-fest.mjs';
@@ -68,17 +68,21 @@ const tradet = (x, b, s = 1) => at(x, 280, 1, sh(`M${-b} 0 Q${-b * .72} -20 ${-b
 const lera = [[51, 36], [156, 36], [92, 32], [182, 32]].map(([x, w], i) => fl(`M${x} ${i > 1 ? 230 : 214} H${x + w} V253 q0 ${i > 1 ? 11 : 13} -13 ${i > 1 ? 11 : 13} H${x + 13} q-13 0 -13 -13Z`, F.brun)).join('') + fl('M42 186 Q52 168 66 180 Q78 192 90 174 Q104 160 116 180 Q128 196 142 184 Q158 172 168 188 Q178 200 190 188 Q204 180 216 188 C216 222 184 232 130 232 C76 232 44 222 42 186Z', F.brun) + st('M69 254 V264 M174 254 V264', INK, 5)
   + fl('M196 46 C216 40 246 56 246 76 C244 92 230 90 226 78 C218 86 208 80 208 70 C196 70 188 54 196 46Z M112 104 C116 92 132 98 128 112 C140 120 132 138 120 132 C108 136 104 114 112 104Z M126 140 C134 130 150 136 152 146 C150 156 136 156 130 152 C124 150 122 146 126 140Z', F.brun) + [[180, 56, 6], [250, 98, 5], [96, 150, 6], [36, 118, 7]].map(([x, y, r]) => ci(x, y, r, F.brun, 0)).join('');
 const RUTOR = (() => { const x = [66, 122, 178, 234], y = [44, 98, 152, 206], b = 28; return fl('M0 0 H300 V300 H0Z', F.gradde) + x.map((v) => fl(`M${v - b / 2} 0 h${b} V300 h${-b}Z`, F.blad)).join('') + y.map((v) => fl(`M0 ${v - b / 2} H300 v${b} H0Z`, F.blad)).join('') + x.map((v) => y.map((w) => fl(`M${v - b / 2} ${w - b / 2} h${b} v${b} h${-b}Z`, F.tall)).join('')).join(''); })();
+const PUFF = 'M22 122 Q58 128 84 124 C94 162 120 177 150 177 C180 177 206 162 216 124 Q242 128 278 122 Q296 120 290 140 Q276 204 290 266 Q296 288 274 284 Q150 272 26 284 Q4 288 10 266 Q24 204 10 140 Q4 120 22 122Z';   // a puffy pillow, pressed deep down in its middle
 
 export const B = {
   varm_soppa: at(0, 16, 1, st([[78, 92], [126, 84], [174, 84], [222, 92]].map(([x, y]) => `M${x} ${y} q-20 -19 0 -38 q20 -19 0 -38`).join(' '), F.rod, 12) + sh('M14 142 C14 216 70 262 110 262 H190 C230 262 286 216 286 142Z', F.sjo) + el(150, 142, 136, 36, F.is) + el(150, 145, 114, 25, F.rav, 6) + [[96, 142, 11, F.sol], [150, 156, 12, F.sol], [204, 144, 11, F.sol], [124, 134, 7, F.blad], [176, 134, 7, F.blad], [116, 158, 7, F.blad], [188, 160, 7, F.blad]].map(([x, y, r, c]) => ci(x, y, r, c, 5)).join('') + st('M52 192 Q66 226 94 240', VIT, 10)),
   kall_glass: stor(150, 152, .96, mitt(MAT.glass)) + flinga(46, 52, 31) + flinga(254, 52, 31) + flinga(52, 218, 31) + flinga(248, 218, 31),
   hard_sten: (p) => golv + stenen(98, 276, 1.4) + naven(p, 92, 166) + K.fart('M36 146 L18 130 M30 172 L8 168 M148 146 L166 130') + blek(kudden(236, 272, .4) + handen(p, 236, 254, .62)),
-  mjuk_kudde: (p) => golv + blek(stenen(264, 276, .4)) + kudden(120, 270, .84) + handen(p, 120, 236, 1.24),
+  // the head sinks deep down in it
+  mjuk_kudde: (p) => { const k = p.har === 'tofsar' ? .9 : 1.06, x = 150, y = p.har === 'tofsar' ? 120 : 112; return K.huvud(x, y, p, 'ingen', { s: k, lut: -10 }) + at(x, y, k, st('M-37 2 Q-25 -10 -13 2 M13 2 Q25 -10 37 2', INK, 6.5) + kinder() + st('M-15 21 Q0 37 15 21', INK, 6.5), -10) + sh(PUFF, VIT)
+    + [[52, 178], [248, 178], [94, 206], [150, 218], [206, 206], [48, 230], [252, 230], [108, 250], [192, 250]].map(([a, b]) => ci(a, b, 11, F.sjo, 0)).join('') + st('M26 144 L46 160 M274 144 L254 160 M24 270 L46 254 M276 270 L254 254 M98 180 Q106 194 120 200 M202 180 Q194 194 180 200', INK, 6); },
   nya_skor: stor(106, 74, 1.06, nysko) + stor(160, 160, 1.06, nysko) + st('M84 122 Q66 140 52 172', INK, 5) + at(46, 186, 1, sh('M-22 -8 L0 -24 L22 -8 V34 H-22Z', F.sol, 7) + ci(0, -8, 4, INK, 0), 14) + gnista(238, 44, 1.35) + gnista(272, 100, 1) + blek(tunn(240, 260, .5, gammalsko) + tunn(150, 260, .5, gammalsko)),
   torr_handduk: st('M10 40 H290', INK, 8) + handduk(95, 142, 182) + (() => { const v = handduk(230, 88, 128); return ljusa(v + el(230, 274, 52, 12, F.sjo, 6)) + ljusa([[198, 212, 1.2], [230, 226, 1.4], [262, 210, 1.2], [214, 248, 1], [250, 248, 1.1]].map(([x, y, q]) => K.droppe(x, y, q)).join('')); })(),
   ren_tallrik: blek(at(238, 66, 1, K.tallrikupp(0, 0, 54) + fl('M-26 6 C-30 -10 -14 -18 -4 -10 C10 -14 18 0 8 8 C10 22 -8 26 -14 16 C-24 18 -28 14 -26 6Z M16 -22 q10 -2 10 8 q-6 8 -14 2Z', F.bark) + [[24, 14, 5], [-40, -8, 5], [2, 34, 5], [34, -22, 4]].map(([x, y, r]) => ci(x, y, r, F.bark, 0)).join(''))) + at(128, 172, 1, tallriken(112)) + gnista(40, 54, 1.5) + gnista(252, 250, 1.4) + gnista(98, 36, .9),
   smutsig_hund: el(152, 272, 138, 16, F.brun, 7) + stor(152, 146, .98, mitt(hunden + at(5, 8, .97, lera))) + [[30, 214], [272, 198], [282, 236]].map(([x, y]) => K.droppe(x, y, 1, F.brun)).join(''),
-  rutig_filt: blek(MOBEL.soffa) + st(Array.from({ length: 10 }, (_, i) => `M${66 + i * 18.6} 244 V270`).join(' '), INK, 7) + klipp('ru', 'M76 34 Q150 24 224 34 L246 246 H54Z', RUTOR),
+  // spread out, one corner turned over; a plain one folded beside it
+  rutig_filt: blek(st('M226 262 V278 M242 262 V278 M258 262 V278 M274 262 V278', INK, 6) + rr(212, 232, 80, 32, 14, F.ros) + rr(212, 200, 80, 32, 14, F.ros)) + st(Array.from({ length: 10 }, (_, i) => `M${22 + i * 18.6} 34 V12${i < 7 ? ` M${22 + i * 18.6} 258 V282` : ''}`).join(' '), INK, 7) + klipp('ru', 'M12 32 Q58 22 104 32 T196 32 Q188 90 197 146 Q203 180 198 206 L148 262 Q104 270 80 260 T12 260 Q20 204 14 146 Q8 90 12 32Z', RUTOR) + sh('M198 206 Q160 200 144 212 Q136 232 148 262Z', F.ljus),
   fyrkantig_lada: golv + at(-3, 0, 1, sh('M14 112 L52 70 H212 L174 112Z', F.ljus) + sh('M174 112 L212 70 V234 L174 276Z', F.bark) + sh('M14 112 H174 V276 H14Z', F.tra) + fl('M80 116 H108 V152 H80Z M118 74 H146 L108 108 H80Z', F.gradde) + st('M14 112 H174') + blek(sh('M218 196 V262 A36 13 0 0 0 290 262 V196Z', F.tra) + sh('M212 180 V200 A42 15 0 0 0 296 200 V180Z', F.ljus) + el(254, 180, 42, 15, F.ljus))),
   gront_apple: andra((x, c) => tunn(x, 52, .3, mitt(applet(c), 160)), [F.rod, F.sol, F.rod]) + stor(150, 194, .78, mitt(applet(F.blad), 160)),
   rott_hus: golv + andra((x, c) => tunn(x, 76, .29, huset(0, 0, 1, c)), [F.sol, F.sjo, F.blad], [46, 0, 254].map((v, i) => (i === 1 ? -200 : v))) + huset(150, 277, .98, F.rod),
@@ -86,8 +90,8 @@ export const B = {
   svart_katt: andra((x, c) => tunn(x, 50, .3, mitt(katten(c))), [F.gra, VIT, F.orange], [53, 150, 254]) + stor(150, 192, .74, mitt(katten(SVART))),
   vit_katt: klipp('vk', 'M36 10 H264 Q290 10 290 36 V264 Q290 290 264 290 H36 Q10 290 10 264 V36 Q10 10 36 10Z', fl('M0 0 H300 V300 H0Z', F.sjo)) + stor(150, 156, .88, mitt(katten(VIT))),
   full_hink: el(112, 276, 104, 14, F.is, 7) + stor(118, 152, .8, mitt(hinken(true))) + K.droppe(24, 170, 1.2, F.is) + K.droppe(212, 128, 1.2, F.is) + K.droppe(24, 222, 1, F.is) + blek(tunn(254, 226, .34, mitt(hinken(false)))),
-  tomt_glas: at(110, 156, 1, glaset(false)) + blek(tunn(240, 214, .5, glaset(true))),
-  fullt_glas: at(110, 156, 1, glaset(true)) + blek(tunn(240, 214, .5, glaset(false))),
+  tomt_glas: at(78, 152, .88, glaset(false)) + at(222, 152, .88, blek(glaset(true))),
+  fullt_glas: at(78, 152, .88, blek(glaset(false))) + at(222, 152, .88, glaset(true) + sh('M-74 -116 C-66 -148 66 -148 74 -116 C82 -108 82 -88 78 -74 Q70 -64 64 -76 Q66 -92 58 -104 Q0 -94 -74 -116Z', F.orange) + st('M-44 -122 Q-20 -130 4 -129', '#fbc088', 9)) + K.droppe(282, 150, 1, F.orange),
   stangd_dorr: golv + at(108, 278, .92, stangd) + blek(tunn(262, 278, .27, oppen)),
   oppen_dorr: golv + at(178, 270, .92, oppen),
   trasig_kopp: golv + st('M200 92 C278 74 272 172 186 166', INK, 28) + st('M200 92 C278 74 272 172 186 166', F.sol, 12) + el(118, 56, 94, 25, VIT) + sh('M30 74 Q118 110 208 72 C204 124 190 178 158 214 H80 C46 184 32 124 30 74Z', VIT, 6)

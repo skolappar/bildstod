@@ -1,7 +1,7 @@
 // What vehicles do, the third part (248-fordongor1.mjs, 272-fordongor2.mjs): sentences with a train, a car, an aeroplane … Each vehicle large and side on, caught
 // in the middle of what happens; the same train, aeroplane and car in every picture, so that only what happens differs. No text, no arrows; nobody is hurt.
 import * as K from './kit.mjs';
-import { barn, armen, palm, pek, tofs, inom } from './delar.mjs';
+import { barn, armen, palm, pek, hand, nh, tofs, inom } from './delar.mjs';
 import { fg, arma, lem, le, stor } from './225-lek3.mjs';
 import { B as B9 } from './9-fordon-fest.mjs';
 import { B as B8 } from './8-saker.mjs';
@@ -138,13 +138,15 @@ const alla = {
   // the wheels have just left the runway, the nose points up
   flygplanet_lyfter: tavla(F.is, gata(236) + st('M20 264 H74 M116 264 H170 M212 264 H266', VIT, 10) + at(34, 8, .84, '<g transform="rotate(-20 120 220)">' + flygplan() + '</g>') + fartg('M22 226 H60 M96 222 H124')),
 
-  // the chain through the wheel and round the post, the child turns the key
-  lasa_fast_cykeln: (p) => { const s = .78, x = tofs(p) ? 226 : 234, o = { cx: x, s }, k = 'M150 150 C108 150 96 182 118 200 M170 156 C186 170 184 196 170 206'; return K.golv(278, 8, 292) + ror('M160 96 V272', F.stal, 14) + at(-4, 72, .82, B8.cykel) + st('M160 176 C128 150 96 176 118 204 Q134 220 152 210', INK, 23) + st('M160 176 C128 150 96 176 118 204 Q134 220 152 210', F.sjo, 11)
-    + fg(p, { cx: x, s, v: null, h: null, blick: -9, face: 'glad' }) + arma(p, o, 1, [x + 34, 224], [x + 20, 240]) + st('M138 200 V186 Q138 172 153 172 Q168 172 168 186 V200', INK, 15) + st('M138 200 V186 Q138 172 153 172 Q168 172 168 186 V200', F.stal, 5) + rr(128, 196, 50, 44, 8, F.sol) + ci(146, 214, 7, INK, 0) + st('M146 214 V226', INK, 7) + arma(p, o, -1, [x - 28, 238], [x - 46, 216]); },
-  // the reflector and its paler shadows show the way round
-  hjulet_snurrar: (() => { const x = 150, y = 162, P = (v, r) => `${(x + Math.cos(v * Math.PI / 180) * r).toFixed(1)} ${(y + Math.sin(v * Math.PI / 180) * r).toFixed(1)}`, bage = (a, b, r) => `M${P(a, r)} A${r} ${r} 0 0 1 ${P(b, r)}`;
-    return ci(x, y, 104, VIT, 0) + ci(x, y, 98, 'none', 24) + ci(x, y, 82, 'none', 7).replace(INK, F.gra) + st([0, 30, 60, 90, 120, 150].map((v) => `M${P(v, 80)} L${P(v + 180, 80)}`).join(' '), F.stal, 5) + [[-52, 28], [128, 208]].map(([a, b]) => st(bage(a, b, 52), F.gradde, 26) + st(bage(a + 32, b, 52), F.ljus, 26)).join('') + [28, 208].map((v) => at(...P(v, 52).split(' ').map(Number), 1, rr(-12, -18, 24, 36, 7, F.orange, 6), v)).join('')
-      + ror(`M${x} ${y} L${x + 25} 24`, F.rod, 15) + ci(x, y, 15, F.stal) + st(bage(-176, -100, 134) + bage(4, 80, 134), INK, 8); })(),
+  // the chain goes round the front wheel and the bar of the rack, the hand turns the key
+  lasa_fast_cykeln: (p) => { const bage = 'M188 276 V152 Q188 126 213 126 Q238 126 238 152 V276', ked = 'M218 176 C184 176 184 208 218 208 C256 208 256 176 218 176Z', bygel = 'M206 216 V202 Q206 188 220 188 Q234 188 234 202 V216';
+    return at(0, -36, 1, K.golv(278, 8, 292) + st(bage, INK, 22) + st(bage, F.stal, 9) + at(-1, 83, .74, B8.cykel) + st('M238 152 V276', INK, 22) + st('M238 152 V276', F.stal, 9) + st(ked, INK, 21) + st(ked, F.sjo, 10) + st(bygel, INK, 15) + st(bygel, F.stal, 5) + rr(194, 212, 52, 44, 8, F.sol) + ci(216, 230, 6, INK, 0) + st('M216 230 V243', INK, 6)
+      + ror('M340 306 L280 252', p.shirt, 32) + ror('M220 232 L266 240', F.stal, 5) + at(274, 246, .84, nh(p, 0, 0, 0, 1), -62)); },
+  // just pushed: the arrows show the way round, the spokes are only a blur
+  hjulet_snurrar: (p) => { const x = 138, y = 164, P = (v, r) => `${(x + Math.cos(v * Math.PI / 180) * r).toFixed(1)} ${(y + Math.sin(v * Math.PI / 180) * r).toFixed(1)}`, bage = (a, b, r) => `M${P(a, r)} A${r} ${r} 0 ${b - a > 180 ? 1 : 0} 1 ${P(b, r)}`, pil = (a, b, r) => { const d = `${bage(a, b, r)} M${P(b - 11, r - 19)} L${P(b, r)} L${P(b - 13, r + 17)}`; return st(d, INK, 23) + st(d, F.sjo, 10); };
+    return ci(x, y, 92, VIT, 0) + ci(x, y, 84, 'none', 22) + ci(x, y, 70, 'none', 7).replace(INK, F.gra) + [0, 60, 120, 180, 240, 300].map((v) => fl(`M${P(v, 14)} L${P(v, 66)} A66 66 0 0 1 ${P(v + 34, 66)}Z`, F.stal, .75)).join('') + st([[20, 70, 54], [140, 190, 54], [260, 310, 54], [70, 130, 38], [190, 250, 38], [310, 370, 38]].map(([a, b, r]) => bage(a, b, r)).join(' '), F.gra, 5)
+      + ror(`M${x} ${y} V22`, F.rod, 15) + ci(x, y, 15, F.stal) + pil(184, 254, 118) + pil(284, 346, 118) + pil(80, 156, 118)
+      + ror('M340 262 L272 226', p.shirt, 36) + hand(p, 268, 224, .86, -64, 1); },
 };
 
 // a little smaller where something would reach the edge

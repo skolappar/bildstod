@@ -2,6 +2,7 @@
 // What is sharp or hot is held by a grown-up's hands; everything else by the child's.
 import * as K from './kit.mjs';
 import { ogon, kinder, tofs, nar, narm, mamma, pappa, inte, MUN } from './delar.mjs';
+import { fg, ar } from './42-verb1.mjs';
 import { arma, grepp, greppv, nyp, flat, anga } from './221-steg3.mjs';
 import { stor } from './120-lugn2.mjs';
 import { klipp } from './195-socialt4.mjs';
@@ -24,6 +25,7 @@ const vante = (x, y, r, d = 1) => at(x, y, 1, `<g transform="scale(${d} 1)">` + 
 const kropp = (p, [x, y, s]) => fl(`M${x + 44 * s} ${y + 300 * s} H${x + 256 * s} V320 H${x + 44 * s}Z`, p.shirt) + st(`M${x + 44 * s} ${y + 300 * s} V320 M${x + 256 * s} ${y + 300 * s} V320`, INK, 8 * s);
 // a child to the left with something at the mouth: [scale, mouth x, mouth y, the drawing]
 const vid = (p, mun) => { const a = tofs(p) ? [4, 20, .72] : [-34, -8, .9]; return [a, a[0] + 172 * a[2], a[1] + 172 * a[2], at(...a, nar(p, 'ingen', ogon(7, 2) + kinder(3) + mun)) + kropp(p, a)]; };
+const ra = (x, y, r) => ci(x, y, r, F.gradde) + lista([[-.4, -.35], [.35, -.42], [0, .1], [.5, .2], [-.45, .4], [.14, .56]], (a, b) => ci(x + a * r, y + b * r, r * .14, MORK, 0));   // a biscuit that is not baked yet
 
 export const B = {
   halla_mjol_i_bunken: (p) => bunke(142, 206, sh('M44 212 C52 176 96 184 112 160 C130 142 158 142 176 162 C196 184 232 178 240 212 Q142 250 44 212Z', VIT) + prick([[84, 206], [112, 190], [170, 194], [202, 208], [140, 214]], F.stal, 7), 124)
@@ -36,10 +38,10 @@ export const B = {
     + ror('M222 54 L292 26', F.natt, 17) + at(164, 74, 1, sh('M-72 -10 H72 V24 Q72 52 44 52 H-44 Q-72 52 -72 24Z', F.gra) + el(0, -10, 72, 24, F.stal) + el(-6, -6, 58, 16, F.sol, 6) + sh('M-24 -14 L-6 -34 H34 L28 -4 Q2 4 -24 -4Z', F.gradde, 6) + st('M-24 -14 H20 L34 -34 M20 -14 V-2', INK, 5), -22) + sh('M110 78 Q92 82 90 100 H104 Q106 90 120 90Z', F.sol, 0)
     + arma(p, 'M330 74 L300 54', 40) + grepp(p, 262, 40, -22, 1.2) + anga(196, 42) + anga(140, 52),
 
-  // brown sauce on the spoon at the mouth, the sauce boat below
-  smaka_pa_sasen: (p) => { const [a, mx, my, bild] = vid(p, sh('M-8 22 H28 Q28 42 10 42 Q-8 42 -8 22Z', MUN, 6));
-    return bild + ror(`M${mx + 20} ${my + 2} L252 ${my - 14}`, F.stal, 9) + el(mx + 6, my + 4, 26, 15, F.stal, 7, -4) + el(mx + 6, my + 1, 18, 8, F.bark, 5, -4) + narm(p, `M318 ${my + 62} L282 ${my + 18}`) + grepp(p, 258, my - 10, 0, 1.1)
-      + stor(192, 238, .9, st('M70 -28 C112 -40 112 28 56 24', INK, 23) + st('M70 -28 C112 -40 112 28 56 24', VIT, 8) + sh('M-28 40 H36 L44 54 H-36Z', VIT) + sh('M-104 -34 C-74 -38 -62 -26 -46 -36 H78 C82 20 48 48 0 48 C-52 48 -66 6 -104 -34Z', VIT) + sh('M-104 -34 C-74 -38 -62 -26 -46 -36 H78 Q76 -14 58 -8 H-60 Q-88 -20 -104 -34Z', F.bark) + st('M-32 16 Q-20 32 0 36', F.stal, 7)); },
+  // the thick brown sauce in the pan on the stove, a little of it on the tip of the wooden spoon
+  smaka_pa_sasen: (p) => { const T = tofs(p), s = 1.12, h = [T ? 104 : 98, 173], hx = h[0], hy = 106; return fg(p, { cx: hx, s, hals: h, hoft: [hx, 250], huvud: [hx, hy], inre: ogon(5, -7) + kinder(2) + st('M-39 -22 Q-27 -28 -15 -22 M13 -32 Q26 -42 39 -31', INK, 6) + el(10, 31, 9, 7, MUN, 6), vb: null, hb: null })
+    + rr(10, 268, 280, 24, 8, F.stal) + rr(148, 258, 128, 12, 5, F.rod, 7) + ror('M146 222 L108 216', F.brun, 15) + sh('M138 200 H286 V234 Q286 258 262 258 H162 Q138 258 138 234Z', F.stal) + el(212, 200, 74, 22, F.stal) + el(212, 203, 59, 14, F.bark, 5) + st('M158 228 V240', VIT, 8) + anga(236, 172) + anga(262, 178)
+    + ror(`M${hx + 26} ${hy + 36} L250 120`, F.tra, 8) + el(hx + 36, hy + 36, 21, 13, F.tra, 7, -4) + el(hx + 34, hy + 34, 13, 7, F.bark, 0) + sh(`M${hx + 40} ${hy + 48} q-9 14 0 18 q9 -4 0 -18Z`, F.bark, 4.5) + ar(p, s, h, 1, [196, 172], [212, 124]) + ar(p, s, h, -1, [30, 226], [112, 216]); },
   // a spoon of sugar tipped over the strawberries
   stro_over_socker: (p) => { const korn = (l) => lista(l, (x, y, r) => at(x, y, 1, rr(-5.5, -5.5, 11, 11, 3, VIT, 4.5), r || 0));
     return bunke(150, 210, jordgubbe(70, 186, .66, -24) + jordgubbe(230, 186, .66, 22) + jordgubbe(112, 158, .72, -10) + jordgubbe(188, 158, .72, 12) + jordgubbe(150, 194, .74, 2), 126)
@@ -97,8 +99,10 @@ export const B = {
   trycka_ut_pepparkakor: (p) => { const g = (x, y, s, ...l) => at(x, y, s, l.map(([c, w]) => st('M0 -30 V30 M-58 -6 H58 M-6 26 L-34 82 M6 26 L34 82', c, w) + ci(0, -56, 14 + w / 2, c, 0)).join(''));
     return rr(8, 40, 284, 250, 16, F.ljus) + sh('M30 86 C60 56 130 68 176 60 C230 54 268 76 272 120 C286 168 276 220 256 252 C200 278 96 282 50 260 C18 236 22 186 26 146 Q20 108 30 86Z', F.bark) + g(222, 186, .72, [INK, 62], [F.ljus, 46]) + g(108, 170, 1.04, [INK, 72], [F.stal, 58], [INK, 40], [F.bark, 28])
       + arma(p, 'M112 -40 L110 6', 44) + at(108, 60, 1, grepp(p, 0, 0, 90, 1.3)) + K.fart('M46 52 V82 M28 62 V84 M170 52 V82 M188 62 V84'); },
-  // from above, one place left in the rows
-  lagga_kakor_pa_platen: (p) => rr(8, 72, 284, 218, 20, F.gra) + rr(26, 90, 248, 182, 10, VIT, 6) + lista([[70, 134], [70, 226], [150, 134], [150, 226], [230, 226]], (x, y) => kaka(x, y, 35)) + kaka(214, 112, 37) + arma(p, 'M330 -10 L288 28') + nyp(p, 230, 80, -46) + K.fart('M176 60 V84 M194 44 V66'),
+  // raw and pale: from the bowl of dough to the empty places on the tray
+  lagga_kakor_pa_platen: (p) => el(74, 46, 60, 16, F.is) + sh('M22 46 C26 18 52 12 76 14 C104 12 124 24 126 46 Q74 62 22 46Z', F.gradde, 7) + lista([[48, 34], [72, 26], [98, 34], [70, 44], [110, 44]], (x, y) => ci(x, y, 5, MORK, 0)) + sh('M14 46 Q74 74 134 46 C132 80 112 102 90 102 H58 C36 102 16 80 14 46Z', F.sjo)
+    + rr(8, 124, 284, 166, 18, F.gra) + rr(24, 138, 252, 138, 8, VIT, 6) + lista([[68, 174], [150, 174], [68, 240]], (x, y) => ra(x, y, 29)) + lista([[232, 174], [150, 240], [232, 240]], (x, y) => st(`M${x - 27} ${y} a27 27 0 1 0 54 0 a27 27 0 1 0 -54 0`, F.gra, 6).replace('stroke-linecap', 'stroke-dasharray="9 12" stroke-linecap'))
+    + ror('M232 116 V168 M214 150 L232 170 L250 150', F.blad, 11) + arma(p, 'M330 -20 L296 14') + ra(228, 62, 31) + nyp(p, 244, 42, -42),
 
   // both hands roll it towards us, the jam still seen on what is flat
   rulla_ihop_pannkakan: (p) => el(150, 158, 143, 104, VIT) + sh('M36 206 C18 112 70 50 150 48 C230 50 282 112 264 206Z', F.ljus) + lista([[86, 84, 14, 8], [214, 82, 14, 8], [150, 64, 12, 6], [52, 138, 8, 11], [248, 136, 8, 11]], (x, y, a, b) => el(x, y, a, b, F.tra, 0))
@@ -127,9 +131,9 @@ export const B = {
     return rr(8, 60, 236, 230, 18, F.gra) + rr(22, 74, 208, 202, 10, VIT, 6) + bulle(74, 126, 46, 1) + bulle(74, 226, 46, 1) + bulle(178, 226, 46, 0) + bulle(178, 126, 46, 0) + klipp('pens285', 'M130 76 H196 L160 176 H130Z', bulle(178, 126, 46, 1)) + el(262, 240, 32, 30, F.sjo) + el(262, 238, 21, 18, F.sol, 6)
       + at(174, 116, 1, sh('M-24 -34 H24 Q30 -10 20 8 Q0 18 -20 8 Q-30 -10 -24 -34Z', F.gradde) + sh('M-25 -12 Q0 -4 25 -12 Q28 -2 20 8 Q0 18 -20 8 Q-28 -2 -25 -12Z', F.sol, 5) + rr(-27, -52, 54, 22, 5, F.stal) + rr(-12, -124, 24, 74, 11, F.rod), 48) + arma(p, 'M330 100 L286 66') + grepp(p, 244, 48, 20, 1.2) + K.fart('M120 44 Q134 32 152 32 M112 24 Q132 10 156 12'); },
 
-  // the avocado with its hollow, the large stone lifted out
-  plocka_ur_karnan: (p) => at(126, 164, 1, stor(0, 0, 1.18, sh('M0 -104 C28 -104 36 -74 42 -48 C50 -16 78 4 78 44 C78 84 42 104 0 104 C-42 104 -78 84 -78 44 C-78 4 -50 -16 -42 -48 C-36 -74 -28 -104 0 -104Z', F.tall) + at(0, 2, .85, fl('M0 -104 C28 -104 36 -74 42 -48 C50 -16 78 4 78 44 C78 84 42 104 0 104 C-42 104 -78 84 -78 44 C-78 4 -50 -16 -42 -48 C-36 -74 -28 -104 0 -104Z', F.blad)) + at(0, 4, .7, fl('M0 -104 C28 -104 36 -74 42 -48 C50 -16 78 4 78 44 C78 84 42 104 0 104 C-42 104 -78 84 -78 44 C-78 4 -50 -16 -42 -48 C-36 -74 -28 -104 0 -104Z', F.gradde)) + ci(0, 42, 36, F.ljus, 6) + st('M-24 34 A26 26 0 0 1 14 18', F.tra, 7)), -18)
-    + arma(p, 'M330 -4 L284 40') + ci(196, 122, 40, F.brun) + st('M174 118 Q176 100 192 96', F.ljus, 9) + nyp(p, 218, 94, -40) + K.fart('M168 180 L174 168 M196 190 V176'),
+  // the hollow is empty, the large stone just above it
+  plocka_ur_karnan: (p) => { const D = 'M0 -104 C28 -104 36 -74 42 -48 C50 -16 78 4 78 44 C78 84 42 104 0 104 C-42 104 -78 84 -78 44 C-78 4 -50 -16 -42 -48 C-36 -74 -28 -104 0 -104Z';
+    return at(152, 194, 1, stor(0, 0, 1.18, sh(D, F.tall) + at(0, 2, .85, fl(D, F.blad)) + at(0, 4, .7, fl(D, F.gradde)) + ci(0, 40, 37, F.gradde, 6) + fl('M0 73.5 A33.5 33.5 0 0 1 0 6.5 A46 46 0 0 0 0 73.5Z', F.tra)), 90) + arma(p, 'M330 -10 L206 26') + ci(104, 54, 39, F.brun) + st('M82 50 Q84 34 98 28', F.ljus, 9) + nyp(p, 128, 40, -22) + K.fart('M52 82 V102 M156 84 V102'); },
 
   // the bread lies before us, a block of butter behind, the wooden knife in the middle of its stroke
   bre_smor_pa_mackan: (p) => at(74, 74, 1, sh('M-58 -8 L-28 -36 H64 L36 -8Z', F.sol) + sh('M36 -8 L64 -36 V14 L36 44Z', F.orange) + sh('M-58 -8 H36 V44 H-58Z', F.sol) + st('M-42 8 V28', VIT, 7)) + sh('M20 224 Q16 196 40 188 L60 160 Q68 148 90 148 H216 Q236 148 244 160 L264 188 Q288 196 282 224 V244 Q278 270 248 270 H54 Q22 270 20 244Z', F.bark) + sh('M20 222 Q16 196 40 188 L60 160 Q68 148 90 148 H216 Q236 148 244 160 L264 188 Q288 196 282 222 Q278 248 248 248 H54 Q22 248 20 222Z', F.ljus)
