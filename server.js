@@ -19,6 +19,7 @@ import { packa } from './src/lib/dela.js';
 import { sidinfo } from './src/lib/sidor.js';
 import { vag } from './src/lib/vagar.js';
 import { llmsTxt, sitemap, skrivSida } from './pages.js';
+import { kanRita, ritaPng } from './png.js';
 
 const PORT = Number(process.env.PORT || 8080);
 const DATA_DIR = process.env.DATA_DIR || '/data';
@@ -62,8 +63,6 @@ console.log(`Bildbibliotek: ${manifest.length} bilder inlästa.`);
 const byId = new Map(manifest.map((s) => [s.id, s]));
 const filesIn = (dir, ext) => { for (const d of [`dist/${dir}`, `public/${dir}`]) { try { return new Set(readdirSync(d).filter((f) => f.endsWith(ext)).map((f) => f.slice(0, -ext.length))); } catch { /* next */ } } return new Set(); };
 const LJUD = filesIn('ljud', '.mp3');
-// The build draws every picture and share image as a PNG (scripts/png.mjs); without a build there are none.
-const harPng = existsSync('dist/og');
 console.log(`Ljud: ${LJUD.size} inlästa ord.`);
 const symbolInfo = (s) => ({
   id: s.id,
@@ -335,6 +334,18 @@ function cacheFor(pathname) {
   return 'no-cache';
 }
 
+// Every picture and share image as a PNG, drawn when asked for (png.js).
+async function sendPng(res, sort, id) {
+  let png;
+  try { png = await ritaPng(sort, id); } catch (e) {
+    console.error(`png ${sort}/${id}:`, e.message);
+    res.writeHead(503, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'Retry-After': '10' });
+    return res.end('Bilden kan inte ritas just nu.\n');
+  }
+  res.writeHead(200, { 'Content-Type': 'image/png', 'Content-Length': png.length, 'Cache-Control': 'public, max-age=86400' });
+  return res.end(png);
+}
+
 async function sendFile(req, res, pathname) {
   let decoded;
   try { decoded = decodeURIComponent(pathname); } catch { throw fail(400, 'bad address'); }
@@ -377,7 +388,7 @@ async function sendPage(res, pathname) {
     return res.end('Not built yet: run `npm run build`.\n');
   }
   const v = vag(pathname);
-  const info = sidinfo(v, { site: SITE, katalog: byId, ljud: (id) => LJUD.has(id), png: harPng });
+  const info = sidinfo(v, { site: SITE, katalog: byId, ljud: (id) => LJUD.has(id), png: kanRita });
   const nyckel = info.status === 404 ? '404' : pathname;
   let sida = sidor.get(nyckel);
   if (sida?.shell !== shellet) {
@@ -423,10 +434,12 @@ createServer(async (req, res) => {
       return res.end(text);
     }
     if (url.pathname === '/sitemap.xml') {
-      const xml = sitemap(SITE, byId, harPng);
+      const xml = sitemap(SITE, byId, kanRita);
       res.writeHead(200, { 'Content-Type': TYPES['.xml'], 'Content-Length': Buffer.byteLength(xml), 'Cache-Control': 'public, max-age=3600' });
       return res.end(xml);
     }
+    const p = kanRita && /^\/(?:bilder\/(png)|og)\/([a-z0-9_-]+)\.png$/.exec(url.pathname);
+    if (p && (p[1] ? byId.has(p[2]) : MALLAR.some((m) => m.id === p[2]))) return await sendPng(res, p[1] ? 'bild' : 'og', p[2]);
     return await sendFile(req, res, url.pathname);
   } catch (error) {
     if (!error.status) console.error(error);
