@@ -122942,7 +122942,12 @@
   "namn": "Vikingahjälm",
   "kategori": "skola",
   "sokord": [
-   "vikingahjälm"
+   "vikingahjälm",
+   "viking hjälm",
+   "järnhjälm",
+   "hjälm med näsband",
+   "vikingatiden",
+   "gammal hjälm"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -122951,7 +122956,12 @@
   "namn": "Långhus",
   "kategori": "skola",
   "sokord": [
-   "långhus"
+   "långhus",
+   "vikingahus",
+   "vikingagård",
+   "hus på vikingatiden",
+   "hus med halmtak",
+   "gammalt hus"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -122960,7 +122970,13 @@
   "namn": "Torshammare",
   "kategori": "skola",
   "sokord": [
-   "torshammare"
+   "torshammare",
+   "tors hammare",
+   "mjölner",
+   "vikingasmycke",
+   "hängsmycke",
+   "silversmycke",
+   "asatro"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -122969,7 +122985,13 @@
   "namn": "Grottmålning",
   "kategori": "skola",
   "sokord": [
-   "grottmålning"
+   "grottmålning",
+   "hällmålning",
+   "målning på bergvägg",
+   "stenåldern",
+   "grottkonst",
+   "handavtryck",
+   "bilder i grottan"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -122978,7 +123000,13 @@
   "namn": "Mammutjägare",
   "kategori": "skola",
   "sokord": [
-   "mammutjägare"
+   "mammutjägare",
+   "stenåldersmänniska",
+   "stenåldern",
+   "jägare",
+   "istiden",
+   "jaga mammut",
+   "grottmänniska"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -122987,7 +123015,12 @@
   "namn": "Flintyxa",
   "kategori": "skola",
   "sokord": [
-   "flintyxa"
+   "flintyxa",
+   "stenyxa",
+   "stenåldern",
+   "yxa av sten",
+   "flinta",
+   "gammalt verktyg"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -122996,7 +123029,13 @@
   "namn": "Pil och båge",
   "kategori": "skola",
   "sokord": [
-   "pil och båge"
+   "pil och båge",
+   "pilbåge",
+   "båge",
+   "pilar",
+   "skjuta pil",
+   "jaktbåge",
+   "bågskytt"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123005,7 +123044,12 @@
   "namn": "Spjut",
   "kategori": "skola",
   "sokord": [
-   "spjut"
+   "spjut",
+   "lans",
+   "jaktspjut",
+   "vapen förr",
+   "spjutspets",
+   "kasta spjut"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123014,7 +123058,13 @@
   "namn": "Rustning",
   "kategori": "skola",
   "sokord": [
-   "rustning"
+   "rustning",
+   "riddarrustning",
+   "harnesk",
+   "pansar",
+   "riddare",
+   "järnkläder",
+   "medeltiden"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123023,7 +123073,13 @@
   "namn": "Borg",
   "kategori": "skola",
   "sokord": [
-   "borg"
+   "borg",
+   "riddarborg",
+   "fästning",
+   "medeltidsborg",
+   "vallgrav",
+   "vindbrygga",
+   "fort"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123032,7 +123088,13 @@
   "namn": "Fängelsehåla",
   "kategori": "skola",
   "sokord": [
-   "fängelsehåla"
+   "fängelsehåla",
+   "fängelse förr",
+   "källare i borgen",
+   "cell",
+   "kedjor",
+   "inlåst",
+   "gallerdörr"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123041,7 +123103,13 @@
   "namn": "Kanon",
   "kategori": "skola",
   "sokord": [
-   "kanon"
+   "kanon",
+   "gammal kanon",
+   "kanonkula",
+   "kanonkulor",
+   "skjuta med kanon",
+   "fästning",
+   "salut"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123050,7 +123118,13 @@
   "namn": "Vasaskeppet",
   "kategori": "skola",
   "sokord": [
-   "vasaskeppet"
+   "vasaskeppet",
+   "vasa",
+   "regalskeppet vasa",
+   "vasamuseet",
+   "gammalt krigsskepp",
+   "segelskepp",
+   "skepp som sjönk"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123059,7 +123133,12 @@
   "namn": "Farao",
   "kategori": "skola",
   "sokord": [
-   "farao"
+   "farao",
+   "egyptisk kung",
+   "kung i egypten",
+   "forntida egypten",
+   "tutankhamon",
+   "egypten"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123068,7 +123147,12 @@
   "namn": "Sfinx",
   "kategori": "skola",
   "sokord": [
-   "sfinx"
+   "sfinx",
+   "egyptisk staty",
+   "sfinxen i giza",
+   "lejon med människohuvud",
+   "egypten",
+   "forntida egypten"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123077,7 +123161,13 @@
   "namn": "Hieroglyfer",
   "kategori": "skola",
   "sokord": [
-   "hieroglyfer"
+   "hieroglyfer",
+   "egyptisk skrift",
+   "bildskrift",
+   "gammal skrift",
+   "forntida egypten",
+   "tecken på sten",
+   "skrivtecken"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123086,7 +123176,13 @@
   "namn": "Colosseum",
   "kategori": "skola",
   "sokord": [
-   "colosseum"
+   "colosseum",
+   "amfiteater",
+   "rom",
+   "arena",
+   "romarriket",
+   "gladiatorarena",
+   "antiken"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123095,7 +123191,13 @@
   "namn": "Gladiator",
   "kategori": "skola",
   "sokord": [
-   "gladiator"
+   "gladiator",
+   "kämpe i rom",
+   "romarriket",
+   "arena",
+   "gladiatorer",
+   "antiken",
+   "kämpe med sköld"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123104,7 +123206,13 @@
   "namn": "Romersk soldat",
   "kategori": "skola",
   "sokord": [
-   "romersk soldat"
+   "romersk soldat",
+   "romare",
+   "legionär",
+   "soldat förr",
+   "romarriket",
+   "antiken",
+   "soldat med sköld"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123113,7 +123221,13 @@
   "namn": "Grekiskt tempel",
   "kategori": "skola",
   "sokord": [
-   "grekiskt tempel"
+   "grekiskt tempel",
+   "parthenon",
+   "akropolis",
+   "tempel med pelare",
+   "antikens grekland",
+   "pelare",
+   "grekland"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123122,7 +123236,13 @@
   "namn": "Trojanska hästen",
   "kategori": "skola",
   "sokord": [
-   "trojanska hästen"
+   "trojanska hästen",
+   "trojansk häst",
+   "trähäst",
+   "troja",
+   "häst av trä",
+   "grekisk saga",
+   "antiken"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123131,7 +123251,12 @@
   "namn": "Kinesiska muren",
   "kategori": "skola",
   "sokord": [
-   "kinesiska muren"
+   "kinesiska muren",
+   "kinas mur",
+   "lång mur",
+   "mur i kina",
+   "kina",
+   "berömd byggnad"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123140,7 +123265,13 @@
   "namn": "Samuraj",
   "kategori": "skola",
   "sokord": [
-   "samuraj"
+   "samuraj",
+   "japansk krigare",
+   "samurajer",
+   "krigare med svärd",
+   "japan",
+   "katana",
+   "rustning från japan"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123149,7 +123280,12 @@
   "namn": "Totempåle",
   "kategori": "skola",
   "sokord": [
-   "totempåle"
+   "totempåle",
+   "snidad påle",
+   "träpåle med ansikten",
+   "ursprungsfolk",
+   "nordamerika",
+   "snidat trä"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123158,7 +123294,13 @@
   "namn": "Dinosaurieskelett",
   "kategori": "skola",
   "sokord": [
-   "dinosaurieskelett"
+   "dinosaurieskelett",
+   "dinosaurieben",
+   "skelett av dinosaurie",
+   "fossil",
+   "t rex skelett",
+   "naturhistoriska museet",
+   "museum"
   ],
   "subject": "drawn by hand in scripts/form (339-forntid2)"
  },
@@ -123167,7 +123309,13 @@
   "namn": "Diligens",
   "kategori": "skola",
   "sokord": [
-   "diligens"
+   "diligens",
+   "postvagn",
+   "hästvagn",
+   "hästskjuts",
+   "vagn med häst",
+   "resa förr",
+   "kusk"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123176,7 +123324,13 @@
   "namn": "Ångbåt",
   "kategori": "skola",
   "sokord": [
-   "ångbåt"
+   "ångbåt",
+   "ångfartyg",
+   "hjulångare",
+   "skärgårdsbåt",
+   "gammal båt",
+   "båt med skorsten",
+   "ångmaskin"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123185,7 +123339,13 @@
   "namn": "Vattenkvarn",
   "kategori": "skola",
   "sokord": [
-   "vattenkvarn"
+   "vattenkvarn",
+   "kvarn",
+   "vattenhjul",
+   "kvarnhjul",
+   "mjölnare",
+   "mala mjöl",
+   "kvarn vid ån"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123194,7 +123354,13 @@
   "namn": "Torp",
   "kategori": "skola",
   "sokord": [
-   "torp"
+   "torp",
+   "torpare",
+   "liten stuga",
+   "gammal stuga",
+   "statare",
+   "bo förr i tiden",
+   "stuga med brunn"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123203,7 +123369,13 @@
   "namn": "Gammal skola",
   "kategori": "skola",
   "sokord": [
-   "gammal skola"
+   "gammal skola",
+   "skolan förr",
+   "folkskola",
+   "klassrum förr i tiden",
+   "svarta tavlan",
+   "skolbänk",
+   "kateder"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123212,7 +123384,12 @@
   "namn": "Fjäderpenna",
   "kategori": "skola",
   "sokord": [
-   "fjäderpenna"
+   "fjäderpenna",
+   "gåspenna",
+   "penna av fjäder",
+   "skriva med bläck",
+   "skriva förr",
+   "gammal penna"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123221,7 +123398,12 @@
   "namn": "Bläckhorn",
   "kategori": "skola",
   "sokord": [
-   "bläckhorn"
+   "bläckhorn",
+   "bläck",
+   "bläckflaska",
+   "bläckburk",
+   "skriva med bläck",
+   "fjäderpenna i bläck"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123230,7 +123412,13 @@
   "namn": "Pergamentrulle",
   "kategori": "skola",
   "sokord": [
-   "pergamentrulle"
+   "pergamentrulle",
+   "skriftrulle",
+   "pergament",
+   "gammalt brev",
+   "gammalt papper",
+   "bokrulle",
+   "kungligt brev"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123239,7 +123427,13 @@
   "namn": "Boktryckarpress",
   "kategori": "skola",
   "sokord": [
-   "boktryckarpress"
+   "boktryckarpress",
+   "tryckpress",
+   "gutenberg",
+   "trycka böcker",
+   "boktryckare",
+   "trycka tidning",
+   "gammal press"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123248,7 +123442,12 @@
   "namn": "Skrivmaskin",
   "kategori": "skola",
   "sokord": [
-   "skrivmaskin"
+   "skrivmaskin",
+   "gammal skrivmaskin",
+   "skriva på maskin",
+   "tangenter",
+   "kontor förr",
+   "maskinskrivning"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123257,7 +123456,12 @@
   "namn": "Fotogenlampa",
   "kategori": "skola",
   "sokord": [
-   "fotogenlampa"
+   "fotogenlampa",
+   "oljelampa",
+   "gammal lampa",
+   "lampa med låga",
+   "lykta",
+   "ljus förr i tiden"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123266,7 +123470,13 @@
   "namn": "Vedspis",
   "kategori": "skola",
   "sokord": [
-   "vedspis"
+   "vedspis",
+   "järnspis",
+   "gammal spis",
+   "elda i spisen",
+   "laga mat förr",
+   "ved",
+   "vedeldad spis"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123275,7 +123485,13 @@
   "namn": "Mangel",
   "kategori": "skola",
   "sokord": [
-   "mangel"
+   "mangel",
+   "mangla",
+   "mangla lakan",
+   "stenmangel",
+   "släta ut tyg",
+   "gammal tvättmaskin",
+   "veva"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123284,7 +123500,12 @@
   "namn": "Tvättbräda",
   "kategori": "skola",
   "sokord": [
-   "tvättbräda"
+   "tvättbräda",
+   "tvätta förr",
+   "tvätta för hand",
+   "tvättbalja",
+   "skrubba kläder",
+   "balja med lödder"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123293,7 +123514,12 @@
   "namn": "Mjölkkanna",
   "kategori": "skola",
   "sokord": [
-   "mjölkkanna"
+   "mjölkkanna",
+   "mjölkkruka",
+   "mjölkflaska av plåt",
+   "mjölk på bondgården",
+   "mjölkpall",
+   "kanna med lock"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123302,7 +123528,12 @@
   "namn": "Smörkärna",
   "kategori": "skola",
   "sokord": [
-   "smörkärna"
+   "smörkärna",
+   "kärna smör",
+   "göra smör",
+   "smörtunna",
+   "smör förr i tiden",
+   "tunna med stav"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123311,7 +123542,12 @@
   "namn": "Flaskpost",
   "kategori": "skola",
   "sokord": [
-   "flaskpost"
+   "flaskpost",
+   "brev i flaska",
+   "meddelande i flaska",
+   "flaska i havet",
+   "hemligt brev",
+   "pirat"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123320,7 +123556,13 @@
   "namn": "Spinnrock",
   "kategori": "skola",
   "sokord": [
-   "spinnrock"
+   "spinnrock",
+   "spinna garn",
+   "spinna ull",
+   "spinnhjul",
+   "göra garn",
+   "törnrosa",
+   "ull"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123329,7 +123571,12 @@
   "namn": "Städ",
   "kategori": "skola",
   "sokord": [
-   "städ"
+   "städ",
+   "smedja",
+   "smed",
+   "hammare och städ",
+   "smida",
+   "järnblock"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123338,7 +123585,13 @@
   "namn": "Kassettband",
   "kategori": "skola",
   "sokord": [
-   "kassettband"
+   "kassettband",
+   "kassett",
+   "musikkassett",
+   "band",
+   "bandspelare",
+   "lyssna på band",
+   "kassettbandspelare"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123347,7 +123600,13 @@
   "namn": "Gammal telefon",
   "kategori": "skola",
   "sokord": [
-   "gammal telefon"
+   "gammal telefon",
+   "telefon förr",
+   "telefon med snurrskiva",
+   "petmoj",
+   "fast telefon",
+   "hemtelefon",
+   "telefon med sladd"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123356,7 +123615,13 @@
   "namn": "Fredsduva",
   "kategori": "skola",
   "sokord": [
-   "fredsduva"
+   "fredsduva",
+   "fred",
+   "vit duva",
+   "duva med kvist",
+   "olivkvist",
+   "fredssymbol",
+   "inget krig"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123365,7 +123630,13 @@
   "namn": "Domare med klubba",
   "kategori": "skola",
   "sokord": [
-   "domare med klubba"
+   "domare med klubba",
+   "domare i rätten",
+   "domstol",
+   "rättegång",
+   "ordförandeklubba",
+   "slå klubban i bordet",
+   "lag och rätt"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123374,7 +123645,13 @@
   "namn": "Tyst minut",
   "kategori": "skola",
   "sokord": [
-   "tyst minut"
+   "tyst minut",
+   "minnesstund",
+   "vara tyst tillsammans",
+   "hedra",
+   "minnas någon som dött",
+   "sorg",
+   "tänt ljus"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123383,7 +123660,12 @@
   "namn": "Kaffekvarn",
   "kategori": "skola",
   "sokord": [
-   "kaffekvarn"
+   "kaffekvarn",
+   "mala kaffe",
+   "mala kaffebönor",
+   "gammal kaffekvarn",
+   "kaffebönor",
+   "veva"
   ],
   "subject": "drawn by hand in scripts/form (340-fordom2)"
  },
@@ -123392,7 +123674,13 @@
   "namn": "Träns",
   "kategori": "djur",
   "sokord": [
-   "träns"
+   "träns",
+   "betsel",
+   "tygel",
+   "tyglar",
+   "bett",
+   "huvudlag",
+   "hästutrustning"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123401,7 +123689,11 @@
   "namn": "Grimma",
   "kategori": "djur",
   "sokord": [
-   "grimma"
+   "grimma",
+   "grimskaft",
+   "rep till hästen",
+   "leda hästen",
+   "hästutrustning"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123410,7 +123702,12 @@
   "namn": "Sadel",
   "kategori": "djur",
   "sokord": [
-   "sadel"
+   "sadel",
+   "hästsadel",
+   "ridsadel",
+   "sitta på hästen",
+   "sadla",
+   "ridutrustning"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123419,7 +123716,11 @@
   "namn": "Stigbygel",
   "kategori": "djur",
   "sokord": [
-   "stigbygel"
+   "stigbygel",
+   "stigbyglar",
+   "stigläder",
+   "fotstöd på sadeln",
+   "sadel"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123428,7 +123729,12 @@
   "namn": "Hästsko",
   "kategori": "djur",
   "sokord": [
-   "hästsko"
+   "hästsko",
+   "hästskor",
+   "lyckosko",
+   "sko hästen",
+   "hovslagare",
+   "turhästsko"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123437,7 +123743,12 @@
   "namn": "Ryktborste",
   "kategori": "djur",
   "sokord": [
-   "ryktborste"
+   "ryktborste",
+   "rykta",
+   "hästborste",
+   "borste till hästen",
+   "ryktsaker",
+   "borsta hästen"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123446,7 +123757,13 @@
   "namn": "Höbal",
   "kategori": "djur",
   "sokord": [
-   "höbal"
+   "höbal",
+   "hö",
+   "höbalar",
+   "halmbal",
+   "halm",
+   "torrt gräs",
+   "hästmat"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123455,7 +123772,13 @@
   "namn": "Foderhink",
   "kategori": "djur",
   "sokord": [
-   "foderhink"
+   "foderhink",
+   "hästmat",
+   "hästfoder",
+   "krubba",
+   "havre",
+   "kraftfoder",
+   "hink med mat"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123464,7 +123787,12 @@
   "namn": "Ridstövlar",
   "kategori": "djur",
   "sokord": [
-   "ridstövlar"
+   "ridstövlar",
+   "ridstövel",
+   "ridskor",
+   "läderstövlar",
+   "stövlar till ridning",
+   "sporrar"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123473,7 +123801,12 @@
   "namn": "Ridbana",
   "kategori": "djur",
   "sokord": [
-   "ridbana"
+   "ridbana",
+   "paddock",
+   "ridhus",
+   "ridskola",
+   "ridplan",
+   "bana för hästar"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123482,7 +123815,12 @@
   "namn": "Ridspö",
   "kategori": "djur",
   "sokord": [
-   "ridspö"
+   "ridspö",
+   "spö",
+   "piska",
+   "hästpiska",
+   "ridpiska",
+   "dressyrspö"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123491,7 +123829,12 @@
   "namn": "Elstängsel",
   "kategori": "djur",
   "sokord": [
-   "elstängsel"
+   "elstängsel",
+   "elstaket",
+   "eltråd",
+   "ström i staketet",
+   "rör inte staketet",
+   "stängsel"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123500,7 +123843,12 @@
   "namn": "Mjölkmaskin",
   "kategori": "djur",
   "sokord": [
-   "mjölkmaskin"
+   "mjölkmaskin",
+   "mjölka",
+   "mjölkning",
+   "mjölkningsmaskin",
+   "spenkoppar",
+   "juver"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123509,7 +123857,11 @@
   "namn": "Säck med ull",
   "kategori": "djur",
   "sokord": [
-   "säck med ull"
+   "säck med ull",
+   "ull",
+   "ullsäck",
+   "fårull",
+   "klippt ull"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123518,7 +123870,12 @@
   "namn": "Silo",
   "kategori": "djur",
   "sokord": [
-   "silo"
+   "silo",
+   "sädessilo",
+   "spannmålssilo",
+   "torn på bondgården",
+   "ensilage",
+   "foderförråd"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123527,7 +123884,12 @@
   "namn": "Gödselhög",
   "kategori": "djur",
   "sokord": [
-   "gödselhög"
+   "gödselhög",
+   "gödsel",
+   "dynga",
+   "dynghög",
+   "gödselstack",
+   "bajshög"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123536,7 +123898,12 @@
   "namn": "Harv",
   "kategori": "djur",
   "sokord": [
-   "harv"
+   "harv",
+   "harva",
+   "jordbruksmaskin",
+   "redskap efter traktorn",
+   "åker",
+   "luckra jorden"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123545,7 +123912,12 @@
   "namn": "Såmaskin",
   "kategori": "djur",
   "sokord": [
-   "såmaskin"
+   "såmaskin",
+   "sådd",
+   "så säd",
+   "sårad",
+   "jordbruksmaskin",
+   "frön på åkern"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123554,7 +123926,12 @@
   "namn": "Komocka",
   "kategori": "djur",
   "sokord": [
-   "komocka"
+   "komocka",
+   "kobajs",
+   "koskit",
+   "kossans bajs",
+   "bajs i hagen",
+   "dynga"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123563,7 +123940,12 @@
   "namn": "Mule",
   "kategori": "djur",
   "sokord": [
-   "mule"
+   "mule",
+   "mular",
+   "hästens nos",
+   "nos",
+   "mjuk mule",
+   "hästmule"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123572,7 +123954,12 @@
   "namn": "Klöv",
   "kategori": "djur",
   "sokord": [
-   "klöv"
+   "klöv",
+   "klövar",
+   "kons fot",
+   "klövdjur",
+   "kofot",
+   "djurfot"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123581,7 +123968,12 @@
   "namn": "Hästtäcke",
   "kategori": "djur",
   "sokord": [
-   "hästtäcke"
+   "hästtäcke",
+   "täcke till hästen",
+   "regntäcke",
+   "vintertäcke",
+   "stalltäcke",
+   "utetäcke"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123590,7 +123982,12 @@
   "namn": "Hovkrats",
   "kategori": "djur",
   "sokord": [
-   "hovkrats"
+   "hovkrats",
+   "kratsa hovar",
+   "kratsa hoven",
+   "göra rent hoven",
+   "hovvård",
+   "ryktsaker"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123599,7 +123996,12 @@
   "namn": "Kohage",
   "kategori": "djur",
   "sokord": [
-   "kohage"
+   "kohage",
+   "kossor i hagen",
+   "hage",
+   "beteshage",
+   "kor på bete",
+   "betesmark"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123608,7 +124010,11 @@
   "namn": "Saltsten",
   "kategori": "djur",
   "sokord": [
-   "saltsten"
+   "saltsten",
+   "slicksten",
+   "salt till hästen",
+   "slicka salt",
+   "saltblock"
   ],
   "subject": "drawn by hand in scripts/form (341-bondsak)"
  },
@@ -123617,7 +124023,12 @@
   "namn": "Hundben",
   "kategori": "djur",
   "sokord": [
-   "hundben"
+   "hundben",
+   "tuggben",
+   "ben till hunden",
+   "hundgodis",
+   "köttben",
+   "märgben"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123626,7 +124037,11 @@
   "namn": "Munkorg",
   "kategori": "djur",
   "sokord": [
-   "munkorg"
+   "munkorg",
+   "nosgrimma",
+   "bitskydd",
+   "korg på nosen",
+   "hund med munkorg"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123635,7 +124050,12 @@
   "namn": "Hundsele",
   "kategori": "djur",
   "sokord": [
-   "hundsele"
+   "hundsele",
+   "sele",
+   "sele till hunden",
+   "koppelsele",
+   "selen",
+   "hundutrustning"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123644,7 +124064,12 @@
   "namn": "Hundsäng",
   "kategori": "djur",
   "sokord": [
-   "hundsäng"
+   "hundsäng",
+   "hundbädd",
+   "hundkorg",
+   "hundens säng",
+   "hundkudde",
+   "sovplats för hunden"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123653,7 +124078,12 @@
   "namn": "Koppel",
   "kategori": "djur",
   "sokord": [
-   "koppel"
+   "koppel",
+   "hundkoppel",
+   "kopplet",
+   "rem till hunden",
+   "gå ut med hunden",
+   "lina"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123662,7 +124092,12 @@
   "namn": "Hundborste",
   "kategori": "djur",
   "sokord": [
-   "hundborste"
+   "hundborste",
+   "karda",
+   "borsta hunden",
+   "pälsborste",
+   "pälsvård",
+   "borste till hunden"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123671,7 +124106,12 @@
   "namn": "Matskål",
   "kategori": "djur",
   "sokord": [
-   "matskål"
+   "matskål",
+   "kattens matskål",
+   "kattmat",
+   "skål till djuret",
+   "djurmat",
+   "torrfoder"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123680,7 +124120,12 @@
   "namn": "Hundbajspåse",
   "kategori": "djur",
   "sokord": [
-   "hundbajspåse"
+   "hundbajspåse",
+   "bajspåse",
+   "hundpåse",
+   "plocka upp bajs",
+   "hundbajs",
+   "påse till hundbajs"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123689,7 +124134,12 @@
   "namn": "Kattsand",
   "kategori": "djur",
   "sokord": [
-   "kattsand"
+   "kattsand",
+   "kattströ",
+   "sand till kattlådan",
+   "strö",
+   "byta kattsand",
+   "kattlåda"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123698,7 +124148,12 @@
   "namn": "Kattleksak",
   "kategori": "djur",
   "sokord": [
-   "kattleksak"
+   "kattleksak",
+   "leksaksmus",
+   "leksak till katten",
+   "kattvippa",
+   "leka med katten",
+   "leksaksråtta"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123707,7 +124162,12 @@
   "namn": "Klösträd",
   "kategori": "djur",
   "sokord": [
-   "klösträd"
+   "klösträd",
+   "klösmöbel",
+   "klösbräda",
+   "klättra",
+   "kattmöbel",
+   "klösstolpe"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123716,7 +124176,12 @@
   "namn": "Kattlucka",
   "kategori": "djur",
   "sokord": [
-   "kattlucka"
+   "kattlucka",
+   "kattdörr",
+   "lucka för katten",
+   "djurlucka",
+   "lucka i dörren",
+   "katten går ut"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123725,7 +124190,12 @@
   "namn": "Älgspår",
   "kategori": "djur",
   "sokord": [
-   "älgspår"
+   "älgspår",
+   "spår av älg",
+   "klövspår",
+   "djurspår",
+   "spår i snön",
+   "älg"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123734,7 +124204,12 @@
   "namn": "Harspår",
   "kategori": "djur",
   "sokord": [
-   "harspår"
+   "harspår",
+   "spår av hare",
+   "kaninspår",
+   "djurspår",
+   "spår i snön",
+   "hare"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123743,7 +124218,12 @@
   "namn": "Fågelspår",
   "kategori": "djur",
   "sokord": [
-   "fågelspår"
+   "fågelspår",
+   "fågelfötter",
+   "spår av fågel",
+   "djurspår",
+   "spår i sanden",
+   "kråkfötter"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123752,7 +124232,12 @@
   "namn": "Björnspår",
   "kategori": "djur",
   "sokord": [
-   "björnspår"
+   "björnspår",
+   "björntass",
+   "spår av björn",
+   "tassavtryck",
+   "djurspår",
+   "björn"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123761,7 +124246,12 @@
   "namn": "Kokong",
   "kategori": "djur",
   "sokord": [
-   "kokong"
+   "kokong",
+   "kokonger",
+   "silkeslarv",
+   "silke",
+   "larvens hölje",
+   "spinna in sig"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123770,7 +124260,12 @@
   "namn": "Puppa",
   "kategori": "djur",
   "sokord": [
-   "puppa"
+   "puppa",
+   "fjärilspuppa",
+   "puppor",
+   "larv blir fjäril",
+   "krysalis",
+   "förpuppa sig"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123779,7 +124274,12 @@
   "namn": "Fettboll",
   "kategori": "djur",
   "sokord": [
-   "fettboll"
+   "fettboll",
+   "talgboll",
+   "fågelmat",
+   "mata fåglarna",
+   "fettbollar",
+   "vinterfåglar"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123788,7 +124288,12 @@
   "namn": "Fågelbord",
   "kategori": "djur",
   "sokord": [
-   "fågelbord"
+   "fågelbord",
+   "fågelmatning",
+   "mata småfåglar",
+   "fågelfrön",
+   "fågelhus",
+   "fågelrestaurang"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123797,7 +124302,12 @@
   "namn": "Fågelägg",
   "kategori": "djur",
   "sokord": [
-   "fågelägg"
+   "fågelägg",
+   "ägg",
+   "prickiga ägg",
+   "vilda ägg",
+   "fåglars ägg",
+   "ruva"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123806,7 +124316,12 @@
   "namn": "Fiskstjärt",
   "kategori": "djur",
   "sokord": [
-   "fiskstjärt"
+   "fiskstjärt",
+   "stjärtfena",
+   "fiskens svans",
+   "fiskfena",
+   "fena",
+   "stjärt"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123815,7 +124330,12 @@
   "namn": "Elefantbetar",
   "kategori": "djur",
   "sokord": [
-   "elefantbetar"
+   "elefantbetar",
+   "bete",
+   "elfenben",
+   "elefanttänder",
+   "snabeldjur",
+   "långa tänder"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123824,7 +124344,12 @@
   "namn": "Tentakler",
   "kategori": "djur",
   "sokord": [
-   "tentakler"
+   "tentakler",
+   "tentakel",
+   "bläckfiskarmar",
+   "armar med sugkoppar",
+   "sugkoppar",
+   "bläckfisk"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123833,7 +124358,12 @@
   "namn": "Hundtäcke",
   "kategori": "djur",
   "sokord": [
-   "hundtäcke"
+   "hundtäcke",
+   "hundkläder",
+   "täcke till hunden",
+   "hundjacka",
+   "regntäcke till hunden",
+   "hundkappa"
   ],
   "subject": "drawn by hand in scripts/form (342-husdjursak)"
  },
@@ -123842,7 +124372,12 @@
   "namn": "Okapi",
   "kategori": "djur",
   "sokord": [
-   "okapi"
+   "okapi",
+   "okapin",
+   "skogsgiraff",
+   "djur från kongo",
+   "randiga ben",
+   "giraffens släkting"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123851,7 +124386,11 @@
   "namn": "Jordsvin",
   "kategori": "djur",
   "sokord": [
-   "jordsvin"
+   "jordsvin",
+   "jordsvinet",
+   "djur som äter termiter",
+   "långa öron",
+   "djur i afrika"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123860,7 +124399,12 @@
   "namn": "Tasmansk djävul",
   "kategori": "djur",
   "sokord": [
-   "tasmansk djävul"
+   "tasmansk djävul",
+   "tasmanska djävulen",
+   "pungdjävul",
+   "pungdjur",
+   "djur i australien",
+   "tasmanien"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123869,7 +124413,12 @@
   "namn": "Mandrill",
   "kategori": "djur",
   "sokord": [
-   "mandrill"
+   "mandrill",
+   "mandrillen",
+   "apa med blått och rött ansikte",
+   "färgglad apa",
+   "markatta",
+   "apa"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123878,7 +124427,12 @@
   "namn": "Prärievarg",
   "kategori": "djur",
   "sokord": [
-   "prärievarg"
+   "prärievarg",
+   "prärievargen",
+   "koyot",
+   "coyote",
+   "prärievargen ylar",
+   "vilt hunddjur"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123887,7 +124441,12 @@
   "namn": "Snöleopard",
   "kategori": "djur",
   "sokord": [
-   "snöleopard"
+   "snöleopard",
+   "snöleoparden",
+   "vit leopard",
+   "kattdjur i bergen",
+   "irbis",
+   "fläckigt kattdjur"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123896,7 +124455,12 @@
   "namn": "Stenbock",
   "kategori": "djur",
   "sokord": [
-   "stenbock"
+   "stenbock",
+   "stenbocken",
+   "alpstenbock",
+   "bergsget",
+   "get med stora horn",
+   "vildget"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123905,7 +124469,12 @@
   "namn": "Sjölejon",
   "kategori": "djur",
   "sokord": [
-   "sjölejon"
+   "sjölejon",
+   "sjölejonet",
+   "öronsäl",
+   "säl med öron",
+   "säl",
+   "djur i havet"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123914,7 +124483,12 @@
   "namn": "Sjöelefant",
   "kategori": "djur",
   "sokord": [
-   "sjöelefant"
+   "sjöelefant",
+   "sjöelefanten",
+   "elefantsäl",
+   "stor säl",
+   "säl med snabel",
+   "djur i havet"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123923,7 +124497,12 @@
   "namn": "Knölval",
   "kategori": "djur",
   "sokord": [
-   "knölval"
+   "knölval",
+   "knölvalen",
+   "valen hoppar",
+   "val med långa fenor",
+   "sjungande val",
+   "val"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123932,7 +124511,13 @@
   "namn": "Kaskelot",
   "kategori": "djur",
   "sokord": [
-   "kaskelot"
+   "kaskelot",
+   "kaskeloten",
+   "kaskelotval",
+   "tandval",
+   "val med stort huvud",
+   "moby dick",
+   "val"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123941,7 +124526,12 @@
   "namn": "Tumlare",
   "kategori": "djur",
   "sokord": [
-   "tumlare"
+   "tumlare",
+   "tumlaren",
+   "vanlig tumlare",
+   "liten val",
+   "val i östersjön",
+   "sveriges val"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123950,7 +124540,12 @@
   "namn": "Vithaj",
   "kategori": "djur",
   "sokord": [
-   "vithaj"
+   "vithaj",
+   "vithajen",
+   "stor vit haj",
+   "haj med vassa tänder",
+   "farlig haj",
+   "hajfena"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123959,7 +124554,12 @@
   "namn": "Vattenbuffel",
   "kategori": "djur",
   "sokord": [
-   "vattenbuffel"
+   "vattenbuffel",
+   "vattenbuffeln",
+   "buffel i vatten",
+   "asiatisk buffel",
+   "buffel",
+   "buffelmozzarella"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123968,7 +124568,13 @@
   "namn": "Kronhjort",
   "kategori": "djur",
   "sokord": [
-   "kronhjort"
+   "kronhjort",
+   "kronhjorten",
+   "kronvilt",
+   "hjort med stor krona",
+   "stora horn",
+   "hjort",
+   "skogens djur"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123977,7 +124583,13 @@
   "namn": "Dyngbagge",
   "kategori": "djur",
   "sokord": [
-   "dyngbagge"
+   "dyngbagge",
+   "dyngbaggen",
+   "skarabé",
+   "tordyvel",
+   "skalbagge som rullar en boll",
+   "bajsbagge",
+   "skalbagge"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123986,7 +124598,12 @@
   "namn": "Bålgeting",
   "kategori": "djur",
   "sokord": [
-   "bålgeting"
+   "bålgeting",
+   "bålgetingen",
+   "stor geting",
+   "jättegeting",
+   "geting",
+   "insekt som sticks"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -123995,7 +124612,13 @@
   "namn": "Nässelfjäril",
   "kategori": "djur",
   "sokord": [
-   "nässelfjäril"
+   "nässelfjäril",
+   "nässelfjärilen",
+   "orange fjäril",
+   "fjäril på nässla",
+   "vårfjäril",
+   "dagfjäril",
+   "fjäril"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124004,7 +124627,12 @@
   "namn": "Albatross",
   "kategori": "djur",
   "sokord": [
-   "albatross"
+   "albatross",
+   "albatrossen",
+   "stor havsfågel",
+   "fågel med långa vingar",
+   "havsfågel",
+   "sjöfågel"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124013,7 +124641,12 @@
   "namn": "Hornuggla",
   "kategori": "djur",
   "sokord": [
-   "hornuggla"
+   "hornuggla",
+   "hornugglan",
+   "uggla med öron",
+   "uggla med tofsar",
+   "uggla",
+   "nattfågel"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124022,7 +124655,12 @@
   "namn": "Spillkråka",
   "kategori": "djur",
   "sokord": [
-   "spillkråka"
+   "spillkråka",
+   "spillkråkan",
+   "svart hackspett",
+   "stor hackspett",
+   "hackspett med röd luva",
+   "hackspett"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124031,7 +124669,12 @@
   "namn": "Paradisfågel",
   "kategori": "djur",
   "sokord": [
-   "paradisfågel"
+   "paradisfågel",
+   "paradisfågeln",
+   "färggrann fågel",
+   "fågel med långa fjädrar",
+   "tropisk fågel",
+   "exotisk fågel"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124040,7 +124683,12 @@
   "namn": "Dront",
   "kategori": "djur",
   "sokord": [
-   "dront"
+   "dront",
+   "dronten",
+   "dodo",
+   "utdöd fågel",
+   "utrotad",
+   "fågel som inte kan flyga"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124049,7 +124697,13 @@
   "namn": "Pytonorm",
   "kategori": "djur",
   "sokord": [
-   "pytonorm"
+   "pytonorm",
+   "pytonormen",
+   "pyton",
+   "kungspyton",
+   "stor orm",
+   "ormen ligger ihoprullad",
+   "orm"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124058,7 +124712,12 @@
   "namn": "Ladusvala",
   "kategori": "djur",
   "sokord": [
-   "ladusvala"
+   "ladusvala",
+   "ladusvalan",
+   "svala",
+   "svalbo",
+   "svalan matar ungarna",
+   "fågel i ladan"
   ],
   "subject": "drawn by hand in scripts/form (343-djurslag)"
  },
@@ -124067,7 +124726,13 @@
   "namn": "Cell",
   "kategori": "natur",
   "sokord": [
-   "cell"
+   "cell",
+   "cellen",
+   "celler",
+   "cellkärna",
+   "kroppens celler",
+   "biologi",
+   "mikroskop"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124076,7 +124741,13 @@
   "namn": "Bakterie",
   "kategori": "natur",
   "sokord": [
-   "bakterie"
+   "bakterie",
+   "bakterier",
+   "bakterien",
+   "baciller",
+   "bacill",
+   "smuts på händerna",
+   "mikroskop"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124085,7 +124756,13 @@
   "namn": "Virus",
   "kategori": "natur",
   "sokord": [
-   "virus"
+   "virus",
+   "viruset",
+   "corona",
+   "förkylningsvirus",
+   "smitta",
+   "influensa",
+   "bli sjuk"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124094,7 +124771,13 @@
   "namn": "Dna",
   "kategori": "natur",
   "sokord": [
-   "dna"
+   "dna",
+   "dna-spiral",
+   "arvsmassa",
+   "gener",
+   "gen",
+   "ärva",
+   "biologi"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124103,7 +124786,12 @@
   "namn": "Blodkropp",
   "kategori": "natur",
   "sokord": [
-   "blodkropp"
+   "blodkropp",
+   "blodkroppar",
+   "röda blodkroppar",
+   "blod",
+   "blodceller",
+   "blod i mikroskop"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124112,7 +124800,13 @@
   "namn": "Tundra",
   "kategori": "natur",
   "sokord": [
-   "tundra"
+   "tundra",
+   "tundran",
+   "kalt landskap",
+   "mark utan träd",
+   "arktis",
+   "norra norden",
+   "permafrost"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124121,7 +124815,12 @@
   "namn": "Stenmur",
   "kategori": "natur",
   "sokord": [
-   "stenmur"
+   "stenmur",
+   "stenmuren",
+   "gärdsgård",
+   "stengärdsgård",
+   "mur av sten",
+   "gammal mur"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124130,7 +124829,12 @@
   "namn": "Kastanjeträd",
   "kategori": "natur",
   "sokord": [
-   "kastanjeträd"
+   "kastanjeträd",
+   "kastanjeträdet",
+   "hästkastanj",
+   "kastanj",
+   "kastanjer",
+   "träd med vita blommor"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124139,7 +124843,12 @@
   "namn": "Kaprifol",
   "kategori": "natur",
   "sokord": [
-   "kaprifol"
+   "kaprifol",
+   "kaprifolen",
+   "try",
+   "klätterväxt",
+   "doftande blomma",
+   "blomma i trädgården"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124148,7 +124857,13 @@
   "namn": "Rågfält",
   "kategori": "natur",
   "sokord": [
-   "rågfält"
+   "rågfält",
+   "rågfältet",
+   "råg",
+   "rågåker",
+   "åker",
+   "sädesfält",
+   "säd"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124157,7 +124872,13 @@
   "namn": "Rapsfält",
   "kategori": "natur",
   "sokord": [
-   "rapsfält"
+   "rapsfält",
+   "rapsfältet",
+   "raps",
+   "gult fält",
+   "gul åker",
+   "rapsolja",
+   "rybs"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124166,7 +124887,13 @@
   "namn": "Linblomma",
   "kategori": "natur",
   "sokord": [
-   "linblomma"
+   "linblomma",
+   "linblomman",
+   "lin",
+   "blå blomma",
+   "blommande lin",
+   "linfrö",
+   "linväxt"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124175,7 +124902,13 @@
   "namn": "Strandkant",
   "kategori": "natur",
   "sokord": [
-   "strandkant"
+   "strandkant",
+   "strandkanten",
+   "vattenbryn",
+   "där vattnet möter sanden",
+   "vid vattnet",
+   "strand",
+   "vattenkant"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124184,7 +124917,13 @@
   "namn": "Guldklimp",
   "kategori": "natur",
   "sokord": [
-   "guldklimp"
+   "guldklimp",
+   "guldklimpen",
+   "guldklump",
+   "guld",
+   "hitta guld",
+   "vaska guld",
+   "guldgrävare"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124193,7 +124932,12 @@
   "namn": "Koppar",
   "kategori": "natur",
   "sokord": [
-   "koppar"
+   "koppar",
+   "kopparkittel",
+   "koppartråd",
+   "metall",
+   "kopparfärgad",
+   "kopparkastrull"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124202,7 +124946,13 @@
   "namn": "Aska",
   "kategori": "natur",
   "sokord": [
-   "aska"
+   "aska",
+   "askan",
+   "askhög",
+   "efter elden",
+   "elden har slocknat",
+   "slocknad eld",
+   "brasan har brunnit ut"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124211,7 +124961,13 @@
   "namn": "Rost",
   "kategori": "natur",
   "sokord": [
-   "rost"
+   "rost",
+   "rostig",
+   "rostigt",
+   "rosta",
+   "rostig spik",
+   "rostig hink",
+   "gammalt järn"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124220,7 +124976,13 @@
   "namn": "Magnetfält",
   "kategori": "natur",
   "sokord": [
-   "magnetfält"
+   "magnetfält",
+   "magnetfältet",
+   "magnet",
+   "stavmagnet",
+   "järnfilspån",
+   "magnetism",
+   "fysik"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124229,7 +124991,13 @@
   "namn": "Flyta eller sjunka",
   "kategori": "natur",
   "sokord": [
-   "flyta eller sjunka"
+   "flyta eller sjunka",
+   "flyter eller sjunker",
+   "flyta",
+   "sjunka",
+   "experiment med vatten",
+   "vad flyter",
+   "stenen sjunker"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124238,7 +125006,13 @@
   "namn": "Regnbågens färger",
   "kategori": "natur",
   "sokord": [
-   "regnbågens färger"
+   "regnbågens färger",
+   "regnbågsfärger",
+   "färger",
+   "alla färger",
+   "röd orange gul grön blå indigo violett",
+   "färgränder",
+   "spektrum"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124247,7 +125021,13 @@
   "namn": "Skyfall",
   "kategori": "natur",
   "sokord": [
-   "skyfall"
+   "skyfall",
+   "skyfallet",
+   "ösregn",
+   "hällregn",
+   "störtregn",
+   "regnet vräker ner",
+   "översvämning"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124256,7 +125036,12 @@
   "namn": "Torkad blomma",
   "kategori": "natur",
   "sokord": [
-   "torkad blomma"
+   "torkad blomma",
+   "torkade blommor",
+   "torka blommor",
+   "torr blomma",
+   "eterneller",
+   "torkad bukett"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124265,7 +125050,13 @@
   "namn": "Fyrklöver",
   "kategori": "natur",
   "sokord": [
-   "fyrklöver"
+   "fyrklöver",
+   "fyrklövern",
+   "fyrväppling",
+   "klöver med fyra blad",
+   "tur",
+   "lyckoklöver",
+   "lycka till"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124274,7 +125065,13 @@
   "namn": "Grässtrå",
   "kategori": "natur",
   "sokord": [
-   "grässtrå"
+   "grässtrå",
+   "grässtrån",
+   "strå",
+   "ett strå",
+   "gräs",
+   "grässtrået",
+   "blåsa på grässtrå"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124283,7 +125080,13 @@
   "namn": "Kolbit",
   "kategori": "natur",
   "sokord": [
-   "kolbit"
+   "kolbit",
+   "kolbiten",
+   "kol",
+   "stenkol",
+   "bit kol",
+   "grillkol",
+   "träkol"
   ],
   "subject": "drawn by hand in scripts/form (344-natur8)"
  },
@@ -124292,7 +125095,13 @@
   "namn": "Stjärnfrukt",
   "kategori": "mat",
   "sokord": [
-   "stjärnfrukt"
+   "stjärnfrukt",
+   "stjärnfrukter",
+   "karambol",
+   "carambola",
+   "exotisk frukt",
+   "stjärna",
+   "gul frukt"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124301,7 +125110,12 @@
   "namn": "Honungsmelon",
   "kategori": "mat",
   "sokord": [
-   "honungsmelon"
+   "honungsmelon",
+   "honungsmeloner",
+   "gul melon",
+   "melon",
+   "halv melon",
+   "frukt"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124310,7 +125124,13 @@
   "namn": "Nätmelon",
   "kategori": "mat",
   "sokord": [
-   "nätmelon"
+   "nätmelon",
+   "nätmeloner",
+   "cantaloupe",
+   "cantaloupemelon",
+   "orange melon",
+   "melon",
+   "frukt"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124319,7 +125139,13 @@
   "namn": "Tranbär",
   "kategori": "mat",
   "sokord": [
-   "tranbär"
+   "tranbär",
+   "röda bär",
+   "bär",
+   "tranbärsjuice",
+   "plocka bär",
+   "tranbärssylt",
+   "myr"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124328,7 +125154,13 @@
   "namn": "Körsbärstomat",
   "kategori": "mat",
   "sokord": [
-   "körsbärstomat"
+   "körsbärstomat",
+   "körsbärstomater",
+   "små tomater",
+   "minitomat",
+   "cocktailtomat",
+   "kvisttomat",
+   "tomater på kvist"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124337,7 +125169,13 @@
   "namn": "Rotselleri",
   "kategori": "mat",
   "sokord": [
-   "rotselleri"
+   "rotselleri",
+   "rotsellerier",
+   "selleri",
+   "sellerirot",
+   "rotfrukt",
+   "knölselleri",
+   "rotfrukter"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124346,7 +125184,13 @@
   "namn": "Rödlök",
   "kategori": "mat",
   "sokord": [
-   "rödlök"
+   "rödlök",
+   "rödlökar",
+   "röd lök",
+   "lila lök",
+   "lökringar",
+   "lök",
+   "rödlöksringar"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124355,7 +125199,13 @@
   "namn": "Vårlök",
   "kategori": "mat",
   "sokord": [
-   "vårlök"
+   "vårlök",
+   "vårlökar",
+   "salladslök",
+   "knipplök",
+   "färsk lök",
+   "lök",
+   "grön lök"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124364,7 +125214,13 @@
   "namn": "Ruccola",
   "kategori": "mat",
   "sokord": [
-   "ruccola"
+   "ruccola",
+   "rucola",
+   "ruccolasallad",
+   "rukola",
+   "rucolasallad",
+   "salladsblad",
+   "grönsallad"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124373,7 +125229,12 @@
   "namn": "Kronärtskocka",
   "kategori": "mat",
   "sokord": [
-   "kronärtskocka"
+   "kronärtskocka",
+   "kronärtskockor",
+   "artichoke",
+   "ärtskocka",
+   "kronärtskockshjärta",
+   "grönsak"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124382,7 +125243,14 @@
   "namn": "Ärtskida",
   "kategori": "mat",
   "sokord": [
-   "ärtskida"
+   "ärtskida",
+   "ärtskidor",
+   "ärtbalja",
+   "sockerärtor",
+   "sockerärta",
+   "ärtor i skida",
+   "sprita ärtor",
+   "skida"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124391,7 +125259,13 @@
   "namn": "Kikärtor",
   "kategori": "mat",
   "sokord": [
-   "kikärtor"
+   "kikärtor",
+   "kikärta",
+   "kikärter",
+   "baljväxter",
+   "hummus",
+   "falafel",
+   "bönor"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124400,7 +125274,13 @@
   "namn": "Minimajs",
   "kategori": "mat",
   "sokord": [
-   "minimajs"
+   "minimajs",
+   "babymajs",
+   "små majskolvar",
+   "liten majs",
+   "majs",
+   "minimajskolv",
+   "wok"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124409,7 +125289,13 @@
   "namn": "Savojkål",
   "kategori": "mat",
   "sokord": [
-   "savojkål"
+   "savojkål",
+   "savoykål",
+   "savojkålshuvud",
+   "krusig kål",
+   "kål",
+   "kålhuvud",
+   "kålblad"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124418,7 +125304,13 @@
   "namn": "Timjan",
   "kategori": "mat",
   "sokord": [
-   "timjan"
+   "timjan",
+   "timjankvist",
+   "färsk timjan",
+   "kryddört",
+   "örtkrydda",
+   "krydda",
+   "kryddväxt"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124427,7 +125319,13 @@
   "namn": "Oregano",
   "kategori": "mat",
   "sokord": [
-   "oregano"
+   "oregano",
+   "färsk oregano",
+   "pizzakrydda",
+   "kryddört",
+   "krydda",
+   "örtkrydda",
+   "kungsmynta"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124436,7 +125334,13 @@
   "namn": "Koriander",
   "kategori": "mat",
   "sokord": [
-   "koriander"
+   "koriander",
+   "färsk koriander",
+   "korianderblad",
+   "korianderfrön",
+   "kryddört",
+   "krydda",
+   "örtkrydda"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124445,7 +125349,13 @@
   "namn": "Kardemumma",
   "kategori": "mat",
   "sokord": [
-   "kardemumma"
+   "kardemumma",
+   "kardemummakapslar",
+   "kardemummafrön",
+   "bullkrydda",
+   "krydda",
+   "stöta kardemumma",
+   "bakkrydda"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124454,7 +125364,13 @@
   "namn": "Vanilj",
   "kategori": "mat",
   "sokord": [
-   "vanilj"
+   "vanilj",
+   "vaniljstång",
+   "vaniljstänger",
+   "vaniljsocker",
+   "vaniljblomma",
+   "krydda",
+   "vaniljsmak"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124463,7 +125379,13 @@
   "namn": "Kidneybönor",
   "kategori": "mat",
   "sokord": [
-   "kidneybönor"
+   "kidneybönor",
+   "kidneyböna",
+   "röda bönor",
+   "stora röda bönor",
+   "bönor",
+   "baljväxter",
+   "tacobönor"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124472,7 +125394,13 @@
   "namn": "Majskolv",
   "kategori": "mat",
   "sokord": [
-   "majskolv"
+   "majskolv",
+   "majskolvar",
+   "kokt majs",
+   "grillad majs",
+   "majs",
+   "äta majskolv",
+   "majskorn"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124481,7 +125409,13 @@
   "namn": "Linfrön",
   "kategori": "mat",
   "sokord": [
-   "linfrön"
+   "linfrön",
+   "linfrö",
+   "frön",
+   "lin",
+   "linblomma",
+   "nyttiga frön",
+   "linväxt"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124490,7 +125424,13 @@
   "namn": "Solroskärnor",
   "kategori": "mat",
   "sokord": [
-   "solroskärnor"
+   "solroskärnor",
+   "solroskärna",
+   "solrosfrö",
+   "solrosfrön",
+   "frön",
+   "kärnor",
+   "solros"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124499,7 +125439,13 @@
   "namn": "Hasselnöt",
   "kategori": "mat",
   "sokord": [
-   "hasselnöt"
+   "hasselnöt",
+   "hasselnötter",
+   "nöt",
+   "nötter",
+   "plocka nötter",
+   "ekorrens nöt",
+   "hassel"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124508,7 +125454,14 @@
   "namn": "Ärtskott",
   "kategori": "mat",
   "sokord": [
-   "ärtskott"
+   "ärtskott",
+   "ärtskotten",
+   "gröna skott",
+   "skott",
+   "ärtplantor",
+   "groddar",
+   "sallad",
+   "små plantor"
   ],
   "subject": "drawn by hand in scripts/form (345-gront3)"
  },
@@ -124517,7 +125470,13 @@
   "namn": "Focaccia",
   "kategori": "mat",
   "sokord": [
-   "focaccia"
+   "focaccia",
+   "italienskt bröd",
+   "focacciabröd",
+   "bröd med rosmarin",
+   "plattbröd",
+   "matbröd",
+   "bröd med tomater"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124526,7 +125485,14 @@
   "namn": "Bagel",
   "kategori": "mat",
   "sokord": [
-   "bagel"
+   "bagel",
+   "bagels",
+   "bröd med hål",
+   "bagel med lax",
+   "sesambröd",
+   "färskost",
+   "frukostbröd",
+   "runt bröd"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124535,7 +125501,14 @@
   "namn": "Pitabröd",
   "kategori": "mat",
   "sokord": [
-   "pitabröd"
+   "pitabröd",
+   "pita",
+   "pitabröden",
+   "fyllt bröd",
+   "bröd med ficka",
+   "pitaficka",
+   "runt bröd",
+   "falafel i bröd"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124544,7 +125517,13 @@
   "namn": "Margarin",
   "kategori": "mat",
   "sokord": [
-   "margarin"
+   "margarin",
+   "bordsmargarin",
+   "smör på mackan",
+   "smörgåsfett",
+   "bre på mackan",
+   "matfett",
+   "margarinask"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124553,7 +125532,13 @@
   "namn": "Rårakor",
   "kategori": "mat",
   "sokord": [
-   "rårakor"
+   "rårakor",
+   "råraka",
+   "potatisplättar",
+   "rivna potatisplättar",
+   "riven potatis",
+   "stekt potatis",
+   "krispiga plättar"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124562,7 +125547,14 @@
   "namn": "Gravlax",
   "kategori": "mat",
   "sokord": [
-   "gravlax"
+   "gravlax",
+   "gravad lax",
+   "rimmad lax",
+   "laxskivor",
+   "hovmästarsås",
+   "lax med dill",
+   "senapssås",
+   "julbord"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124571,7 +125563,14 @@
   "namn": "Kalops",
   "kategori": "mat",
   "sokord": [
-   "kalops"
+   "kalops",
+   "skånsk kalops",
+   "köttgryta",
+   "kött i gryta",
+   "långkok",
+   "gryta med lagerblad",
+   "rödbetor",
+   "husmanskost"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124580,7 +125579,14 @@
   "namn": "Mannagrynsgröt",
   "kategori": "mat",
   "sokord": [
-   "mannagrynsgröt"
+   "mannagrynsgröt",
+   "mannagryn",
+   "mannagröt",
+   "slät gröt",
+   "vit gröt",
+   "gröt",
+   "gröt med sylt",
+   "frukost"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124589,7 +125595,13 @@
   "namn": "Chokladmacka",
   "kategori": "mat",
   "sokord": [
-   "chokladmacka"
+   "chokladmacka",
+   "chokladsmörgås",
+   "macka med choklad",
+   "chokladpålägg",
+   "smörgås med choklad",
+   "chokladkräm",
+   "bre choklad"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124598,7 +125610,14 @@
   "namn": "Tzatziki",
   "kategori": "mat",
   "sokord": [
-   "tzatziki"
+   "tzatziki",
+   "tsatsiki",
+   "yoghurtsås",
+   "gurksås",
+   "kall sås",
+   "grekisk sås",
+   "vitlökssås",
+   "gurka och yoghurt"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124607,7 +125626,13 @@
   "namn": "Moussaka",
   "kategori": "mat",
   "sokord": [
-   "moussaka"
+   "moussaka",
+   "grekisk mat",
+   "auberginegratäng",
+   "köttfärs och aubergine",
+   "gratäng",
+   "ugnsrätt",
+   "aubergine"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124616,7 +125641,14 @@
   "namn": "Kolabit",
   "kategori": "mat",
   "sokord": [
-   "kolabit"
+   "kolabit",
+   "kola",
+   "kolor",
+   "kolabitar",
+   "smörkola",
+   "karamell",
+   "gräddkola",
+   "godis"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124625,7 +125657,13 @@
   "namn": "Blåbärsmuffin",
   "kategori": "mat",
   "sokord": [
-   "blåbärsmuffin"
+   "blåbärsmuffin",
+   "blåbärsmuffins",
+   "muffin med blåbär",
+   "muffins",
+   "fika",
+   "bakverk",
+   "blåbär"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124634,7 +125672,14 @@
   "namn": "Cheesecake",
   "kategori": "mat",
   "sokord": [
-   "cheesecake"
+   "cheesecake",
+   "ostkaka",
+   "amerikansk ostkaka",
+   "cheesecakebit",
+   "tårtbit",
+   "kaka med kexbotten",
+   "efterrätt",
+   "dessert"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124643,7 +125688,14 @@
   "namn": "Smulpaj",
   "kategori": "mat",
   "sokord": [
-   "smulpaj"
+   "smulpaj",
+   "smulpajer",
+   "bärpaj",
+   "fruktpaj",
+   "paj med smuldeg",
+   "smuldeg",
+   "pajbit",
+   "efterrätt"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124652,7 +125704,14 @@
   "namn": "Rån",
   "kategori": "mat",
   "sokord": [
-   "rån"
+   "rån",
+   "rånrulle",
+   "rånkaka",
+   "rullrån",
+   "krumkaka",
+   "tunna kakor",
+   "våffelrulle",
+   "rånjärn"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124661,7 +125720,14 @@
   "namn": "Struva",
   "kategori": "mat",
   "sokord": [
-   "struva"
+   "struva",
+   "struvor",
+   "frityrkaka",
+   "friterad kaka",
+   "blomformad kaka",
+   "florsocker",
+   "struvjärn",
+   "påskbakelse"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124670,7 +125736,14 @@
   "namn": "Spettekaka",
   "kategori": "mat",
   "sokord": [
-   "spettekaka"
+   "spettekaka",
+   "spettkaka",
+   "skånsk spettekaka",
+   "spettekakan",
+   "hög kaka",
+   "äggkaka på spett",
+   "skånsk kaka",
+   "kalaskaka"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124679,7 +125752,14 @@
   "namn": "Klenäter",
   "kategori": "mat",
   "sokord": [
-   "klenäter"
+   "klenäter",
+   "klenät",
+   "klenäten",
+   "julbak",
+   "friterad kaka",
+   "vridna kakor",
+   "kakor i fett",
+   "julkakor"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124688,7 +125768,14 @@
   "namn": "Ischoklad",
   "kategori": "mat",
   "sokord": [
-   "ischoklad"
+   "ischoklad",
+   "ischokladen",
+   "julgodis",
+   "choklad i folie",
+   "små chokladformar",
+   "godis till jul",
+   "choklad",
+   "praliner"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124697,7 +125784,14 @@
   "namn": "Marsipangris",
   "kategori": "mat",
   "sokord": [
-   "marsipangris"
+   "marsipangris",
+   "marsipangrisar",
+   "julgris",
+   "gris av marsipan",
+   "rosa godisgris",
+   "julgodis",
+   "godisgris",
+   "marsipan"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124706,7 +125800,14 @@
   "namn": "Julmust",
   "kategori": "mat",
   "sokord": [
-   "julmust"
+   "julmust",
+   "must",
+   "jullask",
+   "julläsk",
+   "påskmust",
+   "mörk läsk",
+   "juldricka",
+   "läsk till jul"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124715,7 +125816,14 @@
   "namn": "Drömkaka",
   "kategori": "mat",
   "sokord": [
-   "drömkaka"
+   "drömkaka",
+   "drömmar",
+   "drömkakor",
+   "dröm",
+   "småkakor",
+   "vaniljdrömmar",
+   "sju sorters kakor",
+   "sprickiga kakor"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124724,7 +125832,14 @@
   "namn": "Rabarberkaka",
   "kategori": "mat",
   "sokord": [
-   "rabarberkaka"
+   "rabarberkaka",
+   "rabarberkakor",
+   "kaka med rabarber",
+   "mjuk kaka",
+   "rabarber",
+   "sommarkaka",
+   "fika",
+   "rabarberbit"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124733,7 +125848,14 @@
   "namn": "Ägghalvor",
   "kategori": "mat",
   "sokord": [
-   "ägghalvor"
+   "ägghalvor",
+   "ägghalva",
+   "halva ägg",
+   "fyllda ägg",
+   "ägg med kaviar",
+   "ägg med räkor",
+   "påskägg att äta",
+   "påskbord"
   ],
   "subject": "drawn by hand in scripts/form (346-ratter3)"
  },
@@ -124742,7 +125864,12 @@
   "namn": "Bult",
   "kategori": "foremal",
   "sokord": [
-   "bult"
+   "bult",
+   "bultar",
+   "bult och mutter",
+   "skruvbult",
+   "sexkantsbult",
+   "fästa ihop"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124751,7 +125878,12 @@
   "namn": "Häftpistol",
   "kategori": "foremal",
   "sokord": [
-   "häftpistol"
+   "häftpistol",
+   "häftklammer",
+   "häfta fast",
+   "klammerpistol",
+   "häftverktyg",
+   "häftapparat för trä"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124760,7 +125892,12 @@
   "namn": "Insexnyckel",
   "kategori": "foremal",
   "sokord": [
-   "insexnyckel"
+   "insexnyckel",
+   "insexnycklar",
+   "insex",
+   "sexkantsnyckel",
+   "nyckel till möbler",
+   "skruva ihop möbler"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124769,7 +125906,13 @@
   "namn": "Säkring",
   "kategori": "foremal",
   "sokord": [
-   "säkring"
+   "säkring",
+   "säkringar",
+   "propp",
+   "proppar",
+   "proppskåp",
+   "säkringsskåp",
+   "strömmen har gått"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124778,7 +125921,12 @@
   "namn": "Buntband",
   "kategori": "foremal",
   "sokord": [
-   "buntband"
+   "buntband",
+   "buntremsa",
+   "kabelband",
+   "slipsband",
+   "bunta ihop sladdar",
+   "samla kablar"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124787,7 +125935,12 @@
   "namn": "Karbinhake",
   "kategori": "foremal",
   "sokord": [
-   "karbinhake"
+   "karbinhake",
+   "karbinhakar",
+   "karbin",
+   "klätterkrok",
+   "säkerhetshake",
+   "krok till rep"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124796,7 +125949,12 @@
   "namn": "Lövblås",
   "kategori": "foremal",
   "sokord": [
-   "lövblås"
+   "lövblås",
+   "lövblåsare",
+   "blåsa löv",
+   "blåsa bort löv",
+   "höstlöv",
+   "trädgårdsmaskin"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124805,7 +125963,13 @@
   "namn": "Lackburk",
   "kategori": "foremal",
   "sokord": [
-   "lackburk"
+   "lackburk",
+   "lack",
+   "trälack",
+   "lacka trä",
+   "fernissa",
+   "burk med lack",
+   "lackpensel"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124814,7 +125978,12 @@
   "namn": "Rörtång",
   "kategori": "foremal",
   "sokord": [
-   "rörtång"
+   "rörtång",
+   "polygrip",
+   "vattenpumptång",
+   "stor tång",
+   "tång för rör",
+   "rörmokartång"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124823,7 +125992,13 @@
   "namn": "Lödkolv",
   "kategori": "foremal",
   "sokord": [
-   "lödkolv"
+   "lödkolv",
+   "löda",
+   "lödpenna",
+   "löda fast",
+   "lödtenn",
+   "kretskort",
+   "elektronik"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124832,7 +126007,12 @@
   "namn": "Multimeter",
   "kategori": "foremal",
   "sokord": [
-   "multimeter"
+   "multimeter",
+   "mätinstrument",
+   "mäta ström",
+   "spänningsmätare",
+   "voltmeter",
+   "elmätning"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124841,7 +126021,11 @@
   "namn": "Batteriladdare",
   "kategori": "foremal",
   "sokord": [
-   "batteriladdare"
+   "batteriladdare",
+   "ladda batterier",
+   "laddningsbara batterier",
+   "laddare till batterier",
+   "uppladdningsbar"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124850,7 +126034,12 @@
   "namn": "Fingerborg",
   "kategori": "foremal",
   "sokord": [
-   "fingerborg"
+   "fingerborg",
+   "sömnad",
+   "skydda fingret",
+   "sy för hand",
+   "syskydd",
+   "nål och tråd"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124859,7 +126048,12 @@
   "namn": "Knappnål",
   "kategori": "foremal",
   "sokord": [
-   "knappnål"
+   "knappnål",
+   "knappnålar",
+   "nål med huvud",
+   "nåla fast",
+   "synål",
+   "sytillbehör"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124868,7 +126062,13 @@
   "namn": "Skurhink",
   "kategori": "foremal",
   "sokord": [
-   "skurhink"
+   "skurhink",
+   "moppa golvet",
+   "mopphink",
+   "hink och mopp",
+   "skura golvet",
+   "svabbhink",
+   "urvridare"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124877,7 +126077,13 @@
   "namn": "Sopskyffel",
   "kategori": "foremal",
   "sokord": [
-   "sopskyffel"
+   "sopskyffel",
+   "sopskyffel och borste",
+   "sopa upp",
+   "sopset",
+   "handborste",
+   "skyffel",
+   "städa upp smulor"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124886,7 +126092,12 @@
   "namn": "Slangvinda",
   "kategori": "foremal",
   "sokord": [
-   "slangvinda"
+   "slangvinda",
+   "slangupprullare",
+   "vattenslang på väggen",
+   "rulla upp slangen",
+   "trädgårdsslang",
+   "slanghållare"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124895,7 +126106,12 @@
   "namn": "Dammvippa",
   "kategori": "foremal",
   "sokord": [
-   "dammvippa"
+   "dammvippa",
+   "dammvippor",
+   "damma",
+   "dammborste",
+   "torka damm",
+   "fjädervippa"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124904,7 +126120,13 @@
   "namn": "Grenuttag",
   "kategori": "foremal",
   "sokord": [
-   "grenuttag"
+   "grenuttag",
+   "grendosa",
+   "grenkontakt",
+   "förgreningsdosa",
+   "flera uttag",
+   "många kontakter",
+   "skarvdosa"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124913,7 +126135,13 @@
   "namn": "Arbetsbänk",
   "kategori": "foremal",
   "sokord": [
-   "arbetsbänk"
+   "arbetsbänk",
+   "snickarbänk",
+   "verktygsbänk",
+   "hobbybänk",
+   "verkstad",
+   "snickra",
+   "skruvstäd"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124922,7 +126150,12 @@
   "namn": "Kvast",
   "kategori": "foremal",
   "sokord": [
-   "kvast"
+   "kvast",
+   "kvastar",
+   "sopkvast",
+   "sopa golvet",
+   "piassavakvast",
+   "städa golvet"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124931,7 +126164,13 @@
   "namn": "Cementblandare",
   "kategori": "foremal",
   "sokord": [
-   "cementblandare"
+   "cementblandare",
+   "betongblandare",
+   "blanda cement",
+   "blanda betong",
+   "byggmaskin",
+   "bygge",
+   "murbruk"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124940,7 +126179,13 @@
   "namn": "Trissa",
   "kategori": "foremal",
   "sokord": [
-   "trissa"
+   "trissa",
+   "block och talja",
+   "lyfthjul",
+   "repskiva",
+   "hissa upp",
+   "lyfta med rep",
+   "blocktrissa"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124949,7 +126194,13 @@
   "namn": "Ventil",
   "kategori": "foremal",
   "sokord": [
-   "ventil"
+   "ventil",
+   "vred",
+   "vattenventil",
+   "stänga av vattnet",
+   "rörventil",
+   "kran på rör",
+   "avstängningsventil"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124958,7 +126209,13 @@
   "namn": "Rör",
   "kategori": "foremal",
   "sokord": [
-   "rör"
+   "rör",
+   "vattenrör",
+   "rörkrök",
+   "metallrör",
+   "vattenledning",
+   "avloppsrör",
+   "rörledning"
   ],
   "subject": "drawn by hand in scripts/form (347-verktyg3)"
  },
@@ -124967,7 +126224,13 @@
   "namn": "Porttelefon",
   "kategori": "foremal",
   "sokord": [
-   "porttelefon"
+   "porttelefon",
+   "ringa på porten",
+   "snabbtelefon",
+   "portkod",
+   "porten",
+   "entré",
+   "trycka på knappen"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -124976,7 +126239,12 @@
   "namn": "Luftfuktare",
   "kategori": "foremal",
   "sokord": [
-   "luftfuktare"
+   "luftfuktare",
+   "fuktig luft",
+   "torr luft",
+   "ånga i rummet",
+   "vattendimma",
+   "befuktare"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -124985,7 +126253,13 @@
   "namn": "Postfack",
   "kategori": "foremal",
   "sokord": [
-   "postfack"
+   "postfack",
+   "postlåda",
+   "hämta posten",
+   "brevfack",
+   "postboxar",
+   "få brev",
+   "postbox"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -124994,7 +126268,13 @@
   "namn": "Uthus",
   "kategori": "foremal",
   "sokord": [
-   "uthus"
+   "uthus",
+   "bod",
+   "redskapsbod",
+   "trädgårdsskjul",
+   "skjul",
+   "friggebod",
+   "förråd på gården"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125003,7 +126283,12 @@
   "namn": "Flasköppnare",
   "kategori": "foremal",
   "sokord": [
-   "flasköppnare"
+   "flasköppnare",
+   "kapsylöppnare",
+   "öppna flaskan",
+   "kapsyl",
+   "ta av kapsylen",
+   "ölöppnare"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125012,7 +126297,13 @@
   "namn": "Aluminiumfolie",
   "kategori": "foremal",
   "sokord": [
-   "aluminiumfolie"
+   "aluminiumfolie",
+   "folie",
+   "foliepapper",
+   "silverpapper",
+   "stanniol",
+   "slå in mat",
+   "folierulle"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125021,7 +126312,12 @@
   "namn": "Bordstablett",
   "kategori": "foremal",
   "sokord": [
-   "bordstablett"
+   "bordstablett",
+   "bordstabletter",
+   "bordsunderlägg",
+   "tallriksunderlägg",
+   "duka bordet",
+   "tablett på bordet"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125030,7 +126326,12 @@
   "namn": "Vinglas",
   "kategori": "foremal",
   "sokord": [
-   "vinglas"
+   "vinglas",
+   "glas på fot",
+   "rödvin",
+   "rödvinsglas",
+   "glas med fot",
+   "vin"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125039,7 +126340,13 @@
   "namn": "Tesil",
   "kategori": "foremal",
   "sokord": [
-   "tesil"
+   "tesil",
+   "tesilar",
+   "sila te",
+   "brygga te",
+   "löste",
+   "teblad",
+   "sil till te"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125048,7 +126355,12 @@
   "namn": "Ljuskrona",
   "kategori": "foremal",
   "sokord": [
-   "ljuskrona"
+   "ljuskrona",
+   "ljuskronor",
+   "kristallkrona",
+   "takkrona",
+   "lampa med ljus",
+   "slottslampa"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125057,7 +126369,12 @@
   "namn": "Fågelbur",
   "kategori": "foremal",
   "sokord": [
-   "fågelbur"
+   "fågelbur",
+   "fågel i bur",
+   "bur",
+   "undulatbur",
+   "kanariefågel",
+   "burfågel"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125066,7 +126383,12 @@
   "namn": "Vedbod",
   "kategori": "foremal",
   "sokord": [
-   "vedbod"
+   "vedbod",
+   "vedskjul",
+   "vedförråd",
+   "förvara ved",
+   "ved",
+   "vedlider"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125075,7 +126397,12 @@
   "namn": "Flaggstång",
   "kategori": "foremal",
   "sokord": [
-   "flaggstång"
+   "flaggstång",
+   "flaggstänger",
+   "flaggstolpe",
+   "hissa flaggan",
+   "stång till flaggan",
+   "flaggdag"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125084,7 +126411,13 @@
   "namn": "Decilitermått",
   "kategori": "foremal",
   "sokord": [
-   "decilitermått"
+   "decilitermått",
+   "deciliter",
+   "dl-mått",
+   "måttsats",
+   "mäta mjöl",
+   "mått till bakning",
+   "en deciliter"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125093,7 +126426,12 @@
   "namn": "Bakplåtspapper",
   "kategori": "foremal",
   "sokord": [
-   "bakplåtspapper"
+   "bakplåtspapper",
+   "bakpapper",
+   "smörpapper",
+   "papper till ugnen",
+   "papper på plåten",
+   "baka bullar"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125102,7 +126440,12 @@
   "namn": "Saltkvarn",
   "kategori": "foremal",
   "sokord": [
-   "saltkvarn"
+   "saltkvarn",
+   "mala salt",
+   "salta maten",
+   "flingsalt",
+   "kryddkvarn",
+   "havssalt"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125111,7 +126454,13 @@
   "namn": "Ishink",
   "kategori": "foremal",
   "sokord": [
-   "ishink"
+   "ishink",
+   "isbitar",
+   "is till drycker",
+   "istång",
+   "hink med is",
+   "iskylare",
+   "kyla dricka"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125120,7 +126469,12 @@
   "namn": "Sockerskål",
   "kategori": "foremal",
   "sokord": [
-   "sockerskål"
+   "sockerskål",
+   "sockerbitar",
+   "bitsocker",
+   "socker till kaffet",
+   "sockerkopp",
+   "skål med socker"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125129,7 +126483,12 @@
   "namn": "Fotpall",
   "kategori": "foremal",
   "sokord": [
-   "fotpall"
+   "fotpall",
+   "vila fötterna",
+   "lägga upp fötterna",
+   "pall till fåtöljen",
+   "fotstöd",
+   "fotkudde"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125138,7 +126497,13 @@
   "namn": "Fotpump",
   "kategori": "foremal",
   "sokord": [
-   "fotpump"
+   "fotpump",
+   "pumpa madrassen",
+   "luftmadrass",
+   "trampa på pumpen",
+   "blåsa upp madrassen",
+   "luftpump",
+   "pump med foten"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125147,7 +126512,13 @@
   "namn": "Torkställning",
   "kategori": "foremal",
   "sokord": [
-   "torkställning"
+   "torkställning",
+   "tvättställning",
+   "torkställ",
+   "hänga tvätt",
+   "torka kläder",
+   "blöta kläder",
+   "torkvinda"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125156,7 +126527,12 @@
   "namn": "Takstege",
   "kategori": "foremal",
   "sokord": [
-   "takstege"
+   "takstege",
+   "stege på taket",
+   "sotare",
+   "stege till skorstenen",
+   "klättra på taket",
+   "hustak"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125165,7 +126541,13 @@
   "namn": "Personvåg",
   "kategori": "foremal",
   "sokord": [
-   "personvåg"
+   "personvåg",
+   "badrumsvåg",
+   "väga sig",
+   "våg",
+   "hur mycket väger jag",
+   "kilo",
+   "vikt"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125174,7 +126556,13 @@
   "namn": "Digitalklocka",
   "kategori": "foremal",
   "sokord": [
-   "digitalklocka"
+   "digitalklocka",
+   "digital klocka",
+   "digital tid",
+   "klockradio",
+   "klocka med siffror",
+   "väckarklocka",
+   "halv åtta"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125183,7 +126571,12 @@
   "namn": "Dörrstopp",
   "kategori": "foremal",
   "sokord": [
-   "dörrstopp"
+   "dörrstopp",
+   "dörrkil",
+   "kil under dörren",
+   "hålla dörren öppen",
+   "dörrstoppare",
+   "ställa upp dörren"
   ],
   "subject": "drawn by hand in scripts/form (348-hemma4)"
  },
@@ -125192,7 +126585,13 @@
   "namn": "Videokamera",
   "kategori": "teknik",
   "sokord": [
-   "videokamera"
+   "videokamera",
+   "filmkamera",
+   "filma",
+   "kamera",
+   "kameran",
+   "spela in film",
+   "video"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125201,7 +126600,13 @@
   "namn": "Vattenkraftverk",
   "kategori": "teknik",
   "sokord": [
-   "vattenkraftverk"
+   "vattenkraftverk",
+   "vattenkraft",
+   "kraftverk",
+   "damm",
+   "turbin",
+   "el från vatten",
+   "förnybar energi"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125210,7 +126615,13 @@
   "namn": "Kärnkraftverk",
   "kategori": "teknik",
   "sokord": [
-   "kärnkraftverk"
+   "kärnkraftverk",
+   "kärnkraft",
+   "kraftverk",
+   "reaktor",
+   "kyltorn",
+   "atomkraft",
+   "energi"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125219,7 +126630,13 @@
   "namn": "Radiomast",
   "kategori": "teknik",
   "sokord": [
-   "radiomast"
+   "radiomast",
+   "mast",
+   "telemast",
+   "mobilmast",
+   "sändare",
+   "antenn",
+   "radiotorn"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125228,7 +126645,12 @@
   "namn": "Parabol",
   "kategori": "teknik",
   "sokord": [
-   "parabol"
+   "parabol",
+   "parabolantenn",
+   "satellitantenn",
+   "tv-antenn",
+   "antenn",
+   "satellit-tv"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125237,7 +126659,12 @@
   "namn": "Walkie-talkie",
   "kategori": "teknik",
   "sokord": [
-   "walkie-talkie"
+   "walkie-talkie",
+   "walkietalkie",
+   "komradio",
+   "kommunikationsradio",
+   "prata i radio",
+   "leka polis"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125246,7 +126673,12 @@
   "namn": "Megafon",
   "kategori": "teknik",
   "sokord": [
-   "megafon"
+   "megafon",
+   "högtalare",
+   "tratt",
+   "ropa högt",
+   "ropa ut",
+   "prata högt"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125255,7 +126687,12 @@
   "namn": "Övervakningskamera",
   "kategori": "teknik",
   "sokord": [
-   "övervakningskamera"
+   "övervakningskamera",
+   "bevakningskamera",
+   "kameraövervakning",
+   "kamera på väggen",
+   "säkerhetskamera",
+   "övervakning"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125264,7 +126701,12 @@
   "namn": "Kortläsare",
   "kategori": "teknik",
   "sokord": [
-   "kortläsare"
+   "kortläsare",
+   "betalterminal",
+   "kortterminal",
+   "betala med kort",
+   "sätta in kortet",
+   "kortmaskin"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125273,7 +126715,13 @@
   "namn": "Bankomat",
   "kategori": "teknik",
   "sokord": [
-   "bankomat"
+   "bankomat",
+   "uttagsautomat",
+   "ta ut pengar",
+   "kontanter",
+   "sedlar",
+   "bank",
+   "pengamaskin"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125282,7 +126730,13 @@
   "namn": "Varuautomat",
   "kategori": "teknik",
   "sokord": [
-   "varuautomat"
+   "varuautomat",
+   "godisautomat",
+   "läskautomat",
+   "snacksautomat",
+   "dryckesautomat",
+   "köpa ur automaten",
+   "automat"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125291,7 +126745,13 @@
   "namn": "Generator",
   "kategori": "teknik",
   "sokord": [
-   "generator"
+   "generator",
+   "elverk",
+   "elgenerator",
+   "reservkraft",
+   "göra el",
+   "ström",
+   "strömavbrott"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125300,7 +126760,13 @@
   "namn": "Elmätare",
   "kategori": "teknik",
   "sokord": [
-   "elmätare"
+   "elmätare",
+   "mätare",
+   "elskåp",
+   "elförbrukning",
+   "hur mycket el",
+   "läsa av mätaren",
+   "ström"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125309,7 +126775,13 @@
   "namn": "Gilla-hjärta",
   "kategori": "teknik",
   "sokord": [
-   "gilla-hjärta"
+   "gilla-hjärta",
+   "gilla",
+   "like",
+   "hjärta",
+   "tumme upp",
+   "reagera på inlägg",
+   "jag gillar"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125318,7 +126790,13 @@
   "namn": "Blåtand",
   "kategori": "teknik",
   "sokord": [
-   "blåtand"
+   "blåtand",
+   "trådlöst",
+   "trådlösa hörlurar",
+   "koppla ihop",
+   "ansluta hörlurar",
+   "para ihop",
+   "bluetooth"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125327,7 +126805,13 @@
   "namn": "Papperskorg på datorn",
   "kategori": "teknik",
   "sokord": [
-   "papperskorg på datorn"
+   "papperskorg på datorn",
+   "radera",
+   "slänga en fil",
+   "ta bort fil",
+   "papperskorgen",
+   "kasta dokument",
+   "delete"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125336,7 +126820,12 @@
   "namn": "Spola tillbaka",
   "kategori": "teknik",
   "sokord": [
-   "spola tillbaka"
+   "spola tillbaka",
+   "backa filmen",
+   "spola bakåt",
+   "snabbspola bakåt",
+   "se det igen",
+   "tillbaka"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125345,7 +126834,12 @@
   "namn": "Logga ut",
   "kategori": "teknik",
   "sokord": [
-   "logga ut"
+   "logga ut",
+   "logga av",
+   "utloggning",
+   "stänga kontot",
+   "utloggad",
+   "lämna programmet"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125354,7 +126848,12 @@
   "namn": "Logga in",
   "kategori": "teknik",
   "sokord": [
-   "logga in"
+   "logga in",
+   "inloggning",
+   "logga på",
+   "inloggad",
+   "öppna kontot",
+   "gå in på datorn"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125363,7 +126862,13 @@
   "namn": "Söka på nätet",
   "kategori": "teknik",
   "sokord": [
-   "söka på nätet"
+   "söka på nätet",
+   "söka på internet",
+   "söka",
+   "sökruta",
+   "sökmotor",
+   "leta på internet",
+   "söka information"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125372,7 +126877,13 @@
   "namn": "Streckkod",
   "kategori": "teknik",
   "sokord": [
-   "streckkod"
+   "streckkod",
+   "streckkoden",
+   "prislapp",
+   "scanna",
+   "skanna",
+   "kod på varan",
+   "pip i kassan"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125381,7 +126892,12 @@
   "namn": "Radar",
   "kategori": "teknik",
   "sokord": [
-   "radar"
+   "radar",
+   "radarskärm",
+   "flygledning",
+   "se båtar och flygplan",
+   "radarbild",
+   "skärm"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125390,7 +126906,13 @@
   "namn": "Kugghjul",
   "kategori": "teknik",
   "sokord": [
-   "kugghjul"
+   "kugghjul",
+   "kugge",
+   "kuggar",
+   "maskindel",
+   "drev",
+   "växel",
+   "inställningar"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125399,7 +126921,12 @@
   "namn": "Propeller",
   "kategori": "teknik",
   "sokord": [
-   "propeller"
+   "propeller",
+   "propellrar",
+   "flygplanspropeller",
+   "propellerplan",
+   "snurra",
+   "rotor"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125408,7 +126935,13 @@
   "namn": "Biljettautomat",
   "kategori": "teknik",
   "sokord": [
-   "biljettautomat"
+   "biljettautomat",
+   "biljettmaskin",
+   "köpa biljett",
+   "tågbiljett",
+   "bussbiljett",
+   "stationen",
+   "automat"
   ],
   "subject": "drawn by hand in scripts/form (349-teknik3)"
  },
@@ -125417,7 +126950,13 @@
   "namn": "Ishockeymål",
   "kategori": "fritid",
   "sokord": [
-   "ishockeymål"
+   "ishockeymål",
+   "hockeymål",
+   "mål i ishockey",
+   "målbur",
+   "nät",
+   "göra mål i hockey",
+   "pucken i mål"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125426,7 +126965,12 @@
   "namn": "Pingisbord",
   "kategori": "fritid",
   "sokord": [
-   "pingisbord"
+   "pingisbord",
+   "bordtennisbord",
+   "pingpongbord",
+   "bord för pingis",
+   "spela pingis",
+   "bordtennis"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125435,7 +126979,12 @@
   "namn": "Badmintonracket",
   "kategori": "fritid",
   "sokord": [
-   "badmintonracket"
+   "badmintonracket",
+   "racket",
+   "badmintonracketar",
+   "fjäderbollsracket",
+   "spela badminton",
+   "slå fjäderbollen"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125444,7 +126993,12 @@
   "namn": "Golfbil",
   "kategori": "fritid",
   "sokord": [
-   "golfbil"
+   "golfbil",
+   "golfvagn",
+   "golfbilar",
+   "köra golfbil",
+   "bil på golfbanan",
+   "golfklubbor i bilen"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125453,7 +127007,12 @@
   "namn": "Bowlingklot",
   "kategori": "fritid",
   "sokord": [
-   "bowlingklot"
+   "bowlingklot",
+   "bowlingboll",
+   "klot med tre hål",
+   "bowla",
+   "rulla klotet",
+   "tungt klot"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125462,7 +127021,13 @@
   "namn": "Bowlingkäglor",
   "kategori": "fritid",
   "sokord": [
-   "bowlingkäglor"
+   "bowlingkäglor",
+   "käglor",
+   "kägla",
+   "bowlingkägla",
+   "tio käglor",
+   "strike",
+   "slå ner käglor"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125471,7 +127036,13 @@
   "namn": "Biljardbord",
   "kategori": "fritid",
   "sokord": [
-   "biljardbord"
+   "biljardbord",
+   "biljard",
+   "snookerbord",
+   "pool",
+   "biljardbollar",
+   "biljardkö",
+   "spela biljard"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125480,7 +127051,12 @@
   "namn": "Dartpil",
   "kategori": "fritid",
   "sokord": [
-   "dartpil"
+   "dartpil",
+   "pil till dart",
+   "dartpilar",
+   "kastpil",
+   "pilkastning",
+   "kasta pil"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125489,7 +127065,13 @@
   "namn": "Darttavla",
   "kategori": "fritid",
   "sokord": [
-   "darttavla"
+   "darttavla",
+   "darttavlor",
+   "tavla till dart",
+   "piltavla",
+   "kasta pil",
+   "pilkastning",
+   "prick"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125498,7 +127080,12 @@
   "namn": "Boxningshandskar",
   "kategori": "fritid",
   "sokord": [
-   "boxningshandskar"
+   "boxningshandskar",
+   "boxhandskar",
+   "boxningshandske",
+   "handskar till boxning",
+   "boxas",
+   "boxare"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125507,7 +127094,13 @@
   "namn": "Boxningssäck",
   "kategori": "fritid",
   "sokord": [
-   "boxningssäck"
+   "boxningssäck",
+   "boxsäck",
+   "slagsäck",
+   "sandsäck",
+   "boxas",
+   "träna boxning",
+   "slå på säcken"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125516,7 +127109,14 @@
   "namn": "Judodräkt",
   "kategori": "fritid",
   "sokord": [
-   "judodräkt"
+   "judodräkt",
+   "judodräkter",
+   "judokläder",
+   "gi",
+   "judogi",
+   "karatedräkt",
+   "kampsportsdräkt",
+   "judo"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125525,7 +127125,13 @@
   "namn": "Karatebälte",
   "kategori": "fritid",
   "sokord": [
-   "karatebälte"
+   "karatebälte",
+   "svart bälte",
+   "kampsportsbälte",
+   "judobälte",
+   "karate",
+   "knut på bältet",
+   "bälten"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125534,7 +127140,13 @@
   "namn": "Värja",
   "kategori": "fritid",
   "sokord": [
-   "värja"
+   "värja",
+   "värjor",
+   "fäktvärja",
+   "florett",
+   "tunt svärd",
+   "fäkta",
+   "musketör"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125543,7 +127155,12 @@
   "namn": "Skidstavar",
   "kategori": "fritid",
   "sokord": [
-   "skidstavar"
+   "skidstavar",
+   "skidstav",
+   "stavar",
+   "stavar till skidor",
+   "åka skidor",
+   "staka"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125552,7 +127169,13 @@
   "namn": "Skidpjäxor",
   "kategori": "fritid",
   "sokord": [
-   "skidpjäxor"
+   "skidpjäxor",
+   "pjäxor",
+   "pjäxa",
+   "slalompjäxor",
+   "skidskor",
+   "skor till skidor",
+   "alpinpjäxor"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125561,7 +127184,13 @@
   "namn": "Konståkningsskridskor",
   "kategori": "fritid",
   "sokord": [
-   "konståkningsskridskor"
+   "konståkningsskridskor",
+   "konståkning",
+   "vita skridskor",
+   "skridsko",
+   "konståkningsskridsko",
+   "åka konståkning",
+   "isprinsessa"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125570,7 +127199,13 @@
   "namn": "Dykartuber",
   "kategori": "fritid",
   "sokord": [
-   "dykartuber"
+   "dykartuber",
+   "dykartub",
+   "syrgastuber",
+   "luftflaska",
+   "dykflaska",
+   "dykutrustning",
+   "andas under vattnet"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125579,7 +127214,13 @@
   "namn": "Våtdräkt",
   "kategori": "fritid",
   "sokord": [
-   "våtdräkt"
+   "våtdräkt",
+   "våtdräkter",
+   "dykardräkt",
+   "dykdräkt",
+   "surfdräkt",
+   "dräkt för kallt vatten",
+   "neoprendräkt"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125588,7 +127229,14 @@
   "namn": "Målflagga",
   "kategori": "fritid",
   "sokord": [
-   "malflagga"
+   "målflagga",
+   "rutig flagga",
+   "svartvit flagga",
+   "schackrutig flagga",
+   "målgång",
+   "i mål",
+   "flagga vid mållinjen",
+   "racing"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125597,7 +127245,14 @@
   "namn": "Guldmedalj",
   "kategori": "fritid",
   "sokord": [
-   "guldmedalj"
+   "guldmedalj",
+   "guld",
+   "första plats",
+   "förstapris",
+   "vinna guld",
+   "guldmedaljer",
+   "etta",
+   "vinnare"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125606,7 +127261,13 @@
   "namn": "Silvermedalj",
   "kategori": "fritid",
   "sokord": [
-   "silvermedalj"
+   "silvermedalj",
+   "silver",
+   "andra plats",
+   "andrapris",
+   "ta silver",
+   "silvermedaljer",
+   "tvåa"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125615,7 +127276,13 @@
   "namn": "Bronsmedalj",
   "kategori": "fritid",
   "sokord": [
-   "bronsmedalj"
+   "bronsmedalj",
+   "brons",
+   "tredje plats",
+   "tredjepris",
+   "ta brons",
+   "bronsmedaljer",
+   "trea"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125624,7 +127291,13 @@
   "namn": "Roddmaskin",
   "kategori": "fritid",
   "sokord": [
-   "roddmaskin"
+   "roddmaskin",
+   "roddmaskiner",
+   "ro på gymmet",
+   "rodd",
+   "träna rodd",
+   "gymmaskin",
+   "träningsmaskin"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125633,7 +127306,13 @@
   "namn": "Träningsmatta",
   "kategori": "fritid",
   "sokord": [
-   "träningsmatta"
+   "träningsmatta",
+   "gymmatta",
+   "yogamatta",
+   "gympamatta",
+   "matta att träna på",
+   "träningsmattor",
+   "rulla ut mattan"
   ],
   "subject": "drawn by hand in scripts/form (350-sport3)"
  },
@@ -125642,7 +127321,13 @@
   "namn": "Trapets",
   "kategori": "fritid",
   "sokord": [
-   "trapets"
+   "trapets",
+   "trapetskonstnär",
+   "cirkustrapets",
+   "gunga i trapets",
+   "trapetsartist",
+   "cirkus",
+   "hänga i trapetsen"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125651,7 +127336,13 @@
   "namn": "Klätterrep",
   "kategori": "fritid",
   "sokord": [
-   "klätterrep"
+   "klätterrep",
+   "rep att klättra med",
+   "säkerhetsrep",
+   "klätterlina",
+   "karbinhake",
+   "lina",
+   "klättring"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125660,7 +127351,12 @@
   "namn": "Klätterskor",
   "kategori": "fritid",
   "sokord": [
-   "klätterskor"
+   "klätterskor",
+   "klättersko",
+   "skor att klättra i",
+   "klättring",
+   "klättervägg",
+   "klätterväggsskor"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125669,7 +127365,13 @@
   "namn": "Isyxa",
   "kategori": "fritid",
   "sokord": [
-   "isyxa"
+   "isyxa",
+   "isyxor",
+   "ishacka",
+   "klättra på is",
+   "isklättring",
+   "bergsklättring",
+   "yxa för is"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125678,7 +127380,13 @@
   "namn": "Tältpinne",
   "kategori": "fritid",
   "sokord": [
-   "tältpinne"
+   "tältpinne",
+   "tältpinnar",
+   "tältpinna",
+   "tältsprint",
+   "pinne till tältet",
+   "sätta upp tältet",
+   "tältlina"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125687,7 +127395,14 @@
   "namn": "Kräftbur",
   "kategori": "fritid",
   "sokord": [
-   "kräftbur"
+   "kräftbur",
+   "kräftburar",
+   "kräftfiske",
+   "fiska kräftor",
+   "kräfttina",
+   "bur för kräftor",
+   "fånga kräftor",
+   "mjärde"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125696,7 +127411,13 @@
   "namn": "Åra",
   "kategori": "fritid",
   "sokord": [
-   "åra"
+   "åra",
+   "åror",
+   "åra till båt",
+   "båtåra",
+   "ro",
+   "ro båten",
+   "paddel"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125705,7 +127426,13 @@
   "namn": "Ankare",
   "kategori": "fritid",
   "sokord": [
-   "ankare"
+   "ankare",
+   "ankar",
+   "båtankare",
+   "kasta ankar",
+   "lägga till med båten",
+   "skeppsankare",
+   "ankaret"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125714,7 +127441,14 @@
   "namn": "Motocross",
   "kategori": "fritid",
   "sokord": [
-   "motocross"
+   "motocross",
+   "motocrosscykel",
+   "crosscykel",
+   "cross",
+   "köra cross",
+   "crossmotorcykel",
+   "hoppa med motorcykel",
+   "lera"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125723,7 +127457,13 @@
   "namn": "Bungyjump",
   "kategori": "fritid",
   "sokord": [
-   "bungyjump"
+   "bungyjump",
+   "bungyjumping",
+   "bungy jump",
+   "hoppa från en bro",
+   "hoppa med gummirep",
+   "modig",
+   "hänga upp och ner"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125732,7 +127472,13 @@
   "namn": "Kajak",
   "kategori": "fritid",
   "sokord": [
-   "kajak"
+   "kajak",
+   "kajaker",
+   "paddla kajak",
+   "havskajak",
+   "båt att paddla",
+   "paddel",
+   "kajakpaddling"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125741,7 +127487,13 @@
   "namn": "Segel",
   "kategori": "fritid",
   "sokord": [
-   "segel"
+   "segel",
+   "båtsegel",
+   "hissa segel",
+   "storsegel",
+   "segla",
+   "segelbåt",
+   "rött segel"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125750,7 +127502,13 @@
   "namn": "Roder",
   "kategori": "fritid",
   "sokord": [
-   "roder"
+   "roder",
+   "båtroder",
+   "rorkult",
+   "roderblad",
+   "styra båten",
+   "styre på båt",
+   "rodret"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125759,7 +127517,13 @@
   "namn": "Surfbräda",
   "kategori": "fritid",
   "sokord": [
-   "surfbräda"
+   "surfbräda",
+   "surfingbräda",
+   "surfbrädor",
+   "bräda att surfa på",
+   "surfa",
+   "surfing",
+   "vågor"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125768,7 +127532,12 @@
   "namn": "Curlingsten",
   "kategori": "fritid",
   "sokord": [
-   "curlingsten"
+   "curlingsten",
+   "curling",
+   "curlingstenar",
+   "sten på isen",
+   "spela curling",
+   "sten med handtag"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125777,7 +127546,13 @@
   "namn": "Pilbåge",
   "kategori": "fritid",
   "sokord": [
-   "pilbåge"
+   "pilbåge",
+   "pil och båge",
+   "båge",
+   "pilbågar",
+   "skjuta pil",
+   "bågskytte",
+   "spänna bågen"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125786,7 +127561,13 @@
   "namn": "Måltavla",
   "kategori": "fritid",
   "sokord": [
-   "måltavla"
+   "måltavla",
+   "måltavlor",
+   "skottavla",
+   "träffa mitt i prick",
+   "mitt i prick",
+   "bågskytte",
+   "tavla att sikta på"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125795,7 +127576,14 @@
   "namn": "Skivstång",
   "kategori": "fritid",
   "sokord": [
-   "skivstång"
+   "skivstång",
+   "skivstänger",
+   "tyngder",
+   "lyfta tungt",
+   "styrketräning",
+   "tyngdlyftning",
+   "viktskivor",
+   "gym"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125804,7 +127592,12 @@
   "namn": "Tennisboll",
   "kategori": "fritid",
   "sokord": [
-   "tennisboll"
+   "tennisboll",
+   "tennisbollar",
+   "gul boll",
+   "boll till tennis",
+   "spela tennis",
+   "luddig boll"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125813,7 +127606,13 @@
   "namn": "Golfboll",
   "kategori": "fritid",
   "sokord": [
-   "golfboll"
+   "golfboll",
+   "golfbollar",
+   "vit liten boll",
+   "boll på peg",
+   "peg",
+   "spela golf",
+   "slå golf"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125822,7 +127621,12 @@
   "namn": "Fjäderboll",
   "kategori": "fritid",
   "sokord": [
-   "fjäderboll"
+   "fjäderboll",
+   "fjäderbollar",
+   "badmintonboll",
+   "boll med fjädrar",
+   "badminton",
+   "spela badminton"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125831,7 +127635,13 @@
   "namn": "Basketboll",
   "kategori": "fritid",
   "sokord": [
-   "basketboll"
+   "basketboll",
+   "basketbollar",
+   "boll till basket",
+   "spela basket",
+   "orange boll",
+   "dribbla",
+   "korgboll"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125840,7 +127650,13 @@
   "namn": "Stormkök",
   "kategori": "fritid",
   "sokord": [
-   "stormkök"
+   "stormkök",
+   "friluftskök",
+   "spritkök",
+   "laga mat ute",
+   "campingkök",
+   "kök på fjället",
+   "värma mat ute"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125849,7 +127665,14 @@
   "namn": "Lian",
   "kategori": "fritid",
   "sokord": [
-   "lian"
+   "lian",
+   "lianer",
+   "gunga i lian",
+   "klätterväxt",
+   "djungelrep",
+   "djungel",
+   "svinga sig",
+   "hänga i en lian"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125858,7 +127681,14 @@
   "namn": "Startpall",
   "kategori": "fritid",
   "sokord": [
-   "startpall"
+   "startpall",
+   "startpallar",
+   "startblock",
+   "pall vid bassängen",
+   "dyka i från pallen",
+   "simtävling",
+   "simma",
+   "starta"
   ],
   "subject": "drawn by hand in scripts/form (351-friluft2)"
  },
@@ -125867,7 +127697,13 @@
   "namn": "Halkvarning",
   "kategori": "trafik",
   "sokord": [
-   "halkvarning"
+   "halkvarning",
+   "halt väglag",
+   "varning för halka",
+   "slirig kurva",
+   "isig väg",
+   "vägmärke",
+   "varningsskylt"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125876,7 +127712,13 @@
   "namn": "Avspärrning",
   "kategori": "trafik",
   "sokord": [
-   "avspärrning"
+   "avspärrning",
+   "avspärrat",
+   "stängt",
+   "vägspärr",
+   "avspärrningsband",
+   "koner",
+   "får inte gå in"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125885,7 +127727,12 @@
   "namn": "Pendeltåg",
   "kategori": "trafik",
   "sokord": [
-   "pendeltåg"
+   "pendeltåg",
+   "lokaltåg",
+   "åka tåg",
+   "tåget till jobbet",
+   "förortståg",
+   "perrong"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125894,7 +127741,13 @@
   "namn": "Kombibil",
   "kategori": "trafik",
   "sokord": [
-   "kombibil"
+   "kombibil",
+   "kombi",
+   "stor bil",
+   "familjebil",
+   "bagagelucka",
+   "bagageutrymme",
+   "packa bilen"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125903,7 +127756,12 @@
   "namn": "Långtradare",
   "kategori": "trafik",
   "sokord": [
-   "långtradare"
+   "långtradare",
+   "lastbil med släp",
+   "trailer",
+   "stor lastbil",
+   "släp",
+   "lång lastbil"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125912,7 +127770,12 @@
   "namn": "Sandbil",
   "kategori": "trafik",
   "sokord": [
-   "sandbil"
+   "sandbil",
+   "sanda vägen",
+   "sandning",
+   "saltbil",
+   "halt på vägen",
+   "vinterväghållning"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125921,7 +127784,12 @@
   "namn": "Jumbojet",
   "kategori": "trafik",
   "sokord": [
-   "jumbojet"
+   "jumbojet",
+   "stort flygplan",
+   "jumbo",
+   "passagerarplan",
+   "fyra motorer",
+   "resa långt"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125930,7 +127798,12 @@
   "namn": "Jaktplan",
   "kategori": "trafik",
   "sokord": [
-   "jaktplan"
+   "jaktplan",
+   "jetplan",
+   "stridsflygplan",
+   "stridsplan",
+   "militärflygplan",
+   "snabbt flygplan"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125939,7 +127812,12 @@
   "namn": "Oljetanker",
   "kategori": "trafik",
   "sokord": [
-   "oljetanker"
+   "oljetanker",
+   "tankfartyg",
+   "oljefartyg",
+   "tankbåt",
+   "olja",
+   "stort fartyg"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125948,7 +127826,12 @@
   "namn": "Hjulångare",
   "kategori": "trafik",
   "sokord": [
-   "hjulångare"
+   "hjulångare",
+   "ångbåt",
+   "flodbåt",
+   "skovelhjul",
+   "gammal båt",
+   "ångfartyg"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125957,7 +127840,13 @@
   "namn": "Småbåtshamn",
   "kategori": "trafik",
   "sokord": [
-   "småbåtshamn"
+   "småbåtshamn",
+   "båthamn",
+   "marina",
+   "bryggor",
+   "båtplats",
+   "gästhamn",
+   "båtar vid bryggan"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125966,7 +127855,12 @@
   "namn": "Fälg",
   "kategori": "trafik",
   "sokord": [
-   "fälg"
+   "fälg",
+   "fälgar",
+   "hjulfälg",
+   "bilhjul",
+   "aluminiumfälg",
+   "däck och fälg"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125975,7 +127869,12 @@
   "namn": "Växelspak",
   "kategori": "trafik",
   "sokord": [
-   "växelspak"
+   "växelspak",
+   "växla",
+   "växel",
+   "växellåda",
+   "köra bil",
+   "lägga i växeln"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125984,7 +127883,12 @@
   "namn": "Gaspedal",
   "kategori": "trafik",
   "sokord": [
-   "gaspedal"
+   "gaspedal",
+   "gasa",
+   "gasen",
+   "trycka på gasen",
+   "pedaler",
+   "köra fortare"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -125993,7 +127897,12 @@
   "namn": "Registreringsskylt",
   "kategori": "trafik",
   "sokord": [
-   "registreringsskylt"
+   "registreringsskylt",
+   "nummerplåt",
+   "registreringsnummer",
+   "regnummer",
+   "bilnummer",
+   "bilskylt"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126002,7 +127911,12 @@
   "namn": "Bilstereo",
   "kategori": "trafik",
   "sokord": [
-   "bilstereo"
+   "bilstereo",
+   "bilradio",
+   "radio i bilen",
+   "musik i bilen",
+   "höja volymen",
+   "stereo"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126011,7 +127925,12 @@
   "namn": "Bogserlina",
   "kategori": "trafik",
   "sokord": [
-   "bogserlina"
+   "bogserlina",
+   "bogsera",
+   "dra bilen",
+   "bogserrep",
+   "bilen har gått sönder",
+   "rep mellan bilar"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126020,7 +127939,12 @@
   "namn": "Parkeringsbot",
   "kategori": "trafik",
   "sokord": [
-   "parkeringsbot"
+   "parkeringsbot",
+   "p-bot",
+   "böter",
+   "felparkerad",
+   "parkeringsböter",
+   "lapp på bilen"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126029,7 +127953,12 @@
   "namn": "Omväg",
   "kategori": "trafik",
   "sokord": [
-   "omväg"
+   "omväg",
+   "köra en annan väg",
+   "avstängd väg",
+   "trafikomläggning",
+   "längre väg",
+   "köra runt"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126038,7 +127967,12 @@
   "namn": "Gågata",
   "kategori": "trafik",
   "sokord": [
-   "gågata"
+   "gågata",
+   "affärsgata",
+   "gå på stan",
+   "shoppinggata",
+   "bilfri gata",
+   "gatan med affärer"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126047,7 +127981,12 @@
   "namn": "Landningsbana",
   "kategori": "trafik",
   "sokord": [
-   "landningsbana"
+   "landningsbana",
+   "startbana",
+   "flygplanet landar",
+   "landning",
+   "landa",
+   "flygplats"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126056,7 +127995,12 @@
   "namn": "Flygledartorn",
   "kategori": "trafik",
   "sokord": [
-   "flygledartorn"
+   "flygledartorn",
+   "kontrolltorn",
+   "flygtorn",
+   "flygledare",
+   "torn på flygplatsen",
+   "flygplats"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126065,7 +128009,12 @@
   "namn": "Sportbil",
   "kategori": "trafik",
   "sokord": [
-   "sportbil"
+   "sportbil",
+   "snabb bil",
+   "racerbil",
+   "häftig bil",
+   "spoiler",
+   "lyxbil"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126074,7 +128023,13 @@
   "namn": "Asfaltläggare",
   "kategori": "trafik",
   "sokord": [
-   "asfaltläggare"
+   "asfaltläggare",
+   "asfaltera",
+   "lägga asfalt",
+   "asfaltmaskin",
+   "vägarbete",
+   "ny väg",
+   "vägarbetare"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126083,7 +128038,12 @@
   "namn": "Handbroms",
   "kategori": "trafik",
   "sokord": [
-   "handbroms"
+   "handbroms",
+   "dra i handbromsen",
+   "parkeringsbroms",
+   "bromsa",
+   "bromsspak",
+   "parkera bilen"
   ],
   "subject": "drawn by hand in scripts/form (352-fordon5)"
  },
@@ -126092,7 +128052,13 @@
   "namn": "Romb",
   "kategori": "former",
   "sokord": [
-   "romb"
+   "romb",
+   "ruter",
+   "diamantform",
+   "rombform",
+   "sned fyrkant",
+   "geometrisk form",
+   "fyra lika långa sidor"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126101,7 +128067,13 @@
   "namn": "Åttahörning",
   "kategori": "former",
   "sokord": [
-   "åttahörning"
+   "åttahörning",
+   "oktagon",
+   "åtta hörn",
+   "åtta sidor",
+   "åttakantig",
+   "stoppskyltens form",
+   "geometrisk form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126110,7 +128082,13 @@
   "namn": "Rätblock",
   "kategori": "former",
   "sokord": [
-   "rätblock"
+   "rätblock",
+   "låda",
+   "avlång låda",
+   "block",
+   "tredimensionell form",
+   "geometrisk kropp",
+   "tegelstensform"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126119,7 +128097,12 @@
   "namn": "Pil uppåt",
   "kategori": "former",
   "sokord": [
-   "pil uppåt"
+   "pil uppåt",
+   "pil upp",
+   "uppåtpil",
+   "uppåt",
+   "upp",
+   "riktning"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126128,7 +128111,12 @@
   "namn": "Pil nedåt",
   "kategori": "former",
   "sokord": [
-   "pil nedåt"
+   "pil nedåt",
+   "pil ner",
+   "nedåtpil",
+   "neråt",
+   "nedåt",
+   "ner"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126137,7 +128125,12 @@
   "namn": "Pil åt höger",
   "kategori": "former",
   "sokord": [
-   "pil åt höger"
+   "pil åt höger",
+   "högerpil",
+   "pil höger",
+   "åt höger",
+   "till höger",
+   "nästa"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126146,7 +128139,12 @@
   "namn": "Pil åt vänster",
   "kategori": "former",
   "sokord": [
-   "pil åt vänster"
+   "pil åt vänster",
+   "vänsterpil",
+   "pil vänster",
+   "åt vänster",
+   "till vänster",
+   "bakåt"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126155,7 +128153,12 @@
   "namn": "Sicksacklinje",
   "kategori": "former",
   "sokord": [
-   "sicksacklinje"
+   "sicksacklinje",
+   "sicksack",
+   "sicksackmönster",
+   "taggig linje",
+   "zickzack",
+   "linje som går upp och ner"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126164,7 +128167,12 @@
   "namn": "Diagonal",
   "kategori": "former",
   "sokord": [
-   "diagonal"
+   "diagonal",
+   "från hörn till hörn",
+   "sned linje",
+   "diagonalen i en kvadrat",
+   "på snedden",
+   "dela på snedden"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126173,7 +128181,11 @@
   "namn": "Grön triangel",
   "kategori": "former",
   "sokord": [
-   "grön triangel"
+   "grön triangel",
+   "grön trekant",
+   "trekant",
+   "triangel",
+   "grön form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126182,7 +128194,12 @@
   "namn": "Streckad linje",
   "kategori": "former",
   "sokord": [
-   "streckad linje"
+   "streckad linje",
+   "prickad linje",
+   "streck",
+   "klipplinje",
+   "klippa längs linjen",
+   "linje med mellanrum"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126191,7 +128208,12 @@
   "namn": "Prickar",
   "kategori": "former",
   "sokord": [
-   "prickar"
+   "prickar",
+   "prickigt",
+   "prickigt mönster",
+   "många prickar",
+   "röda prickar",
+   "pluttar"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126200,7 +128222,11 @@
   "namn": "Röd triangel",
   "kategori": "former",
   "sokord": [
-   "röd triangel"
+   "röd triangel",
+   "röd trekant",
+   "trekant",
+   "triangel",
+   "röd form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126209,7 +128235,12 @@
   "namn": "Droppform",
   "kategori": "former",
   "sokord": [
-   "droppform"
+   "droppform",
+   "droppformad",
+   "droppe",
+   "formad som en droppe",
+   "tårform",
+   "form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126218,7 +128249,11 @@
   "namn": "Kors",
   "kategori": "former",
   "sokord": [
-   "kors"
+   "kors",
+   "korsform",
+   "korsformad",
+   "tecken",
+   "geometrisk form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126227,7 +128262,12 @@
   "namn": "Gul cirkel",
   "kategori": "former",
   "sokord": [
-   "gul cirkel"
+   "gul cirkel",
+   "gul ring",
+   "gul rund",
+   "rund",
+   "cirkel",
+   "gul form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126236,7 +128276,11 @@
   "namn": "Blå kvadrat",
   "kategori": "former",
   "sokord": [
-   "blå kvadrat"
+   "blå kvadrat",
+   "blå fyrkant",
+   "fyrkant",
+   "kvadrat",
+   "blå form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126245,7 +128289,13 @@
   "namn": "Tre fjärdedelar",
   "kategori": "former",
   "sokord": [
-   "tre fjärdedelar"
+   "tre fjärdedelar",
+   "trekvart",
+   "tre fjärdedel",
+   "tre av fyra delar",
+   "bråk",
+   "bråkdelar",
+   "tre delar av fyra"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126254,7 +128304,12 @@
   "namn": "Röd cirkel",
   "kategori": "former",
   "sokord": [
-   "röd cirkel"
+   "röd cirkel",
+   "röd ring",
+   "röd rund",
+   "rund",
+   "cirkel",
+   "röd form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126263,7 +128318,11 @@
   "namn": "Blå triangel",
   "kategori": "former",
   "sokord": [
-   "blå triangel"
+   "blå triangel",
+   "blå trekant",
+   "trekant",
+   "triangel",
+   "blå form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126272,7 +128331,11 @@
   "namn": "Gul stjärna",
   "kategori": "former",
   "sokord": [
-   "gul stjärna"
+   "gul stjärna",
+   "guldstjärna",
+   "stjärna",
+   "femuddig stjärna",
+   "gul form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126281,7 +128344,11 @@
   "namn": "Grön kvadrat",
   "kategori": "former",
   "sokord": [
-   "grön kvadrat"
+   "grön kvadrat",
+   "grön fyrkant",
+   "fyrkant",
+   "kvadrat",
+   "grön form"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126290,7 +128357,11 @@
   "namn": "Rött hjärta",
   "kategori": "former",
   "sokord": [
-   "rött hjärta"
+   "rött hjärta",
+   "hjärta",
+   "kärlek",
+   "röd form",
+   "jag tycker om dig"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126299,7 +128370,12 @@
   "namn": "Stor cirkel",
   "kategori": "former",
   "sokord": [
-   "stor cirkel"
+   "stor cirkel",
+   "stor ring",
+   "stor rund",
+   "störst",
+   "den stora cirkeln",
+   "storlek"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126308,7 +128384,12 @@
   "namn": "Liten cirkel",
   "kategori": "former",
   "sokord": [
-   "liten cirkel"
+   "liten cirkel",
+   "liten ring",
+   "liten rund",
+   "minst",
+   "den lilla cirkeln",
+   "storlek"
   ],
   "subject": "drawn by hand in scripts/form (353-form2)"
  },
@@ -126317,7 +128398,13 @@
   "namn": "Bartender",
   "kategori": "manniskor",
   "sokord": [
-   "bartender"
+   "bartender",
+   "servera i baren",
+   "bar",
+   "blanda drinkar",
+   "jobba i bar",
+   "barpersonal",
+   "skaka drink"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126326,7 +128413,13 @@
   "namn": "Hudvårdare",
   "kategori": "manniskor",
   "sokord": [
-   "hudvårdare"
+   "hudvårdare",
+   "hudterapeut",
+   "hudvård",
+   "hudvårdssalong",
+   "ansiktsbehandling",
+   "skönhetssalong",
+   "spabehandling"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126335,7 +128428,13 @@
   "namn": "Röntgensköterska",
   "kategori": "manniskor",
   "sokord": [
-   "röntgensköterska"
+   "röntgensköterska",
+   "röntga",
+   "röntgen",
+   "röntgenavdelningen",
+   "röntgenpersonal",
+   "ta röntgenbild",
+   "sjuksköterska som röntgar"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126344,7 +128443,13 @@
   "namn": "Fängelsevakt",
   "kategori": "manniskor",
   "sokord": [
-   "fängelsevakt"
+   "fängelsevakt",
+   "kriminalvårdare",
+   "vakt i fängelset",
+   "vakt",
+   "fängelse",
+   "nyckelknippa",
+   "plit"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126353,7 +128458,13 @@
   "namn": "Fritidsledare",
   "kategori": "manniskor",
   "sokord": [
-   "fritidsledare"
+   "fritidsledare",
+   "ledare på fritidsgården",
+   "fritidsgård",
+   "ungdomsledare",
+   "fritidspedagog",
+   "jobbar med ungdomar",
+   "fritidspersonal"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126362,7 +128473,14 @@
   "namn": "Kameraman",
   "kategori": "manniskor",
   "sokord": [
-   "kameraman"
+   "kameraman",
+   "filmare",
+   "fotograf på tv",
+   "filma",
+   "tv-kamera",
+   "filmkamera",
+   "filmfotograf",
+   "kameraperson"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126371,7 +128489,13 @@
   "namn": "Statsminister",
   "kategori": "manniskor",
   "sokord": [
-   "statsminister"
+   "statsminister",
+   "ledare för regeringen",
+   "regering",
+   "minister",
+   "sveriges statsminister",
+   "politik",
+   "hålla tal"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126380,7 +128504,13 @@
   "namn": "Hotellstädare",
   "kategori": "manniskor",
   "sokord": [
-   "hotellstädare"
+   "hotellstädare",
+   "hotellstäderska",
+   "städa hotellrum",
+   "bädda på hotellet",
+   "hotellpersonal",
+   "städvagn på hotell",
+   "städerska"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126389,7 +128519,13 @@
   "namn": "Lantmätare",
   "kategori": "manniskor",
   "sokord": [
-   "lantmätare"
+   "lantmätare",
+   "mäta mark",
+   "mätningstekniker",
+   "lantmäteri",
+   "mätinstrument",
+   "mäta tomten",
+   "kartmätare"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126398,7 +128534,13 @@
   "namn": "Hundtränare",
   "kategori": "manniskor",
   "sokord": [
-   "hundtränare"
+   "hundtränare",
+   "träna hunden",
+   "hundinstruktör",
+   "hundskola",
+   "lära hunden sitta",
+   "hundkurs",
+   "dressera hund"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126407,7 +128549,14 @@
   "namn": "Spion",
   "kategori": "manniskor",
   "sokord": [
-   "spion"
+   "spion",
+   "spionera",
+   "hemlig agent",
+   "agent",
+   "smyga",
+   "smygtitta",
+   "hemligt uppdrag",
+   "spana"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126416,7 +128565,13 @@
   "namn": "Fotvårdare",
   "kategori": "manniskor",
   "sokord": [
-   "fotvårdare"
+   "fotvårdare",
+   "fotterapeut",
+   "fotvård",
+   "medicinsk fotvård",
+   "fila tånaglar",
+   "pedikyr",
+   "ta hand om fötter"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126425,7 +128580,13 @@
   "namn": "Dagmamma",
   "kategori": "manniskor",
   "sokord": [
-   "dagmamma"
+   "dagmamma",
+   "dagbarnvårdare",
+   "dagbarn",
+   "familjedaghem",
+   "dagpappa",
+   "pedagogisk omsorg",
+   "passar barn hemma"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126434,7 +128595,13 @@
   "namn": "Telefonist",
   "kategori": "manniskor",
   "sokord": [
-   "telefonist"
+   "telefonist",
+   "växel",
+   "telefonväxel",
+   "svara i telefon på jobbet",
+   "kundtjänst",
+   "headset",
+   "koppla samtal"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126443,7 +128610,14 @@
   "namn": "Paketbud",
   "kategori": "manniskor",
   "sokord": [
-   "paketbud"
+   "paketbud",
+   "bud",
+   "budbil",
+   "leverera paket",
+   "lämna paket",
+   "paketleverans",
+   "budbärare",
+   "chaufför med paket"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126452,7 +128626,13 @@
   "namn": "Flyttgubbe",
   "kategori": "manniskor",
   "sokord": [
-   "flyttgubbe"
+   "flyttgubbe",
+   "flyttkarl",
+   "flyttfirma",
+   "bära möbler",
+   "flytthjälp",
+   "flyttbil",
+   "flyttpersonal"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126461,7 +128641,13 @@
   "namn": "Båtbyggare",
   "kategori": "manniskor",
   "sokord": [
-   "båtbyggare"
+   "båtbyggare",
+   "bygga båt",
+   "båtbyggeri",
+   "båtsnickare",
+   "träbåt",
+   "hyvla båten",
+   "båtvarv"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126470,7 +128656,13 @@
   "namn": "Biolog",
   "kategori": "manniskor",
   "sokord": [
-   "biolog"
+   "biolog",
+   "biologi",
+   "naturforskare",
+   "studera djur och växter",
+   "undersöka naturen",
+   "forska om djur",
+   "ekolog"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126479,7 +128671,13 @@
   "namn": "Kapten",
   "kategori": "manniskor",
   "sokord": [
-   "kapten"
+   "kapten",
+   "båtkapten",
+   "styra båten",
+   "fartygsbefäl",
+   "skeppare",
+   "befälhavare",
+   "rorsman"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126488,7 +128686,14 @@
   "namn": "Ryttare",
   "kategori": "manniskor",
   "sokord": [
-   "ryttare"
+   "ryttare",
+   "rida",
+   "ridning",
+   "sitta på hästen",
+   "tävla med häst",
+   "dressyr",
+   "hästsport",
+   "ryttarinna"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126497,7 +128702,14 @@
   "namn": "Kemist",
   "kategori": "manniskor",
   "sokord": [
-   "kemist"
+   "kemist",
+   "kemi",
+   "laboratorium",
+   "labb",
+   "blanda kemikalier",
+   "göra experiment",
+   "forskare i kemi",
+   "provrör"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126506,7 +128718,13 @@
   "namn": "Programledare",
   "kategori": "manniskor",
   "sokord": [
-   "programledare"
+   "programledare",
+   "tv-värd",
+   "leda program",
+   "tv-program",
+   "värd för programmet",
+   "programvärd",
+   "prata i mikrofon på tv"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126515,7 +128733,13 @@
   "namn": "Cirkusdirektör",
   "kategori": "manniskor",
   "sokord": [
-   "cirkusdirektör"
+   "cirkusdirektör",
+   "cirkus",
+   "ringmästare",
+   "cirkusledare",
+   "cirkusföreställning",
+   "manege",
+   "hög hatt"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126524,7 +128748,13 @@
   "namn": "Gruvarbetare",
   "kategori": "manniskor",
   "sokord": [
-   "gruvarbetare"
+   "gruvarbetare",
+   "gruva",
+   "jobba i gruvan",
+   "hacka i berget",
+   "gruvdräng",
+   "malm",
+   "hacka"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126533,7 +128763,13 @@
   "namn": "Glassförsäljare",
   "kategori": "manniskor",
   "sokord": [
-   "glassförsäljare"
+   "glassförsäljare",
+   "glassgubbe",
+   "sälja glass",
+   "glassvagn",
+   "glasskiosk",
+   "köpa glass",
+   "glasstånd"
   ],
   "subject": "drawn by hand in scripts/form (354-yrken5)"
  },
@@ -126542,7 +128778,13 @@
   "namn": "Ögonlock",
   "kategori": "kroppen",
   "sokord": [
-   "ögonlock"
+   "ögonlock",
+   "lock över ögat",
+   "ögonlocket",
+   "blunda",
+   "ögonlocken",
+   "halvstängt öga",
+   "blinka"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126551,7 +128793,13 @@
   "namn": "Örsnibb",
   "kategori": "kroppen",
   "sokord": [
-   "örsnibb"
+   "örsnibb",
+   "örsnibben",
+   "öronsnibb",
+   "örsnibbar",
+   "nedre delen av örat",
+   "örhänge sitter här",
+   "örats snibb"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126560,7 +128808,12 @@
   "namn": "Underarm",
   "kategori": "kroppen",
   "sokord": [
-   "underarm"
+   "underarm",
+   "underarmen",
+   "underarmar",
+   "nedre armen",
+   "armen mellan armbåge och handled",
+   "arm"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126569,7 +128822,12 @@
   "namn": "Knoge",
   "kategori": "kroppen",
   "sokord": [
-   "knoge"
+   "knoge",
+   "knogar",
+   "knogarna",
+   "knytnäve",
+   "fingerknoge",
+   "knacka på med knogen"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126578,7 +128836,12 @@
   "namn": "Långfinger",
   "kategori": "kroppen",
   "sokord": [
-   "långfinger"
+   "långfinger",
+   "långfingret",
+   "mellanfinger",
+   "längsta fingret",
+   "fingret i mitten",
+   "långe man"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126587,7 +128850,12 @@
   "namn": "Ringfinger",
   "kategori": "kroppen",
   "sokord": [
-   "ringfinger"
+   "ringfinger",
+   "ringfingret",
+   "finger med ring",
+   "fjärde fingret",
+   "vigselring",
+   "gullebrand"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126596,7 +128864,13 @@
   "namn": "Knäveck",
   "kategori": "kroppen",
   "sokord": [
-   "knäveck"
+   "knäveck",
+   "knävecket",
+   "knävecken",
+   "baksidan av knäet",
+   "bakom knäet",
+   "böja benet",
+   "vecket på benet"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126605,7 +128879,13 @@
   "namn": "Lilltå",
   "kategori": "kroppen",
   "sokord": [
-   "lilltå"
+   "lilltå",
+   "lilltån",
+   "minsta tån",
+   "lilla tån",
+   "tå",
+   "tår",
+   "lilltår"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126614,7 +128894,12 @@
   "namn": "Tånagel",
   "kategori": "kroppen",
   "sokord": [
-   "tånagel"
+   "tånagel",
+   "tånageln",
+   "tånaglar",
+   "nagel på tån",
+   "stortånagel",
+   "nagel på foten"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126623,7 +128908,14 @@
   "namn": "Rynkor",
   "kategori": "kroppen",
   "sokord": [
-   "rynkor"
+   "rynkor",
+   "rynka",
+   "rynkig",
+   "rynkigt ansikte",
+   "gammal hud",
+   "skrynklig hud",
+   "skrattrynkor",
+   "åldrad"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126632,7 +128924,14 @@
   "namn": "Tandlucka",
   "kategori": "kroppen",
   "sokord": [
-   "tandlucka"
+   "tandlucka",
+   "lucka mellan tänderna",
+   "tappat en tand",
+   "saknar en tand",
+   "gluggen",
+   "tandlös",
+   "lös tand",
+   "glugg"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126641,7 +128940,14 @@
   "namn": "Hårstrå",
   "kategori": "kroppen",
   "sokord": [
-   "hårstrå"
+   "hårstrå",
+   "hårstrået",
+   "hårstrån",
+   "ett hår",
+   "ett enda hår",
+   "strå",
+   "hår",
+   "rycka ut ett hårstrå"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126650,7 +128956,13 @@
   "namn": "Örvax",
   "kategori": "kroppen",
   "sokord": [
-   "örvax"
+   "örvax",
+   "vax i örat",
+   "öronvax",
+   "vaxpropp",
+   "rengöra örat",
+   "smuts i örat",
+   "kladd i örat"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126659,7 +128971,14 @@
   "namn": "Hjärnskakning",
   "kategori": "kroppen",
   "sokord": [
-   "hjärnskakning"
+   "hjärnskakning",
+   "slagit i huvudet",
+   "slag mot huvudet",
+   "yr efter fall",
+   "ont i huvudet",
+   "bula",
+   "ramlat på huvudet",
+   "se stjärnor"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126668,7 +128987,14 @@
   "namn": "Brutet ben",
   "kategori": "kroppen",
   "sokord": [
-   "brutet ben"
+   "brutet ben",
+   "bruten",
+   "benbrott",
+   "bryta benet",
+   "gips på benet",
+   "gipsat ben",
+   "brutit benet",
+   "fraktur"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126677,7 +129003,14 @@
   "namn": "Muskelvärk",
   "kategori": "kroppen",
   "sokord": [
-   "muskelvärk"
+   "muskelvärk",
+   "träningsvärk",
+   "ont i muskeln",
+   "öm muskel",
+   "värk i armen",
+   "ömma muskler",
+   "muskelsmärta",
+   "spänd muskel"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126686,7 +129019,13 @@
   "namn": "Operationsbord",
   "kategori": "kroppen",
   "sokord": [
-   "operationsbord"
+   "operationsbord",
+   "operation",
+   "operationssal",
+   "brits på operationen",
+   "ligga på operationsbordet",
+   "sjukhus",
+   "operationslampa"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126695,7 +129034,13 @@
   "namn": "Skalpell",
   "kategori": "kroppen",
   "sokord": [
-   "skalpell"
+   "skalpell",
+   "kirurgkniv",
+   "operationskniv",
+   "läkarens kniv",
+   "vass kniv på sjukhus",
+   "operera",
+   "skära vid operation"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126704,7 +129049,13 @@
   "namn": "Tungspatel",
   "kategori": "kroppen",
   "sokord": [
-   "tungspatel"
+   "tungspatel",
+   "träpinne i munnen",
+   "titta i halsen",
+   "spatel",
+   "säga aaa",
+   "glasspinne hos doktorn",
+   "halsundersökning"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126713,7 +129064,13 @@
   "namn": "Kuvös",
   "kategori": "kroppen",
   "sokord": [
-   "kuvös"
+   "kuvös",
+   "för tidigt född",
+   "prematur bebis",
+   "neonatal",
+   "bebis på sjukhus",
+   "värmesäng för bebis",
+   "liten bebis i låda"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126722,7 +129079,14 @@
   "namn": "Stomipåse",
   "kategori": "kroppen",
   "sokord": [
-   "stomipåse"
+   "stomipåse",
+   "stomi",
+   "påse på magen",
+   "bajspåse",
+   "stomibandage",
+   "byta stomipåse",
+   "kolostomi",
+   "urostomi"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126731,7 +129095,14 @@
   "namn": "Syrgasmask",
   "kategori": "kroppen",
   "sokord": [
-   "syrgasmask"
+   "syrgasmask",
+   "syrgas",
+   "mask för att andas",
+   "andningsmask",
+   "syremask",
+   "få syrgas",
+   "syre",
+   "hjälp att andas"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126740,7 +129111,14 @@
   "namn": "Insulinpenna",
   "kategori": "kroppen",
   "sokord": [
-   "insulinpenna"
+   "insulinpenna",
+   "insulin",
+   "diabetes",
+   "spruta insulin",
+   "ta insulin",
+   "diabetespenna",
+   "sockersjuka",
+   "insulinspruta"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126749,7 +129127,14 @@
   "namn": "Skrubbsår",
   "kategori": "kroppen",
   "sokord": [
-   "skrubbsår"
+   "skrubbsår",
+   "skrapsår",
+   "skrapat knä",
+   "ramlat och slagit sig",
+   "sår på knäet",
+   "skrubbat knäet",
+   "skavt sår",
+   "uppskrapat knä"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126758,7 +129143,14 @@
   "namn": "Brännsår",
   "kategori": "kroppen",
   "sokord": [
-   "brännsår"
+   "brännsår",
+   "bränt sig",
+   "bränd hand",
+   "brännskada",
+   "kyla brännsår",
+   "spola kallt vatten",
+   "bränna sig på spisen",
+   "brännblåsa"
   ],
   "subject": "drawn by hand in scripts/form (355-kropp3)"
  },
@@ -126767,7 +129159,12 @@
   "namn": "Radhus",
   "kategori": "platser",
   "sokord": [
-   "radhus"
+   "radhus",
+   "radhusområde",
+   "hus i rad",
+   "bo i radhus",
+   "kedjehus",
+   "granne"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126776,7 +129173,13 @@
   "namn": "Sommarstuga",
   "kategori": "platser",
   "sokord": [
-   "sommarstuga"
+   "sommarstuga",
+   "fritidshus",
+   "sommarhus",
+   "landstället",
+   "åka till landet",
+   "stuga vid sjön",
+   "sommarlov"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126785,7 +129188,12 @@
   "namn": "Herrgård",
   "kategori": "platser",
   "sokord": [
-   "herrgård"
+   "herrgård",
+   "gods",
+   "säteri",
+   "stort gammalt hus",
+   "slott",
+   "allé"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126794,7 +129202,12 @@
   "namn": "Kapell",
   "kategori": "platser",
   "sokord": [
-   "kapell"
+   "kapell",
+   "liten kyrka",
+   "kyrka",
+   "bönehus",
+   "gudstjänst",
+   "begravningskapell"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126803,7 +129216,12 @@
   "namn": "Kloster",
   "kategori": "platser",
   "sokord": [
-   "kloster"
+   "kloster",
+   "nunna",
+   "munk",
+   "klosterträdgård",
+   "nunnor och munkar",
+   "leva i kloster"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126812,7 +129230,13 @@
   "namn": "Universitet",
   "kategori": "platser",
   "sokord": [
-   "universitet"
+   "universitet",
+   "högskola",
+   "studera",
+   "student",
+   "plugga",
+   "examen",
+   "föreläsning"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126821,7 +129245,12 @@
   "namn": "Konserthus",
   "kategori": "platser",
   "sokord": [
-   "konserthus"
+   "konserthus",
+   "orkester",
+   "konsert",
+   "klassisk musik",
+   "lyssna på musik",
+   "konsertsal"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126830,7 +129259,13 @@
   "namn": "Utebad",
   "kategori": "platser",
   "sokord": [
-   "utebad"
+   "utebad",
+   "utomhusbad",
+   "friluftsbad",
+   "simbassäng",
+   "utomhuspool",
+   "bada ute",
+   "vattenrutschkana"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126839,7 +129274,12 @@
   "namn": "Kolonilott",
   "kategori": "platser",
   "sokord": [
-   "kolonilott"
+   "kolonilott",
+   "koloniträdgård",
+   "kolonistuga",
+   "odla grönsaker",
+   "odlingslott",
+   "grönsaksland"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126848,7 +129288,13 @@
   "namn": "Barnavdelning",
   "kategori": "platser",
   "sokord": [
-   "barnavdelning"
+   "barnavdelning",
+   "barnsjukhus",
+   "sjukhus",
+   "ligga på sjukhus",
+   "barnkliniken",
+   "inlagd",
+   "dropp"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126857,7 +129303,13 @@
   "namn": "Kraftverk",
   "kategori": "platser",
   "sokord": [
-   "kraftverk"
+   "kraftverk",
+   "elverk",
+   "el",
+   "elektricitet",
+   "skorstenar",
+   "kraftledning",
+   "värmeverk"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126866,7 +129318,13 @@
   "namn": "Soptipp",
   "kategori": "platser",
   "sokord": [
-   "soptipp"
+   "soptipp",
+   "tippen",
+   "sopor",
+   "skräp",
+   "avfall",
+   "sopberg",
+   "slänga sopor"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126875,7 +129333,12 @@
   "namn": "Reningsverk",
   "kategori": "platser",
   "sokord": [
-   "reningsverk"
+   "reningsverk",
+   "avloppsreningsverk",
+   "rena vatten",
+   "avlopp",
+   "avloppsvatten",
+   "rent vatten"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126884,7 +129347,12 @@
   "namn": "Busstation",
   "kategori": "platser",
   "sokord": [
-   "busstation"
+   "busstation",
+   "bussterminal",
+   "bussar",
+   "vänta på bussen",
+   "byta buss",
+   "resecentrum"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126893,7 +129361,12 @@
   "namn": "Handelsträdgård",
   "kategori": "platser",
   "sokord": [
-   "handelsträdgård"
+   "handelsträdgård",
+   "plantskola",
+   "köpa blommor",
+   "köpa växter",
+   "trädgårdsbutik",
+   "trädgårdshandel"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126902,7 +129375,13 @@
   "namn": "By",
   "kategori": "platser",
   "sokord": [
-   "by"
+   "by",
+   "byn",
+   "liten ort",
+   "samhälle på landet",
+   "bondby",
+   "hus och kyrka",
+   "på landet"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126911,7 +129390,12 @@
   "namn": "Innergård",
   "kategori": "platser",
   "sokord": [
-   "innergård"
+   "innergård",
+   "gården",
+   "bakgård",
+   "leka på gården",
+   "mellan husen",
+   "bostadsgård"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126920,7 +129404,12 @@
   "namn": "Ateljé",
   "kategori": "platser",
   "sokord": [
-   "ateljé"
+   "ateljé",
+   "målarrum",
+   "konstnär",
+   "måla tavlor",
+   "målarateljé",
+   "staffli"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126929,7 +129418,12 @@
   "namn": "Musikrum",
   "kategori": "platser",
   "sokord": [
-   "musikrum"
+   "musikrum",
+   "musiksal",
+   "instrument",
+   "spela musik",
+   "replokal",
+   "musiklektion"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126938,7 +129432,12 @@
   "namn": "Skolkök",
   "kategori": "platser",
   "sokord": [
-   "skolkök"
+   "skolkök",
+   "hemkunskap",
+   "hemkunskapssal",
+   "baka i skolan",
+   "laga mat i skolan",
+   "hem- och konsumentkunskap"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126947,7 +129446,12 @@
   "namn": "Biosalong",
   "kategori": "platser",
   "sokord": [
-   "biosalong"
+   "biosalong",
+   "bio",
+   "biograf",
+   "se på film",
+   "biostolar",
+   "filmduk"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126956,7 +129460,12 @@
   "namn": "Omklädningshytt",
   "kategori": "platser",
   "sokord": [
-   "omklädningshytt"
+   "omklädningshytt",
+   "badhytt",
+   "byta om",
+   "omklädningsrum",
+   "ta på badkläder",
+   "strandhytt"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126965,7 +129474,12 @@
   "namn": "Konferensrum",
   "kategori": "platser",
   "sokord": [
-   "konferensrum"
+   "konferensrum",
+   "mötesrum",
+   "sammanträdesrum",
+   "möte",
+   "konferens",
+   "långt bord"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126974,7 +129488,12 @@
   "namn": "Utsiktsplats",
   "kategori": "platser",
   "sokord": [
-   "utsiktsplats"
+   "utsiktsplats",
+   "utsikt",
+   "titta på utsikten",
+   "utkiksplats",
+   "kikare",
+   "vy"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126983,7 +129502,12 @@
   "namn": "Elljusspår",
   "kategori": "platser",
   "sokord": [
-   "elljusspår"
+   "elljusspår",
+   "motionsspår",
+   "skidspår",
+   "belyst spår",
+   "spår i skogen",
+   "åka skidor på kvällen"
   ],
   "subject": "drawn by hand in scripts/form (356-platser6)"
  },
@@ -126992,7 +129516,13 @@
   "namn": "Respekt",
   "kategori": "socialt",
   "sokord": [
-   "respekt"
+   "respekt",
+   "respektera",
+   "visa respekt",
+   "visa hänsyn",
+   "lyssna på andra",
+   "bemöta varandra väl",
+   "respektfull"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127001,7 +129531,13 @@
   "namn": "Lyssna på varandra",
   "kategori": "socialt",
   "sokord": [
-   "lyssna på varandra"
+   "lyssna på varandra",
+   "lyssna",
+   "en pratar och en lyssnar",
+   "turas om att prata",
+   "samtala",
+   "samtal",
+   "lyssna på kompisen"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127010,7 +129546,13 @@
   "namn": "Bli kär",
   "kategori": "socialt",
   "sokord": [
-   "bli kär"
+   "bli kär",
+   "kär",
+   "bli förälskad",
+   "förälska sig",
+   "förälskelse",
+   "tycka om någon",
+   "hjärtat slår"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127019,7 +129561,14 @@
   "namn": "Bästa vän",
   "kategori": "socialt",
   "sokord": [
-   "bästa vän"
+   "bästa vän",
+   "bästa kompis",
+   "bästis",
+   "bästa vänner",
+   "bästisar",
+   "kompis",
+   "vän",
+   "vänskap"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127028,7 +129577,13 @@
   "namn": "Låtsaskompis",
   "kategori": "socialt",
   "sokord": [
-   "låtsaskompis"
+   "låtsaskompis",
+   "låtsasvän",
+   "låtsaskamrat",
+   "osynlig kompis",
+   "fantasikompis",
+   "påhittad vän",
+   "fantasivän"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127037,7 +129592,13 @@
   "namn": "Två mammor",
   "kategori": "socialt",
   "sokord": [
-   "två mammor"
+   "två mammor",
+   "mammor",
+   "mamma och mamma",
+   "två mödrar",
+   "regnbågsfamilj",
+   "mina mammor",
+   "familj"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127046,7 +129607,13 @@
   "namn": "Två pappor",
   "kategori": "socialt",
   "sokord": [
-   "två pappor"
+   "två pappor",
+   "pappor",
+   "pappa och pappa",
+   "två fäder",
+   "regnbågsfamilj",
+   "mina pappor",
+   "familj"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127055,7 +129622,13 @@
   "namn": "Bara mamma och jag",
   "kategori": "socialt",
   "sokord": [
-   "bara mamma och jag"
+   "bara mamma och jag",
+   "ensam mamma",
+   "ensamstående mamma",
+   "en mamma",
+   "bo med mamma",
+   "hemma hos mamma",
+   "mamma och barn"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127064,7 +129637,12 @@
   "namn": "Trillingar",
   "kategori": "socialt",
   "sokord": [
-   "trillingar"
+   "trillingar",
+   "trilling",
+   "tre lika barn",
+   "tre syskon",
+   "syskon",
+   "födda samtidigt"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127073,7 +129651,13 @@
   "namn": "Rösta i gruppen",
   "kategori": "socialt",
   "sokord": [
-   "rösta i gruppen"
+   "rösta i gruppen",
+   "rösta",
+   "omröstning",
+   "rösta tillsammans",
+   "bestämma tillsammans",
+   "räkna röster",
+   "handuppräckning"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127082,7 +129666,13 @@
   "namn": "Knytnävshälsning",
   "kategori": "socialt",
   "sokord": [
-   "knytnävshälsning"
+   "knytnävshälsning",
+   "fist bump",
+   "hälsa med knytnäven",
+   "knogar",
+   "knytnäve",
+   "hälsa",
+   "näve mot näve"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127091,7 +129681,13 @@
   "namn": "Lika för alla",
   "kategori": "socialt",
   "sokord": [
-   "lika för alla"
+   "lika för alla",
+   "rättvist",
+   "rättvisa",
+   "lika mycket",
+   "alla får lika mycket",
+   "dela lika",
+   "lika många"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127100,7 +129696,13 @@
   "namn": "Bara pappa och jag",
   "kategori": "socialt",
   "sokord": [
-   "bara pappa och jag"
+   "bara pappa och jag",
+   "ensam pappa",
+   "ensamstående pappa",
+   "en pappa",
+   "bo med pappa",
+   "hemma hos pappa",
+   "pappa och barn"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127109,7 +129711,13 @@
   "namn": "Generös",
   "kategori": "socialt",
   "sokord": [
-   "generös"
+   "generös",
+   "ge bort",
+   "dela med sig",
+   "bjuda",
+   "givmild",
+   "snäll",
+   "ge mycket"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127118,7 +129726,13 @@
   "namn": "Självisk",
   "kategori": "socialt",
   "sokord": [
-   "självisk"
+   "självisk",
+   "egoistisk",
+   "inte dela med sig",
+   "ha allt själv",
+   "snål",
+   "bara mina",
+   "vill inte dela"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127127,7 +129741,14 @@
   "namn": "Artig",
   "kategori": "socialt",
   "sokord": [
-   "artig"
+   "artig",
+   "hövlig",
+   "väluppfostrad",
+   "buga",
+   "hälsa fint",
+   "vara artig",
+   "gott uppförande",
+   "ta av sig mössan"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127136,7 +129757,13 @@
   "namn": "Oartig",
   "kategori": "socialt",
   "sokord": [
-   "oartig"
+   "oartig",
+   "ohövlig",
+   "ouppfostrad",
+   "räcka ut tungan",
+   "dåligt uppförande",
+   "inte vara artig",
+   "dåligt bordsskick"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127145,7 +129772,13 @@
   "namn": "Feg",
   "kategori": "socialt",
   "sokord": [
-   "feg"
+   "feg",
+   "rädd",
+   "feghet",
+   "inte modig",
+   "rädd för en snigel",
+   "gömma sig",
+   "våga inte"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127154,7 +129787,13 @@
   "namn": "Flitig",
   "kategori": "socialt",
   "sokord": [
-   "flitig"
+   "flitig",
+   "arbetsam",
+   "jobba hårt",
+   "jobba på",
+   "göra klart mycket",
+   "duktig",
+   "arbeta mycket"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127163,7 +129802,13 @@
   "namn": "Slarvig",
   "kategori": "socialt",
   "sokord": [
-   "slarvig"
+   "slarvig",
+   "slarva",
+   "slarv",
+   "tappa saker",
+   "oordning",
+   "knäppa fel",
+   "stökig"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127172,7 +129817,13 @@
   "namn": "Hemlighet",
   "kategori": "socialt",
   "sokord": [
-   "hemlighet"
+   "hemlighet",
+   "hemlig",
+   "hemligt",
+   "inte berätta",
+   "tyst",
+   "låst kista",
+   "hålla en hemlighet"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127181,7 +129832,13 @@
   "namn": "Bjuda upp till dans",
   "kategori": "socialt",
   "sokord": [
-   "bjuda upp till dans"
+   "bjuda upp till dans",
+   "bjuda upp",
+   "får jag lov",
+   "fråga om en dans",
+   "dansa tillsammans",
+   "dans",
+   "disko"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127190,7 +129847,13 @@
   "namn": "Ge en blomma",
   "kategori": "socialt",
   "sokord": [
-   "ge en blomma"
+   "ge en blomma",
+   "ge blomma",
+   "ge en tulpan",
+   "ge blommor",
+   "få en blomma",
+   "present",
+   "uppvakta"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127199,7 +129862,13 @@
   "namn": "Gå arm i arm",
   "kategori": "socialt",
   "sokord": [
-   "ga_arm_i_arm"
+   "gå arm i arm",
+   "arm i arm",
+   "gå tillsammans",
+   "kroka arm",
+   "promenera ihop",
+   "gå bredvid varandra",
+   "kompisar"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127208,7 +129877,13 @@
   "namn": "Gruppkram",
   "kategori": "socialt",
   "sokord": [
-   "gruppkram"
+   "gruppkram",
+   "kramas tillsammans",
+   "kram",
+   "krama varandra",
+   "alla kramas",
+   "storkram",
+   "gemenskap"
   ],
   "subject": "drawn by hand in scripts/form (357-socialt3)"
  },
@@ -127217,7 +129892,13 @@
   "namn": "Bubbelrör",
   "kategori": "foremal",
   "sokord": [
-   "bubbelrör"
+   "bubbelrör",
+   "bubbellampa",
+   "bubblor i rör",
+   "sinnesrum",
+   "snoezelen",
+   "vattenpelare",
+   "bubbelpelare"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127226,7 +129907,13 @@
   "namn": "Fingersnurra",
   "kategori": "foremal",
   "sokord": [
-   "fingersnurra"
+   "fingersnurra",
+   "fidget spinner",
+   "spinner",
+   "snurra",
+   "snurra på fingret",
+   "fidget",
+   "handsnurra"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127235,7 +129922,13 @@
   "namn": "Staplingstorn",
   "kategori": "foremal",
   "sokord": [
-   "staplingstorn"
+   "staplingstorn",
+   "stapelringar",
+   "ringar på pinne",
+   "stapla ringar",
+   "ringtorn",
+   "regnbågstorn",
+   "bebisleksak"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127244,7 +129937,13 @@
   "namn": "Kinaschack",
   "kategori": "foremal",
   "sokord": [
-   "kinaschack"
+   "kinaschack",
+   "kinesiskt schack",
+   "stjärnspel",
+   "brädspel",
+   "spel med kulor",
+   "kulspel",
+   "spel"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127253,7 +129952,13 @@
   "namn": "Leksaksmat",
   "kategori": "foremal",
   "sokord": [
-   "leksaksmat"
+   "leksaksmat",
+   "låtsasmat",
+   "trämat",
+   "mat att leka med",
+   "mat med kardborre",
+   "skära leksaksmat",
+   "leka affär"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127262,7 +129967,13 @@
   "namn": "Leksakstelefon",
   "kategori": "foremal",
   "sokord": [
-   "leksakstelefon"
+   "leksakstelefon",
+   "låtsastelefon",
+   "telefon på hjul",
+   "telefon att leka med",
+   "dragleksak",
+   "leka telefon",
+   "ringa på låtsas"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127271,7 +129982,13 @@
   "namn": "Doktorsväska",
   "kategori": "foremal",
   "sokord": [
-   "doktorsväska"
+   "doktorsväska",
+   "läkarväska",
+   "leka doktor",
+   "doktorslek",
+   "stetoskop",
+   "sjukhuslek",
+   "väska med plåster"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127280,7 +129997,13 @@
   "namn": "Lösnäsa",
   "kategori": "foremal",
   "sokord": [
-   "lösnäsa"
+   "lösnäsa",
+   "clownnäsa",
+   "röd näsa",
+   "låtsasnäsa",
+   "näsa med gummiband",
+   "utklädning",
+   "clown"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127289,7 +130012,14 @@
   "namn": "Trollerihatt",
   "kategori": "foremal",
   "sokord": [
-   "trollerihatt"
+   "trollerihatt",
+   "trollkarlshatt",
+   "hög hatt",
+   "kanin i hatt",
+   "trollspö",
+   "trolla",
+   "trolleri",
+   "magi"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127298,7 +130028,13 @@
   "namn": "Leksaksrobot",
   "kategori": "foremal",
   "sokord": [
-   "leksaksrobot"
+   "leksaksrobot",
+   "robot",
+   "robot att skruva upp",
+   "uppdragbar robot",
+   "mekanisk leksak",
+   "plåtrobot",
+   "robot med nyckel"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127307,7 +130043,13 @@
   "namn": "Modelltåg",
   "kategori": "foremal",
   "sokord": [
-   "modelltåg"
+   "modelltåg",
+   "modelljärnväg",
+   "modelltåg på bord",
+   "miniatyrtåg",
+   "elektriskt tåg",
+   "tågbana",
+   "litet ånglok"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127316,7 +130058,13 @@
   "namn": "Tennsoldat",
   "kategori": "foremal",
   "sokord": [
-   "tennsoldat"
+   "tennsoldat",
+   "leksakssoldat",
+   "den ståndaktiga tennsoldaten",
+   "soldat",
+   "vaktsoldat",
+   "gammal leksak",
+   "figur av tenn"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127325,7 +130073,13 @@
   "namn": "Porslinsdocka",
   "kategori": "foremal",
   "sokord": [
-   "porslinsdocka"
+   "porslinsdocka",
+   "docka av porslin",
+   "gammal docka",
+   "fin docka",
+   "docka",
+   "prydnadsdocka",
+   "docka med lockar"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127334,7 +130088,14 @@
   "namn": "Sparbössa",
   "kategori": "foremal",
   "sokord": [
-   "sparbössa"
+   "sparbössa",
+   "spargris",
+   "spara pengar",
+   "burk för pengar",
+   "mynt i burk",
+   "pengar",
+   "veckopeng",
+   "insamling"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127343,7 +130104,13 @@
   "namn": "Brevpapper",
   "kategori": "foremal",
   "sokord": [
-   "brevpapper"
+   "brevpapper",
+   "brev",
+   "skriva brev",
+   "blommigt papper",
+   "papper och kuvert",
+   "kuvert",
+   "brevblock"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127352,7 +130119,13 @@
   "namn": "Studsboll",
   "kategori": "foremal",
   "sokord": [
-   "studsboll"
+   "studsboll",
+   "gummiboll",
+   "superboll",
+   "boll som studsar",
+   "studsa",
+   "liten boll",
+   "hoppande boll"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127361,7 +130134,13 @@
   "namn": "Hoppboll",
   "kategori": "foremal",
   "sokord": [
-   "hoppboll"
+   "hoppboll",
+   "studsa på boll",
+   "boll med handtag",
+   "boll att sitta på",
+   "hoppa på boll",
+   "stor boll",
+   "studsa"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127370,7 +130149,13 @@
   "namn": "Snöglob",
   "kategori": "foremal",
   "sokord": [
-   "snöglob"
+   "snöglob",
+   "snökula",
+   "glaskula med snö",
+   "skaka snöglob",
+   "snö i glaskula",
+   "julpynt",
+   "prydnad"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127379,7 +130164,13 @@
   "namn": "Nyckelring",
   "kategori": "foremal",
   "sokord": [
-   "nyckelring"
+   "nyckelring",
+   "nyckelhållare",
+   "nyckelknippa",
+   "nallenyckelring",
+   "ring till nycklar",
+   "hänge",
+   "nycklar"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127388,7 +130179,13 @@
   "namn": "Pappersdocka",
   "kategori": "foremal",
   "sokord": [
-   "pappersdocka"
+   "pappersdocka",
+   "klippdocka",
+   "docka av papper",
+   "papperskläder",
+   "klippa ut kläder",
+   "byta kläder på docka",
+   "docka"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127397,7 +130194,13 @@
   "namn": "Galoscher",
   "kategori": "foremal",
   "sokord": [
-   "galoscher"
+   "galoscher",
+   "galosch",
+   "gummiskor",
+   "skoskydd",
+   "överdragsskor",
+   "regnskor",
+   "skydda skorna"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127406,7 +130209,13 @@
   "namn": "Tryckknapp",
   "kategori": "foremal",
   "sokord": [
-   "tryckknapp"
+   "tryckknapp",
+   "tryckknappar",
+   "knapp",
+   "trycka ihop",
+   "knäppa",
+   "knäppning",
+   "metallknapp"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127415,7 +130224,14 @@
   "namn": "Frack",
   "kategori": "foremal",
   "sokord": [
-   "frack"
+   "frack",
+   "frackjacka",
+   "svart frack",
+   "festkläder",
+   "finkläder",
+   "nobelfest",
+   "herrkläder",
+   "rock med skört"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127424,7 +130240,13 @@
   "namn": "Luciakrona",
   "kategori": "foremal",
   "sokord": [
-   "luciakrona"
+   "luciakrona",
+   "ljuskrona till lucia",
+   "lucia",
+   "krona med ljus",
+   "luciatåg",
+   "ljus i håret",
+   "lingonkrans"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  },
@@ -127433,7 +130255,13 @@
   "namn": "Blommig klänning",
   "kategori": "foremal",
   "sokord": [
-   "blommig klänning"
+   "blommig klänning",
+   "klänning med blommor",
+   "sommarklänning",
+   "blommönstrad klänning",
+   "klänning",
+   "blommigt",
+   "finklänning"
   ],
   "subject": "drawn by hand in scripts/form (358-leksak3)"
  }
