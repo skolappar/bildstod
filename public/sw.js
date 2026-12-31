@@ -7,7 +7,7 @@
 // picture or a sound comes from the cache at once and is fetched again behind it: a drawing that was
 // hard to understand is redrawn, and a word that was hard to hear is read anew, under the same
 // address, and must reach those who have the old.
-const VERSION = 'v25';
+const VERSION = 'v28';
 const SHELL = 'bildstod-skal-' + VERSION;
 const DATA = 'bildstod-data-' + VERSION;
 const MEDIA = 'bildstod-media'; // kept across versions of the app
