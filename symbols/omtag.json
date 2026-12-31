@@ -9,6 +9,11 @@
   "say": "Ägg-kartong.",
   "speed": 0.85
  },
+ "aka_skridskor_hand_i_hand": {
+  "for": "åka skridskor hand i hand",
+  "say": "Åka skridskor, hand i hand",
+  "speed": 0.85
+ },
  "aker": {
   "for": "åker",
   "say": "åker."
@@ -31,6 +36,11 @@
  "antenner": {
   "for": "antenner",
   "say": "Antenner.",
+  "speed": 0.85
+ },
+ "apmamman_bar_ungen": {
+  "for": "apmamman bär ungen",
+  "say": "Ap-mamman bär ungen",
   "speed": 0.85
  },
  "app": {
@@ -92,6 +102,11 @@
   "say": "Barn-läkare.",
   "speed": 0.85
  },
+ "bavern_gnager": {
+  "for": "bävern gnager",
+  "say": "Bävern gnager.",
+  "speed": 0.85
+ },
  "bearnaisesas": {
   "for": "bearnaisesås",
   "say": "Bearnaise-sås.",
@@ -104,6 +119,11 @@
  "ben": {
   "for": "ben",
   "say": "ben."
+ },
+ "bilen_bogseras": {
+  "for": "bilen bogseras",
+  "say": "Bilen bog-seras",
+  "speed": 0.85
  },
  "bilmekaniker": {
   "for": "bilmekaniker",
@@ -349,6 +369,11 @@
  "fladdermusen_hanger": {
   "for": "fladdermusen hänger",
   "say": "Fladder-musen hänger.",
+  "speed": 0.85
+ },
+ "flingpaket": {
+  "for": "flingpaket",
+  "say": "Flingpaket.",
   "speed": 0.85
  },
  "fnissig": {
@@ -757,6 +782,11 @@
   "say": "Kompis-gunga.",
   "speed": 0.85
  },
+ "kon_ligger_i_graset": {
+  "for": "kon ligger i gräset",
+  "say": "Koon ligger i gräset",
+  "speed": 0.85
+ },
  "kon_mjolkas": {
   "for": "kon mjölkas",
   "say": "Kon, mjölkas.",
@@ -806,6 +836,11 @@
  "labbrock": {
   "for": "labbrock",
   "say": "labbrock."
+ },
+ "lammet_diar": {
+  "for": "lammet diar",
+  "say": "Lammet di-ar",
+  "speed": 0.85
  },
  "larm": {
   "for": "larm",
@@ -1295,6 +1330,11 @@
   "say": "Skidskytte.",
   "speed": 0.85
  },
+ "skolja_penseln": {
+  "for": "skölja penseln",
+  "say": "Skölja penseln.",
+  "speed": 0.85
+ },
  "skoljmedel": {
   "for": "sköljmedel",
   "say": "Sköljmedel.",
@@ -1568,6 +1608,11 @@
  "undulat": {
   "for": "undulat",
   "say": "undulat!"
+ },
+ "undulaten_sitter_pa_fingret": {
+  "for": "undulaten sitter på fingret",
+  "say": "Undulaten sitter på fingret.",
+  "speed": 0.85
  },
  "utter": {
   "for": "utter",
