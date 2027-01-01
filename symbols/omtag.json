@@ -9,6 +9,11 @@
   "say": "Ägg-kartong.",
   "speed": 0.85
  },
+ "aka_rulltrappa": {
+  "for": "åka rulltrappa",
+  "say": "Åka rulltrappa.",
+  "speed": 0.85
+ },
  "aka_skridskor_hand_i_hand": {
   "for": "åka skridskor hand i hand",
   "say": "Åka skridskor, hand i hand",
@@ -515,6 +520,11 @@
   "say": "Halt ute.",
   "speed": 0.85
  },
+ "hamstern_sover": {
+  "for": "hamstern sover",
+  "say": "Hamstern sover.",
+  "speed": 0.85
+ },
  "handledsskydd": {
   "for": "handledsskydd",
   "say": "Handleds-skydd.",
@@ -640,6 +650,11 @@
  "jag_ar_yr": {
   "for": "jag är yr",
   "say": "Jag är yr!",
+  "speed": 0.85
+ },
+ "jag_har_last_mig_ute": {
+  "for": "jag har låst mig ute",
+  "say": "Jag har låst mig uute",
   "speed": 0.85
  },
  "juicepress": {
@@ -782,6 +797,11 @@
   "say": "Kompis-gunga.",
   "speed": 0.85
  },
+ "kon_bakom_staketet": {
+  "for": "kon bakom staketet",
+  "say": "Kon bakom staketet.",
+  "speed": 0.85
+ },
  "kon_ligger_i_graset": {
   "for": "kon ligger i gräset",
   "say": "Koon ligger i gräset",
@@ -836,6 +856,11 @@
  "labbrock": {
   "for": "labbrock",
   "say": "labbrock."
+ },
+ "lagga_pengar_i_sparbossan": {
+  "for": "lägga pengar i sparbössan",
+  "say": "Lägga pengar i spar-bössan",
+  "speed": 0.85
  },
  "lammet_diar": {
   "for": "lammet diar",
@@ -1030,6 +1055,11 @@
   "for": "origami",
   "say": "Origami."
  },
+ "orolig_pa_natten": {
+  "for": "orolig på natten",
+  "say": "Orolig på natten.",
+  "speed": 0.85
+ },
  "oronproppar": {
   "for": "öronproppar",
   "say": "Öron-proppar.",
@@ -1143,6 +1173,11 @@
  "projektorduk": {
   "for": "projektorduk",
   "say": "Projektor-duk.",
+  "speed": 0.85
+ },
+ "radjurskidet_ligger_i_graset": {
+  "for": "rådjurskidet ligger i gräset",
+  "say": "Rådjurs-kidet ligger i gräset",
   "speed": 0.85
  },
  "rakapparat": {
@@ -1293,6 +1328,11 @@
   "for": "sjöstjärna",
   "say": "sjöstjärna?"
  },
+ "sjostjarnan_pa_stenen": {
+  "for": "sjöstjärnan på stenen",
+  "say": "Sjöstjärnan, på stenen",
+  "speed": 0.85
+ },
  "sjukhusclown": {
   "for": "sjukhusclown",
   "say": "Sjukhus-clown.",
@@ -1330,6 +1370,11 @@
   "say": "Skidskytte.",
   "speed": 0.85
  },
+ "skolja_av_sanden": {
+  "for": "skölja av sanden",
+  "say": "Sköljja av sanden",
+  "speed": 0.85
+ },
  "skolja_penseln": {
   "for": "skölja penseln",
   "say": "Skölja penseln.",
@@ -1360,6 +1405,16 @@
  "skriv_det": {
   "for": "skriv det",
   "say": "Skriv det!",
+  "speed": 0.85
+ },
+ "skrubba_badkaret": {
+  "for": "skrubba badkaret",
+  "say": "Skrubb-a badkaret",
+  "speed": 0.85
+ },
+ "skrubba_toaletten": {
+  "for": "skrubba toaletten",
+  "say": "Skrubb-a toaletten",
   "speed": 0.85
  },
  "sladd": {
@@ -1476,6 +1531,11 @@
  "ta": {
   "for": "tå",
   "say": "Tå!"
+ },
+ "ta_pa_cyklopet": {
+  "for": "ta på cyklopet",
+  "say": "Ta på cyklo-pet",
+  "speed": 0.85
  },
  "ta_pa_overallen": {
   "for": "ta på overallen",
@@ -1684,6 +1744,11 @@
  "vargen_och_de_sju_killingarna": {
   "for": "vargen och de sju killingarna",
   "say": "Vargen och de sju killingarna.",
+  "speed": 0.85
+ },
+ "vi_leker_ute": {
+  "for": "vi leker ute",
+  "say": "Vi leker uute",
   "speed": 0.85
  },
  "vilorum": {
