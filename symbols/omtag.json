@@ -308,6 +308,11 @@
   "say": "Dusch-pall.",
   "speed": 0.85
  },
+ "dykaren_hittar_en_skatt": {
+  "for": "dykaren hittar en skatt",
+  "say": "Dyykaren hittar en skatt",
+  "speed": 0.85
+ },
  "ejder": {
   "for": "ejder",
   "say": "Ejder.",
@@ -416,9 +421,19 @@
   "say": "Fotfiil.",
   "speed": 0.85
  },
+ "frack": {
+  "for": "frack",
+  "say": "En frack",
+  "speed": 0.85
+ },
  "fralla": {
   "for": "fralla",
   "say": "En fralla.",
+  "speed": 0.85
+ },
+ "gaspa_stort": {
+  "for": "gäspa stort",
+  "say": "Gäspa stort.",
   "speed": 0.85
  },
  "gassling": {
@@ -657,6 +672,11 @@
   "say": "Jag har låst mig uute",
   "speed": 0.85
  },
+ "jordsvin": {
+  "for": "jordsvin",
+  "say": "Jordsvin.",
+  "speed": 0.85
+ },
  "juicepress": {
   "for": "juicepress",
   "say": "Juice-press.",
@@ -807,6 +827,11 @@
   "say": "Koon ligger i gräset",
   "speed": 0.85
  },
+ "kon_med_kalv": {
+  "for": "kon med kalv",
+  "say": "Ko-n med kalv",
+  "speed": 0.85
+ },
  "kon_mjolkas": {
   "for": "kon mjölkas",
   "say": "Kon, mjölkas.",
@@ -825,6 +850,11 @@
  "konstmuseum": {
   "for": "konstmuseum",
   "say": "Konst-museum.",
+  "speed": 0.85
+ },
+ "korsbarstomat": {
+  "for": "körsbärstomat",
+  "say": "Körsbärs-tomat",
   "speed": 0.85
  },
  "kortspel": {
@@ -878,6 +908,11 @@
  "lassmed": {
   "for": "låssmed",
   "say": "Lås-smed.",
+  "speed": 0.85
+ },
+ "latsaskompis": {
+  "for": "låtsaskompis",
+  "say": "Låssaskompis",
   "speed": 0.85
  },
  "len": {
@@ -1044,6 +1079,11 @@
  "oas": {
   "for": "oas",
   "say": "oas",
+  "speed": 0.85
+ },
+ "oljetanker": {
+  "for": "oljetanker",
+  "say": "Oljetanker.",
   "speed": 0.85
  },
  "omogen": {
@@ -1269,6 +1309,11 @@
   "say": "Ett saltkar.",
   "speed": 0.85
  },
+ "samaskin": {
+  "for": "såmaskin",
+  "say": "Såmaskin.",
+  "speed": 0.85
+ },
  "sari": {
   "for": "sari",
   "say": "Sari.",
@@ -1375,6 +1420,11 @@
   "say": "Sköljja av sanden",
   "speed": 0.85
  },
+ "skolja_baren": {
+  "for": "skölja bären",
+  "say": "Sköljja bären",
+  "speed": 0.85
+ },
  "skolja_penseln": {
   "for": "skölja penseln",
   "say": "Skölja penseln.",
@@ -1455,6 +1505,11 @@
  "solglasogon": {
   "for": "solglasögon",
   "say": "solglasögon."
+ },
+ "solroskarnor": {
+  "for": "solroskärnor",
+  "say": "Solros-kärnor",
+  "speed": 0.85
  },
  "sopsortering": {
   "for": "sopsortering",
@@ -1568,6 +1623,11 @@
  "tang": {
   "for": "tång",
   "say": "tång,"
+ },
+ "tesil": {
+  "for": "tesil",
+  "say": "Te-sil",
+  "speed": 0.85
  },
  "tights": {
   "for": "tights",
